@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="The settler-mortality instrument is an influential attempt to estimate the causal effect of institutions on economic development using differences in mortality…">
+  <title>Settler mortality instrument | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/historical-instrument-exclusion/">Historical instrumental variables</a><a class="sidebar-related" href="/concepts/institutional-analysis-development/">Institutional Analysis and Development</a><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a><a class="sidebar-related" href="/concepts/counterfactual-identification/">Counterfactual identification</a><a class="sidebar-related" href="/years/2024/">2024 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Settler mortality instrument</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Settler mortality instrument: institutions, history, and identification disputes</h1><p class="article-deck">The settler-mortality instrument is an influential attempt to estimate the causal effect of institutions on economic development using differences in mortality…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-historical-identification-argument">1. The historical identification argument</a><a href="#2-a-causal-graph-and-the-iv-estimate">2. A causal graph and the IV estimate</a><a href="#3-synthetic-calculation-and-sensitivity">3. Synthetic calculation and sensitivity</a><a href="#4-historical-measurement-and-the-published-debate">4. Historical measurement and the published debate</a><a href="#5-interpretation-and-policy-extrapolation">5. Interpretation and policy extrapolation</a><a href="#6-exercises-and-documented-sources">6. Exercises and documented sources</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-historical-identification-argument">1. The historical identification argument</h2>
+<p>The <strong>settler-mortality instrument</strong> is an influential attempt to estimate the causal effect of institutions on economic development using differences in mortality facing Europeans in colonial territories. In the mechanism proposed by Acemoglu, Johnson and Robinson (2001), higher mortality reduced the feasibility of large-scale European settlement, leading to different colonial political and economic institutions that persisted and affected modern prosperity. This is an instrumental-variables argument about one component of institutions, not a proof that all colonial experiences can be reduced to a single mortality statistic.</p>
+<p>The study was important in the research recognized by the <a href="/years/2024/">2024 Nobel chapter</a>. Historical mortality data and the IV results have been subject to substantive scholarly controversy. An accurate teaching article must present both the original argument and published criticisms and responses, separating the question of whether institutions matter from the validity of this particular instrument. The related page <a href="/concepts/historical-instrument-exclusion/">historical instrument exclusion</a> develops the general restriction.</p>
+<h2 id="2-a-causal-graph-and-the-iv-estimate">2. A causal graph and the IV estimate</h2>
+<p>Let <span class="math-inline">\(Z_i\)</span> be a historical log-mortality measure, <span class="math-inline">\(I_i\)</span> an institutional index, and <span class="math-inline">\(Y_i\)</span> modern log income. A simplified causal graph is <span class="math-inline">\(Z\to\)</span> settlement strategy <span class="math-inline">\(\to I\to Y\)</span>. In reality, environment $G$, transport, migration and disease ecology can affect several nodes; the ideal graph suppresses pathways that are the subject of research rather than known to be absent.</p>
+<p>A stylized first stage and outcome equation are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+I_i=\alpha+\pi Z_i+X_i&#x27;\delta+v_i,
+\qquad
+Y_i=\beta I_i+X_i&#x27;\gamma+u_i.
+\]</div>
+<p>After conditioning on valid controls, <span class="math-inline">\(\pi\ne0\)</span> gives instrument relevance and <span class="math-inline">\(E[Zu]=0\)</span> encodes an exclusion/exogeneity restriction. In a linear just-identified model the IV coefficient is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\beta_{IV}=\frac{\mathrm{Cov}(Z,Y\mid X)}{
+\mathrm{Cov}(Z,I\mid X)},
+\]</div>
+<p>where this notation is shorthand for covariance of residuals after linear projection on $X$, not a guarantee of identification for arbitrary conditioning models. If mortality independently changes modern health, agricultural productivity or trade, the IV ratio may mix institutional effects with those direct pathways. And if reported mortality is inaccurate, the first stage itself can change when the sample or coding is corrected.</p>
+<h2 id="3-synthetic-calculation-and-sensitivity">3. Synthetic calculation and sensitivity</h2>
+<p>Imagine mortality is associated with an institutional change of <span class="math-inline">\(-0.5\)</span> units per unit of $Z$ and with an income change of <span class="math-inline">\(-1.0\)</span> log units. The illustrative IV ratio is <span class="math-inline">\((-1.0)/(-0.5)=2\)</span> units of log income per institution-index unit. These values are <strong>invented</strong>, not recalculations of Acemoglu, Johnson and Robinson’s data; the model’s units are not innocuous, and any real interpretation requires knowing the institutional scale.</p>
+<p>Suppose the mortality exposure also directly reduces modern income by 0.2 log units per $Z$ through persistent disease ecology. A linear sensitivity decomposition then gives <span class="math-inline">\(\beta_{IV}=\beta+(-0.2)/(-0.5)=\beta+0.4\)</span>. Thus the institutional coefficient consistent with the assumed direct path would be <span class="math-inline">\(\beta=1.6\)</span> rather than 2. If the direct channel has the opposite sign, the correction reverses. This arithmetic makes the untestable exclusion problem visible rather than treating the instrument as a magic source of causality.</p>
+<p>For a weak-first-stage illustration, reduce the magnitude of the institution coefficient to <span class="math-inline">\(-0.05\)</span> while maintaining a direct effect of <span class="math-inline">\(-0.2\)</span>. The direct-channel distortion is now <span class="math-inline">\((-0.2)/(-0.05)=4\)</span>. Small sample changes or historical coding adjustments can therefore have large consequences for a ratio estimate when the first stage weakens.</p>
+<h2 id="4-historical-measurement-and-the-published-debate">4. Historical measurement and the published debate</h2>
+<p>Several primary-data challenges arise: were recorded mortality rates for civilian settlers, soldiers, bishops or other groups; what years and geographies do observations represent; were data transferred from one colony to another; and were individuals exposed to comparable disease conditions? A rate measured among campaign soldiers need not describe the mortality risk of prospective settlement families. Such issues can create systematic measurement differences, not merely harmless random noise.</p>
+<p>Albouy’s 2012 published comment argues that geographic substitutions and noncomparable historical mortality data undermine important first-stage relationships under his proposed corrections. Acemoglu, Johnson and Robinson’s 2012 reply challenges those corrections and argues for robustness under alternative codings. Both positions have primary publication records. A careful editor should <strong>not decide the debate on the strength of an abstract</strong>: a proper audit would download replication packages, compare each historical observation with its archival provenance, rerun exclusions and weak-IV robust intervals, and evaluate additional potential pathways.</p>
+<p>Not all identification questions concern measurement. Instrument exclusion can fail even with perfectly transcribed mortality rates. Disease environment can shape population health, land use and migration long after settlement strategy was chosen. The original mechanism may be quantitatively important while the instrument identifies a mixture of paths. Empirical evidence from other designs can support institutions’ significance without resolving this particular exclusion condition.</p>
+<h2 id="5-interpretation-and-policy-extrapolation">5. Interpretation and policy extrapolation</h2>
+<p>An instrument operating through colonial settlement may identify a historical institutional margin specific to colonized societies, not the result of implementing a modern electoral reform, anti-corruption office or land registry. Political institutions are multidimensional, and intervention on one provision may trigger responses elsewhere in the system. Distribution of power, administrative enforcement and historical persistence cannot be compressed into a single contemporary policy coefficient.</p>
+<p>A fair scholarly summary should distinguish three propositions: (1) colonial settlement conditions are related to observed institutional variation; (2) the IV analysis identifies a causal effect under strong assumptions; and (3) a present-day reform will generate a comparable effect. These claims need separate evidence. Credible research reports first-stage diagnostics, weak-IV robust inference, sensitivity to geographic coverage and measurement, and alternative institutional indices, while acknowledging uncertainty about generalization. History illuminates mechanisms but does not directly randomize modern reform choices.</p>
+<h2 id="6-exercises-and-documented-sources">6. Exercises and documented sources</h2>
+<p><strong>Problem A.</strong> Reduced-form coefficient is <span class="math-inline">\(-0.6\)</span>, first stage is <span class="math-inline">\(-0.3\)</span>. <strong>Solution:</strong> IV ratio $2$; if direct effect of $Z$ on $Y$ is <span class="math-inline">\(-0.12\)</span>, the corrected institutional coefficient in the simple linear sensitivity model is <span class="math-inline">\(2-(-0.12/-0.3)=1.6\)</span>.</p>
+<p><strong>Problem B.</strong> What does replacing a missing colony’s mortality rate with that of a nearby colony assume? <strong>Solution:</strong> comparable historical risk populations and environments; robustness must be checked because political or disease environments may differ sharply.</p>
+<p><strong>Problem C.</strong> Can a positive IV estimate be interpreted as the welfare return to instituting today’s land registry? <strong>Solution:</strong> not without a new policy model or causal design. Historical institution indices and modern feasible interventions are different objects.</p>
+<p><strong>Original-source ledger:</strong> Acemoglu, Johnson and Robinson (2001), <em>The Colonial Origins of Comparative Development</em> (<a href="https://www.aeaweb.org/articles?id=10.1257/aer.91.5.1369" target="_blank" rel="noopener noreferrer">journal</a>); Albouy (2008 working paper, 2012 published comment) (<a href="https://www.nber.org/papers/w14130" target="_blank" rel="noopener noreferrer">NBER</a>); Acemoglu, Johnson and Robinson (2012), <em>Reply</em> (<a href="https://www.aeaweb.org/articles?id=10.1257/aer.102.6.3077" target="_blank" rel="noopener noreferrer">journal</a>). This article treats the debate as unresolved for purposes of this independent editorial project. The examples are synthetic and the original data and code have not been reanalyzed.</p>
+<p><strong>Connected:</strong> <a href="/concepts/historical-instrument-exclusion/">Historical instrument exclusion</a> · <a href="/concepts/institutional-analysis-development/">Institutional political economy</a> · <a href="/concepts/instrumental-variables/">Instrumental variables</a> · <a href="/concepts/counterfactual-identification/">Counterfactual identification</a> · <a href="/years/2024/">2024 Nobel chapter</a>.</p>
+<h3 id="reproduction-requirements-for-a-disputed-dataset">Reproduction requirements for a disputed dataset</h3>
+<p>Replicating the publication does not begin at the regression command. It begins with the original mortality observations, their denominators, location assignments, source populations and decisions for borrowed or missing rates. Construct a versioned mapping from archival record to country observation, record any data cleaning and transform definitions, and compare alternative first-stage regressions without conditioning on inappropriate descendants of the instrument. Then evaluate robust confidence sets for weak instruments and alternative exclusion pathways. A sensitivity table should distinguish coding robustness, geographic-sample robustness and causal-exclusion robustness: success on one does not establish the others.</p>
+<p><em>Provenance: independently drafted teaching account, Version 3.4; unreviewed.</em></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/historical-instrument-exclusion/"><span class="related-tag">RELATED CONCEPT</span><strong>Historical instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/institutional-analysis-development/"><span class="related-tag">RELATED CONCEPT</span><strong>Institutional Analysis and Development</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/instrumental-variables/"><span class="related-tag">RELATED CONCEPT</span><strong>Instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/counterfactual-identification/"><span class="related-tag">RELATED CONCEPT</span><strong>Counterfactual identification</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2024/"><span class="related-tag">NOBEL YEAR · 2024</span><strong>Institutions and prosperity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-historical-identification-argument" class="toc-level-2">1. The historical identification argument</a><a href="#2-a-causal-graph-and-the-iv-estimate" class="toc-level-2">2. A causal graph and the IV estimate</a><a href="#3-synthetic-calculation-and-sensitivity" class="toc-level-2">3. Synthetic calculation and sensitivity</a><a href="#4-historical-measurement-and-the-published-debate" class="toc-level-2">4. Historical measurement and the published debate</a><a href="#5-interpretation-and-policy-extrapolation" class="toc-level-2">5. Interpretation and policy extrapolation</a><a href="#6-exercises-and-documented-sources" class="toc-level-2">6. Exercises and documented sources</a><a href="#reproduction-requirements-for-a-disputed-dataset" class="toc-level-3">Reproduction requirements for a disputed dataset</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

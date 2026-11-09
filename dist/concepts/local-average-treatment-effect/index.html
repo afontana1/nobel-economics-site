@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="The local average treatment effect (LATE) is the average causal effect of treatment for people whose treatment status changes because a particular instrument…">
+  <title>Local average treatment effects | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a><a class="sidebar-related" href="/concepts/intention-to-treat/">Intention-to-treat</a><a class="sidebar-related" href="/concepts/randomized-controlled-trial/">Randomized controlled trials</a><a class="sidebar-related" href="/concepts/natural-experiment/">Natural experiments</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Local average treatment effects</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Local average treatment effects: who an instrument identifies</h1><p class="article-deck">The local average treatment effect (LATE) is the average causal effect of treatment for people whose treatment status changes because a particular instrument…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-parameter-and-the-original-result">1. The parameter and the original result</a><a href="#2-derivation-with-principal-strata">2. Derivation with principal strata</a><a href="#3-fully-worked-synthetic-example">3. Fully worked synthetic example</a><a href="#4-failure-cases-and-weak-instruments">4. Failure cases and weak instruments</a><a href="#5-empirical-design-policy-relevance-and-interpretation">5. Empirical design, policy relevance, and interpretation</a><a href="#6-exercises-and-research-pointers">6. Exercises and research pointers</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-parameter-and-the-original-result">1. The parameter and the original result</h2>
+<p>The <strong>local average treatment effect (LATE)</strong> is the average causal effect of treatment for people whose treatment status changes because a particular instrument changes. It is neither the population average treatment effect (ATE) nor automatically the effect for everyone who actually receives treatment. The identification theorem of Imbens and Angrist (1994), developed in potential-outcomes terms with Angrist and Rubin (1996), changed how economists interpret instrumental-variables estimates under heterogeneous effects. See the <a href="/years/2021/">2021 Nobel chapter</a> and <a href="/concepts/instrumental-variables/">instrumental variables</a>.</p>
+<p>An instrument might be a randomly assigned offer, a lottery win, or an eligibility rule; its value must not itself alter the outcome through unmodeled channels. The term <strong>local</strong> refers to the instrument-induced margin of treatment decisions, not necessarily a geographically small population. Different instruments can identify different groups of compliers and hence different causal averages even in the same population.</p>
+<h2 id="2-derivation-with-principal-strata">2. Derivation with principal strata</h2>
+<p>For binary instrument <span class="math-inline">\(Z\in\{0,1\}\)</span> and binary treatment $D$, define potential receipt <span class="math-inline">\(D_i(1)\)</span> and <span class="math-inline">\(D_i(0)\)</span>. Define outcome potentials <span class="math-inline">\(Y_i(d)\)</span> under treatment receipt $d$. Assume: (a) $Z$ is independent of these potential variables; (b) <strong>exclusion</strong> so that $Z$ changes outcomes only by changing $D$; © <strong>monotonicity</strong>, <span class="math-inline">\(D_i(1)\ge D_i(0)\)</span>, ruling out defiers; and (d) a nonzero first stage.</p>
+<p>Units fall into always-takers <span class="math-inline">\((D(0),D(1))=(1,1)\)</span>, never-takers <span class="math-inline">\((0,0)\)</span>, and compliers <span class="math-inline">\((0,1)\)</span> under monotonicity. Independence and exclusion imply</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid Z=1]-E[Y\mid Z=0]
+=E[(Y(1)-Y(0))(D(1)-D(0))].
+\]</div>
+<p>For always-takers and never-takers, <span class="math-inline">\(D(1)-D(0)=0\)</span>. For compliers, it equals one. Similarly,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[D\mid Z=1]-E[D\mid Z=0]
+=E[D(1)-D(0)]=P(\text{complier}).
+\]</div>
+<p>Therefore, under the assumptions,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{E[Y\mid Z=1]-E[Y\mid Z=0]}{E[D\mid Z=1]-E[D\mid Z=0]}
+=E[Y(1)-Y(0)\mid D(1)&gt;D(0)].
+\]</div>
+<p>This is the <strong>Wald ratio</strong>. The numerator alone is the intention-to-treat effect of assignment on the outcome; the denominator is the first-stage effect of assignment on receipt. The derivation depends critically on how the principal strata are defined and why monotonicity and exclusion apply in the particular institution. Principal-stratum membership is generally unobserved for individuals.</p>
+<h2 id="3-fully-worked-synthetic-example">3. Fully worked synthetic example</h2>
+<p>Suppose an encouragement campaign changes program take-up from 20% to 60%; the first-stage difference is <span class="math-inline">\(0.60-0.20=0.40\)</span>. Suppose average earnings under assignment are 7.2 and 4.0 thousand currency units, a reduced form of <span class="math-inline">\(3.2\)</span>. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat{LATE}=\frac{7.2-4.0}{0.60-0.20}=
+\frac{3.2}{0.4}=8\text{ thousand units}.
+\]</div>
+<p>Under monotonicity the share of compliers is 40%; the remaining population consists of always-takers and never-takers in unknown shares subject to the observed receipt rates. If there are no defiers, the observed 20% taking treatment without encouragement are always-takers, and 40% are compliers, leaving 40% never-takers. This decomposition is specific to the stylized binary setup.</p>
+<p>If the true average gain for always-takers were 2 and for never-takers were 0, LATE would still equal 8. The population ATE would instead be <span class="math-inline">\(0.2(2)+0.4(8)+0.4(0)=3.6\)</span>. We cannot infer that ATE from the observed Wald ratio without additional assumptions or data about unobserved treatment responses. The different values are consistent with exactly the same instrument-specific complier effect.</p>
+<h2 id="4-failure-cases-and-weak-instruments">4. Failure cases and weak instruments</h2>
+<p><strong>Exclusion failure:</strong> if the encouragement directly boosts confidence and earnings by an additional <span class="math-inline">\(0.8\)</span> thousand units even without training, the reduced form could be <span class="math-inline">\(3.2+0.8=4.0\)</span>, while the first stage stays <span class="math-inline">\(0.4\)</span>. Wald now reports <span class="math-inline">\(4/0.4=10\)</span>, overstating the assumed treatment effect for compliers of 8 by 2. A randomized instrument is not automatically an excluded instrument.</p>
+<p><strong>Monotonicity failure:</strong> suppose some individuals enroll only when <em>not</em> offered a program because the offer creates stigma. These defiers contribute negatively to the first-stage difference; the Wald ratio becomes a signed combination of complier and defier effects, not necessarily a convex mean. Checking whether uptake rises in every observable subgroup offers only a limited diagnostic, because counterfactual take-up for each person is not observed.</p>
+<p><strong>Weak first stage:</strong> if the encouragement changes receipt from 50% to 51%, a reduced form of 0.08 gives <span class="math-inline">\(0.08/0.01=8\)</span>, but estimation uncertainty can be enormous; a small denominator amplifies measurement noise. Standard confidence intervals derived under strong instruments can fail badly. Weak-IV robust procedures, careful first-stage reporting and instrument relevance diagnostics are essential.</p>
+<p><strong>Spillovers:</strong> if treated participants share training materials with untreated friends, exclusion or unit-level potential outcomes may fail. The effect of assignment can include spillovers even when one person’s own receipt is unchanged. Specify what the instrument affects and what treatment means before naming a Wald ratio as a complier causal effect.</p>
+<h2 id="5-empirical-design-policy-relevance-and-interpretation">5. Empirical design, policy relevance, and interpretation</h2>
+<p>A published LATE study should provide institutional evidence for relevance, exclusion and monotonicity, the treatment and instrument distributions, a reduced-form estimate, a first-stage estimate with uncertainty, the target complier population, and possible channels that would violate exclusion. Present confidence intervals that respect weak instruments when necessary. Covariate-adjusted IV estimates require interpretation with their conditioning and weighting assumptions. With continuous instruments or multivalued treatments, a single simple binary-complier story usually no longer describes the parameter without extensions such as marginal treatment effects.</p>
+<p>A policy maker may care about treatment for everyone eligible rather than the instrument-induced subset. A positive LATE for those who accept an offer is insufficient to show that mandatory participation benefits those who currently refuse. Selection into compliance can be economically informative: people with high time costs may be reluctant even if the program works for less-constrained people. External validity requires explaining which incentive margins a proposed policy would move.</p>
+<h2 id="6-exercises-and-research-pointers">6. Exercises and research pointers</h2>
+<p><strong>Problem A.</strong> Assignment raises receipt from 0.25 to 0.55 and outcome from 10 to 11.5. <strong>Solution:</strong> first stage <span class="math-inline">\(0.30\)</span>, reduced form <span class="math-inline">\(1.5\)</span>, <span class="math-inline">\(LATE=1.5/0.30=5\)</span> under the IV assumptions.</p>
+<p><strong>Problem B.</strong> If encouragement produces an outcome effect directly equal to 0.6 and a first stage of 0.3, what happens? <strong>Solution:</strong> Wald includes an upward contribution of <span class="math-inline">\(0.6/0.3=2\)</span> above the treatment-induced complier effect.</p>
+<p><strong>Problem C.</strong> Explain why a high estimate for compliers does not by itself imply a high ATE. <strong>Solution:</strong> always-takers and never-takers may have different treatment gains; the instrument reveals their compliance types only indirectly, not their missing treatment outcomes.</p>
+<p><strong>Source map:</strong> Imbens and Angrist (1994), <em>Identification and Estimation of Local Average Treatment Effects</em> (<a href="https://www.gsb.stanford.edu/faculty-research/publications/identification-estimation-local-average-treatment-effects" target="_blank" rel="noopener noreferrer">Stanford journal record</a>; <a href="https://www.nber.org/papers/t0118" target="_blank" rel="noopener noreferrer">NBER working version</a>) establishes the instrumental-treatment-effect interpretation. Angrist, Imbens and Rubin (1996) develop the noncompliance potential-outcomes formulation (<a href="https://dash.harvard.edu/entities/publication/73120378-82c1-6bd4-e053-0100007fdf3b" target="_blank" rel="noopener noreferrer">Harvard repository</a>). All quantities above are invented demonstrations and not estimates from either article. Paper-specific empirical reproduction and specialist proof review are not complete.</p>
+<p><strong>Related:</strong> <a href="/concepts/instrumental-variables/">Instrumental variables</a> · <a href="/concepts/intention-to-treat/">ITT</a> · <a href="/concepts/randomized-controlled-trial/">Randomized trials</a> · <a href="/concepts/natural-experiment/">Natural experiment</a> · <a href="/concepts/external-validity/">External validity</a> · <a href="/years/2021/">2021 chapter</a>.</p>
+<h3 id="interpretation-across-policy-changes">Interpretation across policy changes</h3>
+<p>Consider two separate instruments for training attendance: a bus subsidy and an email invitation. The subsidy may change participation among people with transportation constraints, whereas the email may change participation among people who were unaware of the program. Even if both pass the identifying assumptions, their Wald ratios need not agree because their complier populations differ. Do not pool those ratios blindly into a universal training effect. Heterogeneous effects, instrument-specific treatment margins, measurement error in receipt, and uncertainty about who is induced all affect how an IV result should guide policy. A transparent report should present both the numerator and denominator, not just the ratio.</p>
+<p><em>Provenance: educational reconstruction, Version 3.4; unreviewed.</em></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/instrumental-variables/"><span class="related-tag">RELATED CONCEPT</span><strong>Instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/intention-to-treat/"><span class="related-tag">RELATED CONCEPT</span><strong>Intention-to-treat</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/randomized-controlled-trial/"><span class="related-tag">RELATED CONCEPT</span><strong>Randomized controlled trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-experiment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural experiments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-parameter-and-the-original-result" class="toc-level-2">1. The parameter and the original result</a><a href="#2-derivation-with-principal-strata" class="toc-level-2">2. Derivation with principal strata</a><a href="#3-fully-worked-synthetic-example" class="toc-level-2">3. Fully worked synthetic example</a><a href="#4-failure-cases-and-weak-instruments" class="toc-level-2">4. Failure cases and weak instruments</a><a href="#5-empirical-design-policy-relevance-and-interpretation" class="toc-level-2">5. Empirical design, policy relevance, and interpretation</a><a href="#6-exercises-and-research-pointers" class="toc-level-2">6. Exercises and research pointers</a><a href="#interpretation-across-policy-changes" class="toc-level-3">Interpretation across policy changes</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

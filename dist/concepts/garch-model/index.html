@@ -1,0 +1,147 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Generalized autoregressive conditional heteroskedasticity (GARCH) augments the ARCH variance recursion with lagged conditional variances…">
+  <title>GARCH | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/arch-model/">ARCH models</a><a class="sidebar-related" href="/concepts/conditional-variance-forecasting/">Conditional variance forecasting</a><a class="sidebar-related" href="/concepts/value-at-risk/">Value at Risk</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>GARCH</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>GARCH: persistence, forecasts and limits of symmetric volatility models</h1><p class="article-deck">Definition. Generalized autoregressive conditional heteroskedasticity (GARCH) augments the ARCH variance recursion with lagged conditional variances…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-timing-parameters-and-the-fixed-point">1. Timing, parameters and the fixed point</a><a href="#2-multi-step-forecasts-derived-rather-than-guessed">2. Multi-step forecasts derived rather than guessed</a><a href="#3-persistence-half-life-and-why-numbers-can-mislead">3. Persistence, half-life and why numbers can mislead</a><a href="#4-second-numerical-case-cumulative-variance-for-a-horizon">4. Second numerical case: cumulative variance for a horizon</a><a href="#5-model-criticism-and-evidence-workflow">5. Model criticism and evidence workflow</a><a href="#6-solved-questions">6. Solved questions</a><a href="#research-clinic-why-persistence-and-unconditional-variance-need-separate-checks">Research clinic: why persistence and unconditional variance need separate checks</a><a href="#sources-and-connections">Sources and connections</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Generalized autoregressive conditional heteroskedasticity (GARCH) augments the ARCH variance recursion with lagged conditional variances. Bollerslev (1986) showed why this parsimoniously captures persistent periods of elevated forecast uncertainty. GARCH does not make observations jointly Gaussian, does not imply that the return mean is predictable, and is not automatically an adequate tail-loss model.</p>
+<h2 id="1-timing-parameters-and-the-fixed-point">1. Timing, parameters and the fixed point</h2>
+<p>Let <span class="math-inline">\(r_t=\mu_t+\epsilon_t\)</span>, <span class="math-inline">\(\epsilon_t=\sqrt{h_t}z_t\)</span>, with innovations satisfying <span class="math-inline">\(E_{t-1}[z_t]=0\)</span>, <span class="math-inline">\(E_{t-1}[z_t^2]=1\)</span>. GARCH(1,1) specifies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+h_t=\omega+\alpha\epsilon_{t-1}^2+\beta h_{t-1},\qquad \omega&gt;0,\quad\alpha,\beta\geq0.
+\]</div>
+<p>Here <span class="math-inline">\(\alpha\)</span> measures the immediate effect of news magnitude and <span class="math-inline">\(\beta\)</span> transports the previous variance estimate. Under the usual assumptions and <span class="math-inline">\(\alpha+\beta&lt;1\)</span>, an unconditional second moment exists, satisfying</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\bar h=E[h_t]=\frac{\omega}{1-\alpha-\beta}.
+\]</div>
+<p>This equality follows by expectations, not by asserting that every realized <span class="math-inline">\(h_t\)</span> equals <span class="math-inline">\(\bar h\)</span>. If <span class="math-inline">\(\alpha+\beta\)</span> approaches one from below, squared shocks can have long-lived forecast effects. A stationary variance does not guarantee finite unconditional kurtosis: stronger fourth-moment conditions depend on <span class="math-inline">\(E[z_t^4]\)</span> and the parameters. The popular label IGARCH for <span class="math-inline">\(\alpha+\beta=1\)</span> signals failure of the finite unconditional-variance formula rather than evidence of literal permanent structural risk.</p>
+<h2 id="2-multi-step-forecasts-derived-rather-than-guessed">2. Multi-step forecasts derived rather than guessed</h2>
+<p>At forecast origin $t$ the one-step variance is known from data through $t$. For a future horizon, <span class="math-inline">\(E_t[\epsilon_{t+1}^2]=E_t[h_{t+1}]=h_{t+1}\)</span>, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[h_{t+2}]=\omega+(\alpha+\beta)h_{t+1}
+=\bar h+(\alpha+\beta)(h_{t+1}-\bar h).
+\]</div>
+<p>Iterating gives the $k$-step forecast for <span class="math-inline">\(k\geq1\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[h_{t+k}]=\bar h+(\alpha+\beta)^{k-1}(h_{t+1}-\bar h).
+\]</div>
+<p><strong>Synthetic calculation.</strong> Set <span class="math-inline">\(\omega=0.1\)</span>, <span class="math-inline">\(\alpha=0.15\)</span>, <span class="math-inline">\(\beta=0.80\)</span>, last residual squared equal to 4, and last conditional variance equal to 1.5. The next forecast is <span class="math-inline">\(0.1+0.15(4)+0.8(1.5)=1.9\)</span>. Persistence is <span class="math-inline">\(0.95\)</span> and the unconditional benchmark is <span class="math-inline">\(0.1/(1-0.95)=2\)</span>. Thus <span class="math-inline">\(E_t[h_{t+2}]=0.1+0.95(1.9)=1.905\)</span>; the three-step prediction is <span class="math-inline">\(0.1+0.95(1.905)=1.90975\)</span>. The forecast rises <em>toward</em> two because this chosen starting value 1.9 is below the long-run variance. Do not assume every GARCH forecast decays downward: convergence direction depends on the starting value.</p>
+<h2 id="3-persistence-half-life-and-why-numbers-can-mislead">3. Persistence, half-life and why numbers can mislead</h2>
+<p>With <span class="math-inline">\(\rho=\alpha+\beta\in(0,1)\)</span> the deviation from long-run variance shrinks by <span class="math-inline">\(\rho\)</span> each additional horizon. The approximate half-life in observation periods is <span class="math-inline">\(\log(1/2)/\log(\rho)\)</span>. At <span class="math-inline">\(\rho=0.95\)</span> this is about 13.51 observations. It is not 13.51 days unless each observation is one day and the market-calendar assumptions are specified. A high <span class="math-inline">\(\rho\)</span> can also be a proxy for structural breaks or omitted regime shifts; a large estimated persistence parameter is not an invariant property of the asset.</p>
+<p>The conditional Gaussian log likelihood has the same basic form as for ARCH. Jointly estimating <span class="math-inline">\(\mu_t\)</span>, <span class="math-inline">\(\omega\)</span>, <span class="math-inline">\(\alpha\)</span>, <span class="math-inline">\(\beta\)</span> and, if needed, a tail-shape parameter matters because wrongly centered residuals contaminate the variance process. Under heavy tails a Gaussian quasi-likelihood may still help estimate dynamic second moments, but correct robust standard errors and regularity conditions are separate questions. Always report parameter boundaries and initialization choices.</p>
+<h2 id="4-second-numerical-case-cumulative-variance-for-a-horizon">4. Second numerical case: cumulative variance for a horizon</h2>
+<p>Suppose the preceding numerical setup applies, and returns are conditional-mean-zero innovations with negligible serial covariance. The model-implied variance of the cumulative return over the next three periods is the sum of the expected period variances: <span class="math-inline">\(1.9+1.905+1.90975=5.71475\)</span>. Its standard deviation is <span class="math-inline">\(\sqrt{5.71475}\approx2.3906\)</span> in the return units used. Multiplying the one-step standard deviation by <span class="math-inline">\(\sqrt 3\)</span> would instead use a constant-variance shortcut and miss the forecast variance path. The zero conditional covariance restriction is important: predictable mean dynamics or correlated innovations require additional terms. Nor is the square root of summed variances a full distributional tail forecast.</p>
+<h2 id="5-model-criticism-and-evidence-workflow">5. Model criticism and evidence workflow</h2>
+<p>Standard GARCH squares shocks and therefore responds identically to positive and negative residuals of the same magnitude. Equity losses and gains can have asymmetric volatility effects, motivating GJR-GARCH or EGARCH. These models require their own parameter restrictions and diagnostics; asymmetry is not a free upgrade. Changing regimes, jumps, seasonality, market closure, and intraday data aggregation can defeat a parsimonious GARCH law. Rejecting residual squared autocorrelation is one necessary check but insufficient for conditional-distribution calibration.</p>
+<p>A clean evaluation freezes an estimation sample, makes genuine out-of-sample forecasts, then checks variance loss, standardized-residual serial dependence, forecast intervals, and exceedance clustering under a predeclared scoring rule. Variance forecasts should be judged against a measurement proxy whose noise is acknowledged, not confused with directly observable conditional variance. Always separate an in-sample likelihood advantage from an economically useful hedge or risk-management improvement.</p>
+<h2 id="6-solved-questions">6. Solved questions</h2>
+<p><strong>Problem A.</strong> If <span class="math-inline">\(\omega=0.2\)</span>, <span class="math-inline">\(\alpha=0.1\)</span>, <span class="math-inline">\(\beta=0.7\)</span>, find <span class="math-inline">\(\bar h\)</span> and the half-life. <strong>Solution:</strong> <span class="math-inline">\(\bar h=0.2/(1-0.8)=1\)</span> and half-life <span class="math-inline">\(\log(0.5)/\log(0.8)\approx3.106\)</span> periods.</p>
+<p><strong>Problem B.</strong> If persistence is <span class="math-inline">\(0.95\)</span> and the current forward variance is $5$ while <span class="math-inline">\(\bar h=2\)</span>, predict the third forward variance. <strong>Solution:</strong> <span class="math-inline">\(2+0.95^2(5-2)=4.7075\)</span>. The difference persists but gradually shrinks.</p>
+<p><strong>Problem C.</strong> If the sample includes a permanent regulatory regime shift, does <span class="math-inline">\(\alpha+\beta\approx1\)</span> prove an integrated GARCH process? <strong>Solution:</strong> No. Unmodeled parameter changes can mimic extremely persistent volatility. Use stability tests, subsample analysis and competing specifications before interpreting persistence.</p>
+<h2 id="research-clinic-why-persistence-and-unconditional-variance-need-separate-checks">Research clinic: why persistence and unconditional variance need separate checks</h2>
+<p>The fixed-point formula <span class="math-inline">\(\bar h=\omega/(1-\rho)\)</span> becomes numerically unstable as <span class="math-inline">\(\rho\)</span> approaches one. With <span class="math-inline">\(\omega=0.1\)</span>, moving <span class="math-inline">\(\rho\)</span> from 0.95 to 0.99 changes implied unconditional variance from 2 to 10 although the intercept is unchanged. A small estimation error in persistence can therefore create a large difference in the reported long-run risk level. A credible report supplies uncertainty intervals and stability diagnostics rather than only a point estimate of <span class="math-inline">\(\bar h\)</span>.</p>
+<p>A second source of apparent persistence is aggregation. If the data move from daily to weekly returns, the fitted GARCH parameters need not transform by simply multiplying coefficients by five. Weekly observations combine several daily shocks, shifts in trading exposure and calendar effects. Predictions for cumulative returns must integrate their conditional covariance and changing variance path under an explicit observation model. This is particularly important for thinly traded assets, where zero returns may reflect no trade rather than no underlying economic uncertainty.</p>
+<p><strong>Additional solved exercise.</strong> Suppose <span class="math-inline">\(\bar h=4\)</span>, <span class="math-inline">\(\rho=0.9\)</span> and <span class="math-inline">\(h_{t+1|t}=8\)</span>. The four-step conditional variance forecast is <span class="math-inline">\(4+0.9^3(8-4)=6.916\)</span>. The deviation from long-run variance has shrunk from 4 to <span class="math-inline">\(2.916\)</span> over three forecast updates. This calculation is insensitive to the individual values of <span class="math-inline">\(\alpha\)</span> and <span class="math-inline">\(\beta\)</span> <em>conditional on</em> the same initial forecast and their sum, but one-step responses to a newly observed shock are not: <span class="math-inline">\(\alpha\)</span> controls news sensitivity. Two models with the same persistence can therefore have different reactions when new information arrives.</p>
+<h2 id="sources-and-connections">Sources and connections</h2>
+<p><a href="https://doi.org/10.1016/0304-4076(86)90063-1" target="_blank" rel="noopener noreferrer">Bollerslev (1986)</a> gives the foundational GARCH generalization; <a href="https://doi.org/10.1111/j.1540-6261.1993.tb05127.x" target="_blank" rel="noopener noreferrer">Engle and Ng (1993)</a> develops news-impact diagnostics for asymmetry. Compare <a href="/concepts/arch-model/">ARCH</a>, <a href="/concepts/conditional-variance-forecasting/">conditional variance forecasts</a>, <a href="/concepts/value-at-risk/">risk quantiles</a> and the <a href="/years/2003/">2003 chapter</a>. These are synthetic classroom forecasts. The original papers’ empirical claims, a chosen conditional distribution, and the operational trading implications have not been independently replicated here.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/arch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/conditional-variance-forecasting/"><span class="related-tag">RELATED CONCEPT</span><strong>Conditional variance forecasting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/value-at-risk/"><span class="related-tag">RELATED CONCEPT</span><strong>Value at Risk</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-timing-parameters-and-the-fixed-point" class="toc-level-2">1. Timing, parameters and the fixed point</a><a href="#2-multi-step-forecasts-derived-rather-than-guessed" class="toc-level-2">2. Multi-step forecasts derived rather than guessed</a><a href="#3-persistence-half-life-and-why-numbers-can-mislead" class="toc-level-2">3. Persistence, half-life and why numbers can mislead</a><a href="#4-second-numerical-case-cumulative-variance-for-a-horizon" class="toc-level-2">4. Second numerical case: cumulative variance for a horizon</a><a href="#5-model-criticism-and-evidence-workflow" class="toc-level-2">5. Model criticism and evidence workflow</a><a href="#6-solved-questions" class="toc-level-2">6. Solved questions</a><a href="#research-clinic-why-persistence-and-unconditional-variance-need-separate-checks" class="toc-level-2">Research clinic: why persistence and unconditional variance need separate checks</a><a href="#sources-and-connections" class="toc-level-2">Sources and connections</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

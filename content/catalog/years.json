@@ -1,0 +1,642 @@
+[
+  {
+    "year": 2026,
+    "laureates": [
+      "Robert E. Hall",
+      "Michael Woodford"
+    ],
+    "prize_research_short": "Microeconomic foundations of macroeconomic stabilisation",
+    "topics": [
+      "Macroeconomics",
+      "consumption smoothing",
+      "monetary policy",
+      "New Keynesian economics"
+    ],
+    "plain_english": "Consumption expectations, labor matching, fiscal stabilization, sticky prices and credible monetary policy",
+    "official_url": "https://www.kva.se/en/news/the-prize-in-economic-sciences-2026/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2026.md"
+  },
+  {
+    "year": 2025,
+    "laureates": [
+      "Joel Mokyr",
+      "Philippe Aghion",
+      "Peter Howitt"
+    ],
+    "prize_research_short": "Innovation-driven economic growth",
+    "topics": [
+      "Economic growth",
+      "innovation",
+      "creative destruction",
+      "economic history"
+    ],
+    "plain_english": "Why useful knowledge and firm turnover can sustain growth",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2025.md"
+  },
+  {
+    "year": 2024,
+    "laureates": [
+      "Daron Acemoglu",
+      "Simon Johnson",
+      "James A. Robinson"
+    ],
+    "prize_research_short": "Institutions and prosperity",
+    "topics": [
+      "Institutions",
+      "long-run growth",
+      "historical identification",
+      "political economy",
+      "development"
+    ],
+    "plain_english": "How institutions form and affect long-run prosperity",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2024.md"
+  },
+  {
+    "year": 2023,
+    "laureates": [
+      "Claudia Goldin"
+    ],
+    "prize_research_short": "Women’s labour market outcomes",
+    "topics": [
+      "Labor economics",
+      "gender",
+      "historical labor participation",
+      "parenthood",
+      "job flexibility"
+    ],
+    "plain_english": "How women’s careers and employment evolved and why earnings gaps persist",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2023.md"
+  },
+  {
+    "year": 2022,
+    "laureates": [
+      "Ben S. Bernanke",
+      "Douglas W. Diamond",
+      "Philip H. Dybvig"
+    ],
+    "prize_research_short": "Banks and financial crises",
+    "topics": [
+      "Banking",
+      "financial crises",
+      "bank runs",
+      "deposit insurance",
+      "delegated monitoring",
+      "credit supply"
+    ],
+    "plain_english": "Why banks create liquidity and monitor borrowers, why runs occur, and how credit disruption deepens crises",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2022.md"
+  },
+  {
+    "year": 2021,
+    "laureates": [
+      "David Card",
+      "Joshua D. Angrist",
+      "Guido W. Imbens"
+    ],
+    "prize_research_short": "Empirical labour economics and causal relationships",
+    "topics": [
+      "Labor economics",
+      "causal inference",
+      "natural experiments",
+      "instrumental variables",
+      "LATE"
+    ],
+    "plain_english": "What natural experiments can reveal about causal policy effects",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2021.md"
+  },
+  {
+    "year": 2020,
+    "laureates": [
+      "Paul R. Milgrom",
+      "Robert B. Wilson"
+    ],
+    "prize_research_short": "Auction theory and new auction formats",
+    "topics": [
+      "Auction theory",
+      "common values",
+      "winner’s curse",
+      "market design",
+      "spectrum auctions"
+    ],
+    "plain_english": "Auction designs for complex goods and uncertain values",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2020.md"
+  },
+  {
+    "year": 2019,
+    "laureates": [
+      "Abhijit Banerjee",
+      "Esther Duflo",
+      "Michael Kremer"
+    ],
+    "prize_research_short": "Experimental approaches to alleviating global poverty",
+    "topics": [
+      "Development economics",
+      "field experiments",
+      "randomization",
+      "poverty",
+      "policy evaluation"
+    ],
+    "plain_english": "How randomized evaluations can test specific poverty interventions",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2019.md"
+  },
+  {
+    "year": 2018,
+    "laureates": [
+      "William D. Nordhaus",
+      "Paul M. Romer"
+    ],
+    "prize_research_short": "Technological innovation and climate change in long-run economic growth",
+    "topics": [
+      "Long-run growth",
+      "climate economics",
+      "innovation",
+      "carbon pricing",
+      "non-rival knowledge"
+    ],
+    "plain_english": "Research incentives and integrated economic–climate analysis",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2018.md"
+  },
+  {
+    "year": 2017,
+    "laureates": [
+      "Richard H. Thaler"
+    ],
+    "prize_research_short": "Behavioural economics",
+    "topics": [
+      "Behavioral economics",
+      "mental accounting",
+      "self-control"
+    ],
+    "plain_english": "How real choices depart systematically from benchmark models",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2017.md"
+  },
+  {
+    "year": 2016,
+    "laureates": [
+      "Oliver Hart",
+      "Bengt Holmström"
+    ],
+    "prize_research_short": "Contract theory",
+    "topics": [
+      "Contract theory",
+      "principal–agent problems",
+      "incentives",
+      "incomplete contracts",
+      "asset ownership"
+    ],
+    "plain_english": "Contracts and ownership when effort and information are imperfect",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2016.md"
+  },
+  {
+    "year": 2015,
+    "laureates": [
+      "Angus Deaton"
+    ],
+    "prize_research_short": "Consumption, poverty and welfare",
+    "topics": [
+      "Consumption",
+      "household demand",
+      "poverty measurement",
+      "surveys",
+      "welfare"
+    ],
+    "plain_english": "How households spend, smooth consumption and reveal living standards",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2015.md"
+  },
+  {
+    "year": 2014,
+    "laureates": [
+      "Jean Tirole"
+    ],
+    "prize_research_short": "Market power and regulation",
+    "topics": [
+      "Industrial organization",
+      "regulation",
+      "competition"
+    ],
+    "plain_english": "Regulating dominant firms and markets with imperfect competition",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2014.md"
+  },
+  {
+    "year": 2013,
+    "laureates": [
+      "Eugene F. Fama",
+      "Lars Peter Hansen",
+      "Robert J. Shiller"
+    ],
+    "prize_research_short": "Empirical analysis of asset prices",
+    "topics": [
+      "Finance",
+      "efficient markets",
+      "empirical asset pricing",
+      "GMM",
+      "discount factors",
+      "price predictability"
+    ],
+    "plain_english": "How prices incorporate information, how to test pricing restrictions, and why long-run returns may be predictable",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2013.md"
+  },
+  {
+    "year": 2012,
+    "laureates": [
+      "Alvin E. Roth",
+      "Lloyd S. Shapley"
+    ],
+    "prize_research_short": "Stable allocations and market design",
+    "topics": [
+      "Matching",
+      "game theory",
+      "market design"
+    ],
+    "plain_english": "How to match people and resources without price-clearing markets",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2012.md"
+  },
+  {
+    "year": 2011,
+    "laureates": [
+      "Thomas J. Sargent",
+      "Christopher A. Sims"
+    ],
+    "prize_research_short": "Empirical research on cause and effect in macroeconomics",
+    "topics": [
+      "Macroeconomics",
+      "structural VARs",
+      "policy shocks",
+      "identification"
+    ],
+    "plain_english": "Identifying how shocks and macro policies affect economies",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2011.md"
+  },
+  {
+    "year": 2010,
+    "laureates": [
+      "Peter A. Diamond",
+      "Dale T. Mortensen",
+      "Christopher A. Pissarides"
+    ],
+    "prize_research_short": "Markets with search frictions",
+    "topics": [
+      "Labor economics",
+      "search frictions",
+      "matching",
+      "unemployment",
+      "vacancies"
+    ],
+    "plain_english": "Why jobseekers and vacancies coexist in equilibrium",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2010.md"
+  },
+  {
+    "year": 2009,
+    "laureates": [
+      "Elinor Ostrom",
+      "Oliver E. Williamson"
+    ],
+    "prize_research_short": "Economic governance",
+    "topics": [
+      "Institutions",
+      "commons",
+      "transaction costs"
+    ],
+    "plain_english": "How communities and firms govern economic activity",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2009.md"
+  },
+  {
+    "year": 2008,
+    "laureates": [
+      "Paul Krugman"
+    ],
+    "prize_research_short": "Trade patterns and location of economic activity",
+    "topics": [
+      "International trade",
+      "increasing returns",
+      "product variety",
+      "economic geography"
+    ],
+    "plain_english": "Why similar countries exchange differentiated goods and industries cluster",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2008.md"
+  },
+  {
+    "year": 2007,
+    "laureates": [
+      "Leonid Hurwicz",
+      "Eric S. Maskin",
+      "Roger B. Myerson"
+    ],
+    "prize_research_short": "Mechanism design theory",
+    "topics": [
+      "Mechanism design",
+      "incentives",
+      "game theory"
+    ],
+    "plain_english": "How to design rules when participants know different things",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2007.md"
+  },
+  {
+    "year": 2006,
+    "laureates": [
+      "Edmund S. Phelps"
+    ],
+    "prize_research_short": "Intertemporal tradeoffs in macroeconomic policy",
+    "topics": [
+      "Macroeconomics",
+      "inflation expectations",
+      "unemployment",
+      "golden rule capital"
+    ],
+    "plain_english": "Expectations and limits to inflation–unemployment tradeoffs",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2006.md"
+  },
+  {
+    "year": 2005,
+    "laureates": [
+      "Robert J. Aumann",
+      "Thomas C. Schelling"
+    ],
+    "prize_research_short": "Conflict and cooperation through game theory",
+    "topics": [
+      "Game theory",
+      "cooperation",
+      "strategy"
+    ],
+    "plain_english": "Strategic conflict, bargaining, and repeated interaction",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2005.md"
+  },
+  {
+    "year": 2004,
+    "laureates": [
+      "Finn E. Kydland",
+      "Edward C. Prescott"
+    ],
+    "prize_research_short": "Dynamic macroeconomics, consistency and business cycles",
+    "topics": [
+      "Macroeconomics",
+      "policy credibility",
+      "time inconsistency",
+      "business cycles"
+    ],
+    "plain_english": "Time consistency and the forces behind economic fluctuations",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2004.md"
+  },
+  {
+    "year": 2003,
+    "laureates": [
+      "Robert F. Engle",
+      "Clive W. J. Granger"
+    ],
+    "prize_research_short": "Time-series econometrics",
+    "topics": [
+      "Financial econometrics",
+      "ARCH",
+      "GARCH",
+      "cointegration",
+      "unit roots",
+      "error correction"
+    ],
+    "plain_english": "Forecasting time-varying volatility and modeling long-run relationships among wandering series",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2003.md"
+  },
+  {
+    "year": 2002,
+    "laureates": [
+      "Daniel Kahneman",
+      "Vernon L. Smith"
+    ],
+    "prize_research_short": "Psychological and experimental economic research",
+    "topics": [
+      "Behavioral economics",
+      "experiments",
+      "decision theory"
+    ],
+    "plain_english": "Psychology of choices and experimental market methods",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2002.md"
+  },
+  {
+    "year": 2001,
+    "laureates": [
+      "George A. Akerlof",
+      "A. Michael Spence",
+      "Joseph E. Stiglitz"
+    ],
+    "prize_research_short": "Markets with asymmetric information",
+    "topics": [
+      "Information economics",
+      "signaling",
+      "screening",
+      "adverse selection"
+    ],
+    "plain_english": "How unequal knowledge reshapes the functioning of markets",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2001.md"
+  },
+  {
+    "year": 2000,
+    "laureates": [
+      "James J. Heckman",
+      "Daniel L. McFadden"
+    ],
+    "prize_research_short": "Microeconometrics: selection and discrete choice",
+    "topics": [
+      "Econometrics",
+      "sample selection",
+      "discrete choice",
+      "conditional logit",
+      "random utility"
+    ],
+    "plain_english": "How to correct selected samples and model choices among alternatives",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/2000.md"
+  },
+  {
+    "year": 1999,
+    "laureates": [
+      "Robert A. Mundell"
+    ],
+    "prize_research_short": "Monetary/fiscal policy under exchange-rate regimes and optimum currency areas",
+    "topics": [
+      "International macroeconomics",
+      "exchange-rate regimes",
+      "optimum currency areas",
+      "capital mobility"
+    ],
+    "plain_english": "Policy effectiveness under pegs and floats, and when regions might share a currency",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1999.md"
+  },
+  {
+    "year": 1998,
+    "laureates": [
+      "Amartya Sen"
+    ],
+    "prize_research_short": "Welfare economics",
+    "topics": [
+      "Welfare economics",
+      "social choice",
+      "capabilities",
+      "poverty",
+      "entitlements",
+      "famine"
+    ],
+    "plain_english": "How distribution, rights, capabilities and access to food change our understanding of welfare",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1998.md"
+  },
+  {
+    "year": 1997,
+    "laureates": [
+      "Robert C. Merton",
+      "Myron S. Scholes"
+    ],
+    "prize_research_short": "Methods for determining derivatives values",
+    "topics": [
+      "Financial economics",
+      "derivatives",
+      "options",
+      "contingent claims",
+      "hedging",
+      "credit risk"
+    ],
+    "plain_english": "No-arbitrage replication, Black–Scholes–Merton pricing and structural corporate debt",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1997.md"
+  },
+  {
+    "year": 1996,
+    "laureates": [
+      "James A. Mirrlees",
+      "William Vickrey"
+    ],
+    "prize_research_short": "Economic theory of incentives under asymmetric information",
+    "topics": [
+      "Information economics",
+      "optimal taxation",
+      "auctions"
+    ],
+    "plain_english": "Designing taxes and auctions under imperfect observability",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1996.md"
+  },
+  {
+    "year": 1995,
+    "laureates": [
+      "Robert E. Lucas Jr."
+    ],
+    "prize_research_short": "Rational expectations and macroeconomic policy",
+    "topics": [
+      "Macroeconomics",
+      "rational expectations",
+      "policy evaluation",
+      "Lucas critique"
+    ],
+    "plain_english": "Why policy changes alter behavior and historical relationships",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1995.md"
+  },
+  {
+    "year": 1994,
+    "laureates": [
+      "John C. Harsanyi",
+      "John F. Nash Jr.",
+      "Reinhard Selten"
+    ],
+    "prize_research_short": "Equilibrium analysis in non-cooperative game theory",
+    "topics": [
+      "Game theory",
+      "equilibria",
+      "strategic interaction"
+    ],
+    "plain_english": "Nash equilibrium and refinements for imperfect information",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1994.md"
+  },
+  {
+    "year": 1993,
+    "laureates": [
+      "Robert W. Fogel",
+      "Douglass C. North"
+    ],
+    "prize_research_short": "Economic history using theory and quantitative methods",
+    "topics": [
+      "Economic history",
+      "institutions",
+      "growth"
+    ],
+    "plain_english": "How measurement and institutions explain long-run change",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1993.md"
+  },
+  {
+    "year": 1992,
+    "laureates": [
+      "Gary S. Becker"
+    ],
+    "prize_research_short": "Economic analysis of nonmarket behavior",
+    "topics": [
+      "Human capital",
+      "family economics",
+      "crime",
+      "discrimination"
+    ],
+    "plain_english": "Applying incentives and tradeoffs to education, families, and crime",
+    "official_url": "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/",
+    "status": "deep_revision_in_progress",
+    "chapter": "chapters/1992.md"
+  }
+]

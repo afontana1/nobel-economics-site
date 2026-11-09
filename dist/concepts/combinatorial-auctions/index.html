@@ -1,0 +1,178 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="An airline may value takeoff and landing slots together but not separately; a telecommunications firm may value neighboring frequency licenses in combination…">
+  <title>Combinatorial auctions | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/vcg-mechanism/">VCG mechanism</a><a class="sidebar-related" href="/concepts/exposure-problem/">Exposure problem in simultaneous auctions</a><a class="sidebar-related" href="/concepts/core-selecting-auctions/">Core-selecting package auctions</a><a class="sidebar-related" href="/concepts/simultaneous-multiple-round-auctions/">Simultaneous multiple-round auctions</a><a class="sidebar-related" href="/concepts/common-value-auctions/">Common-value auctions</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Combinatorial auctions</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Combinatorial auctions: packages, complementarities and payment design</h1><p class="article-deck">An airline may value takeoff and landing slots together but not separately; a telecommunications firm may value neighboring frequency licenses in combination…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 7 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-bidders-may-need-packages-rather-than-isolated-objects">1. Why bidders may need packages rather than isolated objects</a><a href="#2-solved-example-a-explicit-package-optimization">2. Solved example A: explicit package optimization</a><a href="#3-solved-example-b-vcg-payments-with-the-same-bundle-bids">3. Solved example B: VCG payments with the same bundle bids</a><a href="#4-the-exposure-problem">4. The exposure problem</a><a href="#5-market-design-empirical-evidence-and-distribution">5. Market design, empirical evidence and distribution</a><a href="#6-exercises-and-full-solutions">6. Exercises and full solutions</a><a href="#original-research-routes-and-editorial-provenance">Original research routes and editorial provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-why-bidders-may-need-packages-rather-than-isolated-objects">1. Why bidders may need packages rather than isolated objects</h2>
+<p>An airline may value takeoff and landing slots <strong>together</strong> but not separately; a telecommunications firm may value neighboring frequency licenses in combination; a logistics company may need several route rights to operate a service. A <strong>combinatorial auction</strong> permits bids on subsets $S$ of a set of items $M$. This accommodates <strong>complementarities</strong>, where <span class="math-inline">\(v(A\cup B)\)</span> exceeds the value of acquiring the subsets individually, and substitutions, where additional items add little value once one alternative is obtained. An auction permitting bundle bids does not by itself specify how winners are determined, what they pay or whether truthful reporting is optimal.</p>
+<p>Let each bidder $i$ have a valuation function <span class="math-inline">\(v_i:2^M\to\mathbb R\)</span>, often normalized by <span class="math-inline">\(v_i(\varnothing)=0\)</span>. Bidder $i$ may submit reported package bids <span class="math-inline">\(b_i(S)\)</span> for specified bundles. The auctioneer must choose compatible winners: no item may be allocated to two bidders, and a bidder cannot receive inconsistent packages under the bid language. If the objective is maximum reported value, the <strong>winner-determination problem</strong> becomes a discrete optimization problem.</p>
+<p>A conventional integer formulation has decision variable <span class="math-inline">\(x_{iS}\in\{0,1\}\)</span> indicating whether bidder $i$ wins package $S$:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_x\sum_i\sum_{S\subseteq M} b_i(S)x_{iS}
+\]</div>
+<p>subject to</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sum_{i,S:\,j\in S}x_{iS}\leq1\quad\forall j\in M,\qquad \sum_S x_{iS}\leq1\quad\forall i.
+\]</div>
+<p>The first constraint prevents allocating an item twice; the second enforces an <strong>exclusive-OR (XOR)</strong> bid language where each bidder wins at most one submitted package. Other bid languages require different constraints. Maximizing total <em>bids</em> need not maximize true surplus when participants misreport, when important values are omitted, or when exposure and cost constraints are unmodeled.</p>
+<h2 id="2-solved-example-a-explicit-package-optimization">2. Solved example A: explicit package optimization</h2>
+<p>Two goods, A and B, are for sale. Three bidders submit XOR bids:</p>
+<ul>
+<li>Bidder 1 wants <strong>both items together</strong> and bids 20 for <span class="math-inline">\(\{A,B\}\)</span>, zero for the single items.</li>
+<li>Bidder 2 bids 11 for <span class="math-inline">\(\{A\}\)</span>.</li>
+<li>Bidder 3 bids 12 for <span class="math-inline">\(\{B\}\)</span>.</li>
+</ul>
+<p>There are three relevant feasible choices: allocate the bundle to bidder 1 for reported value 20; allocate A to bidder 2 and B to bidder 3 for <span class="math-inline">\(11+12=23\)</span>; or leave items unsold / allocate only one, never exceeding 12 in value. The maximizing allocation gives A to 2 and B to 3, with objective <strong>23</strong>. It would be incorrect to sum bidder 1’s 20 with either single-item bid because the claimed bundles overlap.</p>
+<p>Now suppose bidder 1 increases its bundle bid to 25, all else unchanged. Winner determination gives both goods to bidder 1 because <span class="math-inline">\(25&gt;23\)</span>. This is a straightforward allocation calculation, not a proof that bidding 25 is a truthful or profitable choice—payments have not yet been specified, and <span class="math-inline">\(25\)</span> may not be bidder 1’s true valuation.</p>
+<p>For large numbers of items and package combinations, the winner-determination problem can be computationally difficult (in general it contains weighted set-packing-like problems). However, specific bid languages, limited bundles or special valuation structure can admit more tractable solutions. Computational intractability in the general class does not imply every small package auction is difficult.</p>
+<h2 id="3-solved-example-b-vcg-payments-with-the-same-bundle-bids">3. Solved example B: VCG payments with the same bundle bids</h2>
+<p>Return to the bids <span class="math-inline">\((20,11,12)\)</span> and suppose they are also the bidders’ true quasilinear values. If a <a href="/concepts/vcg-mechanism/">VCG mechanism</a> chooses the efficient allocation, bidders 2 and 3 win. Bidder 2’s pivot payment equals what everyone else could earn without bidder 2, minus what the others actually earn with bidder 2 allocated A. Without bidder 2, bidder 1 can buy both items for value 20 (better than bidder 3’s B-only value 12). With bidder 2 in the chosen allocation, bidder 3 earns value 12. So</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_2=20-12=8.
+\]</div>
+<p>Without bidder 3, bidder 1’s bundle value 20 beats bidder 2’s single-A value 11. With bidder 3 present and allocated B, bidder 2 earns 11. Thus</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_3=20-11=9.
+\]</div>
+<p>The total payment is <strong>17</strong>, while reported welfare is 23; winning utilities are <span class="math-inline">\(11-8=3\)</span> and <span class="math-inline">\(12-9=3\)</span>. The losing bidder pays zero. Notice that <strong>winner payments are not their own bids</strong>. They reflect the external harm of each winner’s presence to the other bidders under the VCG pivot rule.</p>
+<p>The example illustrates a potential tension. Bidder 1’s bundle bid is 20, and the winners’ combined VCG payments are 17. Under certain coalition and seller-revenue notions, the bundle bidder and seller can potentially propose a rearrangement that makes them better off, demonstrating that a VCG payment outcome need not lie in the cooperative-game <strong>core</strong>. A core-selecting payment mechanism may address some such incentives but generally does not inherit VCG’s universal dominant-strategy truthfulness. The appropriate property depends on the precise definition of the seller’s value and outside options.</p>
+<h2 id="4-the-exposure-problem">4. The exposure problem</h2>
+<p>Suppose a bidder values A and B <em>together</em> at 20 but receives zero value from either alone. In simultaneous separate ascending auctions, the bidder might win A for 11 expecting to win B, then lose B to a rival. Its payoff could be <strong><span class="math-inline">\(0-11=-11\)</span></strong>: the loss is due to exposure to a partial package. A package bid for <span class="math-inline">\(\{A,B\}\)</span> can make the bid conditional on winning both items, preventing this particular loss. But package bids may create <strong>threshold</strong> problems when several small bidders together have more value than one big package bidder and must somehow coordinate bids; package auctions exchange one challenge for others.</p>
+<p>Combinatorial clock auctions, ascending proxy designs, and sealed-bid VCG mechanisms differ substantially in information disclosure, activity rules, strategic incentives and computation. For example, a core-selecting pricing rule may balance revenue and coalition stability but weaken individual truthfulness. A clock phase can reveal aggregate price pressure without eliciting every valuation; supplementary bids can carry substantial allocation and pricing information. The word <em>combinatorial</em> describes bidding on packages, not one uniquely determined set of rules.</p>
+<h2 id="5-market-design-empirical-evidence-and-distribution">5. Market design, empirical evidence and distribution</h2>
+<p>In spectrum policy, a bidder’s value may depend on interference, geography, existing holdings, compatibility with infrastructure and rivals’ future positions. These are not necessarily fixed private values: some are common-value risks and some are strategic externalities. Regulators can design package restrictions, coverage obligations, spectrum caps, deposit rules and reserve prices; each changes both efficiency and competition. High auction receipts might be inconsistent with downstream investment, yet low receipts do not automatically indicate failure if social objectives include deployment, entry and service quality.</p>
+<p>Empirical evaluation uses full bid logs, eligibility, outcomes, subsequent performance and alternative-rule simulations. Simulated true efficiency is often unobservable because valuations are private. Data reveal bidding behavior under the implemented rule, not automatically what participants would have bid under a counterfactual mechanism. Structural identification typically imposes assumptions about risk, information, entry and equilibrium. <a href="/years/2020/">2020 Milgrom–Wilson</a> discusses package and spectrum auction design, while Ausubel–Milgrom (2002) develops specific ascending package mechanisms; these are related contributions, not an empirical assertion that all ascending package designs dominate alternatives.</p>
+<h2 id="6-exercises-and-full-solutions">6. Exercises and full solutions</h2>
+<p><strong>Exercise 1.</strong> In example A, change bidder 1’s package bid to 24. Which allocation maximizes reported value? <strong>Solution:</strong> the bundle yields 24 and the two singleton bids yield 23, so bidder 1 gets both, assuming no other bidders or constraints. The fact that 24 wins does not tell us bidder 1’s payment in a VCG, first-price or core-selecting auction.</p>
+<p><strong>Exercise 2.</strong> In example A, change bidder 3’s bid from 12 to 5 while bidder 1 remains 20 and bidder 2 remains 11. <strong>Solution:</strong> two singletons total 16, below package 20, so bidder 1 wins. Neither good should be allocated to a competing bidder along with bidder 1 because packages overlap.</p>
+<p><strong>Exercise 3.</strong> If bidder 1 has true package value 25 and bids 25, what is the VCG pivot payment when bidder 1 wins against singleton bids 11 and 12? <strong>Solution:</strong> without bidder 1, other bidders can jointly realize 23; with bidder 1 allocated both, others realize zero. Payment is 23 and bidder 1’s utility is <span class="math-inline">\(25-23=2\)</span>.</p>
+<h2 id="original-research-routes-and-editorial-provenance">Original research routes and editorial provenance</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Primary/institutional source</th>
+<th>Scope of check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ascending package bidding with core and proxy designs</td>
+<td><a href="https://doi.org/10.2202/1534-5963.1019" target="_blank" rel="noopener noreferrer">Ausubel and Milgrom (2002), <em>Ascending Auctions with Package Bidding</em></a></td>
+<td>Publisher and university abstract checked; not a replication</td>
+</tr>
+<tr>
+<td>Auction theory and practical market design</td>
+<td><a href="https://www.nobelprize.org/prizes/economic-sciences/2020/advanced-information/" target="_blank" rel="noopener noreferrer">2020 Nobel advanced background</a></td>
+<td>Institutional research synthesis</td>
+</tr>
+<tr>
+<td>Optimization, pivots and exposure examples</td>
+<td>Original two-item synthetic teaching instance</td>
+<td>Offline numerical/combinatorial test; not FCC auction data</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status:</strong> substantial unreviewed teaching revision, 8 November 2026. Related: <a href="/concepts/vcg-mechanism/">VCG mechanism</a> · <a href="/concepts/exposure-problem/">exposure problem</a> · <a href="/concepts/core-selecting-auctions/">core-selecting auctions</a> · <a href="/concepts/simultaneous-multiple-round-auctions/">simultaneous multiple-round auctions</a> · <a href="/concepts/common-value-auctions/">common-value auctions</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/vcg-mechanism/"><span class="related-tag">RELATED CONCEPT</span><strong>VCG mechanism</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/exposure-problem/"><span class="related-tag">RELATED CONCEPT</span><strong>Exposure problem in simultaneous auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/core-selecting-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Core-selecting package auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/simultaneous-multiple-round-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Simultaneous multiple-round auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-why-bidders-may-need-packages-rather-than-isolated-objects" class="toc-level-2">1. Why bidders may need packages rather than isolated objects</a><a href="#2-solved-example-a-explicit-package-optimization" class="toc-level-2">2. Solved example A: explicit package optimization</a><a href="#3-solved-example-b-vcg-payments-with-the-same-bundle-bids" class="toc-level-2">3. Solved example B: VCG payments with the same bundle bids</a><a href="#4-the-exposure-problem" class="toc-level-2">4. The exposure problem</a><a href="#5-market-design-empirical-evidence-and-distribution" class="toc-level-2">5. Market design, empirical evidence and distribution</a><a href="#6-exercises-and-full-solutions" class="toc-level-2">6. Exercises and full solutions</a><a href="#original-research-routes-and-editorial-provenance" class="toc-level-2">Original research routes and editorial provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

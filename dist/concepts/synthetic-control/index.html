@@ -1,0 +1,143 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Synthetic control estimates the unobserved outcome of an aggregate unit after an intervention by combining units that did not receive it. Its…">
+  <title>Synthetic control | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/difference-in-differences/">Difference-in-differences</a><a class="sidebar-related" href="/concepts/event-study-design/">Event studies</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/concepts/counterfactual-identification/">Counterfactual identification</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a><a class="sidebar-related" href="/years/2019/">2019 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Synthetic control</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Synthetic control: constructing an untreated comparison</h1><p class="article-deck">Definition. Synthetic control estimates the unobserved outcome of an aggregate unit after an intervention by combining units that did not receive it. Its…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-optimization-problem">1. The optimization problem</a><a href="#2-worked-two-donor-construction">2. Worked two-donor construction</a><a href="#3-identification-from-an-outcome-model">3. Identification from an outcome model</a><a href="#4-inference-uncertainty-and-sensitivity">4. Inference, uncertainty and sensitivity</a><a href="#5-what-synthetic-control-can-and-cannot-evaluate">5. What synthetic control can and cannot evaluate</a><a href="#further-methodological-note-factor-matching-and-uncertainty">Further methodological note: factor matching and uncertainty</a><a href="#primary-research-and-review-status">Primary research and review status</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Synthetic control estimates the unobserved outcome of an aggregate unit after an intervention by combining units that did not receive it. Its classic setting is a policy introduced in one state, city, firm or country when randomized assignment is unavailable and a long pretreatment outcome panel exists. The result is not a mechanical guarantee of causality: the credibility of the donor pool, pretreatment fit, lack of spillovers and stability of the untreated relationship are central. It differs from a simple before/after comparison and from unconstrained regression with freely signed weights.</p>
+<h2 id="1-the-optimization-problem">1. The optimization problem</h2>
+<p>Let unit 1 receive treatment at <span class="math-inline">\(T_0+1\)</span>. Let $J$ donor units remain untreated. For donor weights <span class="math-inline">\(w_j\)</span>, the canonical restrictions are <span class="math-inline">\(w_j\geq0\)</span> and <span class="math-inline">\(\sum_{j=2}^{J+1}w_j=1\)</span>. Define the counterfactual prediction:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat Y_{1t}(0)=\sum_{j=2}^{J+1}w_jY_{jt},\qquad t&gt;T_0,
+\]</div>
+<p>and the estimated time-$t$ gap <span class="math-inline">\(\widehat\tau_{1t}=Y_{1t}-\widehat Y_{1t}(0)\)</span>. A vector <span class="math-inline">\(X_1\)</span> includes pre-intervention outcomes and predictors for the treated unit, and matrix <span class="math-inline">\(X_0\)</span> collects those for donors. Choose weights to minimize:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat w=\arg\min_{w\geq0,\ \mathbf1&#x27;w=1}(X_1-X_0w)&#x27;V(X_1-X_0w),
+\]</div>
+<p>where $V$ determines the importance of predictor discrepancies. Cross-validation using pretreatment prediction can help choose $V$, but it must not use post-treatment outcomes. The simplex constraint prevents arbitrary extrapolation outside the convex hull of donor predictor profiles; this is a benefit and a limitation when the treated unit is unusual.</p>
+<h2 id="2-worked-two-donor-construction">2. Worked two-donor construction</h2>
+<p>Suppose pre-policy average outcomes for treated city T and donor cities A and B are 12, 10 and 15. Matching this particular average with a convex combination gives <span class="math-inline">\(10w+15(1-w)=12\)</span>, hence <span class="math-inline">\(w=.6\)</span> for A and <span class="math-inline">\(.4\)</span> for B. If their post-policy outcomes are 14 and 20, the synthetic prediction is <span class="math-inline">\(.6(14)+.4(20)=16.4\)</span>. The observed treated city’s outcome is 18, giving:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat\tau_{T,post}=18-16.4=1.6.
+\]</div>
+<p>These are <strong>invented</strong> data. The two-donor calculation matches one pretreatment statistic; it does not demonstrate good fit in every prior year or establish that the post-policy difference is caused by the policy. If the treated city had pretreatment mean 17, no convex combination of 10 and 15 could match that mean; blindly choosing weights would involve unavoidable extrapolation error, requiring a candid design warning or alternative controls.</p>
+<h2 id="3-identification-from-an-outcome-model">3. Identification from an outcome model</h2>
+<p>A common motivation is an untreated outcome factor model:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y_{it}(0)=\delta_t+\theta_t&#x27;Z_i+\lambda_t&#x27;\mu_i+\epsilon_{it},
+\]</div>
+<p>where <span class="math-inline">\(Z_i\)</span> contains observed traits and <span class="math-inline">\(\mu_i\)</span> unobserved factor loadings. A stable weighted combination of donors that matches the treated unit’s observed and latent predictors may reproduce the missing post-policy path, provided the model and relevant rank/time-series conditions hold. Pretreatment fit is evidence that the weights approximate historical dynamics, but it does not rule out a new shock that singles out the treated unit when the policy begins. Matching only a few arbitrary outcomes can overfit noise. An intervention affecting donors through migration, trade or media attention violates their use as untreated potential outcomes.</p>
+<p>A second distinction is between <strong>interpolation</strong> and <strong>counterfactual validity</strong>. A near-zero pretreatment prediction error is necessary for many versions of credible synthetic control, but not sufficient if the treatment date coincides with an unrelated structural break, if donor eligibility is selected after inspecting estimates, or if measurement methods change. A model may fit a short period by chance and fail out of sample. Track pre-policy validation windows and substantive donor histories.</p>
+<h2 id="4-inference-uncertainty-and-sensitivity">4. Inference, uncertainty and sensitivity</h2>
+<p>Classic synthetic-control studies often compare the treated unit’s post/pre fit deterioration with similarly defined placebo gaps generated by pretending each donor received the policy. This design-based ranking is informative only under an appropriate assignment or exchangeability argument; it is not an ordinary randomized-trial $p$-value. Reporting a placebo distribution while ignoring that the treated unit was chosen for a unique crisis misstates the inferential logic. Examine leave-one-out donor weights, alternative donor pools, pre-policy periods, time-varying measurement and the ratio of post-period to pre-period root-mean-square prediction errors. If certain donors have exceptionally bad prefit, comparing their raw post gaps to that of a well-fitted treated unit is misleading.</p>
+<p><strong>Counterexample.</strong> A single city changes policing at the same time a large employer closes. Donor cities follow comparable pretreatment trends but do not suffer the closure. The post-policy gap includes the employer shock; very high prefit cannot fix this omitted co-occurring event. If residents commute across municipal boundaries, comparison donors can themselves be affected, biasing the estimate toward or away from zero. Both problems require institutional investigation and possibly alternative geographic donor pools.</p>
+<h2 id="5-what-synthetic-control-can-and-cannot-evaluate">5. What synthetic control can and cannot evaluate</h2>
+<p>The method is attractive for a well-defined intervention and a small treated population observed repeatedly. It is less persuasive when the intervention is diffuse, the event date is uncertain, treated units lie far outside donor support, or policy adoption is inseparable from another structural change. Recent generalizations allow augmentation, regularization and multiple treated units, but they change assumptions and should not be presented as simple corollaries of the classic convex-weight method. The central scientific product is a transparent counterfactual comparison with explicit donor justification, not merely a line chart showing two paths diverge.</p>
+<p><strong>Solved exercises.</strong> (1) Donor A at 20 and B at 30 must match treated preaverage 26. Set <span class="math-inline">\(20w+30(1-w)=26\)</span> to obtain <span class="math-inline">\(w=.4\)</span>; B gets <span class="math-inline">\(.6\)</span>. (2) If post outcomes are 25 and 35, synthetic outcome is <span class="math-inline">\(.4(25)+.6(35)=31\)</span>. If treated post outcome is 28, estimated effect is <span class="math-inline">\(-3\)</span>. (3) Why can an excellent prefit fail under a unique post-period shock? Because past similarity does not identify how the treated unit would respond to a new unobserved disturbance. (4) Why can treatment effects on donors create bias? The counterfactual predictor is partly treated too.</p>
+<h2 id="further-methodological-note-factor-matching-and-uncertainty">Further methodological note: factor matching and uncertainty</h2>
+<p>Synthetic-control credibility rests partly on <strong>pretreatment trajectory fit</strong>, not merely on matching a cross-sectional average. A treated unit that moves from 4 to 7 to 10 while donors move from 6 to 7 to 8 may have the same average but a completely different trend. Weight optimization can instead emphasize several pre-intervention time points and covariates. Researchers should report all substantial donor weights, explain why each donor could plausibly remain untreated, and inspect whether one unusual donor drives the entire answer. If a donor receives a similar intervention after <span class="math-inline">\(T_0\)</span>, it should no longer serve as untreated comparison for subsequent periods.</p>
+<p>Many modern extensions add outcome-model corrections or relaxed weight restrictions to improve prediction when the treated unit lies outside the donor convex hull. Such methods may reduce prediction error but increase modeling dependence. They do not create exogenous treatment adoption. The estimand remains specific to a chosen treated unit and postperiod, so transporting it to other jurisdictions requires a substantive argument about treatment responses, policy implementation and donor support.</p>
+<h2 id="primary-research-and-review-status">Primary research and review status</h2>
+<p>Abadie, Diamond and Hainmueller (2010), <a href="https://doi.org/10.1198/jasa.2009.ap08746" target="_blank" rel="noopener noreferrer">JASA article</a>, supplies the canonical comparative-case-study framework and an empirical California tobacco-policy application; <a href="https://dspace.mit.edu/entities/publication/89e84a6e-7bb5-4327-bfef-53a86a0c8bab" target="_blank" rel="noopener noreferrer">MIT author-manuscript record</a> corroborates publication details. Neither that empirical estimate nor its in-space placebo study is reproduced here. All numerical examples are <strong>synthetic</strong>. Formal regularity conditions, alternative optimizers and inference require a specialist second pass before academic acceptance.</p>
+<p><strong>Connections:</strong> <a href="/concepts/difference-in-differences/">Difference-in-differences</a> · <a href="/concepts/event-study-design/">Event-study designs</a> · <a href="/concepts/external-validity/">External validity</a> · <a href="/concepts/counterfactual-identification/">Counterfactual identification</a> · <a href="/years/2021/">2021 Nobel chapter</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/difference-in-differences/"><span class="related-tag">RELATED CONCEPT</span><strong>Difference-in-differences</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/event-study-design/"><span class="related-tag">RELATED CONCEPT</span><strong>Event studies</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/external-validity/"><span class="related-tag">RELATED CONCEPT</span><strong>External validity, transportability, and scaling economic evidence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/counterfactual-identification/"><span class="related-tag">RELATED CONCEPT</span><strong>Counterfactual identification</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2019/"><span class="related-tag">NOBEL YEAR · 2019</span><strong>Experimental approaches to alleviating global poverty</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-optimization-problem" class="toc-level-2">1. The optimization problem</a><a href="#2-worked-two-donor-construction" class="toc-level-2">2. Worked two-donor construction</a><a href="#3-identification-from-an-outcome-model" class="toc-level-2">3. Identification from an outcome model</a><a href="#4-inference-uncertainty-and-sensitivity" class="toc-level-2">4. Inference, uncertainty and sensitivity</a><a href="#5-what-synthetic-control-can-and-cannot-evaluate" class="toc-level-2">5. What synthetic control can and cannot evaluate</a><a href="#further-methodological-note-factor-matching-and-uncertainty" class="toc-level-2">Further methodological note: factor matching and uncertainty</a><a href="#primary-research-and-review-status" class="toc-level-2">Primary research and review status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

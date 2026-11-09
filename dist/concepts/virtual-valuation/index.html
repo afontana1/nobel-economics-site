@@ -1,0 +1,152 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Virtual valuation is the transformation of a bidder&#39;s private monetary value that enters the seller&#39;s expected-revenue objective in a regular optimal auction…">
+  <title>Virtual valuation | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/mechanism-design/">Mechanism design</a><a class="sidebar-related" href="/concepts/common-value-auctions/">Common-value auctions</a><a class="sidebar-related" href="/concepts/revenue-equivalence/">Revenue equivalence</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a><a class="sidebar-related" href="/years/2020/">2020 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Virtual valuation</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Virtual valuation: incentive compatibility and optimal auction revenue</h1><p class="article-deck">Virtual valuation is the transformation of a bidder&#39;s private monetary value that enters the seller&#39;s expected-revenue objective in a regular optimal auction…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#why-a-seller-may-prefer-less-than-maximum-surplus">Why a seller may prefer less than maximum surplus</a><a href="#environment-and-the-transformation">Environment and the transformation</a><a href="#worked-example-1-one-uniformly-distributed-buyer">Worked example 1: one uniformly distributed buyer</a><a href="#worked-example-2-two-independent-uniform-bidders">Worked example 2: two independent uniform bidders</a><a href="#regularity-ironing-and-non-symmetric-bidders">Regularity, ironing and non-symmetric bidders</a><a href="#empirical-and-normative-interpretation">Empirical and normative interpretation</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-worked-solutions">Exercises and worked solutions</a><a href="#editorial-status-and-provenance">Editorial status and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="why-a-seller-may-prefer-less-than-maximum-surplus">Why a seller may prefer less than maximum surplus</h2>
+<p><strong>Virtual valuation</strong> is the transformation of a bidder’s private monetary value that enters the seller’s expected-revenue objective in a regular optimal auction model. Roger Myerson’s 1981 analysis shows how incentive compatibility converts the revenue problem into a form resembling welfare maximization, but with <strong>virtual</strong> rather than literal values. Under suitable regularity, the optimal mechanism assigns the object to the bidder with highest nonnegative virtual value; for symmetric independent bidders this yields a reserve-price version of a second-price auction. See <a href="/concepts/mechanism-design/">mechanism design</a>, <a href="/concepts/common-value-auctions/">common-value auctions</a>, <a href="/concepts/revenue-equivalence/">revenue equivalence</a>, <strong>ironing</strong>, the <a href="/years/2007/">2007 chapter</a>, and the <a href="/years/2020/">2020 chapter</a>.</p>
+<p>The seller’s objective differs from total surplus because making truthful reporting attractive can leave information rents to high-value bidders. A virtual value need not be the bidder’s real willingness to pay, a market price, or a social benefit. Its negative values do not mean the person dislikes the item. They indicate, under the model, that allocating the item at that type can reduce expected revenue relative to withholding it.</p>
+<h2 id="environment-and-the-transformation">Environment and the transformation</h2>
+<p>Assume a seller has one indivisible item, zero private use value, and risk-neutral bidders with quasilinear utility. Bidder $i$ privately observes value <span class="math-inline">\(v_i\)</span> drawn independently from a known continuous distribution <span class="math-inline">\(F_i\)</span> with positive density <span class="math-inline">\(f_i\)</span> over its support. Bids are reports to a direct mechanism; an allocation probability <span class="math-inline">\(x_i(v_i)\)</span> and expected payment <span class="math-inline">\(p_i(v_i)\)</span> are induced after averaging over other types. For an incentive-compatible and individually rational mechanism whose lowest type receives zero expected information rent, the envelope condition gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_i(v_i)=v_i x_i(v_i)-\int_{\underline v_i}^{v_i}x_i(t)\,dt.
+\]</div>
+<p>This identity requires a nondecreasing interim allocation rule and normalization of the lowest type’s expected utility. To get expected payment, integrate against <span class="math-inline">\(f_i\)</span>. Changing the order of integration in the second term yields <span class="math-inline">\(\int x_i(t)[1-F_i(t)]dt\)</span>. Therefore</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[p_i]=\int x_i(v)\left[v f_i(v)-(1-F_i(v))\right]dv=\mathbb E[\phi_i(v_i)x_i(v_i)],
+\]</div>
+<p>with <strong>virtual valuation</strong></p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\phi_i(v)=v-\frac{1-F_i(v)}{f_i(v)}.
+\]</div>
+<p>The term <span class="math-inline">\((1-F)/f\)</span> is the inverse hazard rate: it measures an information-rent adjustment associated with the probability of higher valuations. The identity is a conditional revenue representation, not a universal formula for every auction format or correlated-information setting. If the seller has marginal opportunity cost $c$, the relevant contribution becomes <span class="math-inline">\(\phi_i(v)-c\)</span> in a simple model.</p>
+<h2 id="worked-example-1-one-uniformly-distributed-buyer">Worked example 1: one uniformly distributed buyer</h2>
+<p>Let <span class="math-inline">\(v\sim U[0,100]\)</span>. Then <span class="math-inline">\(F(v)=v/100\)</span>, <span class="math-inline">\(f(v)=1/100\)</span>, and <span class="math-inline">\((1-F(v))/f(v)=100-v\)</span>. Thus <span class="math-inline">\(\phi(v)=2v-100\)</span>, which reaches zero at <span class="math-inline">\(v=50\)</span>. A seller who posts price $r$ sells with probability <span class="math-inline">\(1-r/100\)</span>, so revenue is <span class="math-inline">\(R(r)=r(1-r/100)\)</span>. Differentiating yields <span class="math-inline">\(R&#x27;(r)=1-2r/100\)</span>, with maximum at <span class="math-inline">\(r=50\)</span>. Expected revenue is <span class="math-inline">\(R(50)=50(.5)=25\)</span>.</p>
+<p>A buyer with true value 40 can still value the object positively at a low enough price, yet its virtual valuation is -20. The optimal revenue policy withholds it at posted price 50. This is precisely how revenue maximization can sacrifice feasible gains from trade. A welfare planner concerned with total surplus and no allocation cost would usually allocate to any buyer with positive value, so it pursues a different objective.</p>
+<h2 id="worked-example-2-two-independent-uniform-bidders">Worked example 2: two independent uniform bidders</h2>
+<p>With two independent values uniform on <span class="math-inline">\([0,100]\)</span>, each virtual value is <span class="math-inline">\(2v_i-100\)</span>. The optimal regular symmetric mechanism sells to the highest value only if that value is at least 50. It is implementable as a second-price auction with reserve 50: the winner pays the greater of the reserve and the second-highest value. To compute expected revenue, let <span class="math-inline">\(M=\max(v_1,v_2)\)</span>; its density is <span class="math-inline">\(f_M(m)=2m/10000\)</span> on the interval. Myerson’s revenue identity gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[\text{revenue}]=\int_{50}^{100}(2m-100)\frac{2m}{10000}\,dm=\frac{125}{3}\approx41.6667.
+\]</div>
+<p>Without a reserve, an efficient standard second-price auction with two iid uniform bidders earns the expected second-highest value, which is the expected minimum, <span class="math-inline">\(100/3\approx33.3333\)</span>. Thus the reserve raises expected seller revenue in this teaching example, although it sometimes prevents trade. The comparison assumes no entry effects, seller value, budget constraints or collusion. It does not predict that reserves raise expected revenue in every market.</p>
+<h2 id="regularity-ironing-and-non-symmetric-bidders">Regularity, ironing and non-symmetric bidders</h2>
+<p>A distribution is called <strong>regular</strong> in this context when <span class="math-inline">\(\phi(v)\)</span> is nondecreasing. Under regularity and independence, choosing the feasible allocation with greatest nonnegative virtual surplus gives the revenue-maximizing rule subject to incentive constraints. If <span class="math-inline">\(\phi\)</span> is nonmonotone, mechanically choosing the highest raw virtual value could generate an allocation probability that falls as a bidder’s report rises, violating incentive compatibility. Myerson’s <strong>ironing</strong> replaces problematic segments with a suitably monotone virtual-value schedule. The resulting optimal mechanism may pool ranges of types.</p>
+<p>With asymmetric distributions, the bidder with the highest literal value need not have the highest virtual value. A lower-value bidder from a distribution with a smaller information-rent adjustment can sometimes win. That result concerns the seller’s revenue objective and might conflict with allocative efficiency. It should not be taken as a fairness recommendation; many practical auctions are subject to legal and distributional constraints that the baseline model does not represent.</p>
+<p>Common-value auctions, correlated private information, repeated procurement and multidimensional bidder types change the incentive problem. Expected seller revenue may no longer be summarized by allocating to a simple independent-type virtual-value ranking. Entry costs can also overturn the effects of a higher reserve on participation. It is incorrect to apply <span class="math-inline">\(v-(1-F)/f\)</span> blindly to bidder budgets, market prices or subjective surveys without a justified model of the value distribution and its support.</p>
+<h2 id="empirical-and-normative-interpretation">Empirical and normative interpretation</h2>
+<p>Using the formula in a real auction requires specifying an estimable distribution <span class="math-inline">\(F_i\)</span> and density <span class="math-inline">\(f_i\)</span>. Bid data do not always reveal private values directly because strategic bid shading, reserve prices and selection affect observations. Nonparametric estimation near the upper tail can make the hazard-rate adjustment noisy. Mechanism changes can alter bidder entry, information acquisition and collusion. A credible counterfactual must explain how these margins are treated and how uncertainty in the estimated value distribution propagates to revenue projections.</p>
+<p>The seller may care about more than revenue: efficient allocation, competition, coverage obligations or the distribution of surplus. A reserve that increases revenue can reduce allocation probability and consumer benefit. Governments selling spectrum or procuring services may face public-interest objectives unlike those of a private seller of one object. Myerson’s theorem provides a benchmark that isolates incentives; it does not settle the appropriate social objective.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1287/moor.6.1.58" target="_blank" rel="noopener noreferrer">Myerson (1981), <em>Optimal Auction Design</em></a>: primary characterization of incentive-compatible optimal auctions, virtual values and related regularity conditions.</li>
+<li><a href="https://www.lib.uchicago.edu/research/help/bibliographies/econfac/myerson/" target="_blank" rel="noopener noreferrer">University of Chicago Library, bibliography for Roger Myerson</a>: independent bibliographic confirmation; not a substitute for mathematical proof verification.</li>
+<li><a href="https://www.nobelprize.org/uploads/2020/09/advanced-economicsciencesprize2020.pdf" target="_blank" rel="noopener noreferrer">Royal Swedish Academy (2020), advanced scientific background</a>: later auction-design perspective, distinct from the origin of the 1981 virtual-value theorem.</li>
+</ul>
+<h2 id="exercises-and-worked-solutions">Exercises and worked solutions</h2>
+<p><strong>Exercise 1.</strong> For <span class="math-inline">\(v\sim U[0,80]\)</span>, calculate <span class="math-inline">\(\phi(v)\)</span> and the zero-cost optimal one-buyer reserve. <strong>Solution:</strong> <span class="math-inline">\(\phi(v)=2v-80\)</span>; it becomes zero at <span class="math-inline">\(v=40\)</span>.</p>
+<p><strong>Exercise 2.</strong> In the single-buyer <span class="math-inline">\(U[0,100]\)</span> example, what is expected revenue with price 60? <strong>Solution:</strong> <span class="math-inline">\(60(1-.6)=24\)</span>, smaller than the optimum 25 at price 50.</p>
+<p><strong>Exercise 3.</strong> Why can a nonmonotone virtual-value function require ironing? <strong>Solution:</strong> Maximizing unadjusted virtual surplus can allocate less often to some higher reports, violating incentive-compatible monotonicity. Ironing restores the needed allocation ordering in the relevant intervals.</p>
+<h2 id="editorial-status-and-provenance">Editorial status and provenance</h2>
+<p><strong>Version 5.3, unreviewed teaching manuscript (9 November 2026).</strong> Probability distributions, valuations and expected revenues are synthetic examples, not observed auction data. Core formulas and publication details were verified against the research lineage at an instructional level; no independent specialist proof review, empirical estimation or auction implementation audit has been performed.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/mechanism-design/"><span class="related-tag">RELATED CONCEPT</span><strong>Mechanism design</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/common-value-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Common-value auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/revenue-equivalence/"><span class="related-tag">RELATED CONCEPT</span><strong>Revenue equivalence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2020/"><span class="related-tag">NOBEL YEAR · 2020</span><strong>Auction theory and new auction formats</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#why-a-seller-may-prefer-less-than-maximum-surplus" class="toc-level-2">Why a seller may prefer less than maximum surplus</a><a href="#environment-and-the-transformation" class="toc-level-2">Environment and the transformation</a><a href="#worked-example-1-one-uniformly-distributed-buyer" class="toc-level-2">Worked example 1: one uniformly distributed buyer</a><a href="#worked-example-2-two-independent-uniform-bidders" class="toc-level-2">Worked example 2: two independent uniform bidders</a><a href="#regularity-ironing-and-non-symmetric-bidders" class="toc-level-2">Regularity, ironing and non-symmetric bidders</a><a href="#empirical-and-normative-interpretation" class="toc-level-2">Empirical and normative interpretation</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-worked-solutions" class="toc-level-2">Exercises and worked solutions</a><a href="#editorial-status-and-provenance" class="toc-level-2">Editorial status and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

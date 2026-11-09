@@ -1,0 +1,148 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Maskin monotonicity is a restriction on a social choice rule: if an outcome was acceptable at an initial preference profile and nobody demotes that outcome…">
+  <title>Maskin monotonicity | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/implementation-theory/">Implementation theory</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Maskin monotonicity</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Maskin monotonicity: lower contours and Nash implementation</h1><p class="article-deck">Maskin monotonicity is a restriction on a social choice rule: if an outcome was acceptable at an initial preference profile and nobody demotes that outcome…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definition-and-why-the-direction-matters">Definition and why the direction matters</a><a href="#derivation-from-best-responses">Derivation from best responses</a><a href="#worked-example-1-a-permitted-preference-change">Worked example 1: a permitted preference change</a><a href="#worked-example-2-a-violation-that-precludes-implementation">Worked example 2: a violation that precludes implementation</a><a href="#what-no-veto-power-adds">What no veto power adds</a><a href="#robustness-and-methodological-concerns">Robustness and methodological concerns</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#a-sharper-way-to-check-a-proposed-rule">A sharper way to check a proposed rule</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definition-and-why-the-direction-matters">Definition and why the direction matters</h2>
+<p><strong>Maskin monotonicity</strong> is a restriction on a social choice rule: if an outcome was acceptable at an initial preference profile and nobody demotes that outcome relative to any alternative, it must remain acceptable after the preference change. It is not the usual monotonicity of a demand curve, tax schedule or resource allocation. The property is a necessary condition for full Nash implementation in the standard complete-information environment and, combined with no veto power when there are at least three agents, is part of a famous sufficient set of conditions. The original Nash-implementation characterization is associated with Eric Maskin. Read the <a href="/years/2007/">2007 chapter</a> and <a href="/concepts/implementation-theory/">implementation theory</a>.</p>
+<p>Let <span class="math-inline">\(F(\theta)\subseteq A\)</span> be the outcomes selected by the social choice correspondence at state <span class="math-inline">\(\theta\)</span>. For each player $i$ and outcome $a$, define the lower contour set</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+L_i(a,\theta)=\{b\in A:u_i(a,\theta)\ge u_i(b,\theta)\}.
+\]</div>
+<p>The desired condition is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\left[a\in F(\theta),\quad L_i(a,\theta)\subseteq L_i(a,\theta&#x27;)\ \text{for all }i\right]\Rightarrow a\in F(\theta&#x27;).
+\]</div>
+<p>The inclusion direction is essential: the set of alternatives that a person ranks <em>below</em> $a$ may grow, which means $a$ rises or stays in the relative order. It would be a conceptual error to reverse the inclusion. This condition allows people to rearrange their rankings of other alternatives, provided they do not newly place any formerly lower-ranked alternative above $a$.</p>
+<h2 id="derivation-from-best-responses">Derivation from best responses</h2>
+<p>Assume a mechanism <span class="math-inline">\(g:M_1\times\cdots\times M_n\rightarrow A\)</span> fully Nash-implements $F$. Suppose <span class="math-inline">\(a\in F(\theta)\)</span> and equilibrium message profile $m$ produces <span class="math-inline">\(g(m)=a\)</span>. For any player $i$ and unilateral deviation <span class="math-inline">\(m_i&#x27;\)</span>, Nash optimality says</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u_i(a,\theta)\ge u_i(g(m_i&#x27;,m_{-i}),\theta),\qquad\text{so }g(m_i&#x27;,m_{-i})\in L_i(a,\theta).
+\]</div>
+<p>If the lower contours only expand at <span class="math-inline">\(\theta&#x27;\)</span>, every unilateral deviation outcome remains in <span class="math-inline">\(L_i(a,\theta&#x27;)\)</span>. Consequently $m$ remains a Nash equilibrium at <span class="math-inline">\(\theta&#x27;\)</span>, producing $a$ there. Since full implementation forbids equilibrium outcomes outside the newly selected set, <span class="math-inline">\(a\in F(\theta&#x27;)\)</span>. This proves necessity within the stated model. The proof uses the existence of the original equilibrium supporting $a$, and assumes the message-to-outcome mapping is fixed across states. It is not a statement about causal effects of social preference campaigns.</p>
+<h2 id="worked-example-1-a-permitted-preference-change">Worked example 1: a permitted preference change</h2>
+<p>Let <span class="math-inline">\(A=\{a,b,c\}\)</span> and consider two people. Initially both rank <span class="math-inline">\(a\succ b\succ c\)</span> and the rule selects <span class="math-inline">\(F(\theta)=\{a\}\)</span>. After a policy debate player 1 ranks <span class="math-inline">\(a\succ c\succ b\)</span> and player 2 keeps the original order. For each player, <span class="math-inline">\(L_i(a,\theta)=A\)</span> and <span class="math-inline">\(L_i(a,\theta&#x27;)=A\)</span>: $a$ remains top-ranked. Any Maskin-monotonic rule must retain $a$ in the chosen set. The movement between $b$ and $c$ cannot, by itself, justify excluding $a$ from the implemented social rule. This example intentionally does not show that retaining $a$ is sufficient for implementing the whole rule.</p>
+<h2 id="worked-example-2-a-violation-that-precludes-implementation">Worked example 2: a violation that precludes implementation</h2>
+<p>Again both people initially rank <span class="math-inline">\(a\succ b\succ c\)</span>, and <span class="math-inline">\(F(\theta)=\{a\}\)</span>. At the second profile they rank <span class="math-inline">\(a\succ c\succ b\)</span>, yet the rule instead picks only $c$. The lower contour of $a$ remains $A$ for both, so monotonicity requires <span class="math-inline">\(a\in F(\theta&#x27;)\)</span>. Because $a$ was excluded, this rule fails the necessary condition. It cannot be fully Nash-implemented by a fixed mechanism in the conventional complete-information preference environment. This is a logically valid negative conclusion; it does not mean that no legislature could mandate $c$ using an external legal authority or state-contingent public signal outside the specified mechanism.</p>
+<h2 id="what-no-veto-power-adds">What no veto power adds</h2>
+<p>A frequently used sufficient result takes a monotonic rule and adds <strong>no veto power</strong>, requiring, in the relevant general-domain formulation, that if at least all but one agent place an alternative at their very top, the rule includes it. With at least three agents, a canonical Nash mechanism can then implement the rule. This is a constructive existence result, not a uniqueness theorem about an arbitrary pre-existing institution. The chosen mechanism may permit large message spaces and off-equilibrium penalties that are not attractive in applied governance. Some preference domains make the condition vacuous or require modification; two-person implementation and restricted messages are separate problems.</p>
+<p>A common misunderstanding is to say that monotonicity is sufficient by itself. It generally is not in unrestricted settings. Another is to conclude that every ethically defensible social choice rule must be Maskin monotonic. Ethical desirability is a separate evaluation. A nonmonotonic rule may be normatively appealing yet impossible to implement in the narrowly defined strategic environment; it may become implementable under additional information, transfers or a different equilibrium concept.</p>
+<h2 id="robustness-and-methodological-concerns">Robustness and methodological concerns</h2>
+<p>Mechanisms built for complete information may fail when players hold private types, have unknown valuations, negotiate coalitions or participate repeatedly. The possibility of multiple equilibria is central: even an apparently truthful outcome may coexist with undesirable strategic profiles. In empirical studies it is difficult to infer a rule’s implementation status from observed outcomes, since analysts typically see neither every counterfactual state nor the entire Nash equilibrium set. Simulation can enumerate equilibria for small games; larger models may require computational tools and explicit assumptions on beliefs and action spaces.</p>
+<p>The lower-contour formulation is ordinal. It is invariant to strictly increasing transformations of utility and does not require cardinal comparison of different persons’ welfare. However, applying it to externalities or budgets requires including all relevant outcomes and preferences. Omitting a transfer or a capacity constraint can create spurious monotonicity claims. Distributional fairness and political accountability are not settled by satisfying an implementation condition.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1111/1467-937X.00076" target="_blank" rel="noopener noreferrer">Maskin (1999), <em>Nash Equilibrium and Welfare Optimality</em></a>: original published implementation result and monotonicity condition.</li>
+<li><a href="https://scholar.harvard.edu/files/maskin/files/implementation_theory_published_version.pdf" target="_blank" rel="noopener noreferrer">Maskin, <em>Implementation Theory</em></a>: the lower-contour proof and theorem context.</li>
+<li><a href="https://maskin.scholars.harvard.edu/sites/g/files/omnuum10606/files/maskin/files/the_theory_of_implementation_in_nash_equilibrium_a_survey.pdf" target="_blank" rel="noopener noreferrer">Maskin and Sjöström, implementation-theory survey</a>: secondary research exposition; mathematical details require independent review.</li>
+</ul>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> If $a$ was top-ranked and remains top-ranked for every person, can a monotonic rule drop it? <strong>Solution:</strong> No. Each lower contour remains the entire outcome set.</p>
+<p><strong>Exercise 2.</strong> If $b$ moves above $a$ in a person’s ranking, does monotonicity necessarily force $a$ to remain chosen? <strong>Solution:</strong> No; that person’s lower contour of $a$ can shrink, so the antecedent may fail.</p>
+<p><strong>Exercise 3.</strong> Why does the necessity proof require a fixed mechanism across states? <strong>Solution:</strong> Otherwise a unilateral message could lead to a different outcome mapping after the state change, invalidating the best-response argument.</p>
+<h2 id="a-sharper-way-to-check-a-proposed-rule">A sharper way to check a proposed rule</h2>
+<p>For a finite outcome set, monotonicity can be checked mechanically. Enumerate each admissible preference profile <span class="math-inline">\(\theta\)</span>, each selected outcome <span class="math-inline">\(a\in F(\theta)\)</span>, and each other profile <span class="math-inline">\(\theta&#x27;\)</span>. Compute every individual’s lower contour of $a$ at both profiles. Whenever all original lower contours are subsets of the new ones, verify that $a$ remains in the selected set. A single failure establishes nonmonotonicity. Passing every comparison verifies this particular necessary condition on the enumerated domain, but not full Nash implementability: no veto power, number of participants and the feasible mechanism class remain decisive. In a large domain, computational shortcuts must preserve the universal quantifiers; sampling profiles is not a proof.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Unreviewed teaching manuscript, revision v5.1.</strong> The short proof is within the standard pure Nash model. Complete constructive sufficiency, boundary cases and formal empirical interpretation remain to be checked before peer review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/implementation-theory/"><span class="related-tag">RELATED CONCEPT</span><strong>Implementation theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definition-and-why-the-direction-matters" class="toc-level-2">Definition and why the direction matters</a><a href="#derivation-from-best-responses" class="toc-level-2">Derivation from best responses</a><a href="#worked-example-1-a-permitted-preference-change" class="toc-level-2">Worked example 1: a permitted preference change</a><a href="#worked-example-2-a-violation-that-precludes-implementation" class="toc-level-2">Worked example 2: a violation that precludes implementation</a><a href="#what-no-veto-power-adds" class="toc-level-2">What no veto power adds</a><a href="#robustness-and-methodological-concerns" class="toc-level-2">Robustness and methodological concerns</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#a-sharper-way-to-check-a-proposed-rule" class="toc-level-2">A sharper way to check a proposed rule</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,158 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A mechanism is incentive compatible (IC) when a participant prefers the prescribed action or report to the relevant deviations, given that participant&#39;s…">
+  <title>Incentive compatibility | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/revelation-principle/">Revelation principle</a><a class="sidebar-related" href="/concepts/mechanism-design/">Mechanism design</a><a class="sidebar-related" href="/concepts/screening/">Screening</a><a class="sidebar-related" href="/concepts/adverse-selection/">Adverse selection</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Incentive compatibility</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Incentive compatibility: making the prescribed choice optimal</h1><p class="article-deck">A mechanism is incentive compatible (IC) when a participant prefers the prescribed action or report to the relevant deviations, given that participant&#39;s…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#the-concept-and-its-quantifiers">The concept and its quantifiers</a><a href="#direct-mechanisms-and-dominant-strategy-truthfulness">Direct mechanisms and dominant-strategy truthfulness</a><a href="#worked-example-1-screening-menu-and-separate-participation">Worked example 1: screening menu and separate participation</a><a href="#single-parameter-allocation-and-envelope-payments">Single-parameter allocation and envelope payments</a><a href="#revelation-principle-and-what-it-does-not-prove">Revelation principle and what it does not prove</a><a href="#measurement-applications-and-failure-cases">Measurement, applications and failure cases</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-with-complete-solutions">Exercises with complete solutions</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="the-concept-and-its-quantifiers">The concept and its quantifiers</h2>
+<p>A mechanism is <strong>incentive compatible (IC)</strong> when a participant prefers the prescribed action or report to the relevant deviations, given that participant’s preferences, information and expectations. The phrase is incomplete without an equilibrium concept. <strong>Dominant-strategy incentive compatibility (DSIC)</strong> requires truthful reporting to be optimal regardless of what others report. <strong>Bayesian incentive compatibility (BIC)</strong> requires truth-telling to be optimal in expectation over others’ types, conditional on the agent’s information and consistent beliefs. In a hidden-action problem, the prescribed behavior may be effort rather than a reported type. These cases share incentive logic but differ in their information sets and mathematical inequalities.</p>
+<p>IC does <strong>not</strong> imply that people participate, that a rule is fair, that the designer can fund it, or that every equilibrium is desirable. These are different properties. The <a href="/concepts/revelation-principle/">revelation principle</a> can transform a suitable equilibrium outcome into a truthful direct mechanism, but it does not declare all mechanisms truthful in every equilibrium or remove feasibility constraints. The distinctions are central to <a href="/concepts/mechanism-design/">mechanism design</a>, <a href="/concepts/screening/">screening</a>, <a href="/concepts/adverse-selection/">adverse selection</a>, and the <a href="/years/2007/">2007 Nobel research chapter</a>.</p>
+<h2 id="direct-mechanisms-and-dominant-strategy-truthfulness">Direct mechanisms and dominant-strategy truthfulness</h2>
+<p>Let agent $i$ have true type <span class="math-inline">\(\theta_i\in\Theta_i\)</span> and report <span class="math-inline">\(r_i\in\Theta_i\)</span>. A direct mechanism maps the vector of reports into allocation <span class="math-inline">\(x(r)\)</span> and payment <span class="math-inline">\(p_i(r)\)</span>; in a quasilinear environment the agent’s payoff is <span class="math-inline">\(v_i(x(r),\theta_i)-p_i(r)\)</span>. DSIC requires</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+v_i\bigl(x(\theta_i,r_{-i}),\theta_i\bigr)-p_i(\theta_i,r_{-i})
+\ge v_i\bigl(x(r_i,r_{-i}),\theta_i\bigr)-p_i(r_i,r_{-i})
+\]</div>
+<p>for <strong>every</strong> type <span class="math-inline">\(\theta_i\)</span>, alternative report <span class="math-inline">\(r_i\)</span> and opponents’ report vector <span class="math-inline">\(r_{-i}\)</span>. The universal quantifier over others’ reports means the truth-telling argument does not depend on a guessed distribution of rivals’ behavior. For Bayesian IC, the corresponding inequality compares conditional <strong>expected</strong> utility when others’ types are drawn from the maintained information structure. An agent with correlated types may have beliefs conditional on their own type, which must be represented rather than implicitly replaced by independence.</p>
+<p>Payments must be measured consistently: <span class="math-inline">\(p_i&gt;0\)</span> here denotes a payment <strong>by</strong> the agent, not compensation received. An allocation probability is not necessarily an ex-post assignment. Outside options and wealth constraints can restrict allowable payments and feasible deviations. When a report is not verifiable, truth-telling must be generated by preferences, not asserted by the mechanism’s instructions.</p>
+<h2 id="worked-example-1-screening-menu-and-separate-participation">Worked example 1: screening menu and separate participation</h2>
+<p>A service provider offers a <strong>large</strong> plan at price <span class="math-inline">\(P_L\)</span> and a <strong>small</strong> plan at price <span class="math-inline">\(P_S\)</span>. A high-value customer values the large and small plans at 12 and 5. A low-value customer values the same plans at 7 and 4. Preferences are quasilinear, and there are no income effects or other choice attributes. To direct high types to large and low types to small, both types must prefer the intended plan:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+12-P_L\ge5-P_S \quad\Longleftrightarrow\quad P_L-P_S\le7,
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+4-P_S\ge7-P_L \quad\Longleftrightarrow\quad P_L-P_S\ge3.
+\]</div>
+<p>Together they require <strong><span class="math-inline">\(3\le P_L-P_S\le7\)</span></strong>. Take <span class="math-inline">\(P_S=3\)</span>, <span class="math-inline">\(P_L=8\)</span>. The difference is 5. High types get utility <span class="math-inline">\(12-8=4\)</span> from large and <span class="math-inline">\(5-3=2\)</span> from small. Low types get utility <span class="math-inline">\(4-3=1\)</span> from small and <span class="math-inline">\(7-8=-1\)</span> from large. Thus both self-selection inequalities are strict. Both types also prefer their plan to an outside option of zero: participation is satisfied.</p>
+<p>Now set <span class="math-inline">\(P_S=5\)</span>, <span class="math-inline">\(P_L=10\)</span>. The difference is still 5, so <strong>both IC inequalities continue to hold</strong>. But the low type’s intended utility is <span class="math-inline">\(4-5=-1\)</span>, and the high type’s large-plan utility is <span class="math-inline">\(12-10=2\)</span>. Low types reject the menu if opting out yields zero. Therefore a menu can be IC <strong>conditional on purchase</strong> while violating individual rationality for a target type. A designer claiming a separating market from IC alone would be making an invalid inference. Competition and nonnegative provider profit would impose additional restrictions not calculated here.</p>
+<h2 id="single-parameter-allocation-and-envelope-payments">Single-parameter allocation and envelope payments</h2>
+<p>In a one-dimensional quasilinear setting, let a buyer’s value for receiving a service be $v$, with interim allocation probability <span class="math-inline">\(x(v)\)</span> and expected payment <span class="math-inline">\(t(v)\)</span> when reporting truthfully. If reporting $r$ yields utility <span class="math-inline">\(v x(r)-t(r)\)</span>, and the mechanism is truthful, the envelope argument gives the derivative of truthful utility <span class="math-inline">\(U(v)\)</span> as <span class="math-inline">\(U&#x27;(v)=x(v)\)</span> almost everywhere. Integrating from the lowest type <span class="math-inline">\(\underline v\)</span> gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(v)=U(\underline v)+\int_{\underline v}^{v}x(s)\,ds,
+\qquad t(v)=v x(v)-U(v).
+\]</div>
+<p>When <span class="math-inline">\(\underline v=0\)</span> and the lowest type receives zero utility, the payment identity becomes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+t(v)=v x(v)-\int_0^v x(s)\,ds.
+\]</div>
+<p>For DSIC in this environment, the allocation probability must be <strong>nondecreasing</strong> in reported value; that monotonicity is not an optional detail. The payment identity alone does not rescue a nonmonotone allocation. In more complex multidimensional settings, a simple scalar monotonicity condition generally does not suffice.</p>
+<p><strong>Worked example 2 — a probabilistic allocation rule.</strong> Let types lie on <span class="math-inline">\([0,1]\)</span>, with <span class="math-inline">\(x(v)=v\)</span> and <span class="math-inline">\(U(0)=0\)</span>. Then <span class="math-inline">\(t(v)=v^2-\int_0^v s\,ds=v^2/2\)</span>. If the true value is <span class="math-inline">\(v=.6\)</span>, reporting truth gives allocation probability <span class="math-inline">\(.6\)</span>, expected payment <span class="math-inline">\(.18\)</span>, and utility <span class="math-inline">\(.6(.6)-.18=.18\)</span>. Reporting <span class="math-inline">\(.4\)</span> instead gives <span class="math-inline">\(.6(.4)-(.4)^2/2=.24-.08=.16\)</span>. In general, for true type $v$, a report $r$ yields <span class="math-inline">\(vr-r^2/2\)</span>, which has derivative <span class="math-inline">\(v-r\)</span> and is maximized at <span class="math-inline">\(r=v\)</span>. The second derivative is <span class="math-inline">\(-1\)</span>, so this is a global maximum on the report interval. The mechanism is DSIC and voluntary for types with nonnegative values; the calculation does not say whether allocating probabilistically is socially optimal.</p>
+<h2 id="revelation-principle-and-what-it-does-not-prove">Revelation principle and what it does not prove</h2>
+<p>For an indirect mechanism and a specified equilibrium concept, construct a direct mechanism whose report rule simulates the equilibrium strategies of the original game. Reporting truthfully then reproduces that equilibrium outcome. The argument is a <strong>representation result about implementable outcomes</strong>, not a theorem that real individuals will reveal preferences without mistakes, side payments, collusion or strategic uncertainty. It also does not establish full implementation: another equilibrium can produce another outcome. Information acquisition, commitment to promised transfers, coalition deviations, and ex-post budget balance can invalidate attractive textbook interpretations.</p>
+<p>A Vickrey second-price auction illustrates weak DSIC: a private-value bidder need not shade their bid because payment upon winning equals the largest rival bid, not their own bid. But with hard budget limits, externalities among bidders, package complementarities or collusion, the assumptions change. Market designers must explicitly state whether incentive properties concern individuals, groups, interim expectations or ex-post allocations.</p>
+<h2 id="measurement-applications-and-failure-cases">Measurement, applications and failure cases</h2>
+<p>Applications include menus of regulated tariffs, procurement auctions, insurance contracts, job incentives, tax schedules and matching markets. Empirical evidence of a given allocation is insufficient to conclude that participants found truthful reporting optimal; a researcher needs observations on alternative opportunities, beliefs, constraints and contract enforcement. A laboratory participant may fail to play a weakly dominant strategy because of confusion, or may opt out despite a truthful mechanism because participation utility is negative.</p>
+<p>A useful failure case involves two buyers who can coordinate bids in a second-price auction. Even though individual truthful bidding is weakly dominant when rivals’ bids are held fixed, joint bid suppression can reduce the seller’s revenue. <strong>Individual</strong> incentive compatibility does not mean <strong>coalition-proofness</strong>. Similarly, a DSIC mechanism can have a fiscal deficit or distribute benefits unequally. The desirable welfare criterion must be stated separately from the IC requirement.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1287/moor.6.1.58" target="_blank" rel="noopener noreferrer">Myerson (1981), <em>Optimal Auction Design</em></a>: incentive-compatible auction design, the role of monotonic allocation and the revenue envelope, under specified independent-private-value conditions.</li>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/biographical/" target="_blank" rel="noopener noreferrer">Myerson’s 2007 Nobel biographical account</a>: historical context for the Bayesian revelation principle and early mechanism-design research.</li>
+<li><a href="/years/2007/">2007 Nobel chapter</a> and <a href="/concepts/mechanism-design/">mechanism design</a>: links to institutional and application context, not evidence that the two synthetic numerical examples were used in the original papers.</li>
+</ul>
+<h2 id="exercises-with-complete-solutions">Exercises with complete solutions</h2>
+<p><strong>Exercise 1.</strong> For the screening menu, would <span class="math-inline">\(P_S=2\)</span> and <span class="math-inline">\(P_L=11\)</span> separate both types? <strong>Solution:</strong> The price difference is 9, exceeding the high type’s IC upper bound 7. High types prefer small: <span class="math-inline">\(5-2=3&gt;12-11=1\)</span>.</p>
+<p><strong>Exercise 2.</strong> Let <span class="math-inline">\(x(v)=v^2\)</span> for <span class="math-inline">\(v\in[0,1]\)</span> and <span class="math-inline">\(U(0)=0\)</span>. Compute payment at <span class="math-inline">\(v=.6\)</span>. <strong>Solution:</strong> <span class="math-inline">\(t(v)=v^3-\int_0^v s^2\,ds=(2/3)v^3\)</span>. At <span class="math-inline">\(.6\)</span>, <span class="math-inline">\(t=.144\)</span>; monotonicity holds, so the usual one-parameter payment rule implements this allocation.</p>
+<p><strong>Exercise 3.</strong> Why does an IC but unaffordable menu not establish actual enrollment? <strong>Solution:</strong> Self-selection compares contracts <em>within the menu</em>; participation compares the chosen contract with the outside option. They are separate inequalities.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Version 5.4 — substantive editorial revision, still unreviewed by a specialist.</strong> Publisher records and foundational history were checked at an instructional level; examples and payment derivations were recalculated. The full proofs and applicability to multidimensional settings require further scholarly verification.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/revelation-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Revelation principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mechanism-design/"><span class="related-tag">RELATED CONCEPT</span><strong>Mechanism design</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/screening/"><span class="related-tag">RELATED CONCEPT</span><strong>Screening</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/adverse-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Adverse selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#the-concept-and-its-quantifiers" class="toc-level-2">The concept and its quantifiers</a><a href="#direct-mechanisms-and-dominant-strategy-truthfulness" class="toc-level-2">Direct mechanisms and dominant-strategy truthfulness</a><a href="#worked-example-1-screening-menu-and-separate-participation" class="toc-level-2">Worked example 1: screening menu and separate participation</a><a href="#single-parameter-allocation-and-envelope-payments" class="toc-level-2">Single-parameter allocation and envelope payments</a><a href="#revelation-principle-and-what-it-does-not-prove" class="toc-level-2">Revelation principle and what it does not prove</a><a href="#measurement-applications-and-failure-cases" class="toc-level-2">Measurement, applications and failure cases</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-with-complete-solutions" class="toc-level-2">Exercises with complete solutions</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

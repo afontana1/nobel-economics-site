@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Choice architecture is the organization of decisions: default settings, order of alternatives, reminders, timing, disclosure, friction, and…">
+  <title>Choice architecture | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/behavioral-welfare/">Behavioral welfare economics</a><a class="sidebar-related" href="/concepts/cost-benefit-analysis/">Cost–benefit analysis</a><a class="sidebar-related" href="/concepts/present-bias/">Present bias, dynamic inconsistency and commitment</a><a class="sidebar-related" href="/concepts/mental-accounting/">Mental accounting</a><a class="sidebar-related" href="/concepts/consumer-welfare/">Consumer welfare</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Choice architecture</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Choice architecture: defaults, information and policy evaluation</h1><p class="article-deck">Definition. Choice architecture is the organization of decisions: default settings, order of alternatives, reminders, timing, disclosure, friction, and…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#intellectual-context-and-explanatory-mechanisms">Intellectual context and explanatory mechanisms</a><a href="#a-minimal-model-of-opting-out">A minimal model of opting out</a><a href="#experimental-design-and-statistical-interpretation">Experimental design and statistical interpretation</a><a href="#welfare-autonomy-and-distribution">Welfare, autonomy and distribution</a><a href="#counterexamples-and-implementation-hazards">Counterexamples and implementation hazards</a><a href="#choice-set-invariance-is-a-stronger-condition-than-it-sounds">Choice-set invariance is a stronger condition than it sounds</a><a href="#exercises-with-solutions">Exercises with solutions</a><a href="#research-sources-and-connected-concepts">Research sources and connected concepts</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Choice architecture is the organization of decisions: default settings, order of alternatives, reminders, timing, disclosure, friction, and communication. It can influence behavior even without altering formal choices, monetary incentives or eligibility. A ‘nudge’ is typically described as an intervention that predictably alters behavior without forbidding options or substantially changing economic incentives; the boundaries of this category remain contested. Choice architecture is unavoidable, but its ethical and welfare consequences depend on whose interests are served and how choices are implemented.</p>
+<h2 id="intellectual-context-and-explanatory-mechanisms">Intellectual context and explanatory mechanisms</h2>
+<p>Work on defaults by Eric Johnson and Daniel Goldstein, including <a href="https://doi.org/10.1126/science.1091721" target="_blank" rel="noopener noreferrer">their 2003 <em>Science</em> article</a>, helped show how institutional design can matter for responses. Related evidence on retirement contributions and other financial behavior informs <a href="/years/2017/">Thaler’s 2017 prize chapter</a>, but a dramatic international comparison of organ-donation consent arrangements is not a randomized estimate of lives saved: health systems, legal practices, registration and family authorization differ. The term ‘choice architecture’ should not be used to conceal those confounders.</p>
+<p>Mechanisms may include implied endorsement (the default signals a recommendation), inertia (changing it consumes time), inattention, status-quo preferences, social norms, and uncertainty about consequences. These predict different outcomes. If a default effect disappears when a one-click switch is provided, hassle matters; if it persists when switching is effortless but endorsement signals change, inferred recommendation may be important. The same observed difference in selection cannot identify the mechanism by itself.</p>
+<h2 id="a-minimal-model-of-opting-out">A minimal model of opting out</h2>
+<p>Suppose a person has two feasible plans: $A$ and $B$. If $A$ is the default and changing to $B$ requires effort <span class="math-inline">\(h\ge0\)</span>, the utility of <em>selecting</em> $B$ is <span class="math-inline">\(v_B-h\)</span> while keeping $A$ yields <span class="math-inline">\(v_A\)</span>. The person switches only if</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ v_B-v_A&gt;h.
+\]</div>
+<p>If $B$ instead becomes default, the switching condition for choosing $A$ is <span class="math-inline">\(v_A-v_B&gt;h\)</span>. Thus anyone with <span class="math-inline">\(|v_B-v_A|\le h\)</span> tends to retain the assigned default under the model. This is an adjustment-cost explanation; loss aversion or recommendation signaling could produce similar aggregate patterns with different parameters. The inequality describes a deterministic toy agent, not a probability model of all people.</p>
+<p>Take a population of four people whose value differences <span class="math-inline">\(v_B-v_A\)</span> equal <span class="math-inline">\(-4,-1,1,4\)</span>, with hassle cost <span class="math-inline">\(h=2\)</span>. If $A$ is default, only the agent with difference 4 switches to $B$: B uptake is <span class="math-inline">\(25\%\)</span>. If $B$ is default, only the agent with difference <span class="math-inline">\(-4\)</span> switches away, so B uptake is <span class="math-inline">\(75\%\)</span>. The <strong>50-percentage-point default effect</strong> arises without changing intrinsic preferences or feasible alternatives. It vanishes when <span class="math-inline">\(h=0\)</span> except in indifference cases. A better design could reduce switching costs instead of exploiting them.</p>
+<h2 id="experimental-design-and-statistical-interpretation">Experimental design and statistical interpretation</h2>
+<p>A randomized study can assign individuals a savings-plan default while holding information, fees and allowable choices fixed. The intention-to-treat effect on enrollment is the mean outcome difference by assigned default, not by observed final plan. When groups interact or employers administer policies, clustering and spillovers require attention. The study should measure not just enrollment but balances, debt, fees, opt-out timing and satisfaction. Attrition may differ if difficult forms drive away the people whose choices matter most.</p>
+<p>Suppose 160 of 200 assigned to automatic enrollment enroll, compared with 110 of 200 assigned to opt-in. The estimated difference is <span class="math-inline">\(0.8-0.55=0.25\)</span>. Under independent Bernoulli outcomes its approximate standard error is <span class="math-inline">\(\sqrt{0.8(0.2)/200+0.55(0.45)/200}\approx0.0451\)</span>, although a workplace experiment may not justify independent-observation inference. Results should report uncertainty and whether the comparison remains meaningful once compliance, admin errors and subsequent withdrawals are accounted for.</p>
+<p>A mechanism comparison can assign a third arm with required active choice. If uptake differs between opt-in and active choice, that helps distinguish procrastination from genuine preference for nonparticipation. But active choice may still frame the decision and impose an administrative burden. Research must also distinguish the causal effect of <strong>assignment</strong> from the effect of actually enrolling; the latter is subject to selection unless a defensible instrumental-variable design is used.</p>
+<h2 id="welfare-autonomy-and-distribution">Welfare, autonomy and distribution</h2>
+<p>A nudge’s popularity is not proof of its benefit. Automatic enrollment into an expensive or unsuitable product can harm participants; conversely, a neutral-looking opt-in can exclude households with limited time or literacy. Welfare analysis should specify the comparator, whose preferences count, the value of convenience, expected downstream outcomes and the distribution of burdens. <a href="/concepts/behavioral-welfare/">Behavioral welfare</a> addresses inference when choices are inconsistent; <a href="/concepts/cost-benefit-analysis/">cost–benefit analysis</a> adds resource accounting and discounting, without settling all ethical issues.</p>
+<p>Good governance asks whether the intervention is transparent, reversible and independently audited. Users should be able to locate alternatives, learn costs and exit without hidden penalties. Defaults may be especially consequential when institutional trust is uneven or consent has moral importance. Policymakers may pursue legitimate goals, yet the goals themselves require public justification; behavioral evidence cannot substitute for deliberation about rights and equity.</p>
+<h2 id="counterexamples-and-implementation-hazards">Counterexamples and implementation hazards</h2>
+<p>A mandatory prechecked box with an inaccessible opt-out is not innocuous, even if legal choice remains nominally available. A comparison between countries with different defaults may confound cultural attitudes, clinical capacities and law. A default that improves participation in year one may have weak long-term effects if participants later disengage. If all participants face different pension matching subsidies across conditions, observed enrollment effects cannot be assigned solely to the default. Carefully pre-specified mechanism and outcome measures are preferable to anecdotes.</p>
+<h2 id="choice-set-invariance-is-a-stronger-condition-than-it-sounds">Choice-set invariance is a stronger condition than it sounds</h2>
+<p>Two interfaces can advertise the same options and yet change effective feasibility when the cost of opting out includes language barriers, inaccessible technology, privacy risks or waiting time. In such settings, saying the formal choice set is unchanged masks a substantive change in opportunity. A welfare-focused evaluation should record the practical switching cost by group, not only average click rates. A ‘reversible’ default is not effectively reversible if withdrawal requires a long telephone queue, inaccessible documents or an unaffordable penalty.</p>
+<p>A cross-setting generalization also needs care. Automatic pension enrollment and organ-donation consent involve very different legal rights, externalities and time horizons. A mechanism that raises savings may not transfer to medical consent, where informed authorization and public trust can carry independent weight. Administrators should pre-specify legitimate objectives, publish the full choice pathway, test comprehension and offer a clearly visible override. Randomized design can establish a local behavior effect; ethics committees and democratic oversight evaluate whether the mechanism is acceptable. This division of responsibility avoids turning a statistically significant default effect into an automatic mandate to select the institution’s preferred option.</p>
+<h2 id="exercises-with-solutions">Exercises with solutions</h2>
+<p><strong>1. Default interval.</strong> With <span class="math-inline">\(h=3\)</span>, characterize agents who accept either assigned default. <strong>Solution:</strong> those with <span class="math-inline">\(-3\le v_B-v_A\le3\)</span>, up to tie-breaking.</p>
+<p><strong>2. Evaluate a plan.</strong> A retirement default raises saving by $200 per year but increases overdraft fees by $60 and account fees by $30. <strong>Solution:</strong> <span class="math-inline">\(110\)</span> remains as a simple net money-flow difference, <em>not</em> a welfare measure because timing, risks and constrained liquidity are omitted.</p>
+<p><strong>3. Design a falsification test.</strong> A reminder raises attendance. <strong>Solution:</strong> compare reminder content versus a neutral contact and check attendance opportunity costs; it may be information or salience rather than present bias.</p>
+<h2 id="research-sources-and-connected-concepts">Research sources and connected concepts</h2>
+<ul>
+<li>Johnson and Goldstein, <a href="https://doi.org/10.1126/science.1091721" target="_blank" rel="noopener noreferrer"><em>Do Defaults Save Lives?</em> (2003)</a>: defaults and organ-donation choices; not proof of a universal causal mortality effect.</li>
+<li><a href="/years/2017/">2017 chapter</a>, <a href="/concepts/present-bias/">present bias</a>, <a href="/concepts/mental-accounting/">mental accounting</a>, <a href="/concepts/consumer-welfare/">consumer welfare</a>, <a href="/concepts/behavioral-economics/">behavioral economics</a>.</li>
+</ul>
+<p><strong>Research status:</strong> Numerical intervention effects here are synthetic, not replications. Legal institutions and downstream outcomes must be evaluated separately from sign-up data.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/behavioral-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral welfare economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cost-benefit-analysis/"><span class="related-tag">RELATED CONCEPT</span><strong>Cost–benefit analysis</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/present-bias/"><span class="related-tag">RELATED CONCEPT</span><strong>Present bias, dynamic inconsistency and commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mental-accounting/"><span class="related-tag">RELATED CONCEPT</span><strong>Mental accounting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#intellectual-context-and-explanatory-mechanisms" class="toc-level-2">Intellectual context and explanatory mechanisms</a><a href="#a-minimal-model-of-opting-out" class="toc-level-2">A minimal model of opting out</a><a href="#experimental-design-and-statistical-interpretation" class="toc-level-2">Experimental design and statistical interpretation</a><a href="#welfare-autonomy-and-distribution" class="toc-level-2">Welfare, autonomy and distribution</a><a href="#counterexamples-and-implementation-hazards" class="toc-level-2">Counterexamples and implementation hazards</a><a href="#choice-set-invariance-is-a-stronger-condition-than-it-sounds" class="toc-level-2">Choice-set invariance is a stronger condition than it sounds</a><a href="#exercises-with-solutions" class="toc-level-2">Exercises with solutions</a><a href="#research-sources-and-connected-concepts" class="toc-level-2">Research sources and connected concepts</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

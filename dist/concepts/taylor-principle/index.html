@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. In a standard linearized New Keynesian economy, the Taylor principle is the intuition that the nominal policy rate should respond more than…">
+  <title>The Taylor principle | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/new-keynesian-is/">The New Keynesian IS equation</a><a class="sidebar-related" href="/concepts/new-keynesian-phillips/">New Keynesian Phillips curve</a><a class="sidebar-related" href="/years/2026/">2026 Nobel chapter</a><a class="sidebar-related" href="/years/2004/">2004 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>The Taylor principle</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>The Taylor principle: active interest-rate responses and equilibrium stability</h1><p class="article-deck">Definition. In a standard linearized New Keynesian economy, the Taylor principle is the intuition that the nominal policy rate should respond more than…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-policy-rules-are-conditional-strategies">1. Policy rules are conditional strategies</a><a href="#2-why-the-dynamic-system-matters">2. Why the dynamic system matters</a><a href="#3-worked-comparison">3. Worked comparison</a><a href="#4-distinguish-determinacy-optimality-and-credibility">4. Distinguish determinacy, optimality and credibility</a><a href="#5-questions-and-sources">5. Questions and sources</a><a href="#6-deriving-the-forward-looking-system-rather-than-relying-on-a-slogan">6. Deriving the forward-looking system rather than relying on a slogan</a><a href="#7-a-rule-in-a-changed-economic-regime">7. A rule in a changed economic regime</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> In a standard linearized New Keynesian economy, the Taylor principle is the intuition that the nominal policy rate should respond <strong>more than one-for-one to a sustained increase in inflation</strong>, when other policy responses are held fixed, so the expected real rate rises. Under precise structural conditions, an active interest-rate rule helps select a unique bounded rational-expectations equilibrium. It is not a theorem that central banks should always raise interest rates by the same number of basis points regardless of shocks or the lower bound.</p>
+<h2 id="1-policy-rules-are-conditional-strategies">1. Policy rules are conditional strategies</h2>
+<p>Consider a central-bank policy rule <span class="math-inline">\(i_t=\bar r+\pi^*+\phi_\pi(\pi_t-\pi^*)+\phi_xx_t\)</span>, with long-run real rate <span class="math-inline">\(\bar r\)</span>, inflation target <span class="math-inline">\(\pi^*\)</span>, output gap <span class="math-inline">\(x_t\)</span>, and coefficients <span class="math-inline">\(\phi_\pi,\phi_x\)</span>. If <span class="math-inline">\(\phi_\pi=1.5\)</span>, a one-percentage-point increase in inflation above target raises the nominal rate by 1.5 points, <strong>if the output gap and intercept stay fixed</strong>. When expected inflation moves proportionately, the ex ante real rate increases by about half a point. This raises the intertemporal price of current consumption, depressing demand in the simplest model.</p>
+<p>It is misleading to treat a fitted rule as a prescription without asking whether central-bank behavior responds to expected inflation, lagged data, the exchange rate, financial conditions or an effective lower bound. Actual policy rules can also be inertial: <span class="math-inline">\(i_t\)</span> depends on the previous instrument. The difference between a simultaneous rule and a forecast-based rule can change equilibrium dynamics.</p>
+<h2 id="2-why-the-dynamic-system-matters">2. Why the dynamic system matters</h2>
+<p>The canonical textbook economy contains an intertemporal IS relation and a forward-looking Phillips curve:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+x_t&amp;=E_tx_{t+1}-\sigma^{-1}(i_t-E_t\pi_{t+1}-r_t^n),\\
+\pi_t&amp;=\beta E_t\pi_{t+1}+\kappa x_t+u_t.
+\end{aligned}
+\]</div>
+<p>These are expectational <strong>difference equations</strong>; without a suitable policy rule and boundary conditions, the model can admit multiple paths that satisfy households’ and firms’ conditional choices. Under familiar timing, positive parameters and a contemporaneous instrument rule, one benchmark active-policy condition is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\kappa(\phi_\pi-1)+(1-\beta)\phi_x&gt;0.
+\]</div>
+<p>This is a simplified expression for one conventional case, not the complete set of characteristic-root and admissibility restrictions for every extension. If <span class="math-inline">\(\phi_x=0\)</span> and <span class="math-inline">\(\kappa&gt;0\)</span>, the expression reduces to <span class="math-inline">\(\phi_\pi&gt;1\)</span>. The exact equilibrium analysis examines eigenvalues, the number of forward-looking variables and admissible bounded trajectories. Readers should not infer determinacy from the inequality without checking these conditions.</p>
+<h2 id="3-worked-comparison">3. Worked comparison</h2>
+<p>Let <span class="math-inline">\(\beta=.99\)</span>, <span class="math-inline">\(\kappa=.1\)</span>, <span class="math-inline">\(\sigma=1\)</span>, <span class="math-inline">\(\phi_x=0\)</span>. With <span class="math-inline">\(\phi_\pi=1.5\)</span>, the benchmark expression is <span class="math-inline">\(.1(.5)=.05&gt;0\)</span>; with <span class="math-inline">\(\phi_\pi=.8\)</span>, it is <span class="math-inline">\(.1(-.2)=-.02&lt;0\)</span>. In the canonical equilibrium these correspond to active and passive responses under the standard determinacy analysis. The negative sign is <strong>not</strong> a statistical prediction of inflation exploding at a known rate. It means the benchmark model may not have a unique bounded equilibrium selected by the policy rule.</p>
+<p>If instead <span class="math-inline">\(\phi_\pi=.95\)</span> and <span class="math-inline">\(\phi_x=.6\)</span>, the expression becomes <span class="math-inline">\(.1(-.05)+.01(.6)=.001&gt;0\)</span>. This shows why it is wrong to apply a bare one-for-one criterion without recognizing the output response and the exact model specification. All values are synthetic; no central bank’s actual coefficient has been estimated.</p>
+<h2 id="4-distinguish-determinacy-optimality-and-credibility">4. Distinguish determinacy, optimality and credibility</h2>
+<p>A determinate equilibrium is not necessarily welfare optimal. A very aggressive inflation response can create undesirable output volatility with supply shocks, even if it rules out self-fulfilling paths. A desirable optimal rule can involve history dependence, interest-rate smoothing, state contingency, and responses to forecasts rather than current inflation alone. A <strong>credible rule</strong> is one agents believe will be implemented under different contingencies; a mechanically specified rule with no institutional enforcement may not shape expectations in practice.</p>
+<p>A real policymaker also confronts the effective lower bound, natural-rate uncertainty, structural changes, measurement error, fiscal solvency and exchange-rate spillovers. If the inferred output gap is wrong, reacting to it can worsen stabilization. If the real natural rate falls sharply, a low nominal rate may still be restrictive. These complications make welfare-based model comparisons and robust policy design necessary.</p>
+<h2 id="5-questions-and-sources">5. Questions and sources</h2>
+<p><strong>Exercise A.</strong> If inflation rises by 1 percentage point while <span class="math-inline">\(\phi_\pi=1.25\)</span>, by how much does the nominal rate change when other inputs are fixed? Answer: 1.25 percentage points. If expected inflation also rises by one point, the anticipated real-rate change is roughly 0.25 points, ignoring other effects.</p>
+<p><strong>Exercise B.</strong> For <span class="math-inline">\(\beta=.98\)</span>, <span class="math-inline">\(\kappa=.2\)</span>, <span class="math-inline">\(\phi_\pi=.9\)</span>, find the minimum <span class="math-inline">\(\phi_x\)</span> that makes the benchmark expression positive. Solve <span class="math-inline">\(.2(-.1)+.02\phi_x&gt;0\)</span>, so <span class="math-inline">\(\phi_x&gt;1\)</span>. The strict bound applies only to the stated simple model and coefficient convention.</p>
+<p><strong>Sources:</strong> Taylor (1993), <a href="https://doi.org/10.1016/0167-2231(93)90009-L" target="_blank" rel="noopener noreferrer"><em>Discretion versus Policy Rules in Practice</em></a> (original 1993 publication DOI; publisher access may be restricted); Woodford, <a href="https://press.princeton.edu/books/hardcover/9780691010496/interest-and-prices" target="_blank" rel="noopener noreferrer"><em>Interest and Prices</em></a>; Giannoni and Woodford, <a href="https://www.nber.org/papers/w9419" target="_blank" rel="noopener noreferrer"><em>Optimal Interest-Rate Rules</em></a>. See the <a href="/years/2026/">2026 chapter</a>, <a href="/concepts/new-keynesian-is/">New Keynesian IS</a> and <a href="/concepts/new-keynesian-phillips/">New Keynesian Phillips</a>. Editorial state: substantially revised teaching note, not an independent theorem audit.</p>
+<h2 id="6-deriving-the-forward-looking-system-rather-than-relying-on-a-slogan">6. Deriving the forward-looking system rather than relying on a slogan</h2>
+<p>Use the disturbance-free system with <span class="math-inline">\(\sigma&gt;0\)</span>, <span class="math-inline">\(\kappa&gt;0\)</span>, and a contemporaneous instrument rule <span class="math-inline">\(i_t=\phi_\pi\pi_t+\phi_xx_t\)</span>. Rearrange the IS equation to isolate expected next-period activity and inflation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_tx_{t+1}=(1+\phi_x/\sigma)x_t+(\phi_\pi/\sigma)\pi_t-\sigma^{-1}E_t\pi_{t+1}.
+\]</div>
+<p>The NKPC implies <span class="math-inline">\(E_t\pi_{t+1}=(\pi_t-\kappa x_t)/\beta\)</span>. Substitution gives a transition matrix <span class="math-inline">\(E_tz_{t+1}=Az_t\)</span> for <span class="math-inline">\(z_t=(x_t,\pi_t)&#x27;\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+A=\begin{pmatrix}
+1+\phi_x/\sigma+\kappa/(\sigma\beta)&amp;(\phi_\pi-1/\beta)/\sigma\\
+-\kappa/\beta&amp;1/\beta
+\end{pmatrix}.
+\]</div>
+<p>Both output and inflation are forward-looking variables in this simple formulation. A unique bounded solution around steady state requires an appropriate configuration of the eigenvalues of $A$ (outside the unit circle under the usual forward-solution convention and regularity assumptions), not just an inspection of a nominal-rate response coefficient. This matrix also clarifies why adding lagged interest-rate adjustment, capital or fiscal variables changes the problem’s dimension and characteristic roots.</p>
+<p><strong>Numerical check.</strong> For <span class="math-inline">\(\sigma=1\)</span>, <span class="math-inline">\(\beta=.99\)</span>, <span class="math-inline">\(\kappa=.1\)</span>, <span class="math-inline">\(\phi_\pi=1.5\)</span> and <span class="math-inline">\(\phi_x=0\)</span>, the approximate matrix is <span class="math-inline">\(((1.1010,.4899),(-.1010,1.0101))\)</span>. Its eigenvalues are complex with modulus approximately <span class="math-inline">\(\sqrt{\det A}\approx\sqrt{1.1616}\approx1.0778\)</span>, illustrating an active rule in this elementary configuration. Determinacy still depends on correct classification of state and jump variables and on excluding explosive paths.</p>
+<h2 id="7-a-rule-in-a-changed-economic-regime">7. A rule in a changed economic regime</h2>
+<p>The policy coefficient is not a sufficient statistic for stabilization across regimes. At a nominal lower bound, the actual rule can be piecewise: the rate cannot respond freely in every state. If expected inflation becomes unanchored because fiscal backing is doubtful, the price level may depend on fiscal valuation of nominal liabilities. When policymakers use a real-time estimate of the output gap, data revisions can make a seemingly “optimal” contemporaneous response act on mistaken information. A good policy-rule study therefore includes measurement noise, regime switching, fiscal consistency, and robustness to parameter uncertainty rather than using one parameter threshold as a policy scorecard.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/new-keynesian-is/"><span class="related-tag">RELATED CONCEPT</span><strong>The New Keynesian IS equation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/new-keynesian-phillips/"><span class="related-tag">RELATED CONCEPT</span><strong>New Keynesian Phillips curve</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2026/"><span class="related-tag">NOBEL YEAR · 2026</span><strong>Microeconomic foundations of macroeconomic stabilisation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2004/"><span class="related-tag">NOBEL YEAR · 2004</span><strong>Dynamic macroeconomics, consistency and business cycles</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-policy-rules-are-conditional-strategies" class="toc-level-2">1. Policy rules are conditional strategies</a><a href="#2-why-the-dynamic-system-matters" class="toc-level-2">2. Why the dynamic system matters</a><a href="#3-worked-comparison" class="toc-level-2">3. Worked comparison</a><a href="#4-distinguish-determinacy-optimality-and-credibility" class="toc-level-2">4. Distinguish determinacy, optimality and credibility</a><a href="#5-questions-and-sources" class="toc-level-2">5. Questions and sources</a><a href="#6-deriving-the-forward-looking-system-rather-than-relying-on-a-slogan" class="toc-level-2">6. Deriving the forward-looking system rather than relying on a slogan</a><a href="#7-a-rule-in-a-changed-economic-regime" class="toc-level-2">7. A rule in a changed economic regime</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

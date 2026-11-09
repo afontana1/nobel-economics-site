@@ -1,0 +1,137 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. An allocation is Pareto efficient if no feasible alternative makes at least one person strictly better off without making anyone else worse off. A…">
+  <title>Pareto efficiency | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/social-welfare-function/">Social welfare functions</a><a class="sidebar-related" href="/concepts/public-goods-provision/">Public goods</a><a class="sidebar-related" href="/concepts/poverty-gap-index/">Poverty gaps</a><a class="sidebar-related" href="/concepts/social-choice/">Social choice</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a><a class="sidebar-related" href="/years/1998/">1998 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Pareto efficiency</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Pareto efficiency: feasible improvement, exchange and welfare limits</h1><p class="article-deck">Definition. An allocation is Pareto efficient if no feasible alternative makes at least one person strictly better off without making anyone else worse off. A…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-formal-definition-and-the-feasible-set">1. Formal definition and the feasible set</a><a href="#2-why-efficiency-alone-does-not-solve-distribution">2. Why efficiency alone does not solve distribution</a><a href="#3-exchange-efficiency-and-marginal-rates-of-substitution">3. Exchange efficiency and marginal rates of substitution</a><a href="#4-production-efficiency-and-public-expenditure">4. Production efficiency and public expenditure</a><a href="#5-first-and-second-welfare-theorems-what-is-actually-assumed">5. First and second welfare theorems: what is actually assumed</a><a href="#6-potential-compensation-and-the-kaldorhicks-test">6. Potential compensation and the Kaldor–Hicks test</a><a href="#7-exercises-with-solutions">7. Exercises with solutions</a><a href="#8-empirical-and-ethical-boundaries">8. Empirical and ethical boundaries</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> An allocation is <strong>Pareto efficient</strong> if no <em>feasible</em> alternative makes at least one person strictly better off without making anyone else worse off. A move that satisfies this improvement criterion is a Pareto improvement. The definition is ordinal and does not require comparing different people’s utility levels. It is a necessary or useful benchmark for avoiding waste, not a sufficient standard for fairness or maximizing a chosen <a href="/concepts/social-welfare-function/">social welfare function</a>. See also <a href="/concepts/public-goods-provision/">public-goods provision</a> and <a href="/years/1998/">1998 welfare economics</a>.</p>
+<h2 id="1-formal-definition-and-the-feasible-set">1. Formal definition and the feasible set</h2>
+<p>Let $X$ be the set of allocations satisfying resource, technology, legal and other constraints, and let <span class="math-inline">\(u_i(x)\)</span> denote person $i$'s preference representation at allocation $x$. An allocation <span class="math-inline">\(x^*\)</span> is Pareto efficient when there is no <span class="math-inline">\(x\in X\)</span> such that <span class="math-inline">\(u_i(x)\ge u_i(x^*)\)</span> for every $i$, with strict inequality for at least one person. Efficiency always depends on what the analyst has included in $X$. A solution can be Pareto efficient within a restricted program but inefficient if a missing trading or risk-sharing opportunity is allowed.</p>
+<p>This is different from <strong>Pareto dominance</strong> between two specified allocations. Dominance is a pairwise comparison; efficiency is a global claim about all feasible alternatives. Efficient allocations need not be unique. A new policy can create winners and losers while taking society from one efficient allocation to another; in such cases the Pareto test is silent without compensation.</p>
+<h2 id="2-why-efficiency-alone-does-not-solve-distribution">2. Why efficiency alone does not solve distribution</h2>
+<p>Imagine a fixed endowment of 100 consumption units, two people, strictly increasing utilities <span class="math-inline">\(u_1=\sqrt{c_1}\)</span> and <span class="math-inline">\(u_2=\sqrt{c_2}\)</span>, and feasibility <span class="math-inline">\(c_1+c_2\le100\)</span>. Every allocation using the full 100 units with <span class="math-inline">\(c_i&gt;0\)</span> is Pareto efficient: increasing one person’s consumption necessarily reduces the other’s. In particular, <span class="math-inline">\((c_1,c_2)=(99,1)\)</span> and <span class="math-inline">\((50,50)\)</span> are both efficient, even though most evaluators would distinguish their distributive consequences.</p>
+<p>If a planner maximizes <span class="math-inline">\(\sqrt{c_1}+\sqrt{c_2}\)</span> with equal weights, the first-order condition <span class="math-inline">\(1/(2\sqrt{c_1})=1/(2\sqrt{c_2})\)</span> yields the equal allocation. If the planner instead uses weights 4 and 1, the condition <span class="math-inline">\(4/(2\sqrt{c_1})=1/(2\sqrt{c_2})\)</span> implies <span class="math-inline">\(c_1/c_2=16\)</span> and the optimum becomes <span class="math-inline">\((1600/17,100/17)\approx(94.118,5.882)\)</span>. Both maximizers are Pareto efficient; different weights select very different points on the same frontier.</p>
+<h2 id="3-exchange-efficiency-and-marginal-rates-of-substitution">3. Exchange efficiency and marginal rates of substitution</h2>
+<p>With two private goods <span class="math-inline">\(x,y\)</span> and two consumers at an interior allocation, efficiency of exchange requires that the consumers’ marginal rates of substitution coincide. Suppose <span class="math-inline">\(u_i(x_i,y_i)\)</span> is continuously differentiable, strictly increasing and locally concave. If person 1’s willingness to give up $y$ for another unit of $x$ differs from person 2’s, a sufficiently small mutually beneficial trade can be constructed. Therefore the condition is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+MRS_1^{xy}=\frac{\partial u_1/\partial x_1}{\partial u_1/\partial y_1}
+=\frac{\partial u_2/\partial x_2}{\partial u_2/\partial y_2}=MRS_2^{xy}.
+\]</div>
+<p>Equality is a necessary interior condition under regularity, not a blanket sufficiency theorem for nonconvex choices. Feasible trade can be blocked by transaction costs, missing property rights, information asymmetry, borrowing constraints or strategic behavior. Real-world outcomes need not be efficient simply because consumers and firms make individually optimizing choices.</p>
+<h2 id="4-production-efficiency-and-public-expenditure">4. Production efficiency and public expenditure</h2>
+<p>With competitive production and convex technology, efficiency requires that the rate at which production can transform one private good into another equals consumers’ marginal rate of substitution, after accounting for external effects. If the resource constraint is <span class="math-inline">\(y=F(x)\)</span> and utility is <span class="math-inline">\(U(x,y)\)</span>, an interior optimum satisfies <span class="math-inline">\(MRS^{xy}=-F&#x27;(x)\)</span> under consistent units. An external pollution damage omitted from firms’ private costs breaks the equality between private and social trade-offs.</p>
+<p>For a shared public good $G$, the criterion changes fundamentally: when all households consume the same quantity, <strong>sum</strong> marginal rates of substitution in units of the private good. With quasi-linear utilities <span class="math-inline">\(x_i+b_i(G)\)</span>, the <a href="/concepts/public-goods-provision/">Samuelson public-goods condition</a> is <span class="math-inline">\(\sum_i b_i&#x27;(G)=C&#x27;(G)\)</span>. The distinction between horizontal summation of private demands and vertical summation of public-good valuations is essential. A statement such as “competition always yields Pareto efficiency” ignores public goods, market power and incomplete information.</p>
+<h2 id="5-first-and-second-welfare-theorems-what-is-actually-assumed">5. First and second welfare theorems: what is actually assumed</h2>
+<p>The <strong>first welfare theorem</strong> states, under a familiar set of assumptions including local nonsatiation and complete competitive markets, that a competitive equilibrium allocation is Pareto efficient. This is not a theorem about any policy labeled pro-market. It presumes price-taking behavior and well-defined markets for relevant goods, states and external effects. The <strong>second welfare theorem</strong> additionally uses convexity and other regularity conditions to support suitable efficient allocations with a price system after appropriate redistribution of initial wealth.</p>
+<p>That second theorem is sometimes paraphrased as “redistribute endowments, then let markets allocate efficiently.” In reality, lump-sum redistributions may be politically or informationally infeasible, and production technologies may be nonconvex. The first and second theorems are different logical claims: one concerns properties of equilibrium given endowments, while the other concerns supportability of alternative efficient allocations. Neither states that market outcomes are equitable.</p>
+<h2 id="6-potential-compensation-and-the-kaldorhicks-test">6. Potential compensation and the Kaldor–Hicks test</h2>
+<p>Cost–benefit analyses often label a project desirable if winners’ willingness to pay exceeds losers’ compensation requirements. Such a <strong>potential compensation</strong> or Kaldor–Hicks test can rank changes that are <em>not</em> Pareto improvements, because compensation need not occur. It also relies on monetary valuation and may be sensitive to the initial distribution of wealth: an additional dollar can have different welfare significance for different households.</p>
+<p>Consider a project that creates a gain of 15 for one group and a loss of 10 for another. Aggregate willingness-to-pay arithmetic suggests a net gain of 5. Without an implemented transfer, however, the losing group is worse off and the project fails the strict Pareto-improvement test. With an actual costless transfer of 12 from the winner to the loser, the former retains 3 and the latter gains 2, so the compensated move is Pareto-improving. Administrative costs, liquidity constraints and legal obstacles can prevent this apparently simple transfer.</p>
+<h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
+<p><strong>A. Feasible allocation.</strong> With total consumption fixed at 100 and both utilities increasing, is <span class="math-inline">\((70,30)\)</span> efficient? <strong>Solution:</strong> yes, within this particular fixed-endowment two-person economy; making either person better off in their own consumption necessarily deprives the other. Efficiency says nothing about how equal the split is.</p>
+<p><strong>B. Weighted planner.</strong> Maximize <span class="math-inline">\(4\sqrt{c_1}+\sqrt{c_2}\)</span> subject to <span class="math-inline">\(c_1+c_2=100\)</span>. <strong>Solution:</strong> the first-order conditions give <span class="math-inline">\(c_1=16c_2\)</span>, so <span class="math-inline">\((c_1,c_2)=(1600/17,100/17)\)</span>.</p>
+<p><strong>C. Compensation.</strong> A reform benefits A by 8 and harms B by 5 in transferable money terms. Is it a Pareto improvement as implemented without transfers? <strong>Solution:</strong> no. If a costless transfer of 6 from A to B is implemented, both gain: A retains 2 and B gains 1.</p>
+<h2 id="8-empirical-and-ethical-boundaries">8. Empirical and ethical boundaries</h2>
+<p>Pareto comparisons need reliable predictions of the feasible alternatives and individuals’ consequences. Distributional weights, rights, procedural fairness and environmental thresholds are separate dimensions. The welfare frontier can itself be estimated with error, while future generations and nonhuman impacts may not have revealed market preferences. Welfare analysis should therefore not declare a reform “unambiguously efficient” merely because aggregate output rises.</p>
+<p>The distinction between efficiency and normative ranking belongs to the classic welfare-economics tradition of <a href="https://doi.org/10.2307/1881737" target="_blank" rel="noopener noreferrer">Bergson (1938)</a>, while <a href="https://doi.org/10.2307/1925895" target="_blank" rel="noopener noreferrer">Samuelson (1954)</a> derives a special condition for public goods. The numerical distribution examples here are synthetic; their point is logical rather than empirical. For the explicit choice among efficient allocations, consult <a href="/concepts/social-welfare-function/">social-welfare functions</a>, <a href="/concepts/poverty-gap-index/">poverty measurement</a> and <a href="/concepts/social-choice/">social choice</a>. This remains an unreviewed pedagogical account, not a complete proof of general-equilibrium welfare theorems.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/social-welfare-function/"><span class="related-tag">RELATED CONCEPT</span><strong>Social welfare functions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/public-goods-provision/"><span class="related-tag">RELATED CONCEPT</span><strong>Public goods</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/poverty-gap-index/"><span class="related-tag">RELATED CONCEPT</span><strong>Poverty gaps</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/social-choice/"><span class="related-tag">RELATED CONCEPT</span><strong>Social choice</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1998/"><span class="related-tag">NOBEL YEAR · 1998</span><strong>Welfare economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-formal-definition-and-the-feasible-set" class="toc-level-2">1. Formal definition and the feasible set</a><a href="#2-why-efficiency-alone-does-not-solve-distribution" class="toc-level-2">2. Why efficiency alone does not solve distribution</a><a href="#3-exchange-efficiency-and-marginal-rates-of-substitution" class="toc-level-2">3. Exchange efficiency and marginal rates of substitution</a><a href="#4-production-efficiency-and-public-expenditure" class="toc-level-2">4. Production efficiency and public expenditure</a><a href="#5-first-and-second-welfare-theorems-what-is-actually-assumed" class="toc-level-2">5. First and second welfare theorems: what is actually assumed</a><a href="#6-potential-compensation-and-the-kaldorhicks-test" class="toc-level-2">6. Potential compensation and the Kaldor–Hicks test</a><a href="#7-exercises-with-solutions" class="toc-level-2">7. Exercises with solutions</a><a href="#8-empirical-and-ethical-boundaries" class="toc-level-2">8. Empirical and ethical boundaries</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

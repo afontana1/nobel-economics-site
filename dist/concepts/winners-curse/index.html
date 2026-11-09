@@ -1,0 +1,167 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="The winner&#39;s curse is the selection problem that arises when bidders estimate an uncertain common or interdependent value and the bid most likely to win is…">
+  <title>Winner&#39;s curse | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/common-value-auctions/">Common-value auctions</a><a class="sidebar-related" href="/concepts/affiliated-signals/">Affiliated signals</a><a class="sidebar-related" href="/concepts/linkage-principle/">Linkage principle</a><a class="sidebar-related" href="/concepts/revenue-equivalence/">Revenue equivalence</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2020/">2020 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Winner&#39;s curse</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Winner&#39;s curse: conditioning on winning changes what an estimate is worth</h1><p class="article-deck">The winner&#39;s curse is the selection problem that arises when bidders estimate an uncertain common or interdependent value and the bid most likely to win is…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-and-economic-significance">1. Definition and economic significance</a><a href="#2-bayesian-structure-of-the-problem">2. Bayesian structure of the problem</a><a href="#3-worked-example-a-two-binary-signals">3. Worked example A: two binary signals</a><a href="#4-worked-example-b-what-two-favorable-signals-reveal">4. Worked example B: what two favorable signals reveal</a><a href="#5-decision-rule-and-expected-profit-calculation">5. Decision rule and expected-profit calculation</a><a href="#6-where-practitioners-misapply-the-concept">6. Where practitioners misapply the concept</a><a href="#7-exercises-with-solutions">7. Exercises with solutions</a><a href="#8-source-by-claim-boundaries">8. Source-by-claim boundaries</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-and-economic-significance">1. Definition and economic significance</h2>
+<p>The <strong>winner’s curse</strong> is the selection problem that arises when bidders estimate an uncertain <strong>common or interdependent value</strong> and the bid most likely to win is also relatively optimistic. An unbiased estimate <em>before</em> learning the auction outcome can be too high <em>conditional on winning</em>. A rational bidder accounts for this; the term “curse” describes the loss that can result from failing to adjust, not an equilibrium theorem that rational winners always lose. This is central to oil leases, mineral rights, takeover bids, procurement with uncertain costs, and spectrum assets with a significant common component.</p>
+<p>The early practice-oriented treatment is Capen, Clapp and Campbell (1971); formal common- and interdependent-value research includes Wilson and Milgrom–Weber. The 2020 Nobel <a href="/years/2020/">chapter</a> develops the information problem. Compare <a href="/concepts/common-value-auctions/">common-value auctions</a>, <a href="/concepts/affiliated-signals/">affiliated signals</a>, <a href="/concepts/linkage-principle/">linkage principle</a>, and <a href="/concepts/revenue-equivalence/">revenue equivalence</a>.</p>
+<h2 id="2-bayesian-structure-of-the-problem">2. Bayesian structure of the problem</h2>
+<p>Let $V$ be the object’s unknown true cash payoff, shared by all bidders. Bidder $i$ observes <span class="math-inline">\(S_i\)</span> informative about $V$ and chooses bid <span class="math-inline">\(b_i(S_i)\)</span>. A naive calculation uses <span class="math-inline">\(E[V\mid S_i=s]\)</span> as a maximum willingness to pay. The correct value for a particular winning event <span class="math-inline">\(W_i\)</span> is, absent other option values,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[V\mid S_i=s,W_i]-p,
+\]</div>
+<p>where $p$ is the payment conditional on winning (which may itself depend on competitors’ bids). If high rival signals push competitors’ bids upward, winning tells the bidder that rival signals were not especially high. Consequently, typically <span class="math-inline">\(E[V\mid S_i=s,W_i]\le E[V\mid S_i=s]\)</span> in standard affiliated common-value models. The precise inequality is model-dependent; negative correlation, different information, budgets or bidding asymmetries can alter the selection logic.</p>
+<p>The conditioning event is crucial: an observed high estimate is not automatically “wrong.” Its potential bias arises because only the most optimistic estimate wins. Under fully <strong>private</strong> values, another bidder’s low willingness to pay gives no information about <em>your own</em> taste for the object; the same winner’s-curse adjustment need not arise.</p>
+<h2 id="3-worked-example-a-two-binary-signals">3. Worked example A: two binary signals</h2>
+<p>Suppose $V$ is either $0$ or <span class="math-inline">\(100\)</span> with prior probability <span class="math-inline">\(1/2\)</span> each. Each of two bidders observes an independent conditional signal $H$ or $L$, correct with probability <span class="math-inline">\(3/4\)</span>. Specifically <span class="math-inline">\(P(H\mid V=100)=.75\)</span> and <span class="math-inline">\(P(H\mid V=0)=.25\)</span>. Bayes’ rule gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(V=100\mid S_i=H)=\frac{.75\cdot.5}{.75\cdot.5+.25\cdot.5}=.75,
+\]</div>
+<p>so a high-signal bidder values the object at 75 <em>before</em> conditioning on whether she wins. Suppose the competing bidder’s bid is higher with $H$ than with $L$, and the focal bidder wins only when she sees $H$ and the opponent sees $L$ (for example, because she loses ties). Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(V=100\mid H_i,L_j)
+=\frac{(.75)(.25)(.5)}{(.75)(.25)(.5)+(.25)(.75)(.5)}=.5.
+\]</div>
+<p>Her expected common value <strong>conditional on that winning event is only 50</strong>, not 75. Paying 70 would generate expected payoff <span class="math-inline">\(50-70=-20\)</span> conditional on winning. This is a deliberately transparent <strong>conditional-value calculation, not a claimed equilibrium</strong> of a named auction format. In a genuine first-price equilibrium, a rational bidder anticipates the conditional distribution and chooses a bid optimized jointly over probability of winning and price. A bidder could still profitably bid 70 if additional private-use value exceeded 20, but that would be a different model.</p>
+<h2 id="4-worked-example-b-what-two-favorable-signals-reveal">4. Worked example B: what two favorable signals reveal</h2>
+<p>Under the same probabilities, when <strong>both</strong> signals are high, the posterior is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(V=100\mid H_i,H_j)=\frac{.75^2}{.75^2+.25^2}=.9.
+\]</div>
+<p>Then the conditional expected value is 90. A second high opinion is positive information; a low opinion pulls the first bidder’s estimate to 50. This is why auction formats that disclose rivals’ information can change price discovery. Under a posted sale price <span class="math-inline">\(70\)</span>, a high-signal buyer who does not learn the rival signal has expected value 75 and expected surplus 5, whereas a buyer who knows she is the sole high-signal contestant has expected value 50 and expected surplus <span class="math-inline">\(-20\)</span>. The buyer should treat this as a <em>signal-selection</em> problem rather than assume the private estimate is useless.</p>
+<p>The calculation also illustrates a subtle source of confusion: two informative signals are conditionally independent <strong>given $V$</strong>, but positively correlated unconditionally because both respond to $V$. That dependence underlies affiliated-information modeling; see <a href="/concepts/affiliated-signals/">affiliated signals</a>.</p>
+<h2 id="5-decision-rule-and-expected-profit-calculation">5. Decision rule and expected-profit calculation</h2>
+<p>A risk-neutral bidder chooses a bidding policy <span class="math-inline">\(b(s)\)</span> to maximize</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[(V-P)\mathbf1\{W\}\mid S_i=s]
+=P(W\mid s)\left(\mathbb E[V-P\mid s,W]\right).
+\]</div>
+<p>In a first-price sale, <span class="math-inline">\(P=b\)</span> upon winning, so the last term is <span class="math-inline">\(E[V\mid s,W]-b\)</span>. In a second-price sale, price depends on rival bids and is correlated with rivals’ information; it would be wrong to replace $P$ with the bidder’s own bid. These distinctions matter when converting qualitative “shading” advice to an actual strategy. Solving the equilibrium generally requires specifying the <strong>joint signal distribution</strong>, rivals’ strategies, tie-breaking and the auction rule.</p>
+<p>With $n$ signals, the informational effect of winning may be more severe as the competition set grows. But a blanket claim that adding bidders always lowers expected profits or seller revenue is unsafe: competition raises prices and may also increase information aggregation; affiliation, entry and bid response determine the net effect.</p>
+<h2 id="6-where-practitioners-misapply-the-concept">6. Where practitioners misapply the concept</h2>
+<p>If an engineering estimate predicts a project will cost <span class="math-inline">\(70\)</span> and the lowest-cost contractor wins, the relevant selection is in the <strong>lower tail</strong> of noisy estimated costs: the winning contractor may be the one who underestimated total cost. Its expected actual cost conditional on winning can exceed its own cost estimate. In procurement, the direction of the error flips relative to selling an asset, but the conditioning logic is identical.</p>
+<p>An even subtler failure is survivorship bias in a sample of <strong>only winning</strong> bids. Observed overruns among winners do not by themselves prove bidders irrational: contractors may have asymmetric information, strategic renegotiation options, incomplete contracts, or deliberate loss-leading strategies. Evidence needs data on losing bids, pre-bid estimates, realized cost/value, and the selection mechanism. When original cost estimates are proprietary, unbiased evaluation may be impossible without confidential access.</p>
+<h3 id="additional-derivation-selection-can-be-written-as-a-posterior-odds-ratio">Additional derivation: selection can be written as a posterior odds ratio</h3>
+<p>For the binary example, posterior odds after seeing two signals satisfy</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{P(V=100\mid s_i,s_j)}{P(V=0\mid s_i,s_j)}
+=\frac{P(V=100)}{P(V=0)}
+\frac{P(s_i\mid V=100)}{P(s_i\mid V=0)}
+\frac{P(s_j\mid V=100)}{P(s_j\mid V=0)}.
+\]</div>
+<p>A high signal multiplies prior odds by 3, while a low signal multiplies by <span class="math-inline">\(1/3\)</span>. Therefore high followed by low returns posterior odds to 1, giving an expected value of 50. High followed by high raises posterior odds to 9, giving posterior probability .9. This calculation isolates the information update and demonstrates why conditional independence given the asset state does <strong>not</strong> imply independence after the state is integrated out.</p>
+<p>A crucial nuance is that <em>bidding more cautiously</em> is not always the same as bidding a uniformly smaller fraction of one’s estimate. Strategic bidding depends on the probability of winning at each bid and the price rule. The bidder may rationally win some states with negative realized returns because those are offset by profitable wins elsewhere. The rationality criterion is maximization of <strong>ex ante or interim expected utility</strong>, given information at the bidding stage—not the ex-post profit in every realized transaction.</p>
+<h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
+<p><strong>Exercise 1.</strong> Keep <span class="math-inline">\(V\in\{0,100\}\)</span> but raise signal accuracy to <span class="math-inline">\(.8\)</span>. Compute posterior when both signals are $H$. <strong>Solution:</strong> <span class="math-inline">\(P(V=100\mid HH)=.8^2/(.8^2+.2^2)=16/17\approx .94118\)</span> and expected value is approximately 94.12.</p>
+<p><strong>Exercise 2.</strong> Under the baseline <span class="math-inline">\(.75\)</span> accuracy, suppose you observe $H$ but learn your rival also saw $H$. Is a <span class="math-inline">\(70\)</span> offer loss-making on average in the binary toy model? <strong>Solution:</strong> conditional value is 90, so the expected gross payoff at price 70 is +20. This does <strong>not</strong> prove that bidding 70 wins an equilibrium auction.</p>
+<p><strong>Exercise 3.</strong> A contractor’s expected total cost based solely on its estimate is <span class="math-inline">\(100\)</span>, but estimated cost conditional on being the lowest bid is actually <span class="math-inline">\(120\)</span>. If the contractual price is <span class="math-inline">\(110\)</span>, what is conditional expected margin? <strong>Solution:</strong> <span class="math-inline">\(110-120=-10\)</span>. The estimate of 100 is insufficient once selection is known.</p>
+<h2 id="8-source-by-claim-boundaries">8. Source-by-claim boundaries</h2>
+<ul>
+<li><a href="https://www.cs.princeton.edu/courses/archive/spr08/cos444/papers/capen_et_al71.pdf" target="_blank" rel="noopener noreferrer">Capen, Clapp and Campbell (1971), <em>Competitive Bidding in High-Risk Situations</em></a>: original practitioner articulation; document text consulted.</li>
+<li><a href="https://www.cs.princeton.edu/courses/archive/spr09/cos444/papers/milgrom_weber82.pdf" target="_blank" rel="noopener noreferrer">Milgrom and Weber (1982), <em>A Theory of Auctions and Competitive Bidding</em></a>: affiliated-information auction framework; original-paper text route consulted.</li>
+<li><a href="https://www.nobelprize.org/uploads/2020/09/advanced-economicsciencesprize2020.pdf" target="_blank" rel="noopener noreferrer">Nobel 2020 scientific background</a>: history and research synthesis.</li>
+</ul>
+<p>The binary numbers and procurement cost illustration are invented examples. No real bids or oil-field outcomes were used. The empirical and game-theoretic inference claims require a more thorough primary-paper and specialist audit.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/common-value-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Common-value auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/affiliated-signals/"><span class="related-tag">RELATED CONCEPT</span><strong>Affiliated signals</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/linkage-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Linkage principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/revenue-equivalence/"><span class="related-tag">RELATED CONCEPT</span><strong>Revenue equivalence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2020/"><span class="related-tag">NOBEL YEAR · 2020</span><strong>Auction theory and new auction formats</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-and-economic-significance" class="toc-level-2">1. Definition and economic significance</a><a href="#2-bayesian-structure-of-the-problem" class="toc-level-2">2. Bayesian structure of the problem</a><a href="#3-worked-example-a-two-binary-signals" class="toc-level-2">3. Worked example A: two binary signals</a><a href="#4-worked-example-b-what-two-favorable-signals-reveal" class="toc-level-2">4. Worked example B: what two favorable signals reveal</a><a href="#5-decision-rule-and-expected-profit-calculation" class="toc-level-2">5. Decision rule and expected-profit calculation</a><a href="#6-where-practitioners-misapply-the-concept" class="toc-level-2">6. Where practitioners misapply the concept</a><a href="#additional-derivation-selection-can-be-written-as-a-posterior-odds-ratio" class="toc-level-3">Additional derivation: selection can be written as a posterior odds ratio</a><a href="#7-exercises-with-solutions" class="toc-level-2">7. Exercises with solutions</a><a href="#8-source-by-claim-boundaries" class="toc-level-2">8. Source-by-claim boundaries</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

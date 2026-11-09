@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="External validity concerns whether a causal effect identified in one study setting predicts outcomes for another population, policy version, or historical…">
+  <title>External validity, transportability, and scaling economic evidence | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/randomized-controlled-trial/">Randomized controlled trials</a><a class="sidebar-related" href="/concepts/cluster-randomization/">Cluster-randomized trials</a><a class="sidebar-related" href="/concepts/intention-to-treat/">Intention-to-treat</a><a class="sidebar-related" href="/concepts/natural-experiment/">Natural experiments</a><a class="sidebar-related" href="/years/2019/">2019 Nobel chapter</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>External validity, transportability, and scaling economic evidence</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>External validity, transportability, and scaling economic evidence</h1><p class="article-deck">External validity concerns whether a causal effect identified in one study setting predicts outcomes for another population, policy version, or historical…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-what-transportability-asks">1. What transportability asks</a><a href="#2-deriving-population-reweighting">2. Deriving population reweighting</a><a href="#3-full-synthetic-stratification-example">3. Full synthetic stratification example</a><a href="#4-why-treatment-effects-differ-across-places">4. Why treatment effects differ across places</a><a href="#5-a-defensible-generalization-workflow">5. A defensible generalization workflow</a><a href="#6-exercises-and-original-source-trail">6. Exercises and original-source trail</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-what-transportability-asks">1. What transportability asks</h2>
+<p><strong>External validity</strong> concerns whether a causal effect identified in one study setting predicts outcomes for another population, policy version, or historical period. Internal validity asks whether the original design identifies its chosen effect; external validity asks how that effect changes when the intervention and environment change. They are related, not interchangeable. Donald Campbell’s work on validity threats helped formalize this distinction long before modern field experimentation. The <a href="/years/2019/">2019 Nobel chapter</a> discusses randomized evaluation in development economics, while the <a href="/years/2021/">2021 chapter</a> addresses credible causal inference from natural experiments.</p>
+<p>A precise trial effect among volunteers in a single district cannot simply be multiplied by the number of eligible individuals nationwide. Differences in baseline resources, teacher training, prices, network spillovers, political enforcement, and the decision to join may change individual treatment effects and market equilibrium. <strong>Transportability is an empirical and structural claim</strong>, not a reward for small p-values.</p>
+<h2 id="2-deriving-population-reweighting">2. Deriving population reweighting</h2>
+<p>Let <span class="math-inline">\(S_i=1\)</span> indicate study membership and <span class="math-inline">\(S_i=0\)</span> membership in a target population. For treatment <span class="math-inline">\(D\in\{0,1\}\)</span>, let <span class="math-inline">\(\tau(x)=E[Y(1)-Y(0)\mid X=x,S=1]\)</span>. Suppose treatment is randomized within the study, effect heterogeneity is adequately captured by measured <strong>pre-treatment</strong> covariates $X$, and selection exchangeability for effects holds:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y(1)-Y(0)\mid X=x,S=1]
+=E[Y(1)-Y(0)\mid X=x,S=0].
+\]</div>
+<p>Also require overlap: every target covariate profile with positive probability has a chance of appearing in the study. Then the target average treatment effect is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE_{target}=\int \tau(x)\,dF_{target}(x).
+\]</div>
+<p>For discrete strata this is <span class="math-inline">\(\sum_x P_{target}(X=x)\tau(x)\)</span>. The target covariate distribution—not the study’s distribution—determines the weighting. An inverse-odds sampling weight can be proportional to <span class="math-inline">\(P(S=0\mid X)/P(S=1\mid X)\)</span>; its exact normalization and sampling scheme matter. When only a selected range of $X$ appears in the study, extrapolation outside support cannot be identified by reweighting alone.</p>
+<h2 id="3-full-synthetic-stratification-example">3. Full synthetic stratification example</h2>
+<p>Imagine an experiment that separately estimates effects of $4$ points for rural households and $1$ point for urban households. The study sample is 70% urban and 30% rural, so its sample-weighted effect is <span class="math-inline">\(0.7(1)+0.3(4)=1.9\)</span> points. The intended national target is only 20% urban and 80% rural. Under conditional effect transportability, the national effect is instead</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE_{national}=0.2(1)+0.8(4)=3.4.
+\]</div>
+<p>If a reader quoted the experimental 1.9 as the national effect, the discrepancy of <span class="math-inline">\(1.5\)</span> points would arise from population composition even though every stratum-specific estimate was correct. Conversely, if rural delivery quality deteriorates during scale-up and the rural effect drops from 4 to 2, the true scaled weighted average would become <span class="math-inline">\(0.2(1)+0.8(2)=1.8\)</span>. Covariate reweighting alone cannot discover an effect change caused by the rollout itself.</p>
+<p>For a second illustration, suppose a small tutoring program raises student scores by 6 points at a cost of 10 units per student. Doubling participating schools might raise hiring costs or reduce tutor quality. The original cost-effectiveness ratio <span class="math-inline">\(6/10=0.6\)</span> score points per cost unit ceases to be an adequate projection when the marginal cost and marginal effect shift. Report both the scale and the implementation technology.</p>
+<h2 id="4-why-treatment-effects-differ-across-places">4. Why treatment effects differ across places</h2>
+<p>Heterogeneity may come from <em>moderators</em>: age, initial achievement, local prices, bureaucratic capacity, or baseline access to services. Measured heterogeneity can guide reweighting, but unmeasured differences remain. Trial sites are often chosen for good partnerships and reliable data; these features may be complements to the treatment. Program operators may be unusually skilled early adopters. A successful pilot can select locations where the policy is already most promising.</p>
+<p>Interference changes estimands even when individual response functions stay constant. Vaccination, information networks, tutoring and labor-market training may generate spillovers. A saturation rate of 10% need not forecast the effect of universal treatment because neighborhood exposure and competition change. In general equilibrium, a training program may raise the income of participants by reallocating jobs from nonparticipants; economy-wide gains may be less than the sum of partial-equilibrium gains. Treat a market-wide rollout as a new intervention requiring either fresh variation or a defensible structural model.</p>
+<p>Policy changes can also create <strong>different versions of treatment</strong>. An intervention delivered by an NGO with intensive monitoring may not correspond to a routine public program. Whether a target effect is meaningful therefore depends on specifying staff training, dosage, enforcement, subsidies and substitution between services. ‘Same program name’ is not the same causal treatment.</p>
+<h2 id="5-a-defensible-generalization-workflow">5. A defensible generalization workflow</h2>
+<p>First state the target population and policy decision: is the issue effect among low-income households next year, effects under national expansion, or welfare across all taxpayers? Second document selection into original sites and participation. Third investigate pre-treatment effect modifiers and whether the target contains unsupported profiles. Fourth reweight or model stratum effects with uncertainty propagation. Fifth conduct sensitivity analysis for unobserved moderators and implementation changes. Sixth track price, migration and spillover channels that may invalidate individual-level extrapolation. Independent replication in varied sites can reveal how effect estimates respond to context, but an average across studies must explain its weighting and study-selection process.</p>
+<p>A useful design distinguishes <em>transporting an effect</em> from <em>transporting the sign of an effect</em>. Two studies may both report positive effects but with very different sizes; a decision can still reverse if implementation costs differ. Also distinguish a treatment effect on a proxy outcome from a welfare improvement: a test-score increase is not itself a monetary valuation, and a consumption rise might reflect costly borrowing rather than improved long-run welfare.</p>
+<h2 id="6-exercises-and-original-source-trail">6. Exercises and original-source trail</h2>
+<p><strong>Problem A.</strong> Two strata have effects <span class="math-inline">\((2,10)\)</span>, sample weights <span class="math-inline">\((0.8,0.2)\)</span> and target weights <span class="math-inline">\((0.3,0.7)\)</span>. <strong>Solution:</strong> sample effect <span class="math-inline">\(=0.8(2)+0.2(10)=3.6\)</span>; target effect <span class="math-inline">\(=0.3(2)+0.7(10)=7.6\)</span> if effects transport within strata.</p>
+<p><strong>Problem B.</strong> A new country contains farms with technology never observed in any trial site. Does propensity-score reweighting identify the target effect? <strong>Solution:</strong> no. Positivity/support fails, so a model or new experiment is needed.</p>
+<p><strong>Problem C.</strong> Training raises participant earnings but lowers earnings of competing workers. Can the participant ATE be multiplied by national program size to infer net social welfare? <strong>Solution:</strong> no. Displacement, fiscal cost, prices, and spillovers enter the policy counterfactual.</p>
+<p><strong>Source-to-claim map:</strong> Campbell (1957) supplied an early validity framework (<a href="https://rogosateaching.com/somgen290/campbell_1957.pdf" target="_blank" rel="noopener noreferrer">historical paper</a>). Duflo, Glennerster and Kremer (2007) discuss field-trial implementation and inference (<a href="https://www.sciencedirect.com/science/article/pii/S1573447107040612" target="_blank" rel="noopener noreferrer">Handbook record</a>); Miguel and Kremer (2004) study treatment externalities (<a href="https://emiguel.econ.berkeley.edu/research/worms-identifying-impacts-on-education-and-health-in-the-presence-of-treatment-externalities/" target="_blank" rel="noopener noreferrer">research record</a>). The numerical examples are synthetic transport calculations, not results of these studies. Full source verification and empirical reanalysis remain outstanding.</p>
+<p><strong>Related:</strong> <a href="/concepts/randomized-controlled-trial/">RCT</a> · <a href="/concepts/cluster-randomization/">Cluster randomization</a> · <a href="/concepts/intention-to-treat/">ITT</a> · <a href="/concepts/natural-experiment/">Natural experiment</a> · <a href="/years/2019/">2019 chapter</a>.</p>
+<h3 id="decision-thresholds-and-value-of-new-evidence">Decision thresholds and value of new evidence</h3>
+<p>External-validity uncertainty can matter more than sampling uncertainty when effects are highly context-dependent. Suppose a program costs 3 points of resources per beneficiary and the projected benefit ranges from 1.8 to 3.4 across credible delivery conditions. A precise estimate of 3.4 in the original sample does not settle a nationwide investment decision: the relevant forecast may straddle the cost threshold. Piloting in a representative high-risk subgroup, measuring implementation fidelity, and observing spillovers can have more decision value than adding another thousand observations to the original favorable site. Report scenarios without quietly assigning them invented probabilities.</p>
+<p><em>Provenance: independently written teaching example, Version 3.4; unreviewed.</em></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/randomized-controlled-trial/"><span class="related-tag">RELATED CONCEPT</span><strong>Randomized controlled trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cluster-randomization/"><span class="related-tag">RELATED CONCEPT</span><strong>Cluster-randomized trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/intention-to-treat/"><span class="related-tag">RELATED CONCEPT</span><strong>Intention-to-treat</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-experiment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural experiments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2019/"><span class="related-tag">NOBEL YEAR · 2019</span><strong>Experimental approaches to alleviating global poverty</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-what-transportability-asks" class="toc-level-2">1. What transportability asks</a><a href="#2-deriving-population-reweighting" class="toc-level-2">2. Deriving population reweighting</a><a href="#3-full-synthetic-stratification-example" class="toc-level-2">3. Full synthetic stratification example</a><a href="#4-why-treatment-effects-differ-across-places" class="toc-level-2">4. Why treatment effects differ across places</a><a href="#5-a-defensible-generalization-workflow" class="toc-level-2">5. A defensible generalization workflow</a><a href="#6-exercises-and-original-source-trail" class="toc-level-2">6. Exercises and original-source trail</a><a href="#decision-thresholds-and-value-of-new-evidence" class="toc-level-3">Decision thresholds and value of new evidence</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

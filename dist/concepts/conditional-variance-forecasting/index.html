@@ -1,0 +1,147 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A conditional variance forecast is a statement about the expected squared innovation given the information available at forecast origin. It differs…">
+  <title>Conditional variance forecasting | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/value-at-risk/">Value at Risk</a><a class="sidebar-related" href="/concepts/garch-model/">GARCH</a><a class="sidebar-related" href="/concepts/arch-lm-test/">ARCH-LM tests</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Conditional variance forecasting</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Conditional variance forecasting: multi-period risk and genuine forecast evaluation</h1><p class="article-deck">Definition. A conditional variance forecast is a statement about the expected squared innovation given the information available at forecast origin. It differs…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-forecast-targets-and-the-information-filtration">1. Forecast targets and the information filtration</a><a href="#2-worked-forecasting-path-and-aggregating-horizons">2. Worked forecasting path and aggregating horizons</a><a href="#3-qlike-and-predictive-distributions">3. QLIKE and predictive distributions</a><a href="#4-design-a-credible-comparison">4. Design a credible comparison</a><a href="#5-solved-exercises">5. Solved exercises</a><a href="#further-worked-evaluation-loss-rankings-depend-on-target-and-horizon">Further worked evaluation: loss rankings depend on target and horizon</a><a href="#reproducibility-checkpoint-for-a-real-forecasting-study">Reproducibility checkpoint for a real forecasting study</a><a href="#sources-and-cross-links">Sources and cross-links</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A conditional variance forecast is a statement about the expected squared innovation <em>given the information available at forecast origin</em>. It differs from realized squared returns, which are noisy observations, and from an unconditional long-run variance. Volatility forecasts help with risk measurement and some asset-pricing exercises, but they cannot be judged solely by how well an estimated model fits data already used to estimate its parameters.</p>
+<h2 id="1-forecast-targets-and-the-information-filtration">1. Forecast targets and the information filtration</h2>
+<p>Suppose <span class="math-inline">\(y_{t+1}=\mu_{t+1|t}+\epsilon_{t+1}\)</span>, with <span class="math-inline">\(E_t[\epsilon_{t+1}]=0\)</span> and <span class="math-inline">\(E_t[\epsilon_{t+1}^2]=h_{t+1|t}\)</span>. For a GARCH(1,1) process,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+h_{t+1|t}=\omega+\alpha\epsilon_t^2+\beta h_t,\qquad\rho=\alpha+\beta.
+\]</div>
+<p>If <span class="math-inline">\(\rho&lt;1\)</span>, the conditional expected variance $k$ periods ahead has the closed form</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+h_{t+k|t}=\bar h+\rho^{k-1}(h_{t+1|t}-\bar h),\qquad\bar h=\frac{\omega}{1-\rho}.
+\]</div>
+<p>This formula is for an expectation of a <em>future conditional variance</em>, not a realized future conditional variance that would depend on shocks not yet observed. For the cumulative surprise <span class="math-inline">\(S_{t,H}=\sum_{j=1}^H\epsilon_{t+j}\)</span>, a martingale-difference condition gives zero conditional cross-products across distinct dates, so its conditional variance is the sum of the projected future variances. With an autocorrelated return mean, aggregation must also account for dynamic covariance terms.</p>
+<h2 id="2-worked-forecasting-path-and-aggregating-horizons">2. Worked forecasting path and aggregating horizons</h2>
+<p>Take synthetic numbers <span class="math-inline">\(\omega=0.1\)</span>, <span class="math-inline">\(\alpha=0.1\)</span>, <span class="math-inline">\(\beta=0.8\)</span>, <span class="math-inline">\(h_t=1.5\)</span>, and <span class="math-inline">\(\epsilon_t=2\)</span>. Then <span class="math-inline">\(h_{t+1|t}=0.1+0.1(4)+0.8(1.5)=1.7\)</span>. Because <span class="math-inline">\(\rho=0.9\)</span> and <span class="math-inline">\(\bar h=1\)</span>, the following forecast variances are 1.63 and 1.567. The expected variance of the sum of the next three innovations is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Var}_t(S_{t,3})=1.7+1.63+1.567=4.897.
+\]</div>
+<p>Its standard deviation is about 2.213. A shortcut <span class="math-inline">\(3\times1.7=5.1\)</span> would assume tomorrow’s high variance persists identically for all three periods. The shortcut happens to be close in this example but is not the model-implied forecast. If <span class="math-inline">\(\rho\)</span> were near one, convergence would be slower. Different forecast horizons can therefore change model rankings.</p>
+<p><strong>Second numerical calculation: how noisy is the proxy?</strong> Suppose the model predicts variance <span class="math-inline">\(h=2\)</span> and the realized centered surprise is <span class="math-inline">\(\epsilon=3\)</span>. The observed square is $9$, producing a squared-variance forecast error <span class="math-inline">\((9-2)^2=49\)</span>. That large number does not prove the model was wrong: even if the <em>true</em> conditional variance is 2, a single square can be unusually high. For a conditionally Gaussian innovation with variance $h$, <span class="math-inline">\(\operatorname{Var}(\epsilon^2\mid\mathcal F)=2h^2\)</span>. At <span class="math-inline">\(h=2\)</span>, the proxy’s conditional variance is 8. This is why evaluation needs many forecast dates and a properly defined loss.</p>
+<h2 id="3-qlike-and-predictive-distributions">3. QLIKE and predictive distributions</h2>
+<p>For strictly positive variance forecast $f$ and positive proxy $x$, a common quasi-likelihood-type variance score is <span class="math-inline">\(L(f,x)=x/f+\log f\)</span> up to terms independent of $f$. Under suitable conditions, the expected loss is minimized by the conditional expectation of the proxy. Differentiating with respect to $f$:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial}{\partial f}E_t[L(f,x)]= -\frac{E_t[x]}{f^2}+\frac1f,
+\]</div>
+<p>which equals zero at <span class="math-inline">\(f=E_t[x]\)</span>, with appropriate domain conditions. This elicits the conditional mean of the squared error. The result does <em>not</em> say that a single realized square is the true unobserved variance, nor that every model comparison enjoys invariance to measurement error. Absolute-error losses target a conditional median, a different object.</p>
+<p>A parametric tail forecast additionally assumes a distribution for standardized innovations. For conditionally normal returns, a one-sided lower quantile is <span class="math-inline">\(\mu+z_p\sqrt h\)</span>. Heavy-tailed or skewed innovations change that quantile without necessarily changing $h$. Thus good squared-error forecasts need not imply calibrated risk limits; see <a href="/concepts/value-at-risk/">value at risk</a>.</p>
+<h2 id="4-design-a-credible-comparison">4. Design a credible comparison</h2>
+<p>Choose one forecasting target, horizon, units and loss function before estimating models. Reserve an out-of-sample interval, roll or expand the estimation window without peeking ahead, refit only at prespecified dates, and produce timestamped <span class="math-inline">\(h_{t+j|t}\)</span>. Compare a GARCH benchmark, a historical-variance benchmark, and perhaps a richer asymmetric model. For non-overlapping daily forecasts, loss differences can be examined with familiar standard errors; for overlapping multi-step forecasts, serial covariance of the loss difference needs explicit treatment. The <a href="https://doi.org/10.1080/07350015.1995.10524599" target="_blank" rel="noopener noreferrer">Diebold–Mariano comparison</a> formalizes forecast-loss differences under a broad class of conditions.</p>
+<p>Assessment must address market closures, nontrading prices, forecast revision timing, realized-volatility measurement error, and selection of the evaluation period. A model optimized for normal trading days can fail during stress. Stress testing is not simply adding a high quantile to a Gaussian law. Report calibration by volatility state and potential distribution changes, not only a single mean loss.</p>
+<h2 id="5-solved-exercises">5. Solved exercises</h2>
+<p><strong>A.</strong> With <span class="math-inline">\(\bar h=1\)</span>, <span class="math-inline">\(\rho=0.8\)</span>, and <span class="math-inline">\(h_{t+1|t}=3\)</span>, find <span class="math-inline">\(h_{t+3|t}\)</span>. <strong>Solution:</strong> <span class="math-inline">\(1+0.8^2(3-1)=2.28\)</span>.</p>
+<p><strong>B.</strong> Two models forecast variances 1 and 4; the realized squared error is 2. Compute their QLIKE scores (ignoring proxy-only constants). <strong>Solution:</strong> <span class="math-inline">\(L(1,2)=2\)</span>, <span class="math-inline">\(L(4,2)=0.5+\log4\approx1.8863\)</span>. The higher variance prediction has the lower loss on this one observation, but that alone cannot establish superior long-run performance.</p>
+<p><strong>C.</strong> When can future covariances be omitted from a cumulative-return forecast? <strong>Solution:</strong> With martingale-difference innovations and the corresponding conditional orthogonality. Autocorrelated forecast errors or predictable components require a different aggregation formula.</p>
+<h2 id="further-worked-evaluation-loss-rankings-depend-on-target-and-horizon">Further worked evaluation: loss rankings depend on target and horizon</h2>
+<p>Suppose a forecaster announces two candidate one-step variance predictions, <span class="math-inline">\(f_A=1\)</span> and <span class="math-inline">\(f_B=3\)</span>, before an outcome with squared innovation <span class="math-inline">\(x=2\)</span>. Under squared-error variance loss, the scores are <span class="math-inline">\((2-1)^2=1\)</span> and <span class="math-inline">\((2-3)^2=1\)</span>, so this particular observation yields a tie. Under QLIKE <span class="math-inline">\(L=x/f+\log f\)</span>, they are $2$ and <span class="math-inline">\(2/3+\log3\approx1.7653\)</span>. This example demonstrates that a comparison’s answer depends on the economic and statistical objective; it does not establish that QLIKE always favors larger forecasts. Repeating the evaluation over many dates is necessary before ranking models.</p>
+<p>For a log-return forecast, arithmetic aggregation can be delicate. Summed log returns have a direct log-price interpretation, while simple returns compound multiplicatively; treating both as linear sums introduces an approximation. If conditional means are time varying, the variance of a cumulative <em>forecast error</em> depends on whether future innovations are martingale differences under the full information filtration. Serially dependent structural shocks or forecast updates may break the simplifying covariance cancellation used in the teaching path.</p>
+<p>A good study reports uncertainty around average out-of-sample loss differences. When forecasts at horizon <span class="math-inline">\(H&gt;1\)</span> overlap, the loss difference may exhibit serial correlation even if underlying one-step innovations are independent. A heteroskedasticity-and-autocorrelation-consistent variance estimator, correctly chosen bandwidth, or suitable resampling scheme may be needed. Finally, compare computational cost and forecast latency: a slight loss improvement can be irrelevant for real-time risk decisions if parameters require revised data unavailable at the decision deadline.</p>
+<h2 id="reproducibility-checkpoint-for-a-real-forecasting-study">Reproducibility checkpoint for a real forecasting study</h2>
+<p>Before comparing two variance models, publish a frozen table with forecast origin, available-data cutoff, target interval, point prediction, the realized proxy, and the loss value. Record whether forecasts were produced from expanding or moving windows, and whether parameter estimates were reinitialized after gaps. These details prevent leakage from revised closing prices or later macroeconomic data releases. A documented null benchmark such as a trailing moving variance is essential: a complex conditional model may fail to improve on a simple real-time forecast despite a better fit in the estimation window. The results should include performance in calm and stressed periods, with uncertainty attached to differences in average loss. Such a table permits another researcher to independently recompute each score rather than trusting a plot or one summary statistic.</p>
+<h2 id="sources-and-cross-links">Sources and cross-links</h2>
+<p>The recursion follows <a href="https://doi.org/10.1016/0304-4076(86)90063-1" target="_blank" rel="noopener noreferrer">Bollerslev (1986)</a>; loss-difference inference draws on <a href="https://doi.org/10.1080/07350015.1995.10524599" target="_blank" rel="noopener noreferrer">Diebold and Mariano (1995)</a>. Related reference articles are <a href="/concepts/garch-model/">GARCH</a>, <a href="/concepts/arch-lm-test/">ARCH-LM</a>, <a href="/concepts/value-at-risk/">value at risk</a>, and the <a href="/years/2003/">2003 chapter</a>. Every numerical value here is a classroom construction. A complete empirical verification would require a documented data feed and independently replicated rolling forecasts.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/value-at-risk/"><span class="related-tag">RELATED CONCEPT</span><strong>Value at Risk</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/garch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>GARCH</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/arch-lm-test/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH-LM tests</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-forecast-targets-and-the-information-filtration" class="toc-level-2">1. Forecast targets and the information filtration</a><a href="#2-worked-forecasting-path-and-aggregating-horizons" class="toc-level-2">2. Worked forecasting path and aggregating horizons</a><a href="#3-qlike-and-predictive-distributions" class="toc-level-2">3. QLIKE and predictive distributions</a><a href="#4-design-a-credible-comparison" class="toc-level-2">4. Design a credible comparison</a><a href="#5-solved-exercises" class="toc-level-2">5. Solved exercises</a><a href="#further-worked-evaluation-loss-rankings-depend-on-target-and-horizon" class="toc-level-2">Further worked evaluation: loss rankings depend on target and horizon</a><a href="#reproducibility-checkpoint-for-a-real-forecasting-study" class="toc-level-2">Reproducibility checkpoint for a real forecasting study</a><a href="#sources-and-cross-links" class="toc-level-2">Sources and cross-links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{% extends 'layout.html' %}
+{% from '_macros.html' import icon %}
+{% block main %}
+<section class="page-banner"><div class="container-wide"><div class="eyebrow">LIBRARY SEARCH</div><h1>What would you like to learn?</h1><p>Find economic ideas, research chapters, researchers, and primary sources.</p></div></section>
+<section class="container-narrow section-space search-page"><label class="large-search">{{icon('search')}}<input type="search" id="page-search" placeholder="Try “instrumental variables”" autocomplete="off" aria-label="Search the full library"></label><p class="search-tip">Searches titles and article text. Press <kbd>/</kbd> anywhere to open quick search.</p><div class="search-results search-results-page" id="page-search-results" aria-live="polite"><div class="search-empty">Try a topic, theory, researcher, or Nobel year to begin.</div></div></section>
+{% endblock %}

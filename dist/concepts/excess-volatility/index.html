@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. The excess-volatility question asks whether observed security-price fluctuations are too large relative to the variation justified by subsequently…">
+  <title>Excess volatility | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/present-value-asset-pricing/">Present-value asset pricing</a><a class="sidebar-related" href="/concepts/efficient-markets-hypothesis/">Efficient markets</a><a class="sidebar-related" href="/concepts/long-horizon-return-predictability/">Long-horizon return predictability</a><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Excess volatility</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Excess volatility: present-value restrictions, dividend tests and competing explanations</h1><p class="article-deck">Definition. The excess-volatility question asks whether observed security-price fluctuations are too large relative to the variation justified by subsequently…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derive-a-variance-inequality-under-fixed-discounting">1. Derive a variance inequality under fixed discounting</a><a href="#2-a-transparent-synthetic-illustration">2. A transparent synthetic illustration</a><a href="#3-why-long-horizon-return-predictability-is-related">3. Why long-horizon return predictability is related</a><a href="#4-second-quantitative-example-changing-discount-rates">4. Second quantitative example: changing discount rates</a><a href="#5-empirical-identification-and-criticism">5. Empirical identification and criticism</a><a href="#6-exercises-and-their-solutions">6. Exercises and their solutions</a><a href="#additional-statistical-point-prices-fundamentals-and-conditional-expectations">Additional statistical point: prices, fundamentals and conditional expectations</a><a href="#7-research-record-and-linked-methods">7. Research record and linked methods</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> The excess-volatility question asks whether observed security-price fluctuations are too large relative to the variation justified by subsequently observed fundamentals under a <em>specified</em> present-value model. Robert Shiller’s early work emphasized variance restrictions arising under simple discounting assumptions. It does not follow that every price movement unexplained by current dividends is irrational: changing expected discount rates, payout definitions, news and financial frictions can alter the benchmark.</p>
+<h2 id="1-derive-a-variance-inequality-under-fixed-discounting">1. Derive a variance inequality under fixed discounting</h2>
+<p>Let <span class="math-inline">\(V_t\)</span> denote the realized present value of a future dividend stream under a constant discount rate and a suitable terminal condition. Suppose a rationally informed price in this stylized setting is the conditional expectation</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=E[V_t\mid\mathcal I_t].
+\]</div>
+<p>Apply the law of total variance:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Var}(V_t)=\operatorname{Var}(E[V_t\mid\mathcal I_t])+E[\operatorname{Var}(V_t\mid\mathcal I_t)].
+\]</div>
+<p>Since the second term is nonnegative, <span class="math-inline">\(\operatorname{Var}(P_t)\leq\operatorname{Var}(V_t)\)</span> when the random variables, normalization and information timing satisfy the setup. More information may make <span class="math-inline">\(P_t\)</span> move <em>more</em> as forecasts update, but cannot make the variance of a conditional expectation exceed that of its target random variable. The proof is an application of conditional expectations and does not assume that investors know future dividends at the time of trade.</p>
+<p>The difficulty is that <span class="math-inline">\(V_t\)</span> is constructed from future <em>realized</em> payouts, not directly observed as a clean stationary random variable. Price and fundamental series may grow over time; scaling and detrending choices affect the variance comparison. The restriction also changes if discount rates are stochastic, equity’s risk premia change or repurchases and terminal claims are omitted.</p>
+<h2 id="2-a-transparent-synthetic-illustration">2. A transparent synthetic illustration</h2>
+<p>Suppose the realized discounted fundamental is <span class="math-inline">\(V=90\)</span> or <span class="math-inline">\(110\)</span>, each with probability <span class="math-inline">\(1/2\)</span>, so <span class="math-inline">\(E[V]=100\)</span> and <span class="math-inline">\(\operatorname{Var}(V)=100\)</span>. If today’s information reveals nothing, the conditional-expectation price must be 100 in both informational states; its variance is zero. If information perfectly reveals the fundamental, price is 90 or 110 and its variance is 100. In either case the inequality holds.</p>
+<p>Now suppose a proposed “price” equals <span class="math-inline">\(P=V+\eta\)</span>, with independent noise <span class="math-inline">\(\eta\)</span> equal to <span class="math-inline">\(+30\)</span> or <span class="math-inline">\(-30\)</span> with equal probability. Then <span class="math-inline">\(\operatorname{Var}(P)=\operatorname{Var}(V)+\operatorname{Var}(\eta)=100+900=1000\)</span>, violating the conditional-expectation variance bound for this <em>constructed</em> setup. This is an example of how a noisy-price mechanism could generate excess volatility; it is not evidence that real stock prices are simply fundamentals plus independent noise. In particular, noise terms may affect future earnings or discount rates, and many alternative mechanisms can give similar observed patterns.</p>
+<h2 id="3-why-long-horizon-return-predictability-is-related">3. Why long-horizon return predictability is related</h2>
+<p>A high price relative to expected dividends can arise either from optimistic cash-flow forecasts or low required returns. A time-varying expected-return component implies price–dividend ratios can forecast future returns even when prices efficiently incorporate information given the pricing model. Campbell and Shiller (1988) connected dividend-price fluctuations, future dividend growth and long-horizon return predictability using a present-value approach. Under some simplifying assumptions, if future payout growth is relatively stable, large valuation-ratio movements must be reconciled with revisions in expected future returns or other model features.</p>
+<p>A log-linear present-value approximation schematically relates the log dividend-price ratio to discounted expected future returns minus discounted expected dividend growth. Writing <span class="math-inline">\(dp_t=d_t-p_t\)</span>, one common approximation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+dp_t\approx c+E_t\sum_{j\geq1}\rho^{j-1}\bigl(r_{t+j}-\Delta d_{t+j}\bigr),
+\]</div>
+<p>with log-linearization constant $c$ and <span class="math-inline">\(0&lt;\rho&lt;1\)</span>. This formula is conditional on stationarity and the no-bubble/transversality treatment; it is not an exact identity for every asset. A high <span class="math-inline">\(dp_t\)</span> may signal high expected returns, slow dividend growth, or both. A successful prediction of returns therefore does not settle the efficiency debate without a pricing benchmark.</p>
+<h2 id="4-second-quantitative-example-changing-discount-rates">4. Second quantitative example: changing discount rates</h2>
+<p>Consider a perpetuity with next dividend <span class="math-inline">\(D_1=4\)</span>, permanent growth <span class="math-inline">\(g=0.02\)</span> and constant required return <span class="math-inline">\(r=0.06\)</span>. Its value is <span class="math-inline">\(P=4/(0.06-0.02)=100\)</span>. If required return rises to 0.07 while the dividend path stays unchanged, price falls to 80. A <span class="math-inline">\(20\)</span> movement appears despite <em>zero revision to dividends</em>. This is perfectly consistent with a valuation model that permits changing required returns. It violates the assumptions of a constant-discount test if one holds the old rate fixed. Conversely, assuming an arbitrary discount-rate process flexible enough to fit any price series is not a falsifiable explanation; the rates must be restricted by independent evidence or economic modeling.</p>
+<p>The toy fundamental variance in the previous section and this interest-rate scenario answer different questions. The former is a strict inequality under a constant benchmark and an information set; the latter demonstrates how changing the benchmark itself alters what should count as a fundamental movement.</p>
+<h2 id="5-empirical-identification-and-criticism">5. Empirical identification and criticism</h2>
+<p>A variance test requires a sample of prices and future payout realizations, plus inflation adjustment, index composition, delisting treatment and choices about the terminal component. Future dividends are observed only with a delay, while terminal stock values introduce their own price dependence. Shiller’s original work made particular simplifying assumptions; later analyses challenged or generalized those assumptions with changing discount rates, small-sample issues, overlapping observations and alternative payout measures. Identifying noise trading uniquely would require more than rejecting a simple present-value specification.</p>
+<p>If price changes are caused by expected future <em>returns</em>, their economic origin may still involve rational risk variation, shifting intermediary constraints, speculative beliefs or heterogeneous expectations. Observational equivalence is central: similar price dynamics can arise from different mechanisms. A credible empirical study should report sensitivity to payout assumptions, discounting, dividend smoothing, horizon and post-sample information. It should avoid equating unexplained volatility with a specific psychological bias without independent identifying evidence.</p>
+<h2 id="6-exercises-and-their-solutions">6. Exercises and their solutions</h2>
+<p><strong>A.</strong> Let $V$ take values 80 and 120 with equal probabilities. Find its variance. <strong>Solution:</strong> mean is 100 and variance <span class="math-inline">\(\frac12(80-100)^2+\frac12(120-100)^2=400\)</span>. If price is the conditional expectation given no signal, its variance is zero; with perfect information it can reach 400, not more under the strict model.</p>
+<p><strong>B.</strong> With permanent payout growth 2%, next dividend 3 and required return 8%, what is perpetuity value? <strong>Solution:</strong> <span class="math-inline">\(3/(0.08-0.02)=50\)</span>. At a 7% required return, value becomes <span class="math-inline">\(3/0.05=60\)</span>. An observed rise of 10 can therefore reflect lower discount rates with unchanged expected dividends.</p>
+<p><strong>Counterexample.</strong> An analyst estimates variance of nominal stock prices over a century and compares it to variance of real detrended dividends without reconciling units, terminal values or evolving constituents. The inequality is not being tested on comparable random variables; any rejection is uninterpretable.</p>
+<h2 id="additional-statistical-point-prices-fundamentals-and-conditional-expectations">Additional statistical point: prices, fundamentals and conditional expectations</h2>
+<p>The variance inequality is a population identity for a fixed joint distribution of $V$ and information <span class="math-inline">\(\mathcal I\)</span>. A historical stock-price sample may be highly persistent and nonstationary, so raw sample variances across calendar years are not automatically consistent estimates of those population objects. Future dividend realizations used to build $V$ overlap heavily across adjacent dates, generating correlated forecast errors and making naïve independent-observation confidence intervals unreliable. A serious empirical replication must account for that dependence, uncertainty about terminal dividends and alternative inflation/earnings measures.</p>
+<p>The expectation of $V$ conditional on date-$t$ information is not measurable without estimating forecasting rules. If one estimates it using the entire future sample and then labels the result “what investors knew,” look-ahead bias contaminates the exercise. Contemporary forecasting information and reconstructed future fundamentals serve different roles in the test. The conditional-expectation benchmark is sharp precisely because it makes those roles explicit; weakening the distinction risks turning the proposition into an unfalsifiable claim about investor sentiment.</p>
+<h2 id="7-research-record-and-linked-methods">7. Research record and linked methods</h2>
+<p>Shiller’s 1981 article, <em>Do Stock Prices Move Too Much to Be Justified by Subsequent Changes in Dividends?</em>, developed empirical present-value variance tests; Campbell and Shiller (1988) investigated dividend forecasts and long-horizon return predictability. Their empirical evidence should not be merged into a single claim that all price variability is irrational. Sources: <a href="https://www.nber.org/papers/w0456" target="_blank" rel="noopener noreferrer">Shiller 1980 working paper and published-version record</a>, <a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer">Campbell–Shiller (1988)</a>, <a href="/years/2013/">2013 laureates and research overview</a>. Compare <a href="/concepts/present-value-asset-pricing/">present-value pricing</a>, <a href="/concepts/efficient-markets-hypothesis/">efficient markets</a>, <a href="/concepts/long-horizon-return-predictability/">return predictability</a> and <a href="/concepts/stochastic-discount-factor/">discount factors</a>.</p>
+<p>These cases are synthetic and checked for basic variance and discounted-value arithmetic, not historical stock-market replication. The original empirical questions remain open to independent methods review and source-specific reproduction.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/present-value-asset-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Present-value asset pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/efficient-markets-hypothesis/"><span class="related-tag">RELATED CONCEPT</span><strong>Efficient markets</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/long-horizon-return-predictability/"><span class="related-tag">RELATED CONCEPT</span><strong>Long-horizon return predictability</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/stochastic-discount-factor/"><span class="related-tag">RELATED CONCEPT</span><strong>Stochastic discount factors</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-derive-a-variance-inequality-under-fixed-discounting" class="toc-level-2">1. Derive a variance inequality under fixed discounting</a><a href="#2-a-transparent-synthetic-illustration" class="toc-level-2">2. A transparent synthetic illustration</a><a href="#3-why-long-horizon-return-predictability-is-related" class="toc-level-2">3. Why long-horizon return predictability is related</a><a href="#4-second-quantitative-example-changing-discount-rates" class="toc-level-2">4. Second quantitative example: changing discount rates</a><a href="#5-empirical-identification-and-criticism" class="toc-level-2">5. Empirical identification and criticism</a><a href="#6-exercises-and-their-solutions" class="toc-level-2">6. Exercises and their solutions</a><a href="#additional-statistical-point-prices-fundamentals-and-conditional-expectations" class="toc-level-2">Additional statistical point: prices, fundamentals and conditional expectations</a><a href="#7-research-record-and-linked-methods" class="toc-level-2">7. Research record and linked methods</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

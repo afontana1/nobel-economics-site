@@ -1,0 +1,142 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Core question. CRRA Euler first-order condition, stochastic moments and binding-constraint inequality. This page presents a teaching reconstruction, not an…">
+  <title>Consumption Euler equation | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/liquidity-constraints/">Liquidity constraints</a><a class="sidebar-related" href="/concepts/permanent-income-hypothesis/">Permanent income</a><a class="sidebar-related" href="/concepts/generalized-method-of-moments/">Generalized method of moments</a><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/concepts/household-risk-sharing/">Household risk sharing</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Consumption Euler equation</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Consumption Euler equation: marginal utility, risk and asset returns</h1><p class="article-deck">Core question. CRRA Euler first-order condition, stochastic moments and binding-constraint inequality. This page presents a teaching reconstruction, not an…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#the-margin-that-defines-optimal-saving">The margin that defines optimal saving</a><a href="#derivation-from-optimality">Derivation from optimality</a><a href="#numerical-example-and-interpretation">Numerical example and interpretation</a><a href="#risk-jensen-inequality-and-precaution">Risk, Jensen inequality and precaution</a><a href="#borrowing-limits-and-kuhntucker-conditions">Borrowing limits and Kuhn–Tucker conditions</a><a href="#testing-conditional-moments-instruments-and-pitfalls">Testing: conditional moments, instruments and pitfalls</a><a href="#solved-exercises">Solved exercises</a><a href="#research-fidelity">Research fidelity</a><a href="#further-applications-and-identification-safeguards">Further applications and identification safeguards</a><a href="#related-concepts-and-study-path">Related concepts and study path</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Core question.</strong> CRRA Euler first-order condition, stochastic moments and binding-constraint inequality. This page presents a teaching reconstruction, not an empirical replication or an independently verified theorem.</p>
+<h2 id="the-margin-that-defines-optimal-saving">The margin that defines optimal saving</h2>
+<p>The consumption Euler equation is a first-order condition for shifting a small amount of consumption from today to tomorrow. It is not the assertion that spending is constant or follows a literal random walk under all circumstances. It connects the marginal benefit of consuming now to the discounted expected marginal benefit from future consumption financed by saving. The condition is central to modern macroeconomics and asset pricing because it makes expectations and risk explicit. With multiple assets, one Euler restriction applies to each interior, tradable return; different risks can then imply different prices while respecting a single stochastic discount factor.</p>
+<h2 id="derivation-from-optimality">Derivation from optimality</h2>
+<p>For preferences <span class="math-inline">\(E_0\sum_{t=0}^{T}\beta^t u(c_t)\)</span>, real asset payoff <span class="math-inline">\(R_{t+1}\)</span>, and a feasible interior variation that sacrifices <span class="math-inline">\(\varepsilon\)</span> units at $t$ to purchase <span class="math-inline">\(R_{t+1}\varepsilon\)</span> at <span class="math-inline">\(t+1\)</span>, the change in expected utility is approximately <span class="math-inline">\(-\beta^t u&#x27;(c_t)\varepsilon+\beta^{t+1}E_t[u&#x27;(c_{t+1})R_{t+1}]\varepsilon\)</span>. Its vanishing implies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ u&#x27;(c_t)=\beta E_t\left[R_{t+1}u&#x27;(c_{t+1})\right].
+\]</div>
+<p>For CRRA utility <span class="math-inline">\(u&#x27;(c)=c^{-\gamma}\)</span> the deterministic gross consumption growth factor is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ \frac{c_{t+1}}{c_t}=(\beta R)^{1/\gamma}.
+\]</div>
+<p>This second expression holds only with known returns and consumption, no shocks, and an interior asset position. Under uncertainty the expectation cannot generally be moved outside the nonlinear marginal-utility function.</p>
+<h2 id="numerical-example-and-interpretation">Numerical example and interpretation</h2>
+<p>Set <span class="math-inline">\(\beta=0.96\)</span>, <span class="math-inline">\(R=1.04\)</span> and <span class="math-inline">\(\gamma=2\)</span>. Then <span class="math-inline">\(\beta R=0.9984\)</span>, so deterministic <span class="math-inline">\(c_{t+1}/c_t=\sqrt{0.9984}\approx0.99919968\)</span>. At <span class="math-inline">\(c_t=100\)</span>, next-period consumption is approximately <span class="math-inline">\(99.91997\)</span>. If the gross real return instead increases to <span class="math-inline">\(1.06\)</span>, the growth factor becomes <span class="math-inline">\(\sqrt{1.0176}\approx1.00876162\)</span>. The higher return encourages postponement of consumption in this substitution-only example. General equilibrium changes in human wealth and income can offset the substitution effect, so one cannot simply predict aggregate saving from the sign of the interest-rate change.</p>
+<h2 id="risk-jensen-inequality-and-precaution">Risk, Jensen inequality and precaution</h2>
+<p>With uncertain consumption, the Euler equation includes <span class="math-inline">\(E_t[c_{t+1}^{-\gamma}]\)</span>, which is not equal to <span class="math-inline">\(E_t[c_{t+1}]^{-\gamma}\)</span>. Since marginal utility is convex in consumption for positive <span class="math-inline">\(\gamma\)</span>, downside risk can increase expected marginal utility even with unchanged average future consumption. This gives a precautionary-saving channel; incomplete insurance and borrowing limits make it more important. Observed assets may carry default, inflation, tax or transaction-cost risk. Econometric work must match the return payoff with the consumer’s information set and the specific consumption aggregator used in the model. A nominal interest rate cannot simply be inserted as a real gross return.</p>
+<h2 id="borrowing-limits-and-kuhntucker-conditions">Borrowing limits and Kuhn–Tucker conditions</h2>
+<p>If the household would prefer to borrow more but faces a lower bound on assets, the simple equality generally becomes an <strong>inequality</strong>. In the convention where the agent is prohibited from reducing tomorrow’s assets further, current marginal utility can exceed the discounted marginal gain from saving: <span class="math-inline">\(u&#x27;(c_t)\geq\beta E_t[R_{t+1}u&#x27;(c_{t+1})]\)</span>. Equality returns away from the binding constraint. This wedge is an economic shadow value rather than evidence of irrational behavior. The <a href="/concepts/liquidity-constraints/">liquidity-constraints</a> and <a href="/concepts/permanent-income-hypothesis/">permanent-income-hypothesis</a> articles work the corresponding two-period budget explicitly.</p>
+<h2 id="testing-conditional-moments-instruments-and-pitfalls">Testing: conditional moments, instruments and pitfalls</h2>
+<p>A common empirical strategy sets moments <span class="math-inline">\(E[z_t(u&#x27;(c_t)-\beta R_{t+1}u&#x27;(c_{t+1}))]=0\)</span> for instruments <span class="math-inline">\(z_t\)</span> known at date $t$. Such equations permit GMM estimation, but useful instruments must also be relevant and measured correctly. Small asset-return variation can create weak identification; aggregate consumption data obscure heterogeneity and durables adjustment. Consumption growth may appear predictable because households anticipate earnings or because preferences include habits. Asset-pricing puzzles add restrictions on how high and volatile the stochastic discount factor must be. The <a href="/concepts/generalized-method-of-moments/">GMM</a> and <a href="/concepts/stochastic-discount-factor/">stochastic discount factor</a> entries explore those problems.</p>
+<h2 id="solved-exercises">Solved exercises</h2>
+<p><strong>Exercise 1.</strong> Derive the deterministic growth factor with logarithmic utility. <strong>Solution:</strong> set <span class="math-inline">\(\gamma=1\)</span> to obtain <span class="math-inline">\(c_{t+1}/c_t=\beta R\)</span>. <strong>Exercise 2.</strong> For <span class="math-inline">\(\beta=.96\)</span>, <span class="math-inline">\(R=1.04\)</span>, <span class="math-inline">\(\gamma=2\)</span>, determine whether consumption rises. <strong>Solution:</strong> since <span class="math-inline">\(\beta R&lt;1\)</span>, it declines slightly. <strong>Exercise 3.</strong> Why is <span class="math-inline">\(E[c^{-2}]\)</span> generally above <span class="math-inline">\(E[c]^{-2}\)</span>? <strong>Solution:</strong> the function <span class="math-inline">\(x\mapsto x^{-2}\)</span> is convex for <span class="math-inline">\(x&gt;0\)</span>; Jensen’s inequality applies. <strong>Exercise 4.</strong> If borrowing is restricted, is equality automatically true? <strong>Solution:</strong> no; derive the complementary-slackness wedge.</p>
+<h2 id="research-fidelity">Research fidelity</h2>
+<p><a href="https://doi.org/10.1086/260724" target="_blank" rel="noopener noreferrer">Hall (1978)</a> studied testable stochastic restrictions under explicit preference and information assumptions. The formula here is a deliberately simplified teaching reconstruction. Related Nobel material appears in <a href="/years/1995/">1995</a> and <a href="/years/2026/">2026</a>. The checker verifies deterministic examples and sign conventions; it does not replicate Hall’s postwar time-series exercise or resolve the empirical asset-pricing puzzles.</p>
+<h2 id="further-applications-and-identification-safeguards">Further applications and identification safeguards</h2>
+<h3 id="extension-stochastic-discount-factors-and-aggregation">Extension: stochastic discount factors and aggregation</h3>
+<p>The asset-pricing expression <span class="math-inline">\(E_t[m_{t+1}R_{t+1}]=1\)</span> follows by defining <span class="math-inline">\(m_{t+1}=\beta u&#x27;(c_{t+1})/u&#x27;(c_t)\)</span>. Its interpretation depends on whose marginal utility is relevant and which market trades are feasible. A representative-agent model aggregates heterogeneity under stringent conditions; if some households are at borrowing limits while others save, an aggregate Euler equality may not hold even when every household optimizes. This creates tension between good aggregate fit and a believable microeconomic model. Empirical asset returns also require matching inflation and taxes to consumption timing. An error such as treating an annual rate as a gross monthly return alters the restriction and can manufacture apparent rejection.</p>
+<h3 id="extension-empirical-moment-construction">Extension: empirical moment construction</h3>
+<p>A valid empirical moment multiplies the Euler residual by a variable in the date-$t$ information set. Future income, observed only at date <span class="math-inline">\(t+1\)</span>, generally cannot serve as an instrument dated $t$. Weak instrument variation can produce extremely uncertain estimates of risk aversion even when a test statistic looks conventional. One should inspect joint confidence sets, the covariance structure, sampling frequency and sensitivity to durable-goods service flows. With missing consumption observations, selection may correlate with income risk and future returns. The derivation is local—based on a feasible infinitesimal saving change—so corner choices and discrete adjustment costs require Kuhn–Tucker conditions. When teaching this equation, always state whether $R$ is risk-free, state contingent or gross of fees, and whether expectations are conditional on information available when the choice was made.</p>
+<h3 id="additional-diagnostic-check">Additional diagnostic check</h3>
+<p>Another conceptual pitfall is confusing <strong>expected return</strong> with a sure payoff. For risky assets, the Euler equation contains the covariance of returns with marginal utility; replacing the random return by its mean generally discards the risk adjustment. The asset can command a premium precisely because it pays poorly in states where consumption marginal utility is high. Likewise, transversality and a consistent lifetime budget are needed to rule out paths that satisfy local first-order conditions but accumulate unsustainable obligations. A locally correct Euler equation is necessary, not sufficient, for a globally admissible optimal plan. Testing the theory therefore requires budget feasibility and an empirically defensible information set, not only a statistically insignificant residual.</p>
+<h2 id="related-concepts-and-study-path">Related concepts and study path</h2>
+<p><a href="/concepts/permanent-income-hypothesis/">permanent income hypothesis</a> · <a href="/concepts/liquidity-constraints/">liquidity constraints</a> · <a href="/concepts/stochastic-discount-factor/">stochastic discount factor</a> · <a href="/concepts/generalized-method-of-moments/">generalized method of moments</a> · <a href="/concepts/household-risk-sharing/">household risk sharing</a></p>
+<p>See also the linked Nobel chapter manuscripts in the source discussion. Read the theoretical assumptions before applying a worked numerical result to policy.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/liquidity-constraints/"><span class="related-tag">RELATED CONCEPT</span><strong>Liquidity constraints</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/permanent-income-hypothesis/"><span class="related-tag">RELATED CONCEPT</span><strong>Permanent income</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/generalized-method-of-moments/"><span class="related-tag">RELATED CONCEPT</span><strong>Generalized method of moments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/stochastic-discount-factor/"><span class="related-tag">RELATED CONCEPT</span><strong>Stochastic discount factors</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#the-margin-that-defines-optimal-saving" class="toc-level-2">The margin that defines optimal saving</a><a href="#derivation-from-optimality" class="toc-level-2">Derivation from optimality</a><a href="#numerical-example-and-interpretation" class="toc-level-2">Numerical example and interpretation</a><a href="#risk-jensen-inequality-and-precaution" class="toc-level-2">Risk, Jensen inequality and precaution</a><a href="#borrowing-limits-and-kuhntucker-conditions" class="toc-level-2">Borrowing limits and Kuhn–Tucker conditions</a><a href="#testing-conditional-moments-instruments-and-pitfalls" class="toc-level-2">Testing: conditional moments, instruments and pitfalls</a><a href="#solved-exercises" class="toc-level-2">Solved exercises</a><a href="#research-fidelity" class="toc-level-2">Research fidelity</a><a href="#further-applications-and-identification-safeguards" class="toc-level-2">Further applications and identification safeguards</a><a href="#extension-stochastic-discount-factors-and-aggregation" class="toc-level-3">Extension: stochastic discount factors and aggregation</a><a href="#extension-empirical-moment-construction" class="toc-level-3">Extension: empirical moment construction</a><a href="#additional-diagnostic-check" class="toc-level-3">Additional diagnostic check</a><a href="#related-concepts-and-study-path" class="toc-level-2">Related concepts and study path</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,136 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A common-pool resource (CPR) is a resource system for which excluding potential users is costly and one user&#39;s appropriation reduces the resource…">
+  <title>Common-pool resources | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/resource-stock-dynamics/">Resource stock dynamics</a><a class="sidebar-related" href="/concepts/negative-externalities/">Negative externalities</a><a class="sidebar-related" href="/concepts/climate-public-goods-game/">Climate cooperation</a><a class="sidebar-related" href="/concepts/carbon-pricing/">Carbon pricing</a><a class="sidebar-related" href="/years/2009/">2009 Nobel chapter</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Common-pool resources</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Common-pool resources: exclusion, rivalry and self-governance</h1><p class="article-deck">Definition. A common-pool resource (CPR) is a resource system for which excluding potential users is costly and one user&#39;s appropriation reduces the resource…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-a-renewable-resource-and-a-strategic-wedge">1. A renewable resource and a strategic wedge</a><a href="#2-logistic-growth-and-a-numerical-example">2. Logistic growth and a numerical example</a><a href="#3-institutional-mechanisms-rights-and-enforcement">3. Institutional mechanisms: rights and enforcement</a><a href="#4-strategic-sustainability-versus-static-efficiency">4. Strategic sustainability versus static efficiency</a><a href="#5-empirical-evaluation-and-endogeneity">5. Empirical evaluation and endogeneity</a><a href="#6-exercises-and-boundary-checks">6. Exercises and boundary checks</a><a href="#7-research-lineage-and-open-verification">7. Research lineage and open verification</a><a href="#8-why-governance-cannot-be-inferred-from-ownership-labels">8. Why governance cannot be inferred from ownership labels</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A common-pool resource (CPR) is a resource system for which excluding potential users is costly and one user’s appropriation reduces the resource units available to others. Fisheries, forests and many groundwater basins illustrate the problem; the physical rivalry of extraction should not be confused with <em>common ownership</em>, and shared access is not logically identical to open access. Institutions can define rights, boundaries and monitoring while a physical resource remains jointly governed. See <a href="/concepts/resource-stock-dynamics/">resource stock dynamics</a>, <a href="/concepts/negative-externalities/">negative externalities</a>, and the <a href="/years/2009/">2009 Nobel chapter</a>.</p>
+<h2 id="1-a-renewable-resource-and-a-strategic-wedge">1. A renewable resource and a strategic wedge</h2>
+<p>Let <span class="math-inline">\(S_t\)</span> be a renewable resource stock, <span class="math-inline">\(h_{it}\)</span> extraction by user $i$, and <span class="math-inline">\(G(S_t)\)</span> natural net regeneration. Its physical accounting equation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+S_{t+1}=S_t+G(S_t)-\sum_i h_{it}.
+\]</div>
+<p>A user receives current benefit from harvest but may not bear the full future cost of reducing the shared stock. In an open-access benchmark, entry can erode economic rent until private returns cover operating costs, even though reducing total extraction could raise joint present-value surplus. This is related to the tragedy-of-the-commons argument, but it is not a universal equilibrium prediction. Access restrictions, repeated relationships, social norms and formal self-governance can internalize stock effects.</p>
+<p>A planner maximizes the discounted sum of harvest values less extraction costs while recognizing the stock constraint. A private user ignoring the effect of current harvest on other users’ future catch sees a lower marginal cost of extraction. The shadow value of leaving another unit of stock in the ground or water depends on regeneration, future market value and ecosystem services. With high uncertainty or extinction thresholds, a smooth stock-dependent costate alone may be inadequate to establish a safe policy.</p>
+<h2 id="2-logistic-growth-and-a-numerical-example">2. Logistic growth and a numerical example</h2>
+<p>A stylized net regeneration function is <span class="math-inline">\(G(S)=rS(1-S/K)\)</span>, where $K$ is carrying capacity and $r$ intrinsic regeneration rate. The physical maximum sustainable growth occurs at <span class="math-inline">\(S=K/2\)</span> and equals <span class="math-inline">\(rK/4\)</span>, but <em>maximum sustainable yield is not automatically economic optimal harvest</em>. In an invented numerical example, let <span class="math-inline">\(K=100\)</span> stock units and <span class="math-inline">\(r=.2\)</span> per year. At <span class="math-inline">\(S=50\)</span>, regeneration is <span class="math-inline">\(.2(50)(.5)=5\)</span> units per year. If aggregate harvest is 7, next stock is 48; if harvest is 3, next stock is 52.</p>
+<p>At <span class="math-inline">\(S=20\)</span>, natural growth is <span class="math-inline">\(.2(20)(.8)=3.2\)</span>, meaning harvest of 5 lowers the stock to 18.2. Repeated extraction above regeneration can be unsustainable, but a single year’s decline is not sufficient evidence that the long-run equilibrium is collapsing. Fish stock recruitment, seasonal dynamics, harvest selectivity, and uncertain ecological shocks are typically much more complicated than one smooth logistic curve. In practice, fishery biomass data may be noisy and distorted by changes in catchability.</p>
+<h2 id="3-institutional-mechanisms-rights-and-enforcement">3. Institutional mechanisms: rights and enforcement</h2>
+<p>Successful governance can involve clearly defined user groups, rules matched to local conditions, collective decision making, monitoring, graduated sanctions, accessible dispute resolution and credible recognition of local institutions. These are not magic checkboxes. They describe design dimensions highlighted in institutional research and must be evaluated in context: a norm that succeeds among a stable village’s irrigation users may fail in a transnational ocean fishery with distant-water fleets and weak enforcement.</p>
+<p>Transferable catch shares can internalize some scarcity costs by giving harvesters longer-lived rights, but program outcomes depend on total allowable catch, ecosystem safeguards and rights concentration. If total catch is set too high or enforcement is poor, creating tradable rights alone does not conserve the stock. Allocation of rights can create windfall rents and distributive conflict. Community-managed resources may preserve ecological knowledge and local participation while also requiring protection against elite capture or exclusion of disadvantaged groups.</p>
+<h2 id="4-strategic-sustainability-versus-static-efficiency">4. Strategic sustainability versus static efficiency</h2>
+<p>Resource management is a repeated game with a changing stock. Participants may cooperate when future benefits of conservation are sufficiently valuable and cheating is observable. If harvesting extra units today yields one-time gain $g$ but triggers a future loss of <span class="math-inline">\(\ell\)</span> per period, a toy trigger strategy supports restraint when <span class="math-inline">\(g\le\delta\ell/(1-\delta)\)</span>. This condition depends on discounting, monitoring, punishment credibility and the continuity of the community. It can fail under migration, conflict, climate shocks and political instability.</p>
+<p>Pure state ownership does not guarantee efficiency any more than privatization does: governments may have poor stock data or face incentives to overissue quotas. A local community can also exclude outsiders whose resource dependence is ethically important. Comparing institutional arrangements requires ecological outcomes, compliance costs, conflict, distribution, and the value of alternative livelihoods. One equilibrium mechanism should not be mistaken for a universal recommendation of any single property-rights regime.</p>
+<h2 id="5-empirical-evaluation-and-endogeneity">5. Empirical evaluation and endogeneity</h2>
+<p>Communities with durable self-governance may differ systematically from those without it in geography, state capacity, resource value and conflict history. A cross-sectional correlation between community rules and healthy fisheries does not establish that the rules caused the health. Evaluations can exploit policy rollouts or natural boundary differences, but identifying assumptions must cover spillovers, evasion and ecological migration. Fishery catch per unit of effort may rise because of improved technology even while abundance falls; direct biomass surveys offer distinct information.</p>
+<p>Researchers should distinguish a regime’s stated legal rights from their practical enforcement. Measuring success solely by total harvest can reward destructive depletion in the short run; stock indicators and intergenerational welfare are crucial. Climate change can shift fish populations across management borders and make historically stable allocations contentious. Institutional adaptability may matter more than rigid preservation of one fixed quota.</p>
+<h2 id="6-exercises-and-boundary-checks">6. Exercises and boundary checks</h2>
+<p><strong>A.</strong> With <span class="math-inline">\(S=50\)</span>, <span class="math-inline">\(K=100\)</span>, <span class="math-inline">\(r=.2\)</span>, and harvest 5, find next stock. <strong>Solution:</strong> regeneration is 5, so next stock remains 50. This is physical stationarity, not necessarily an economic optimum.</p>
+<p><strong>B.</strong> With the same ecology, harvest 8 for one period. <strong>Solution:</strong> next stock is <span class="math-inline">\(50+5-8=47\)</span>. Future regeneration changes with the lower stock, so subtracting three perpetually without updating growth is invalid.</p>
+<p><strong>C.</strong> Two villages share a groundwater aquifer and agree on extraction quotas, but upstream users can drill unmonitored wells. <strong>Solution:</strong> the property rights rule alone may be unenforceable. Monitoring technology, conflict resolution and credible sanctions are part of the institutional equilibrium.</p>
+<h2 id="7-research-lineage-and-open-verification">7. Research lineage and open verification</h2>
+<p><a href="https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79" target="_blank" rel="noopener noreferrer">Ostrom (1990), <em>Governing the Commons</em></a> supplies the central institutional case studies and challenges the view that users are necessarily trapped in an unchanging commons dilemma. <a href="https://doi.org/10.1126/science.1159478" target="_blank" rel="noopener noreferrer">Costello, Gaines and Lynham (2008)</a> study catch-share institutions empirically; observational relationships need careful causal interpretation. The logistic model and all numerical values above are invented teaching cases, not reproduced resource estimates. Related: <a href="/concepts/climate-public-goods-game/">climate public-goods game</a>, <a href="/concepts/carbon-pricing/">carbon pricing</a>, and <a href="/concepts/resource-stock-dynamics/">resource stock dynamics</a>.</p>
+<h2 id="8-why-governance-cannot-be-inferred-from-ownership-labels">8. Why governance cannot be inferred from ownership labels</h2>
+<p>A shared resource system can be legally owned by a state, a community or private entities while still requiring collective action among users. The defining challenge is the cost of excluding users and the physical rivalry of extraction. A property deed may identify a nominal owner without providing effective monitoring or conflict resolution. Conversely, a self-organized community can establish enforceable harvesting norms without transforming the natural resource into individually alienable plots. This is why case studies of water and fisheries should separately record operational rules, collective-choice rules, and constitutional authority.</p>
+<p>Monitoring costs and outsider access are major boundary conditions. If users can detect rule violations but not sanction them, the incentive to defect persists. If sanctions are severe but arbitrary, the system can become exclusionary or politically fragile. Empirical studies should measure not only aggregate stock outcomes but the incidence of quotas, access restrictions, dispute resolution, and the resilience of rules under shocks. No single checklist proves that cooperative governance will work on every ecological scale. A fishery divided among multiple sovereign states involves enforcement and bargaining problems fundamentally different from a local irrigation association.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/resource-stock-dynamics/"><span class="related-tag">RELATED CONCEPT</span><strong>Resource stock dynamics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/negative-externalities/"><span class="related-tag">RELATED CONCEPT</span><strong>Negative externalities</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/climate-public-goods-game/"><span class="related-tag">RELATED CONCEPT</span><strong>Climate cooperation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/carbon-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Carbon pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2009/"><span class="related-tag">NOBEL YEAR · 2009</span><strong>Economic governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-a-renewable-resource-and-a-strategic-wedge" class="toc-level-2">1. A renewable resource and a strategic wedge</a><a href="#2-logistic-growth-and-a-numerical-example" class="toc-level-2">2. Logistic growth and a numerical example</a><a href="#3-institutional-mechanisms-rights-and-enforcement" class="toc-level-2">3. Institutional mechanisms: rights and enforcement</a><a href="#4-strategic-sustainability-versus-static-efficiency" class="toc-level-2">4. Strategic sustainability versus static efficiency</a><a href="#5-empirical-evaluation-and-endogeneity" class="toc-level-2">5. Empirical evaluation and endogeneity</a><a href="#6-exercises-and-boundary-checks" class="toc-level-2">6. Exercises and boundary checks</a><a href="#7-research-lineage-and-open-verification" class="toc-level-2">7. Research lineage and open verification</a><a href="#8-why-governance-cannot-be-inferred-from-ownership-labels" class="toc-level-2">8. Why governance cannot be inferred from ownership labels</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

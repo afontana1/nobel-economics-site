@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Delta hedging offsets the first-order sensitivity of an option or portfolio to moves in an underlying asset. A short option with delta \Delta can…">
+  <title>Delta hedging | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/self-financing-hedge/">Self-financing trading strategies</a><a class="sidebar-related" href="/concepts/option-greeks/">Option Greeks</a><a class="sidebar-related" href="/concepts/replicating-portfolio/">Replicating portfolios</a><a class="sidebar-related" href="/concepts/option-implied-volatility-surface/">Implied-volatility surfaces</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Delta hedging</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Delta hedging: local risk cancellation, dynamic rebalancing and hedge P&amp;L</h1><p class="article-deck">Definition. Delta hedging offsets the first-order sensitivity of an option or portfolio to moves in an underlying asset. A short option with delta \Delta can…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-build-the-instantaneous-hedge">1. Build the instantaneous hedge</a><a href="#2-contract-level-numerical-example">2. Contract-level numerical example</a><a href="#3-discrete-rebalancing-and-the-gammatheta-tradeoff">3. Discrete rebalancing and the gamma/theta tradeoff</a><a href="#4-second-example-delta-updates-and-financing">4. Second example: delta updates and financing</a><a href="#5-implementation-and-empirical-checks">5. Implementation and empirical checks</a><a href="#6-questions-and-solutions">6. Questions and solutions</a><a href="#additional-scenario-why-shorter-hedge-intervals-are-not-always-better">Additional scenario: why shorter hedge intervals are not always better</a><a href="#7-intellectual-lineage-and-further-study">7. Intellectual lineage and further study</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Delta hedging offsets the first-order sensitivity of an option or portfolio to moves in an underlying asset. A short option with delta <span class="math-inline">\(\Delta\)</span> can be locally hedged with a long position of <span class="math-inline">\(\Delta\)</span> units of the underlying, adjusted for contract size. It is distinct from exact, self-financing continuous-time replication, and it does not by itself eliminate gamma, volatility, jumps, borrow-cost or funding risk.</p>
+<h2 id="1-build-the-instantaneous-hedge">1. Build the instantaneous hedge</h2>
+<p>Let an option have model price <span class="math-inline">\(V(S,t)\)</span> and let the underlying follow the idealized diffusion <span class="math-inline">\(dS=\mu Sdt+\sigma SdW\)</span>. Itô’s formula gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+dV=V_SdS+V_tdt+\tfrac12V_{SS}\sigma^2S^2dt.
+\]</div>
+<p>A short option plus <span class="math-inline">\(\Delta=V_S\)</span> shares has value <span class="math-inline">\(\Pi=\Delta S-V\)</span> and instantaneous <em>price-change</em> exposure <span class="math-inline">\(d\Pi=\Delta dS-dV\)</span> when positions are held fixed over the instant. Choosing <span class="math-inline">\(\Delta=V_S\)</span> cancels the <span class="math-inline">\(dW\)</span> term. The remaining predictable drift in the idealized frictionless setup must be consistent with financing at the riskless rate. Importantly, one cannot use <span class="math-inline">\(d(\Delta S)=\Delta dS\)</span> for an arbitrary changing <span class="math-inline">\(\Delta\)</span> without recording the cost of trades <span class="math-inline">\(S\,d\Delta\)</span>. That accounting belongs to the <a href="/concepts/self-financing-hedge/">self-financing condition</a>.</p>
+<p>For a Black–Scholes European call, <span class="math-inline">\(\Delta_C=\Phi(d_1)\)</span> with <span class="math-inline">\(d_1=[\ln(S/K)+(r+\sigma^2/2)\tau]/(\sigma\sqrt\tau)\)</span>. A long call has positive delta; a short call negative delta; a long put has negative delta. The sign of the shares needed to hedge is determined by the <em>portfolio</em> delta. Statements such as “buy the stock to hedge the call” are incomplete until the option position’s sign and units are given.</p>
+<h2 id="2-contract-level-numerical-example">2. Contract-level numerical example</h2>
+<p>Consider a call with <span class="math-inline">\(S=K=100\)</span>, <span class="math-inline">\(r=0.05\)</span>, <span class="math-inline">\(\sigma=0.20\)</span>, and one year to maturity. Its idealized Black–Scholes delta is <span class="math-inline">\(\Phi(0.35)\approx0.636831\)</span>. A dealer short 10 contracts, each representing 100 shares, has delta <span class="math-inline">\(-10(100)(0.636831)=-636.831\)</span> share equivalents. To start with roughly zero first-order underlying exposure, buy 637 shares if only whole shares are possible, or 636.831 in a stylized divisible-share market. Rounding leaves a residual exposure; share borrow and lot-size rules also matter.</p>
+<p>The same option has gamma approximately <span class="math-inline">\(0.018762\)</span> per share-dollar. Short 1,000 underlying-share equivalents of the call implies position gamma about <span class="math-inline">\(-18.762\)</span>. A five-dollar stock move produces a second-order short-option loss around <span class="math-inline">\(0.5(18.762)(5)^2\approx234.525\)</span> before theta, vega, delta changes and transaction costs. A portfolio can be delta-flat at time zero yet be materially exposed to curvature. This is one reason a delta-neutral trading rule is not a profit guarantee.</p>
+<h2 id="3-discrete-rebalancing-and-the-gammatheta-tradeoff">3. Discrete rebalancing and the gamma/theta tradeoff</h2>
+<p>In practice hedges are adjusted at specified intervals or thresholds rather than continuously. For a hedge frozen between $t$ and <span class="math-inline">\(t+\Delta t\)</span>, a second-order option value change is approximately</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta V\approx\Delta_t\Delta S+\tfrac12\Gamma_t(\Delta S)^2+\Theta_t\Delta t+\mathrm{Vega}_t\Delta\sigma.
+\]</div>
+<p>The stock hedge offsets the first term but not the rest. For a short call hedge, the gamma term is a cost after large realized stock moves, while theta can generate income in relatively quiet intervals. Within the Black–Scholes idealization, the theta and gamma terms offset in expectation under the model’s volatility and financing assumptions. When realized quadratic variation differs from the implied volatility used for pricing, the realized hedge result can diverge. This is an <em>exposure decomposition</em>, not an automatic arbitrage based on implied minus realized volatility.</p>
+<p>Increasing the hedge frequency may reduce diffusion tracking errors in an ideal continuous setting, but increases spreads and market impact. Jumps may arrive between any two revisions. Transaction costs and liquidity constraints imply a nontrivial choice of rehedging rule. Delta hedges may also change sharply near expiry or near the strike, where gamma becomes large.</p>
+<h2 id="4-second-example-delta-updates-and-financing">4. Second example: delta updates and financing</h2>
+<p>A trader initially owns a short call and buys <span class="math-inline">\(0.60\)</span> shares per option as its hedge. After an up move, call delta rises to 0.75. To restore neutrality, buy another 0.15 share per option. If the market stock price at the rebalance is 105, that extra share purchase costs <span class="math-inline">\(0.15(105)=15.75\)</span> per option unit. It is not “free” because the initial hedge was funded; the cash account decreases or borrowing increases by 15.75. After a down move, selling shares generates cash. These adjustments cause the hedge’s trading pattern to buy after rises and sell after falls when short gamma. Counting the stock gains while forgetting the changing cash account creates fictitious hedging profits.</p>
+<p>The example uses a hypothetical delta change, not one calculated from a specified time and volatility path. It illustrates accounting, not a complete dynamic backtest. A valid performance report would track stock holdings, cash interest, option mark, trading costs, dividends and eventual option settlement under one coherent time series.</p>
+<h2 id="5-implementation-and-empirical-checks">5. Implementation and empirical checks</h2>
+<p>Before claiming an effective delta hedge, state whether the target is day-to-day variance, tail loss, inventory-neutral market making, regulatory delta or replication. Different objectives produce different hedge frequencies, stress tolerances and transaction costs. Use executable bid/ask estimates, realistic financing, volatility surface scenarios and position limits. Hedging results should be reported both in model units and cash P&amp;L, with separate attribution to delta, gamma, vega, theta, residual cross terms and discrete jumps.</p>
+<p>It is also important to distinguish physical risk exposures from risk-neutral calibration. A delta computed under one volatility smile convention may cease to hedge after the smile changes. Liquidity shocks often raise both hedging expense and volatility, making a backtest that holds spreads fixed particularly misleading. A good empirical study should preserve forecast and hedge timestamps: information observed after the hedge decision cannot be used to select delta retroactively.</p>
+<h2 id="6-questions-and-solutions">6. Questions and solutions</h2>
+<p><strong>A.</strong> Short five call contracts, 100 shares each, option delta <span class="math-inline">\(0.4\)</span>. <strong>Solution:</strong> option delta is <span class="math-inline">\(-5(100)(0.4)=-200\)</span>; buy 200 shares to offset first-order risk. If delta later becomes 0.7, buy another <span class="math-inline">\(5(100)(0.3)=150\)</span> shares, financed through the cash account.</p>
+<p><strong>B.</strong> Short-option gamma is <span class="math-inline">\(-2\)</span> per one-dollar squared stock move at portfolio scale. Estimate the gamma term for <span class="math-inline">\(\Delta S=4\)</span>. <strong>Solution:</strong> <span class="math-inline">\(\frac12(-2)(16)=-16\)</span> dollars. This is only the quadratic contribution; total P&amp;L includes the initial delta hedge, time, volatility and funding changes.</p>
+<p><strong>Counterexample.</strong> A trader quotes a delta-flat portfolio at close, ignores the weekend and loses money on a Monday gap. The strategy was locally hedged under a smooth-path model, not immune to unhedgeable jump states.</p>
+<h2 id="additional-scenario-why-shorter-hedge-intervals-are-not-always-better">Additional scenario: why shorter hedge intervals are not always better</h2>
+<p>Imagine a short-gamma dealer choosing between daily and hourly rebalancing. In a frictionless diffusion, more frequent trading can reduce the part of replication error generated by the difference between actual and continuously updated delta. But if each trade crosses a spread, total execution cost usually rises with turnover. On a volatile announcement day, the two effects can interact: larger stock moves increase gamma-related rehedging volume just when spreads and market impact expand. A realistic optimal frequency is therefore a decision under costs and risk preferences, not a simple mathematical instruction to trade as often as possible.</p>
+<p>One can evaluate competing rules with a common set of <em>precommitted</em> paths. For each rule, report self-financing option-plus-stock-plus-cash wealth at expiry; mean hedging loss, 95th-percentile loss, turnover, and worst-case financing exposure. Avoid letting a sophisticated rule read realized future volatility to pick its historical hedge threshold. The higher-frequency strategy can have a lower raw tracking-error variance yet worse after-cost average performance. This does not contradict no-arbitrage theory; it uses a different, more realistic feasible trading set.</p>
+<h2 id="7-intellectual-lineage-and-further-study">7. Intellectual lineage and further study</h2>
+<p>Black and Scholes (1973) and Merton (1973) developed diffusion-based option replication. Discrete-time models such as Cox–Ross–Rubinstein (1979) help clarify why hedge ratios depend on payoffs and state-spanning. Original publication links: <a href="https://doi.org/10.1086/260062" target="_blank" rel="noopener noreferrer">Black–Scholes</a>, <a href="https://doi.org/10.1016/0304-405X(79)90015-1" target="_blank" rel="noopener noreferrer">Cox–Ross–Rubinstein</a>. See <a href="/years/1997/">1997 chapter</a>, <a href="/concepts/option-greeks/">Greeks</a>, <a href="/concepts/replicating-portfolio/">replicating portfolios</a>, <a href="/concepts/self-financing-hedge/">self-financing hedges</a> and <a href="/concepts/option-implied-volatility-surface/">option volatility smiles</a>.</p>
+<p>These are synthetic exposures and teaching-level Taylor expansions. No historical option hedging performance or event data are reconstructed; claims about empirical effectiveness require additional independently reviewed evidence.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/self-financing-hedge/"><span class="related-tag">RELATED CONCEPT</span><strong>Self-financing trading strategies</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/option-greeks/"><span class="related-tag">RELATED CONCEPT</span><strong>Option Greeks</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/replicating-portfolio/"><span class="related-tag">RELATED CONCEPT</span><strong>Replicating portfolios</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/option-implied-volatility-surface/"><span class="related-tag">RELATED CONCEPT</span><strong>Implied-volatility surfaces</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-build-the-instantaneous-hedge" class="toc-level-2">1. Build the instantaneous hedge</a><a href="#2-contract-level-numerical-example" class="toc-level-2">2. Contract-level numerical example</a><a href="#3-discrete-rebalancing-and-the-gammatheta-tradeoff" class="toc-level-2">3. Discrete rebalancing and the gamma/theta tradeoff</a><a href="#4-second-example-delta-updates-and-financing" class="toc-level-2">4. Second example: delta updates and financing</a><a href="#5-implementation-and-empirical-checks" class="toc-level-2">5. Implementation and empirical checks</a><a href="#6-questions-and-solutions" class="toc-level-2">6. Questions and solutions</a><a href="#additional-scenario-why-shorter-hedge-intervals-are-not-always-better" class="toc-level-2">Additional scenario: why shorter hedge intervals are not always better</a><a href="#7-intellectual-lineage-and-further-study" class="toc-level-2">7. Intellectual lineage and further study</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

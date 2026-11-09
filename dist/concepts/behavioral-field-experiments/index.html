@@ -1,0 +1,142 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Core question. ITT, standard errors, mechanisms, clustered assignment and welfare. This page presents a teaching reconstruction, not an empirical replication…">
+  <title>Behavioral field experiments | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/behavioral-welfare/">Behavioral welfare economics</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/concepts/randomized-controlled-trial/">Randomized controlled trials</a><a class="sidebar-related" href="/concepts/cluster-randomization/">Cluster-randomized trials</a><a class="sidebar-related" href="/concepts/endowment-effect/">Endowment effect</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Behavioral field experiments</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Behavioral field experiments: randomization, mechanisms and policy transport</h1><p class="article-deck">Core question. ITT, standard errors, mechanisms, clustered assignment and welfare. This page presents a teaching reconstruction, not an empirical replication…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#from-a-behavioral-hypothesis-to-a-research-design">From a behavioral hypothesis to a research design</a><a href="#potential-outcomes-and-the-treatment-contrast">Potential outcomes and the treatment contrast</a><a href="#numerical-illustration-and-uncertainty">Numerical illustration and uncertainty</a><a href="#mechanism-tests-require-more-than-randomization">Mechanism tests require more than randomization</a><a href="#design-threats-clustering-and-spillovers">Design threats: clustering and spillovers</a><a href="#behavioral-welfare-and-external-validity">Behavioral welfare and external validity</a><a href="#exercises-and-design-checklist">Exercises and design checklist</a><a href="#primary-source-and-reporting-boundary">Primary source and reporting boundary</a><a href="#further-applications-and-identification-safeguards">Further applications and identification safeguards</a><a href="#related-concepts-and-study-path">Related concepts and study path</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Core question.</strong> ITT, standard errors, mechanisms, clustered assignment and welfare. This page presents a teaching reconstruction, not an empirical replication or an independently verified theorem.</p>
+<h2 id="from-a-behavioral-hypothesis-to-a-research-design">From a behavioral hypothesis to a research design</h2>
+<p>Behavioral field experiments investigate how information, attention, defaults, social norms, incentives or decision contexts influence real choices outside an entirely abstract laboratory setting. The distinguishing feature is an explicit experimental or quasi-experimental comparison, not the mere observation of an unusual choice. Randomization can identify an average effect of treatment assignment when implemented correctly, but it does not automatically reveal the mental mechanism causing the effect. An invitation, default, advertisement or reminder can change several dimensions at once. A rigorous study therefore defines the causal estimand, treatment implementation, measurement calendar and plausible mechanisms before analyzing results.</p>
+<h2 id="potential-outcomes-and-the-treatment-contrast">Potential outcomes and the treatment contrast</h2>
+<p>For individual $i$, let <span class="math-inline">\(Y_i(1)\)</span> denote the potential outcome under treatment and <span class="math-inline">\(Y_i(0)\)</span> the outcome under control. With randomized assignment <span class="math-inline">\(Z_i\)</span>, consistency and no interference, a difference in average observed outcomes estimates</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ \tau=E[Y_i(1)-Y_i(0)],\qquad\widehat\tau=\overline Y_1-\overline Y_0.
+\]</div>
+<p>This <strong>intention-to-treat</strong> effect may differ from the causal effect of actually taking up treatment. If participants ignore a message or cannot access the offer, the assignment effect can be small even when an effective treatment is beneficial to compliers. Noncompliance adjustments require further assumptions; randomized assignment should not be described as random treatment receipt when uptake is voluntary.</p>
+<h2 id="numerical-illustration-and-uncertainty">Numerical illustration and uncertainty</h2>
+<p>Imagine two groups of <span class="math-inline">\(200\)</span> people independently assigned a simplified savings reminder or no reminder. Observed uptake is <span class="math-inline">\(62\%\)</span> versus <span class="math-inline">\(50\%\)</span>, giving <span class="math-inline">\(\widehat\tau=.12\)</span>, or twelve percentage points. Under independent Bernoulli observations, a plug-in standard error is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ \widehat{SE}=\sqrt{\frac{.62(.38)}{200}+\frac{.50(.50)}{200}}\approx0.04928.
+\]</div>
+<p>An approximate 95% normal interval is <span class="math-inline">\(0.12\pm1.96(0.04928)\)</span>, about <span class="math-inline">\((.0234,.2166)\)</span>. This illustration is wholly synthetic; a real trial would consider randomization blocks, attrition, cluster assignment, finite-sample procedures and the pre-specified primary endpoint.</p>
+<h2 id="mechanism-tests-require-more-than-randomization">Mechanism tests require more than randomization</h2>
+<p>A reminder may increase savings because it improves attention, but it may also change beliefs about deadlines, signal monitoring, raise perceived trust or merely increase salience of a subsidy. To distinguish these explanations, a factorial experiment could vary message timing, factual content and incentives. Even then causal mediation requires stronger assumptions about the mediator and its measurement. A placebo reminder can control for contact without controlling for every change in perceived obligations. Researchers should preregister mechanism hypotheses where possible and report the intervention as actually delivered, not just its intended psychological interpretation.</p>
+<h2 id="design-threats-clustering-and-spillovers">Design threats: clustering and spillovers</h2>
+<p>When randomization occurs by school, village, workplace or household, outcomes within units may be correlated. Treating each person as independent produces exaggerated precision. The relevant standard errors often need cluster-level adjustments, and a small number of clusters may require randomization inference or specialized corrections. Treatment can spill from recipients to controls through conversation, competition or shared resources; contamination changes the estimand. Effects may also depend on whether a program is offered to a few individuals or rolled out universally. Such equilibrium effects are outside the reach of a simple two-arm comparison unless the design explicitly varies saturation.</p>
+<h2 id="behavioral-welfare-and-external-validity">Behavioral welfare and external validity</h2>
+<p>Observed take-up is a behavior, not an unambiguous welfare measure. A program might encourage savings while increasing overdraft penalties among cash-constrained people. Welfare analysis should measure final resources, fees, autonomy, misunderstanding, mental health and distribution of effects, not only successful enrollment. Results from a short experiment with one bank and incentive schedule may not transport to another country or institution. Market experience can also change treatment effects over time; List’s <a href="https://doi.org/10.1162/00335530360535144" target="_blank" rel="noopener noreferrer">2003 study</a> of endowment anomalies illustrates why context matters. The <a href="/concepts/behavioral-welfare/">behavioral welfare</a> and <a href="/concepts/external-validity/">external validity</a> pages expand these issues.</p>
+<h2 id="exercises-and-design-checklist">Exercises and design checklist</h2>
+<p><strong>Exercise 1.</strong> Compute the experimental uptake difference: <span class="math-inline">\(0.62-0.50=0.12\)</span>. <strong>Exercise 2.</strong> Under independent Bernoulli sampling, is a <span class="math-inline">\(0.12\)</span> difference distinguishable from zero at a rough 5% normal threshold? <strong>Solution:</strong> <span class="math-inline">\(0.12/.04928\approx2.44\)</span>, so yes under this calculation, subject to design assumptions. <strong>Exercise 3.</strong> Why might assigning villages but analyzing independent people overstate precision? <strong>Solution:</strong> within-village outcomes share shocks and networks. <strong>Exercise 4.</strong> What else is required to claim the mechanism is reduced present bias? <strong>Solution:</strong> evidence isolating present bias from attention, beliefs and constraints.</p>
+<h2 id="primary-source-and-reporting-boundary">Primary source and reporting boundary</h2>
+<p><a href="https://doi.org/10.1016/S1573-4471(07)04061-2" target="_blank" rel="noopener noreferrer">Duflo, Glennerster and Kremer (2007)</a> is a methodological research toolkit; <a href="https://doi.org/10.1162/00335530360535144" target="_blank" rel="noopener noreferrer">List (2003)</a> is an example of field evidence on economic choice. The hypothetical savings trial above is not drawn from either dataset. Related Nobel material includes <a href="/years/2002/">2002</a>, <a href="/years/2017/">2017</a> and <a href="/years/2019/">2019</a>. A publication-ready trial must provide a protocol, sampling frame, attrition analysis, pre-analysis plan, ethics review as appropriate, and reproducible data and code.</p>
+<h2 id="further-applications-and-identification-safeguards">Further applications and identification safeguards</h2>
+<h3 id="extension-designing-a-factorial-test-of-mechanism">Extension: designing a factorial test of mechanism</h3>
+<p>Imagine a two-by-two design that randomizes whether a message is a reminder and whether it contains a peer-comparison statement. Four groups permit separate estimation of each component and an interaction, rather than attributing the whole effect of a bundled message to social norms. The design requires enough units per arm, a predeclared outcome and clear randomization procedures. If different arms change both information and perceived surveillance, the interaction estimate still does not isolate a unique psychological mechanism. Researchers can ask participants about beliefs, but post-treatment survey responses may themselves be shaped by the intervention. Distinguishing psychological pathways requires triangulation with design manipulations and behavioral outcomes.</p>
+<h3 id="extension-reporting-a-credible-result">Extension: reporting a credible result</h3>
+<p>A reproducible study should release or document the assignment algorithm, inclusion criteria, treatment delivery records, original outcome definition and treatment dates. Outcomes measured after selective attrition require bounds or justified missing-data assumptions. If researchers test many behavioral endpoints, unadjusted significance thresholds can yield false positives; pre-analysis plans and multiplicity-aware reporting improve interpretation. Ethical constraints matter: a messaging experiment involving debts or welfare eligibility should not mislead people about legal rights. Policy transport demands replication in diverse settings and measurement of costs, distribution and unintended responses. A statistically significant twelve-point take-up effect can be valuable, but by itself it does not establish increased long-run welfare or a universal behavioral law.</p>
+<h3 id="additional-diagnostic-check">Additional diagnostic check</h3>
+<p>Randomization-based confidence intervals also depend on the implementation and finite sample. If one hundred people form each treatment group but entire neighborhoods are assigned together, using the nominal individual sample size will exaggerate precision. Analysts should record the randomization unit at design time, assess possible spillovers, and report which treatment contrast was prespecified. A null effect may be informative if compliance and measurement were strong, but a noisy small trial cannot establish that a behavioral mechanism is absent everywhere. Study quality is not proportional to the number of statistically significant endpoints.</p>
+<h2 id="related-concepts-and-study-path">Related concepts and study path</h2>
+<p><a href="/concepts/randomized-controlled-trial/">randomized controlled trial</a> · <a href="/concepts/cluster-randomization/">cluster randomization</a> · <a href="/concepts/external-validity/">external validity</a> · <a href="/concepts/behavioral-welfare/">behavioral welfare</a> · <a href="/concepts/endowment-effect/">endowment effect</a></p>
+<p>See also the linked Nobel chapter manuscripts in the source discussion. Read the theoretical assumptions before applying a worked numerical result to policy.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/behavioral-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral welfare economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/external-validity/"><span class="related-tag">RELATED CONCEPT</span><strong>External validity, transportability, and scaling economic evidence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/randomized-controlled-trial/"><span class="related-tag">RELATED CONCEPT</span><strong>Randomized controlled trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cluster-randomization/"><span class="related-tag">RELATED CONCEPT</span><strong>Cluster-randomized trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#from-a-behavioral-hypothesis-to-a-research-design" class="toc-level-2">From a behavioral hypothesis to a research design</a><a href="#potential-outcomes-and-the-treatment-contrast" class="toc-level-2">Potential outcomes and the treatment contrast</a><a href="#numerical-illustration-and-uncertainty" class="toc-level-2">Numerical illustration and uncertainty</a><a href="#mechanism-tests-require-more-than-randomization" class="toc-level-2">Mechanism tests require more than randomization</a><a href="#design-threats-clustering-and-spillovers" class="toc-level-2">Design threats: clustering and spillovers</a><a href="#behavioral-welfare-and-external-validity" class="toc-level-2">Behavioral welfare and external validity</a><a href="#exercises-and-design-checklist" class="toc-level-2">Exercises and design checklist</a><a href="#primary-source-and-reporting-boundary" class="toc-level-2">Primary source and reporting boundary</a><a href="#further-applications-and-identification-safeguards" class="toc-level-2">Further applications and identification safeguards</a><a href="#extension-designing-a-factorial-test-of-mechanism" class="toc-level-3">Extension: designing a factorial test of mechanism</a><a href="#extension-reporting-a-credible-result" class="toc-level-3">Extension: reporting a credible result</a><a href="#additional-diagnostic-check" class="toc-level-3">Additional diagnostic check</a><a href="#related-concepts-and-study-path" class="toc-level-2">Related concepts and study path</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

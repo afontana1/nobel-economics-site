@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition and purpose. The ARCH Lagrange-multiplier test asks whether residual squared magnitude is forecastable from its own lags after a conditional-mean…">
+  <title>ARCH-LM tests | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/arch-model/">ARCH models</a><a class="sidebar-related" href="/concepts/garch-model/">GARCH</a><a class="sidebar-related" href="/concepts/volatility-clustering/">Volatility clustering</a><a class="sidebar-related" href="/concepts/conditional-variance-forecasting/">Conditional variance forecasting</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>ARCH-LM tests</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>ARCH-LM tests: diagnosing dependence in squared residuals</h1><p class="article-deck">Definition and purpose. The ARCH Lagrange-multiplier test asks whether residual squared magnitude is forecastable from its own lags after a conditional-mean…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-what-exactly-is-being-tested">1. What exactly is being tested?</a><a href="#2-a-complete-worked-lm-calculation">2. A complete worked LM calculation</a><a href="#3-why-a-sample-residual-can-fool-the-test">3. Why a sample residual can fool the test</a><a href="#4-from-diagnosis-to-a-proper-forecasting-exercise">4. From diagnosis to a proper forecasting exercise</a><a href="#5-exercises-with-answers">5. Exercises with answers</a><a href="#design-note-the-lm-regression-is-not-a-universal-residual-test">Design note: the LM regression is not a universal residual test</a><a href="#research-provenance-and-links">Research provenance and links</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition and purpose.</strong> The ARCH Lagrange-multiplier test asks whether residual squared magnitude is forecastable from its own lags after a conditional-mean equation has been estimated. A rejection suggests conditional variance dynamics or another form of residual-squared dependence. The test does not establish that ARCH is the correct parametric model, that returns are normal, or that volatility causally responds to a particular economic event.</p>
+<h2 id="1-what-exactly-is-being-tested">1. What exactly is being tested?</h2>
+<p>Fit a defensible conditional mean, for example <span class="math-inline">\(y_t=x_t&#x27;\gamma+\epsilon_t\)</span>, and retain residuals <span class="math-inline">\(\widehat\epsilon_t\)</span>. Under a conditional homoskedastic benchmark, <span class="math-inline">\(E[\epsilon_t^2\mid\mathcal F_{t-1}]=\sigma^2\)</span>, so conditional variance should not be forecastable from lagged squares. Engle’s auxiliary regression at lag order $q$ is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat\epsilon_t^2=a_0+\sum_{j=1}^{q}a_j\widehat\epsilon_{t-j}^2+u_t.
+\]</div>
+<p>With suitable regularity and the classical null, the LM statistic is <span class="math-inline">\(LM=T_*R^2\)</span>, where <span class="math-inline">\(T_*\)</span> is the number of observations <em>actually used in the auxiliary regression</em>, not automatically the original raw sample size. Under its conventional asymptotic calibration,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+LM=T_*R^2\ \overset{H_0}{\longrightarrow}\ \chi^2_q.
+\]</div>
+<p>The null restrictions <span class="math-inline">\(a_1=\cdots=a_q=0\)</span> jointly express absence of this specific lagged-squared-residual predictability. The relevant degrees of freedom are the number of tested lag coefficients. For estimated mean models, boundary complications, dependent observations, heavy tails, and other features may invalidate simple calibration; a parametric or block bootstrap may be more suitable in special cases. The hypothesis is not that <em>individual residuals</em> are uncorrelated, but that their squares fail to predict future squared residuals under this auxiliary design.</p>
+<h2 id="2-a-complete-worked-lm-calculation">2. A complete worked LM calculation</h2>
+<p>Suppose an entirely <strong>hypothetical</strong> return sample leaves <span class="math-inline">\(T_*=100\)</span> auxiliary-regression observations. An ARCH(2) regression delivers <span class="math-inline">\(R^2=0.085\)</span>. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+LM=100(0.085)=8.5.
+\]</div>
+<p>The reference 5% critical value for <span class="math-inline">\(\chi^2_2\)</span> is approximately <span class="math-inline">\(5.991\)</span>. Since <span class="math-inline">\(8.5&gt;5.991\)</span>, reject the homoskedastic no-ARCH null at that nominal level. For comparison, if the same <span class="math-inline">\(R^2\)</span> arose from only <span class="math-inline">\(T_*=50\)</span> observations, <span class="math-inline">\(LM=4.25\)</span> and would not exceed <span class="math-inline">\(5.991\)</span>. This does not demonstrate that the longer sample must have a stronger effect: the fabricated examples hold <span class="math-inline">\(R^2\)</span> fixed only to illustrate how sample size enters the test.</p>
+<p><strong>Second constructed case.</strong> At <span class="math-inline">\(q=1\)</span>, let <span class="math-inline">\(T_*=150\)</span> and <span class="math-inline">\(R^2=0.012\)</span>. Then <span class="math-inline">\(LM=1.8\)</span>, below the conventional 5% <span class="math-inline">\(\chi^2_1\)</span> cutoff <span class="math-inline">\(3.841\)</span>. Nonrejection means the particular test has not found sufficient evidence, not that the true conditional variance is constant. A small sample, a long volatility cycle, wrong lag length, or offsetting regimes may produce low power.</p>
+<h2 id="3-why-a-sample-residual-can-fool-the-test">3. Why a sample residual can fool the test</h2>
+<p>The data-generating mean matters. If an omitted predictable change in conditional mean is left in <span class="math-inline">\(\widehat\epsilon_t\)</span>, the squares may be correlated because the <em>mean</em> was misspecified. Similarly, seasonal residual patterns or a break in the unconditional variance can mimic an ARCH signature. Engle’s original testing motivation assumed a coherent regression residual under the null; this is not a license to feed raw nonstationary price levels into a residual-based ARCH diagnostic.</p>
+<p>Lag choice is substantive. Testing <span class="math-inline">\(q=1\)</span>, <span class="math-inline">\(q=5\)</span> and <span class="math-inline">\(q=20\)</span> without declaring the choice introduces specification search and multiple testing. Very large $q$ in a small sample wastes degrees of freedom; too small $q$ misses longer dependence. The test also assumes enough moments for its null approximation to be reliable; extremely heavy-tailed financial returns can create distorted rejection rates. Prewhitening or robustifying should be described and justified, not selected to generate a desired result.</p>
+<h2 id="4-from-diagnosis-to-a-proper-forecasting-exercise">4. From diagnosis to a proper forecasting exercise</h2>
+<p>A researcher may first use the residual correlogram and the LM regression to flag conditional variance dependence. Next estimate a candidate <a href="/concepts/arch-model/">ARCH model</a> or <a href="/concepts/garch-model/">GARCH model</a>, form standardized residuals <span class="math-inline">\(\widehat z_t=\widehat\epsilon_t/\sqrt{\widehat h_t}\)</span>, and recheck autocorrelation of their squares. This second diagnostic asks whether the proposed variance model has <em>absorbed</em> the predictable second moments. Neither an insignificant residual test nor a high in-sample log likelihood guarantees good future forecasts. Validate an actual rolling forecast and report both the distribution of variance errors and tail exceedances.</p>
+<p>If the intended use is inflation uncertainty, compare changes in monetary policy regimes and revisions to the series definition. If the intended use is daily equity returns, adjust for trading holidays and splits, then examine the effect of volatility asymmetry after negative returns. Separate these institutional aspects from the statistical rejection, because an auxiliary regression alone cannot identify their causal influence.</p>
+<h2 id="5-exercises-with-answers">5. Exercises with answers</h2>
+<p><strong>Exercise A.</strong> An ARCH(4) auxiliary regression has 240 usable observations and <span class="math-inline">\(R^2=0.05\)</span>. Find <span class="math-inline">\(LM\)</span>. <strong>Answer:</strong> <span class="math-inline">\(240(0.05)=12\)</span>. Compare this with the appropriate <span class="math-inline">\(\chi^2_4\)</span> reference cutoff rather than a <span class="math-inline">\(\chi^2_1\)</span> cutoff; at 5%, <span class="math-inline">\(9.488\)</span>, so reject under the conventional approximation.</p>
+<p><strong>Exercise B.</strong> You fit GARCH, and the lag-five ARCH-LM test on <em>standardized</em> residuals remains highly significant. What does that establish? <strong>Answer:</strong> Residual-squared dependence remains under the chosen test, so the variance model or its distributional assumptions need further examination. It does not identify which alternative model is best.</p>
+<p><strong>Exercise C.</strong> Why can <span class="math-inline">\(T_*R^2\)</span> differ from <span class="math-inline">\(TR^2\)</span>? <strong>Answer:</strong> Lags consume observations; missing values and mean-model estimation may reduce the usable auxiliary sample. The statistic uses the observations on which the auxiliary <span class="math-inline">\(R^2\)</span> was fitted.</p>
+<h2 id="design-note-the-lm-regression-is-not-a-universal-residual-test">Design note: the LM regression is not a universal residual test</h2>
+<p>In a regression with mean-model residuals, <span class="math-inline">\(LM=T_*R^2\)</span> is attractive because it is easy to calculate. But the auxiliary squares are estimated objects, and the asymptotic reference distribution relies on particular null and dependence assumptions. Consider a series with a sharp variance shift halfway through the sample and otherwise independent observations. The squared residuals form long blocks of low and high values; an ARCH-LM regression may produce a strong rejection despite no true short-memory autoregression of conditional variance within either period. That rejection is evidence against a constant-variance model for the pooled sample, not identification of Engle’s ARCH law.</p>
+<p><strong>Additional synthetic comparison.</strong> With <span class="math-inline">\(T_*=120\)</span> and an ARCH(3) auxiliary <span class="math-inline">\(R^2=0.10\)</span>, the LM statistic is 12. Using a nominal <span class="math-inline">\(\chi^2_3\)</span> 5% critical value of approximately 7.815, the simple test rejects. But if a researcher used lags 1 through 20 and reported only the most significant result, the nominal inference no longer describes the actual testing procedure. State the lag-selection rule and, where appropriate, use a joint specification strategy rather than unreported repeated searching.</p>
+<p>For a final check, take a fitted GARCH model and calculate <span class="math-inline">\(\widehat z_t^2-1\)</span>. The expected conditional value is zero under correct standardized second moments. A plot of this centered series and a residual-squared portmanteau diagnostic may reveal slow variation missed by a low-order ARCH-LM test. A negative finding still does not prove full conditional-distribution correctness: independently calibrated quantiles are an additional target when the downstream use is tail-risk regulation.</p>
+<h2 id="research-provenance-and-links">Research provenance and links</h2>
+<p>The LM idea is developed in <a href="https://doi.org/10.2307/1912773" target="_blank" rel="noopener noreferrer">Engle (1982)</a>; <a href="https://doi.org/10.1111/j.1540-6261.1993.tb05127.x" target="_blank" rel="noopener noreferrer">Engle and Ng (1993)</a> discuss related diagnostic approaches emphasizing asymmetry. See <a href="/concepts/volatility-clustering/">volatility clustering</a>, <a href="/concepts/conditional-variance-forecasting/">conditional variance forecasting</a>, and the <a href="/years/2003/">Engle–Granger Nobel chapter</a>. Test statistics here are synthetic and checked arithmetically, not evidence from Engle’s original sample. Specialist review is still required for nuisance-parameter and heavy-tail conditions in any particular application.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/arch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/garch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>GARCH</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/volatility-clustering/"><span class="related-tag">RELATED CONCEPT</span><strong>Volatility clustering</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/conditional-variance-forecasting/"><span class="related-tag">RELATED CONCEPT</span><strong>Conditional variance forecasting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-what-exactly-is-being-tested" class="toc-level-2">1. What exactly is being tested?</a><a href="#2-a-complete-worked-lm-calculation" class="toc-level-2">2. A complete worked LM calculation</a><a href="#3-why-a-sample-residual-can-fool-the-test" class="toc-level-2">3. Why a sample residual can fool the test</a><a href="#4-from-diagnosis-to-a-proper-forecasting-exercise" class="toc-level-2">4. From diagnosis to a proper forecasting exercise</a><a href="#5-exercises-with-answers" class="toc-level-2">5. Exercises with answers</a><a href="#design-note-the-lm-regression-is-not-a-universal-residual-test" class="toc-level-2">Design note: the LM regression is not a universal residual test</a><a href="#research-provenance-and-links" class="toc-level-2">Research provenance and links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

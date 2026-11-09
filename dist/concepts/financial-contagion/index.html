@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Financial contagion is the propagation of a disturbance from one financial institution, market or funding location to another through economic or contractual…">
+  <title>Financial contagion | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/systemic-risk/">Systemic risk</a><a class="sidebar-related" href="/concepts/interbank-network-clearing/">Interbank network clearing</a><a class="sidebar-related" href="/concepts/liquidity-transformation/">Liquidity transformation</a><a class="sidebar-related" href="/concepts/bank-resolution/">Bank resolution</a><a class="sidebar-related" href="/concepts/credit-crunch/">Credit crunches</a><a class="sidebar-related" href="/years/2022/">2022 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Financial contagion</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Financial contagion: interbank links, fire sales and funding cascades</h1><p class="article-deck">Financial contagion is the propagation of a disturbance from one financial institution, market or funding location to another through economic or contractual…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-and-how-it-differs-from-common-exposure">1. Definition and how it differs from common exposure</a><a href="#2-balance-sheets-and-a-direct-credit-transmission-mechanism">2. Balance sheets and a direct-credit transmission mechanism</a><a href="#3-price-mediated-losses-and-collateral-feedback">3. Price-mediated losses and collateral feedback</a><a href="#4-solved-numerical-cases-and-interpretation">4. Solved numerical cases and interpretation</a><a href="#5-failure-cases-and-policy-boundaries">5. Failure cases and policy boundaries</a><a href="#6-evidence-identification-and-validation-design">6. Evidence, identification and validation design</a><a href="#7-assessment-problems-and-worked-solutions">7. Assessment problems and worked solutions</a><a href="#8-sources-reproducibility-and-connected-learning">8. Sources, reproducibility and connected learning</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-and-how-it-differs-from-common-exposure">1. Definition and how it differs from common exposure</h2>
+<p>Financial contagion is the propagation of a disturbance from one financial institution, market or funding location to another through economic or contractual connections. A common recession that independently damages all banks is <strong>not</strong> proof of contagion. Nor must contagion be a literal chain of insolvencies. It can transmit through a wholesale funding freeze, forced sale of assets, changing collateral margins, depositor information and settlement delays. Mechanisms can coexist and create feedback loops.</p>
+<p>Allen and Gale (2000) examine how interregional interbank claims can insure against local liquidity shocks and also transmit a disruption. Their insight is not the simple claim that every extra connection is dangerous: the completeness and configuration of the network affect how losses are shared. Later clearing-network work, fire-sale models and modern empirical studies add different frictions. A careful manuscript should state which connections are modeled and which remain outside its scope.</p>
+<h2 id="2-balance-sheets-and-a-direct-credit-transmission-mechanism">2. Balance sheets and a direct-credit transmission mechanism</h2>
+<p>Suppose bank A promises bank B <span class="math-inline">\(L_{AB}\)</span> at date one. Let recoverable external assets of A be <span class="math-inline">\(x_A\)</span> and A’s other senior claims be <span class="math-inline">\(s_A\)</span>. If the contract is unsecured, pro-rata and on the same priority rung, B’s recovery is a fraction of total estate distributions rather than automatically the first dollars paid. For a one-creditor demonstration with no other claims, B’s payment from A is <span class="math-inline">\(p_A=\min(L_{AB},x_A)\)</span>. B’s asset value and solvency consequently depend on the receipts from A:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_B=x_B+p_A-D_B,
+\]</div>
+<p>where <span class="math-inline">\(x_B\)</span> is B’s independently recoverable asset value and <span class="math-inline">\(D_B\)</span> its obligations. When <span class="math-inline">\(E_B&lt;0\)</span>, B cannot repay every creditor in full under the toy waterfall. This is <strong>contractual contagion</strong>, because a decline in A’s recoverable estate lowers B’s receipts. The equation by itself says nothing about the counterfactual losses faced by households unless B contracts credit or delays payment.</p>
+<p>For several nodes, reciprocal obligations require a simultaneous clearing solution rather than sequentially picking which bank fails first. Double counting can arise when a balance-sheet analyst treats a claim on a bank as an independent real asset even though it is simultaneously a liability elsewhere in the same system. The correct consolidated economic loss starts with external assets and the costs of liquidation, while network claims redistribute losses among claimants.</p>
+<h2 id="3-price-mediated-losses-and-collateral-feedback">3. Price-mediated losses and collateral feedback</h2>
+<p>Consider banks that hold the same illiquid security. Bank A sells $s$ units to satisfy margin calls, moving the price according to <span class="math-inline">\(P(s)=P_0-\lambda s\)</span> over a limited local range where <span class="math-inline">\(P(s)\)</span> remains nonnegative. Bank B marks its <span class="math-inline">\(h_B\)</span> securities to this lower price, causing an accounting loss <span class="math-inline">\(h_B\lambda s\)</span>. If B then faces a leverage constraint it may sell more, increasing $s$ and causing further markdowns. The relation describes a local teaching approximation, not an empirical market-impact law valid for large sales.</p>
+<p>One can express a simplified feedback as <span class="math-inline">\(s=s_0+\phi(P_0-P(s))\)</span>, yielding <span class="math-inline">\(s=s_0/(1-\phi\lambda)\)</span> when <span class="math-inline">\(\phi\lambda&lt;1\)</span>. The denominator shows amplification. If <span class="math-inline">\(\phi\lambda\geq1\)</span>, the linear approximation does not possess a stable finite positive solution; it is <strong>not</strong> a theorem that real asset prices must literally become infinite or negative. Market depth, circuit breakers, asset substitutions and regulation bound the applicable region.</p>
+<h2 id="4-solved-numerical-cases-and-interpretation">4. Solved numerical cases and interpretation</h2>
+<p><strong>Case A — propagation through a promise.</strong> A owes B 8 monetary units and, absent a shock, has 9 available for that claim. B has independent resources of 1 and owes its creditors 8. Normally B receives 8, holds resources 9 and meets its promises. After A’s external recovery falls to 5, B receives 5; B then holds only <span class="math-inline">\(1+5=6\)</span> and faces a shortfall of 2. The additional B loss is not another independent real-economy shock; it is partly the distribution of A’s lost assets through a contractual network.</p>
+<p><strong>Case B — funding feedback.</strong> Let first-round sales be <span class="math-inline">\(s_0=10\)</span>, price-impact slope <span class="math-inline">\(\lambda=0.02\)</span> and balance-sheet reaction <span class="math-inline">\(\phi=15\)</span>. Then <span class="math-inline">\(\phi\lambda=0.30\)</span> and total sales in the local linear model are <span class="math-inline">\(s=10/(1-0.30)=14.2857\)</span>. Price declines by <span class="math-inline">\(0.02(14.2857)=0.285714\)</span> relative to its initial unit scale. With <span class="math-inline">\(\phi=50\)</span> the denominator becomes zero: abandon that local model and investigate binding nonlinear constraints.</p>
+<h2 id="5-failure-cases-and-policy-boundaries">5. Failure cases and policy boundaries</h2>
+<p>An informative design pairs the timing of a shock to one bank with <strong>pre-shock</strong> exposures at other institutions. Regress changes in creditor outcomes on preexisting contractual exposure, controlling for common holdings and location-specific demand. Pre-shock network centrality can itself reflect risk preferences, so exposure coefficients are not automatically causal. Alternative identification includes staggered regulatory changes, instrumented settlement-link shocks and high-frequency payment disruptions, each with different assumptions.</p>
+<p>Validate payment waterfalls at the legal-entity level and distinguish bank subsidiaries from consolidated parent companies. Record maturity, collateral, netting sets, ranking of insured deposits and liquidity facilities. Test spillovers to nonbank lenders and borrowers, and report when contagion estimates are sensitive to mark-to-market conventions or the choice of market price proxy. Simulation of network cascades should be labeled scenario analysis unless real exposure data and an uncertainty model support statistical inference.</p>
+<h2 id="6-evidence-identification-and-validation-design">6. Evidence, identification and validation design</h2>
+<p><strong>Exercise 1.</strong> Bank A promises B 12 but recovers only 7. B has external assets of 4 and obligations of 13. What is its shortfall? <strong>Solution:</strong> B’s resources are <span class="math-inline">\(7+4=11\)</span>, so the shortfall is 2.</p>
+<p><strong>Exercise 2.</strong> In the fire-sale feedback model <span class="math-inline">\(s_0=6\)</span>, <span class="math-inline">\(\lambda=0.01\)</span>, <span class="math-inline">\(\phi=20\)</span>. Compute $s$. <strong>Solution:</strong> <span class="math-inline">\(s=6/(1-0.2)=7.5\)</span>; the local price change is <span class="math-inline">\(0.075\)</span>.</p>
+<p><strong>Exercise 3.</strong> Why could a direct-exposure event study confuse contagion with common risk? <strong>Solution:</strong> banks lending to A may also own A’s industry assets. Their losses can arrive from those common holdings even if A pays every contractual claim; preexisting asset overlap and event timing must be examined.</p>
+<h2 id="7-assessment-problems-and-worked-solutions">7. Assessment problems and worked solutions</h2>
+<p>Direct exposures can diversify a shock across many creditors and sometimes reduce the probability that any one bank fails. The same network may be more or less robust depending on external capital buffers, the direction of obligations, claim seniority, and default costs. A complete network is not unconditionally safer than an incomplete one under arbitrary models, shock distributions or market-price channels. Contracts with collateral, netting and central clearing can change the direction of transmission.</p>
+<p>Evidence of contemporaneous stock-price declines at connected banks does not alone prove contagion. They may share borrowers or react to the same macroeconomic announcement. Payment-system data reveal settlement failures but may miss off-balance-sheet exposures and rehypothecated collateral. Crisis policy can interrupt one path while worsening a different incentive; government guarantees may reduce immediate runs but encourage correlated portfolio choices later.</p>
+<h2 id="8-sources-reproducibility-and-connected-learning">8. Sources, reproducibility and connected learning</h2>
+<ul>
+<li><strong>Primary research or institutional reference:</strong> <a href="https://doi.org/10.1086/262109" target="_blank" rel="noopener noreferrer">Allen and Gale (2000), Financial Contagion</a>. Research lineage or institutional standard checked against an accessible publication record; the worked numerical cases above are newly constructed teaching illustrations, not estimates reported in the original work.</li>
+<li><strong>Source-scope note:</strong> Allen–Gale is the original interregional liquidity-sharing model. The bilateral credit arithmetic and linear fire-sale feedback are independently constructed extensions; neither should be attributed as a literal numerical example from their 2000 article.</li>
+<li><strong>Nobel manuscript:</strong> <a href="/years/2022/">Related Nobel research chapter</a>.</li>
+<li><strong>Related articles:</strong> <a href="/concepts/systemic-risk/">systemic risk</a>; <a href="/concepts/interbank-network-clearing/">interbank network clearing</a>; <a href="/concepts/liquidity-transformation/">liquidity transformation</a>; <a href="/concepts/bank-resolution/">bank resolution</a>; <a href="/concepts/credit-crunch/">credit crunch</a>. These pages use complementary assumptions and should not be mistaken for interchangeable theories.</li>
+</ul>
+<p><strong>Editorial status (v4.7):</strong> This article is a substantive first-pass teaching manuscript and is <strong>not peer-reviewed</strong>. The cited publication record and selected constructed arithmetic have been checked; full original-paper proof replication, causal-effect verification, external validity, legal implementation details, and independently audited data remain open. No hypothetical balance sheet, probability or parameter reported above is intended as an observation of a specific bank.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/systemic-risk/"><span class="related-tag">RELATED CONCEPT</span><strong>Systemic risk</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/interbank-network-clearing/"><span class="related-tag">RELATED CONCEPT</span><strong>Interbank network clearing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/liquidity-transformation/"><span class="related-tag">RELATED CONCEPT</span><strong>Liquidity transformation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bank-resolution/"><span class="related-tag">RELATED CONCEPT</span><strong>Bank resolution</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2022/"><span class="related-tag">NOBEL YEAR · 2022</span><strong>Banks and financial crises</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-and-how-it-differs-from-common-exposure" class="toc-level-2">1. Definition and how it differs from common exposure</a><a href="#2-balance-sheets-and-a-direct-credit-transmission-mechanism" class="toc-level-2">2. Balance sheets and a direct-credit transmission mechanism</a><a href="#3-price-mediated-losses-and-collateral-feedback" class="toc-level-2">3. Price-mediated losses and collateral feedback</a><a href="#4-solved-numerical-cases-and-interpretation" class="toc-level-2">4. Solved numerical cases and interpretation</a><a href="#5-failure-cases-and-policy-boundaries" class="toc-level-2">5. Failure cases and policy boundaries</a><a href="#6-evidence-identification-and-validation-design" class="toc-level-2">6. Evidence, identification and validation design</a><a href="#7-assessment-problems-and-worked-solutions" class="toc-level-2">7. Assessment problems and worked solutions</a><a href="#8-sources-reproducibility-and-connected-learning" class="toc-level-2">8. Sources, reproducibility and connected learning</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

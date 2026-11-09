@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="The Institutional Analysis and Development (IAD) framework, developed by Elinor Ostrom and collaborators, organizes the study of how people interact under…">
+  <title>Institutional Analysis and Development | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/polycentric-governance/">Polycentric governance</a><a class="sidebar-related" href="/concepts/institutions/">Institutions</a><a class="sidebar-related" href="/years/2009/">2009 Nobel chapter</a><a class="sidebar-related" href="/years/1993/">1993 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Institutional Analysis and Development</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Institutional Analysis and Development: rules in action</h1><p class="article-deck">The Institutional Analysis and Development (IAD) framework, developed by Elinor Ostrom and collaborators, organizes the study of how people interact under…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#what-the-framework-studies">What the framework studies</a><a href="#the-elements-of-an-action-situation">The elements of an action situation</a><a href="#a-small-collective-resource-game">A small collective-resource game</a><a href="#worked-example-1-a-monitoring-and-sanction-rule">Worked example 1: a monitoring-and-sanction rule</a><a href="#worked-example-2-a-voting-rule-changes-aggregation">Worked example 2: a voting rule changes aggregation</a><a href="#diagnostic-workflow-and-empirical-evidence">Diagnostic workflow and empirical evidence</a><a href="#institutional-complementarity-and-limits">Institutional complementarity and limits</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-worked-solutions">Exercises and worked solutions</a><a href="#editorial-status-and-provenance">Editorial status and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="what-the-framework-studies">What the framework studies</h2>
+<p>The <strong>Institutional Analysis and Development (IAD) framework</strong>, developed by Elinor Ostrom and collaborators, organizes the study of how people interact under rules and physical and social conditions. Its central unit is an <strong>action situation</strong>: participants occupy positions, choose actions, observe information, face costs and benefits, and generate outcomes. IAD is a diagnostic framework, not a single predictive equation or a claim that every community should govern itself without a state. See <a href="/concepts/polycentric-governance/">polycentric governance</a>, <a href="/concepts/institutions/">institutions</a> and the <a href="/years/2009/">2009 Nobel chapter</a>.</p>
+<p>One reason for IAD’s value is that abstract categories such as private ownership, regulation and community management can hide crucial variation. Two irrigation systems may both be classified as collective property yet differ in membership rules, turn-taking, monitoring, graduated sanctions, appeal procedures and resource ecology. A well-defined action situation describes these details so comparison becomes possible. Ostrom’s 2011 overview lays out the framework and its relation to broader social-ecological analysis; her 1990 book examined institutions for governing common-pool resources.</p>
+<h2 id="the-elements-of-an-action-situation">The elements of an action situation</h2>
+<p>Identify who participates, what positions they hold, which actions are allowed, what results are feasible, how actions combine to produce results, what participants know, how benefits and costs are assigned, and which actions are costly. Rules can be classified by the dimension they govern: boundary rules determine entry, position rules define roles, choice rules list permissible actions, aggregation rules specify how decisions are made, information rules govern observability, payoff rules assign rewards or penalties, and scope rules constrain possible outcomes.</p>
+<p>Physical properties and community characteristics interact with these rules. A fishery with a mobile stock and imperfect detection is unlike a canal with observable water flow. Shared norms and trust can change compliance and monitoring costs. An analysis should therefore describe the biophysical environment, the attributes of community, and rules-in-use before presenting an equilibrium. Formal rules on paper are not necessarily rules actually followed.</p>
+<h2 id="a-small-collective-resource-game">A small collective-resource game</h2>
+<p>Consider two households harvesting from a local resource. Each chooses <strong>conserve</strong> © or <strong>overharvest</strong> (H). Hypothetical annual payoffs are <span class="math-inline">\((4,4)\)</span> under <span class="math-inline">\((C,C)\)</span>; <span class="math-inline">\((6,1)\)</span> when the first overharvests alone; <span class="math-inline">\((1,6)\)</span> for the reverse; and <span class="math-inline">\((2,2)\)</span> when both overharvest. The payoff comparison shows that H strictly dominates C for each household: against C it gives 6 instead of 4, and against H it gives 2 instead of 1. The noncooperative equilibrium is <span class="math-inline">\((H,H)\)</span>, despite <span class="math-inline">\((C,C)\)</span> yielding higher total payoff, 8 rather than 4.</p>
+<p>The complete illustrative normal form, with the row player choosing first and the column player second, is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{array}{c|cc}
+ &amp; C &amp; H \\
+\hline
+C &amp; (4,4) &amp; (1,6) \\
+H &amp; (6,1) &amp; (2,2)
+\end{array}
+\]</div>
+<p>The Nash equilibrium follows from checking each player’s best response in both columns or rows; the matrix itself contains no assumption about an actual fishery’s biology.</p>
+<p>The model does not prove that all common-pool resources are overused. In repeated interaction, local enforcement and trustworthy monitoring can change the feasible payoffs. IAD asks which operational rules create a credible path to the higher-payoff outcome rather than simply assigning one management label to a community. One should not confuse the two-household dilemma with the full complexity of fisheries, aquifers or forests.</p>
+<h2 id="worked-example-1-a-monitoring-and-sanction-rule">Worked example 1: a monitoring-and-sanction rule</h2>
+<p>Suppose an agreed conservation rule is observed with probability <span class="math-inline">\(q=0.75\)</span>, and a detected unilateral overharvester pays sanction <span class="math-inline">\(F=4\)</span> units. Against a conserving partner, the expected payoff from H is <span class="math-inline">\(6-0.75(4)=3\)</span>, less than the 4 from C. Against an overharvesting partner, the expected payoff from H is <span class="math-inline">\(2-3=-1\)</span>, less than the 1 from C. If monitoring and enforcement are credible, C now strictly dominates H. But if sanctions are imposed selectively or detection drops below 0.5, the unilateral temptation against C may remain: <span class="math-inline">\(6-4q&gt;4\)</span> when <span class="math-inline">\(q&lt;0.5\)</span>.</p>
+<p>The sanction is not automatically a social benefit: any fines are transfers unless collection consumes resources or the sanction destroys value. Monitoring also costs real effort. A full welfare comparison would subtract administration costs and include how households divide the cost of enforcement. A rule may discourage overharvesting while reducing participation if imposed without consent or if members cannot challenge mistaken penalties.</p>
+<h2 id="worked-example-2-a-voting-rule-changes-aggregation">Worked example 2: a voting rule changes aggregation</h2>
+<p>Three households must choose whether to repair a canal at cost 9 shared equally. Each expects benefit 5 if repaired, so net benefit is <span class="math-inline">\(5-3=2\)</span> per household and aggregate net benefit is <span class="math-inline">\(15-9=6\)</span>. With simple majority and truthful votes, at least two yes votes authorize repair. If instead one household has veto power, a perceived private cost or conflicting right may block a project with aggregate positive payoff. The difference arises from aggregation and payoff rules, not necessarily from differences in physical technology. If expected benefits were <span class="math-inline">\((8,5,1)\)</span> while each pays 3, household 3 would rationally reject the project under a unanimity rule even though total net surplus is 5.</p>
+<p>Simple voting models conceal strategic reporting and commitment problems: households may misstate benefits or not pay after repair. The analyst should document the order of decisions, whether contribution is enforceable, and whether voice in decisions is equal. Different institutional arrangements can therefore be evaluated against an explicit set of outcomes and equity criteria.</p>
+<h2 id="diagnostic-workflow-and-empirical-evidence">Diagnostic workflow and empirical evidence</h2>
+<p>A practical investigation starts with a clearly bounded problem and a map of actors. Interviews, meeting records, enforcement logs, ecological measurements and contractual texts can reveal the rules-in-use. Researchers then map repeated action situations and trace feedback: successful cooperation can increase trust, while unaddressed violations can undermine it. A framework is useful for organizing hypotheses, but identification still needs a research design. Self-selected successful communities are not a random sample of institutional designs; failures may have disappeared from the archive.</p>
+<p>Measurement should include resource conditions, variation in participation, distribution of sanctions, dispute outcomes and transaction costs. It is risky to regard attendance at meetings as full inclusion when poorer users lack the time or legal standing to attend. Similarly, a high rule-compliance rate could reflect fear rather than legitimacy. Long-run sustainability should be evaluated with physical stock measures, not just user satisfaction.</p>
+<h2 id="institutional-complementarity-and-limits">Institutional complementarity and limits</h2>
+<p>Local rules may depend on national courts recognizing communal tenure, regional ecological information or funds for infrastructure. Polycentric systems can place decisions at different scales, but overlapping mandates may generate disputes. A diagnosis must identify which level can actually make or enforce each decision. Rule changes often interact: expanding membership without changing voting thresholds can shift participation, and stricter sanctions without better information can punish innocent users. The framework does not supply a universal best solution for such combinations.</p>
+<p>A failure case is copying a reported success while ignoring the characteristics of its resource. A second is adding a heavy monetary sanction when users have unequal ability to pay. A third is treating formal rules as determinants of outcomes without examining practical enforcement. IAD’s real contribution is to make these explanatory variables legible and comparable rather than assuming identical incentives across groups and places.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1111/j.1541-0072.2010.00394.x" target="_blank" rel="noopener noreferrer">Ostrom (2011), <em>Background on the Institutional Analysis and Development Framework</em></a>: overview of framework elements and related research.</li>
+<li><a href="https://doi.org/10.1017/CBO9780511807763" target="_blank" rel="noopener noreferrer">Ostrom, <em>Governing the Commons</em> (1990)</a>: original comparative focus on collective-action institutions.</li>
+<li><a href="https://doi.org/10.1257/aer.100.3.641" target="_blank" rel="noopener noreferrer">Ostrom (2010), <em>Beyond Markets and States</em></a>: scale, complexity and polycentric governance context.</li>
+</ul>
+<h2 id="exercises-and-worked-solutions">Exercises and worked solutions</h2>
+<p><strong>Exercise 1.</strong> In the original two-household game, is (C,C) a Nash equilibrium? <strong>Solution:</strong> No; either household can increase its payoff from 4 to 6 by choosing H unilaterally.</p>
+<p><strong>Exercise 2.</strong> With detection probability <span class="math-inline">\(q=0.4\)</span> and sanction <span class="math-inline">\(F=4\)</span>, calculate the expected payoff from unilateral H against C. <strong>Solution:</strong> <span class="math-inline">\(6-0.4(4)=4.4&gt;4\)</span>; conservation is not a best response.</p>
+<p><strong>Exercise 3.</strong> Identify one rule type involved when only property owners may attend a resource meeting. <strong>Solution:</strong> Primarily a boundary rule (entry eligibility); it may also imply unequal positions or voting rights requiring separate description.</p>
+<h2 id="editorial-status-and-provenance">Editorial status and provenance</h2>
+<p><strong>Version 5.2, unreviewed teaching manuscript (9 November 2026).</strong> All numerical examples are hypothetical teaching constructions, not measured historical observations or results replicated from the cited publications. References support the research question and attribution; checking publisher records is not a full paper audit. Independent scholarly, historical-data and mathematical review is required before treating this article as authoritative.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/polycentric-governance/"><span class="related-tag">RELATED CONCEPT</span><strong>Polycentric governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/institutions/"><span class="related-tag">RELATED CONCEPT</span><strong>Institutions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2009/"><span class="related-tag">NOBEL YEAR · 2009</span><strong>Economic governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1993/"><span class="related-tag">NOBEL YEAR · 1993</span><strong>Economic history using theory and quantitative methods</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#what-the-framework-studies" class="toc-level-2">What the framework studies</a><a href="#the-elements-of-an-action-situation" class="toc-level-2">The elements of an action situation</a><a href="#a-small-collective-resource-game" class="toc-level-2">A small collective-resource game</a><a href="#worked-example-1-a-monitoring-and-sanction-rule" class="toc-level-2">Worked example 1: a monitoring-and-sanction rule</a><a href="#worked-example-2-a-voting-rule-changes-aggregation" class="toc-level-2">Worked example 2: a voting rule changes aggregation</a><a href="#diagnostic-workflow-and-empirical-evidence" class="toc-level-2">Diagnostic workflow and empirical evidence</a><a href="#institutional-complementarity-and-limits" class="toc-level-2">Institutional complementarity and limits</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-worked-solutions" class="toc-level-2">Exercises and worked solutions</a><a href="#editorial-status-and-provenance" class="toc-level-2">Editorial status and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

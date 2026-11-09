@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="In ordinary complete-information Nash equilibrium, each player is modeled as knowing the payoff functions and available strategies. Real bidders may know their…">
+  <title>Bayesian Nash equilibrium | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/nash-equilibrium/">Nash equilibrium</a><a class="sidebar-related" href="/concepts/mechanism-design/">Mechanism design</a><a class="sidebar-related" href="/concepts/screening/">Screening</a><a class="sidebar-related" href="/concepts/winners-curse/">Winner&#39;s curse</a><a class="sidebar-related" href="/concepts/signaling/">Signaling</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Bayesian Nash equilibrium</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Bayesian Nash equilibrium: strategic choice with private information</h1><p class="article-deck">In ordinary complete-information Nash equilibrium, each player is modeled as knowing the payoff functions and available strategies. Real bidders may know their…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-from-uncertain-facts-to-strategic-types">1. From uncertain facts to strategic types</a><a href="#2-solved-example-a-the-first-price-sealed-bid-auction">2. Solved example A: the first-price sealed-bid auction</a><a href="#3-solved-example-b-bayesian-updating-changes-whether-entry-is-profitable">3. Solved example B: Bayesian updating changes whether entry is profitable</a><a href="#4-incentive-constraints-and-a-general-equilibrium-construction">4. Incentive constraints and a general equilibrium construction</a><a href="#5-empirical-interpretation-and-critical-cases">5. Empirical interpretation and critical cases</a><a href="#6-assessment-with-worked-solutions">6. Assessment with worked solutions</a><a href="#source-by-claim-map-and-provenance">Source-by-claim map and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-from-uncertain-facts-to-strategic-types">1. From uncertain facts to strategic types</h2>
+<p>In ordinary complete-information <a href="/concepts/nash-equilibrium/">Nash equilibrium</a>, each player is modeled as knowing the payoff functions and available strategies. Real bidders may know their valuations but not their rivals’; insurers may know customer characteristics only through noisy observations; firms may privately know marginal costs. <strong>Bayesian games</strong> describe this asymmetry by specifying each player’s <em>type</em>, information and beliefs. A type may encode private costs, preferences, risk, information or feasibility constraints. <strong>Bayesian Nash equilibrium (BNE)</strong> requires the chosen action to be optimal <em>for each type</em>, given the distribution of other types and their equilibrium strategies.</p>
+<p>Represent a Bayesian game by players $N$, types <span class="math-inline">\(T_i\)</span>, actions <span class="math-inline">\(A_i\)</span>, common prior <span class="math-inline">\(p(t_1,\dots,t_n)\)</span> where appropriate, information revealed to each player, and payoffs <span class="math-inline">\(u_i(a_1,\dots,a_n;t_1,\dots,t_n)\)</span>. A strategy <span class="math-inline">\(s_i:T_i\to A_i\)</span> is a contingent map. For a finite-type game,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+s_i^*(t_i)\in\arg\max_{a_i\in A_i}\sum_{t_{-i}}p(t_{-i}\mid t_i)u_i(a_i,s_{-i}^*(t_{-i});t_i,t_{-i})
+\]</div>
+<p>for every positive-probability <span class="math-inline">\(t_i\)</span>. With continuous types, the sum becomes an integral. For mixed strategies, integrate over opponents’ randomized actions as well. The condition is <em>interim</em> optimality: the agent knows its own type but not everyone else’s. This differs from ex ante welfare, before the type draw, and ex post efficiency, after all types are known.</p>
+<p>Harsanyi’s papers (1967–68) formalized a crucial transformation: one can represent asymmetric information by an initial <strong>Nature</strong> move selecting types, followed by type-contingent strategies. In a common-prior model the player’s posterior is derived by Bayes’ rule; it is not an arbitrary convenient belief. The <a href="/years/1994/">1994 Nobel chapter</a> traces Harsanyi’s contribution.</p>
+<h2 id="2-solved-example-a-the-first-price-sealed-bid-auction">2. Solved example A: the first-price sealed-bid auction</h2>
+<p>Two risk-neutral bidders privately observe independent valuations <span class="math-inline">\(v_i\)</span> uniformly distributed on <span class="math-inline">\([0,100]\)</span>. The highest bidder gets one indivisible object and pays its own bid; the loser pays zero. Values are purely private: my payoff from winning depends on my value, not yours. Suppose the opponent uses a strictly increasing equilibrium bid function <span class="math-inline">\(b(v)\)</span>. If I with value $v$ bid as if I had value $z$, I win exactly when the rival value is below $z$, with probability <span class="math-inline">\(z/100\)</span>. My expected payoff is therefore</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Pi(z\mid v)=\big(v-b(z)\big)\frac{z}{100}.
+\]</div>
+<p>Guess a symmetric linear equilibrium <span class="math-inline">\(b(z)=\alpha z\)</span>. Differentiating gives <span class="math-inline">\(\partial\Pi/\partial z=(v-2\alpha z)/100\)</span>. For <span class="math-inline">\(z=v\)</span> to be the best response of every interior type, <span class="math-inline">\(\alpha=1/2\)</span>. Therefore <span class="math-inline">\(b(v)=v/2\)</span>. A direct alternative derivation lets a bidder submit bid $b$ against the other bidder’s candidate <span class="math-inline">\(v&#x27;/2\)</span>: winning probability is <span class="math-inline">\(2b/100\)</span> for <span class="math-inline">\(0\leq b\leq50\)</span>, giving</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Pi(b\mid v)=(v-b)\frac{2b}{100},\qquad \frac{\partial\Pi}{\partial b}=\frac{v-2b}{50}.
+\]</div>
+<p>Set the derivative to zero: <span class="math-inline">\(b=v/2\)</span>, with second derivative <span class="math-inline">\(-1/25&lt;0\)</span>. At the boundaries, bidding above 50 cannot improve the expected payoff, since it wins for sure but increases payment; bids below zero are disallowed. Hence the candidate is a best response, not merely a first-order solution.</p>
+<p>For value <span class="math-inline">\(v=80\)</span>, equilibrium bid 40 wins with probability <span class="math-inline">\(0.8\)</span> and expected surplus <span class="math-inline">\((80-40)(0.8)=32\)</span>. A deviation to 45 wins with probability <span class="math-inline">\(0.9\)</span> but yields <span class="math-inline">\((80-45)(0.9)=31.5\)</span>. These are <strong>synthetic</strong> numbers, not auction data. With $n$ symmetric independent uniform risk-neutral bidders the analogous formula is <span class="math-inline">\(b(v)=(n-1)v/n\)</span>; risk aversion, common values, reserve prices, bidder asymmetry or correlated information can change the equilibrium.</p>
+<h2 id="3-solved-example-b-bayesian-updating-changes-whether-entry-is-profitable">3. Solved example B: Bayesian updating changes whether entry is profitable</h2>
+<p>A potential entrant faces either a <strong>strong</strong> incumbent (probability <span class="math-inline">\(0.25\)</span>) or <strong>weak</strong> incumbent (<span class="math-inline">\(0.75\)</span>). Entering yields entrant payoff <span class="math-inline">\(-4\)</span> if strong and <span class="math-inline">\(+6\)</span> if weak; staying out pays zero. The posterior follows an information structure known to the entrant, and the incumbent’s response is already incorporated in these reduced-form payoffs.</p>
+<p>Without additional information, entry has expected payoff <span class="math-inline">\(0.25(-4)+0.75(6)=3.5&gt;0\)</span>; enter is optimal. Suppose the entrant sees a noisy report $R$, with <span class="math-inline">\(P(R\mid\text{strong})=0.8\)</span> and <span class="math-inline">\(P(R\mid\text{weak})=0.2\)</span>. Bayes’ rule gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(\text{strong}\mid R)=\frac{0.8(0.25)}{0.8(0.25)+0.2(0.75)}=\frac47\approx0.5714.
+\]</div>
+<p>The conditional expected payoff from entry is <span class="math-inline">\((4/7)(-4)+(3/7)(6)=2/7&gt;0\)</span>, so the entrant <em>still enters</em>. A common error is to treat signal accuracy <span class="math-inline">\(0.8\)</span> as the posterior probability that the incumbent is strong; prior odds matter. If instead the report were more diagnostic, with <span class="math-inline">\(P(R\mid\text{strong})=0.96\)</span> and <span class="math-inline">\(P(R\mid\text{weak})=0.04\)</span>, the posterior would be <span class="math-inline">\(0.24/(0.24+0.03)=8/9\)</span>, and entry payoff would be <span class="math-inline">\((8/9)(-4)+(1/9)(6)=-26/9&lt;0\)</span>: stay out after that report.</p>
+<p>This simple illustration is a <strong>Bayesian decision problem</strong> given reduced-form opponent behavior, not a full two-player BNE. To model a genuine BNE one must also specify incumbent types’ strategic responses and check <em>their</em> interim incentives; not every posterior decision calculation is a strategic equilibrium.</p>
+<h2 id="4-incentive-constraints-and-a-general-equilibrium-construction">4. Incentive constraints and a general equilibrium construction</h2>
+<p>In a direct mechanism, a type $t$ may send a report $r$, receive outcome <span class="math-inline">\(x(r)\)</span> and pay <span class="math-inline">\(p(r)\)</span>. If other agents’ behavior is already incorporated, truth telling requires</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[u(x(t),p(t);t)\mid t]\geq\mathbb E[u(x(r),p(r);t)\mid t]\quad\forall r.
+\]</div>
+<p>These are Bayesian incentive-compatibility constraints, the foundations of <a href="/concepts/mechanism-design/">mechanism design</a>, <a href="/concepts/screening/">screening</a> and revenue theory. They can be weaker than dominant-strategy constraints because the optimality comparison holds <em>in expectation</em> over others’ types rather than pointwise at every realization of their reports.</p>
+<p>BNE may be multiple. A bidder may use a mixed or discontinuous strategy if valuation atoms, reserve prices or information structures create ties. Continuous-type equilibrium arguments require care over supports, boundary conditions, and probabilities of tie events. A formula that is correct for uniformly distributed private values does <strong>not</strong> become a general formula for auctions.</p>
+<h2 id="5-empirical-interpretation-and-critical-cases">5. Empirical interpretation and critical cases</h2>
+<p>Estimating auction values from bids requires identifying or assuming bidders’ risk preferences, information, participation rules and the equilibrium mapping. Bid shading is compatible with many combinations of private values and beliefs. In procurement, bids can reflect uncertain common costs rather than purely private values, inducing <a href="/concepts/winners-curse/">winner’s curse</a> concerns. In insurance, selection of buyers into policies affects the distribution of privately observed types; a cross-section of premiums cannot reveal those types without further design.</p>
+<p>Field experiments that randomize the information bidders receive can help test informational responses, but their interpretation depends on whether signals are truly exogenous and whether rival strategies adapt. Posteriors can be estimated only with sufficient data and a defensible signal-generation model. Common priors are analytical discipline, not a declaration that real people have identical or correct beliefs. Behavioral departures from Bayesian updating matter, particularly in complex high-stakes settings.</p>
+<p>A related but different concept, <strong>perfect Bayesian equilibrium</strong>, imposes sequential optimality and restrictions on beliefs following histories, useful for <a href="/concepts/signaling/">signaling</a> and dynamic bargaining. Bayesian Nash equilibrium by itself is a static type-contingent best-response condition. See <a href="/concepts/subgame-perfect-equilibrium/">subgame-perfect equilibrium</a> for the different issue of credible contingent plans in dynamic games.</p>
+<h2 id="6-assessment-with-worked-solutions">6. Assessment with worked solutions</h2>
+<p><strong>Exercise 1.</strong> Under the two-bidder uniform model, find the expected payoff of value <span class="math-inline">\(v=50\)</span> in equilibrium. <strong>Solution:</strong> bid 25, win probability <span class="math-inline">\(0.5\)</span>, conditional surplus 25; expected payoff <span class="math-inline">\(12.5\)</span>. A bidder reporting <span class="math-inline">\(v=70\)</span> through bid 35 obtains <span class="math-inline">\((50-35)(0.7)=10.5\)</span>, below <span class="math-inline">\(12.5\)</span>.</p>
+<p><strong>Exercise 2.</strong> With <span class="math-inline">\(P(S)=0.2\)</span>, signal $R$ has likelihoods <span class="math-inline">\(P(R\mid S)=0.9\)</span>, <span class="math-inline">\(P(R\mid W)=0.3\)</span>. Compute <span class="math-inline">\(P(S\mid R)\)</span>. <strong>Solution:</strong> numerator <span class="math-inline">\(0.18\)</span> and denominator <span class="math-inline">\(0.18+0.24=0.42\)</span>, so posterior is <span class="math-inline">\(3/7\approx0.4286\)</span>; neither 0.9 nor 0.2 is correct after conditioning.</p>
+<p><strong>Exercise 3.</strong> Does the first-price shading formula <span class="math-inline">\(b(v)=v/2\)</span> hold for a second-price sealed-bid auction? <strong>Solution:</strong> no. With independent private values and quasilinear payoffs, bidding one’s valuation is weakly dominant in a conventional second-price auction; the winner pays the rival’s bid, not its own. Mechanism and payment rules are essential.</p>
+<h2 id="source-by-claim-map-and-provenance">Source-by-claim map and provenance</h2>
+<table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Reading route</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bayesian transformation and common-prior formulation</td>
+<td><a href="https://doi.org/10.1287/mnsc.14.3.159" target="_blank" rel="noopener noreferrer">Harsanyi (1967), <em>Management Science</em> 14, 159–182</a>; related Parts II–III (1968)</td>
+<td>Publisher metadata and abstract checked; full text not independently audited</td>
+</tr>
+<tr>
+<td>Theoretical information-economics context</td>
+<td><a href="https://www.nobelprize.org/prizes/economic-sciences/1994/summary/" target="_blank" rel="noopener noreferrer">1994 Nobel Prize</a></td>
+<td>Institutional source</td>
+</tr>
+<tr>
+<td>First-price shading and updating exercises</td>
+<td>Synthetic risk-neutral uniform-value model; elementary Bayes calculations</td>
+<td>Derived here and independently testable; no empirical replication implied</td>
+</tr>
+</tbody>
+</table>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mechanism-design/"><span class="related-tag">RELATED CONCEPT</span><strong>Mechanism design</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/screening/"><span class="related-tag">RELATED CONCEPT</span><strong>Screening</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/winners-curse/"><span class="related-tag">RELATED CONCEPT</span><strong>Winner&#39;s curse</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-from-uncertain-facts-to-strategic-types" class="toc-level-2">1. From uncertain facts to strategic types</a><a href="#2-solved-example-a-the-first-price-sealed-bid-auction" class="toc-level-2">2. Solved example A: the first-price sealed-bid auction</a><a href="#3-solved-example-b-bayesian-updating-changes-whether-entry-is-profitable" class="toc-level-2">3. Solved example B: Bayesian updating changes whether entry is profitable</a><a href="#4-incentive-constraints-and-a-general-equilibrium-construction" class="toc-level-2">4. Incentive constraints and a general equilibrium construction</a><a href="#5-empirical-interpretation-and-critical-cases" class="toc-level-2">5. Empirical interpretation and critical cases</a><a href="#6-assessment-with-worked-solutions" class="toc-level-2">6. Assessment with worked solutions</a><a href="#source-by-claim-map-and-provenance" class="toc-level-2">Source-by-claim map and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

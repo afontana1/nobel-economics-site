@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Two or more time series can each have a unit root yet possess a linear combination that is stationary. This is cointegration. It permits common…">
+  <title>Cointegration | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/cointegration-rank/">Cointegration rank</a><a class="sidebar-related" href="/concepts/spurious-regression/">Spurious regression</a><a class="sidebar-related" href="/concepts/granger-causality/">Granger causality</a><a class="sidebar-related" href="/concepts/unit-root/">Unit roots</a><a class="sidebar-related" href="/concepts/error-correction-model/">Error-correction models</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2011/">2011 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Cointegration</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Cointegration: a stationary long-run relation among nonstationary series</h1><p class="article-deck">Definition. Two or more time series can each have a unit root yet possess a linear combination that is stationary. This is cointegration. It permits common…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-a-constructive-derivation">1. A constructive derivation</a><a href="#2-cointegration-and-correction-of-disequilibrium">2. Cointegration and correction of disequilibrium</a><a href="#3-estimating-and-testing-a-long-run-relation">3. Estimating and testing a long-run relation</a><a href="#4-disturbances-breaks-and-noncausal-interpretation">4. Disturbances, breaks and noncausal interpretation</a><a href="#5-a-second-worked-counterexample">5. A second worked counterexample</a><a href="#6-solved-problems">6. Solved problems</a><a href="#additional-interpretation-common-trend-is-not-common-economic-cause">Additional interpretation: common trend is not common economic cause</a><a href="#sources-and-cross-references">Sources and cross-references</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Two or more time series can each have a unit root yet possess a linear combination that is stationary. This is <em>cointegration</em>. It permits common stochastic trends and a long-run equilibrium relation without requiring each level to return individually to a fixed average. Cointegration is a statistical property under explicit integration assumptions; it is not proof of an economic law or causal interaction.</p>
+<h2 id="1-a-constructive-derivation">1. A constructive derivation</h2>
+<p>Let <span class="math-inline">\(x_t=x_{t-1}+u_t\)</span>, where <span class="math-inline">\(u_t\)</span> is a stationary innovation with nonzero long-run variance. Thus <span class="math-inline">\(x_t\)</span> is integrated of order one, denoted <span class="math-inline">\(I(1)\)</span>, under the maintained assumptions. Now suppose <span class="math-inline">\(y_t=2x_t+v_t\)</span>, where <span class="math-inline">\(v_t\)</span> is stationary and <span class="math-inline">\(I(0)\)</span>. Both <span class="math-inline">\(x_t\)</span> and <span class="math-inline">\(y_t\)</span> are generally <span class="math-inline">\(I(1)\)</span>, but</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y_t-2x_t=v_t\sim I(0).
+\]</div>
+<p>With the vector <span class="math-inline">\(z_t=(y_t,x_t)&#x27;\)</span>, the cointegrating vector can be written <span class="math-inline">\(\beta=(1,-2)&#x27;\)</span>, satisfying <span class="math-inline">\(\beta&#x27;z_t=v_t\)</span>. Scaling the vector by any nonzero constant does not change the stationary span. Consequently a normalizing restriction such as fixing the coefficient on <span class="math-inline">\(y_t\)</span> to one is a convention, not a separately identified economic effect.</p>
+<p>The same two nonstationary variables need not be cointegrated. If <span class="math-inline">\(y_t=\sum_{s\le t}v_s\)</span> is an independent random walk unrelated to <span class="math-inline">\(x_t\)</span>, then for any nonzero linear combination <span class="math-inline">\(ay_t+bx_t\)</span>, the innovation variance remains positive under independent trends. Neither trend cancels: the proposed combination is also <span class="math-inline">\(I(1)\)</span>. Two graphs moving upward over the same decades therefore give no mathematical assurance of cointegration.</p>
+<h2 id="2-cointegration-and-correction-of-disequilibrium">2. Cointegration and correction of disequilibrium</h2>
+<p>The Engle–Granger representation theorem connects cointegration under suitable regularity conditions to an error-correction representation. A simple bivariate form is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta y_t=\lambda(y_{t-1}-2x_{t-1})+\delta\Delta x_t+e_t,\qquad\lambda&lt;0.
+\]</div>
+<p>If $y$ is above <span class="math-inline">\(2x\)</span>, the residual <span class="math-inline">\(y_{t-1}-2x_{t-1}\)</span> is positive; negative <span class="math-inline">\(\lambda\)</span> then reduces subsequent growth in $y$, holding the other terms constant. This corrects deviations <em>conditional on the specification</em>; adjustment can occur in $x$, in $y$, or in both. A long-run relation does not force a particular series to bear the burden of adjustment.</p>
+<p><strong>Constructed calculation.</strong> Set <span class="math-inline">\(x_{t-1}=10\)</span> and <span class="math-inline">\(y_{t-1}=23\)</span>, so disequilibrium is <span class="math-inline">\(23-2(10)=3\)</span>. With <span class="math-inline">\(\lambda=-0.25\)</span> and <span class="math-inline">\(\Delta x_t=0\)</span>, predicted <span class="math-inline">\(\Delta y_t=-0.75\)</span>. The next disequilibrium becomes <span class="math-inline">\(22.25-20=2.25\)</span>. In the deterministic simplification, the gap retains 75% of its previous magnitude each period. If the coefficient were positive, the gap would diverge rather than correct; that would undermine the stable interpretation.</p>
+<h2 id="3-estimating-and-testing-a-long-run-relation">3. Estimating and testing a long-run relation</h2>
+<p>An Engle–Granger two-step procedure begins by checking the integration properties of the candidate series. Regress one level on the other with appropriate deterministic terms, construct residuals, and use cointegration-specific residual unit-root critical values. <strong>Ordinary Dickey–Fuller critical values are generally inappropriate for residuals obtained from an estimated cointegrating regression.</strong> The distribution changes because the hypothesized relation was estimated first. The method is most straightforward for a single hypothesized relation and can be sensitive to normalization, deterministic trends and finite samples. A system approach using Johansen’s procedure handles multiple cointegrating vectors; see <a href="/concepts/cointegration-rank/">cointegration rank</a>.</p>
+<p>A large level-regression <span class="math-inline">\(R^2\)</span> alone is not validation, because independent stochastic trends can exhibit spuriously impressive fits. The <a href="/concepts/spurious-regression/">spurious-regression article</a> explains the problem. Cointegration should be combined with economic reasoning for the variables and the stochastic-trend structure. Wage–productivity, consumption–income, or related asset prices are candidate contexts, not automatic demonstrations.</p>
+<h2 id="4-disturbances-breaks-and-noncausal-interpretation">4. Disturbances, breaks and noncausal interpretation</h2>
+<p>A maintained cointegrating relation may change under technological shifts, taxation, policy regimes or measurement redesign. Structural breaks can cause conventional tests to miss a relation or to spuriously identify one, depending on the circumstances. Mixing nominal levels with deflated real series without accounting for common price trends can generate interpretive errors. Measurement error affects the estimated equilibrium and speed of adjustment. Some variables are near-integrated or trend-stationary rather than exact <span class="math-inline">\(I(1)\)</span> processes; distinguish the conceptual model from uncertain empirical integration classifications.</p>
+<p>Cointegration also does not prove that one variable causes another. The long-run restriction <span class="math-inline">\(y_t-2x_t\)</span> may arise from an omitted common stochastic trend or accounting identity, and a simultaneous economic system may have feedback in both directions. Short-run <a href="/concepts/granger-causality/">Granger causality</a> concerns predictive content, which is different again from structural causal identification. An econometric article should state whether its intended claim is about predictive restrictions, equilibrium accounting, or policy causation, and provide evidence suited to that claim.</p>
+<h2 id="5-a-second-worked-counterexample">5. A second worked counterexample</h2>
+<p>Suppose observations from two independent random walks happen to produce a sample regression <span class="math-inline">\(\widehat y=1.8x\)</span> with <span class="math-inline">\(R^2=0.92\)</span>. If the residual series drifts rather than fluctuating around a stable distribution, the numerical fit does not give a stationary equilibrium error. If both series are differenced, their growth rates may be uncorrelated. This hypothetical example demonstrates why the combination’s integration order matters more than visual similarity of level plots.</p>
+<p>In contrast, let <span class="math-inline">\(y_t=5+2x_t+v_t\)</span> with <span class="math-inline">\(v_t=0.6v_{t-1}+\eta_t\)</span>. The residual <span class="math-inline">\(y_t-5-2x_t\)</span> is stationary, because <span class="math-inline">\(|0.6|&lt;1\)</span>. If a residual starts at 5 and no new shock occurs, its next value is 3, then 1.8. The constant 5 belongs in the cointegration relation: omitting an intercept changes the tested proposition.</p>
+<h2 id="6-solved-problems">6. Solved problems</h2>
+<p><strong>A.</strong> Given <span class="math-inline">\(y_t=3x_t+w_t\)</span>, where <span class="math-inline">\(x_t\)</span> is <span class="math-inline">\(I(1)\)</span> and <span class="math-inline">\(w_t\)</span> is stationary, find a normalized cointegration vector. <strong>Solution:</strong> <span class="math-inline">\((1,-3)&#x27;\)</span>, since <span class="math-inline">\(y_t-3x_t=w_t\)</span>.</p>
+<p><strong>B.</strong> If <span class="math-inline">\(e_{t-1}=4\)</span>, <span class="math-inline">\(\lambda=-0.2\)</span> and other terms are zero, predict the correction. <strong>Solution:</strong> <span class="math-inline">\(\Delta y_t=-0.8\)</span>. The remaining gap is 3.2 if $x$ does not move and the only equation updates $y$.</p>
+<p><strong>C.</strong> Does rejecting a unit root in the cointegration residual establish that the two levels have a causal relation? <strong>Solution:</strong> No. The result concerns stochastic comovement conditional on model choice and testing assumptions, not an intervention on either variable.</p>
+<h2 id="additional-interpretation-common-trend-is-not-common-economic-cause">Additional interpretation: common trend is not common economic cause</h2>
+<p>It is tempting to call a stationary long-run residual proof that two sectors or countries obey a stable behavioral equilibrium. But a cointegrating relationship can emerge from shared accounting definitions, common prices used as deflators, or other transformations without a causal demand response. In the constructed <span class="math-inline">\(y_t=2x_t+v_t\)</span> system, $y$ inherits $x$'s stochastic trend by definition. If an intervention changes the measurement rule or the relation between the two variables, the historical coefficient 2 need not remain valid. This is a time-series version of the policy-invariance problem.</p>
+<p><strong>Further synthetic exercise.</strong> Let <span class="math-inline">\(v_t=0.8v_{t-1}+\eta_t\)</span> with innovations of variance 1 and let <span class="math-inline">\(x_t\)</span> be a unit-variance random walk. The stationary residual <span class="math-inline">\(y_t-2x_t=v_t\)</span> has unconditional variance <span class="math-inline">\(1/(1-0.8^2)=25/9\approx2.7778\)</span>, provided the standard stationary conditions apply. The levels $x$ and $y$ still have variances that grow with the sample horizon because they share a stochastic trend. Thus stationarity of a particular difference must not be confused with stationarity of the component levels.</p>
+<p>To challenge the relation, investigate a break in <span class="math-inline">\(\theta\)</span>, changing trend behavior, deterministic components and alternate sample windows. Rank stability is a first diagnostic, not the last one. A researcher should state whether the interest lies in forecasting, structural equilibrium or balance-sheet consistency, then select testing and identification evidence appropriate to that scientific claim.</p>
+<h2 id="sources-and-cross-references">Sources and cross-references</h2>
+<p><a href="https://doi.org/10.2307/1913236" target="_blank" rel="noopener noreferrer">Engle and Granger (1987)</a> provide the canonical representation and testing framework; <a href="https://doi.org/10.1016/0165-1889(88)90041-3" target="_blank" rel="noopener noreferrer">Johansen (1988)</a> develops the multivariate likelihood rank framework. Read <a href="/concepts/unit-root/">unit roots</a>, <a href="/concepts/error-correction-model/">error-correction models</a>, <a href="/concepts/spurious-regression/">spurious regression</a>, and the <a href="/years/2003/">2003 Nobel chapter</a>. The examples are synthetic and exclude any claim to have replicated original empirical time-series findings.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/cointegration-rank/"><span class="related-tag">RELATED CONCEPT</span><strong>Cointegration rank</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/spurious-regression/"><span class="related-tag">RELATED CONCEPT</span><strong>Spurious regression</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/granger-causality/"><span class="related-tag">RELATED CONCEPT</span><strong>Granger causality</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/unit-root/"><span class="related-tag">RELATED CONCEPT</span><strong>Unit roots</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2011/"><span class="related-tag">NOBEL YEAR · 2011</span><strong>Empirical research on cause and effect in macroeconomics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-a-constructive-derivation" class="toc-level-2">1. A constructive derivation</a><a href="#2-cointegration-and-correction-of-disequilibrium" class="toc-level-2">2. Cointegration and correction of disequilibrium</a><a href="#3-estimating-and-testing-a-long-run-relation" class="toc-level-2">3. Estimating and testing a long-run relation</a><a href="#4-disturbances-breaks-and-noncausal-interpretation" class="toc-level-2">4. Disturbances, breaks and noncausal interpretation</a><a href="#5-a-second-worked-counterexample" class="toc-level-2">5. A second worked counterexample</a><a href="#6-solved-problems" class="toc-level-2">6. Solved problems</a><a href="#additional-interpretation-common-trend-is-not-common-economic-cause" class="toc-level-2">Additional interpretation: common trend is not common economic cause</a><a href="#sources-and-cross-references" class="toc-level-2">Sources and cross-references</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

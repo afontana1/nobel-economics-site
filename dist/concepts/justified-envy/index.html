@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A student has justified envy of another student&#39;s school assignment when the envious student (a) prefers that school to their own assignment and (b) outranks…">
+  <title>Justified envy and priority-based school fairness | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/deferred-acceptance/">Deferred acceptance</a><a class="sidebar-related" href="/concepts/stable-matching/">Stable matching</a><a class="sidebar-related" href="/concepts/matching-markets/">Matching markets</a><a class="sidebar-related" href="/concepts/strategy-proof-matching/">Strategy-proof matching</a><a class="sidebar-related" href="/years/2012/">2012 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Justified envy and priority-based school fairness</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Justified envy and priority-based school fairness</h1><p class="article-deck">A student has justified envy of another student&#39;s school assignment when the envious student (a) prefers that school to their own assignment and (b) outranks…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-and-normative-scope">1. Definition and normative scope</a><a href="#2-formal-criterion">2. Formal criterion</a><a href="#3-worked-example-an-avoidable-violation">3. Worked example: an avoidable violation</a><a href="#4-a-second-example-no-envy-does-not-imply-no-waste">4. A second example: no envy does not imply no waste</a><a href="#5-measuring-violations-in-actual-assignment-records">5. Measuring violations in actual assignment records</a><a href="#6-equal-priority-and-multiple-criteria">6. Equal priority and multiple criteria</a><a href="#7-relationship-to-strategy-and-welfare">7. Relationship to strategy and welfare</a><a href="#8-problems-and-solutions">8. Problems and solutions</a><a href="#9-sources-and-scholarly-checks">9. Sources and scholarly checks</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-and-normative-scope">1. Definition and normative scope</h2>
+<p>A student has <strong>justified envy</strong> of another student’s school assignment when the envious student (a) prefers that school to their own assignment and (b) outranks someone placed there under the school’s <em>official priority order</em>. This is a particular <strong>procedural equity criterion</strong>: nobody who is entitled to a higher-priority seat can be passed over for a lower-priority student who receives it. It is not a definition of equal access, equal educational outcomes, need-based justice, or envy-freeness without qualification.</p>
+<p>In many school-choice systems students have different preferences and schools have legislated priorities: siblings, residence zones, disabilities, or other eligible claims. The mechanism must respect capacities and priorities without pretending that all schools are unrestricted commercial goods. Stable matching and the absence of justified envy are closely related in the standard fixed-priority model.</p>
+<h2 id="2-formal-criterion">2. Formal criterion</h2>
+<p>Let <span class="math-inline">\(x_{ih}\in\{0,1\}\)</span> indicate that student $i$ receives school $h$. Capacities satisfy <span class="math-inline">\(\sum_i x_{ih}\leq q_h\)</span> and students satisfy <span class="math-inline">\(\sum_h x_{ih}\leq 1\)</span>. Let <span class="math-inline">\(\mu(i)\)</span> be the assigned school or unmatched option. Define <span class="math-inline">\(i\succ_h j\)</span> to mean that school $h$ gives student $i$ higher priority than student $j$.</p>
+<p>An <strong>envy witness</strong> is a triple <span class="math-inline">\((i,j,h)\)</span> such that</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mu(j)=h,\qquad h\succ_i\mu(i),\qquad i\succ_h j.
+\]</div>
+<p>The allocation is free of justified envy if <em>no such triple exists</em>. To obtain the usual stability equivalence, require also individual rationality and <strong>non-wastefulness</strong>: an eligible student must not prefer a school with an unfilled acceptable seat to their assigned option. Otherwise an empty seat can be a blocking opportunity without any lower-priority occupant to envy.</p>
+<p>Strict preferences and priorities simplify the condition. With ties, an implementation must say whether two students are equal priority and whether ties are broken before calculating a violation. Normative objections to a tie-break should not be relabeled as mathematical violations under the tie-broken order.</p>
+<h2 id="3-worked-example-an-avoidable-violation">3. Worked example: an avoidable violation</h2>
+<p>Two schools, North and South, each have capacity one. Ada and Ben both prefer North to South; North’s priority is <span class="math-inline">\(A\succ_N B\)</span>. Suppose an immediate-acceptance procedure gives North to Ben because he listed it earlier in a processing queue while Ada gets South. Then Ada strictly prefers North, and North ranks Ada higher than Ben. The witness <span class="math-inline">\((A,B,N)\)</span> proves justified envy. A centralized mechanism respecting the fixed priority should not use processing order to violate the published priority rule.</p>
+<p>Under student-proposing deferred acceptance, Ada and Ben both apply to North, North tentatively holds Ada, Ben applies to South, and the result is <span class="math-inline">\(A\mapsto N\)</span>, <span class="math-inline">\(B\mapsto S\)</span>. The envy witness disappears. Ben still envies Ada in the ordinary-language sense, but his envy is <strong>not justified by priority</strong>, since Ada outranks him at North.</p>
+<h2 id="4-a-second-example-no-envy-does-not-imply-no-waste">4. A second example: no envy does not imply no waste</h2>
+<p>Suppose North has two seats, South one; Ada is assigned to South, Ben to North, and North’s second seat stays empty. Ada prefers North to South and is eligible. There is no lower-priority student occupying the empty second seat, so a simple pairwise envy check might report zero violations. Nevertheless the allocation fails non-wastefulness: moving Ada to the empty seat makes her strictly better off without displacing anyone. This illustrates why stability is not merely an envy test and why school-capacity data must accompany pairwise priority checks.</p>
+<p>For a fixed-priority model, the equivalence is straightforward: a blocking pair with a filled school corresponds to justified envy of a lower-priority occupant; a blocking pair with an empty seat corresponds to waste. Consequently</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\text{stable}\ \Longleftrightarrow\
+\text{individually rational + no justified envy + non-wasteful},
+\]</div>
+<p>provided preferences, priorities, acceptability and capacity restrictions are defined in the standard way. This is a decomposition of a stability criterion, not a welfare or equal-opportunity theorem.</p>
+<h2 id="5-measuring-violations-in-actual-assignment-records">5. Measuring violations in actual assignment records</h2>
+<p>For each student $i$, form the set of schools $h$ strictly preferred to <span class="math-inline">\(\mu(i)\)</span>. For each such school, compare $i$ to the lowest-priority enrolled occupant. An apparent violation requires at least one occupant $j$ with <span class="math-inline">\(i\succ_h j\)</span>; record <span class="math-inline">\((i,j,h)\)</span> and the rule used. Compute the total number of <em>distinct students</em> with justified envy as well as the total number of witness triples, because a single student can envy several positions. In a large school system a useful normalized rate is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E=\frac{\#\{i:\text{student } i\text{ has at least one witness}\}}{\#\{\text{participating students}\}}.
+\]</div>
+<p>That measure depends on observed rankings and rule definitions. If students are permitted to list only six schools, a missing listing may indicate a cap rather than indifference. Unobserved family preferences and late placement decisions can bias the result. It is also useful to count unused acceptable seats separately.</p>
+<h2 id="6-equal-priority-and-multiple-criteria">6. Equal priority and multiple criteria</h2>
+<p>Suppose two pupils have the same statutory priority tier at North. A publicly specified random lottery places Ben above Ada. Under the refined order <span class="math-inline">\(B\succ_N A\)</span>, Ada’s disappointed preference is not justified envy under that <strong>lottery-realized</strong> priority. But an audit might separately report access by neighborhood, income or disability status and examine lottery design. Formal compliance with a lottery is not equivalent to democratic legitimacy or equality of opportunity.</p>
+<p>With reserves, affirmative-action constraints or controlled choice, a school can have a more complex <em>choice function</em> rather than one unchanging priority list. A raw pairwise test can misclassify blocking unless it incorporates categories, feasibility and eligibility. If moving Ada into a seat would violate an independent legal quota, the simple swap test may not be valid; the correct stability concept must be stated for that policy domain.</p>
+<h2 id="7-relationship-to-strategy-and-welfare">7. Relationship to strategy and welfare</h2>
+<p>The absence of justified envy says nothing by itself about whether it was a dominant strategy for applicants to reveal true preferences. For student-proposing DA, incentive properties come from a separate theorem under suitable assumptions. A different matching procedure may respect priorities at the outcome yet induce strategic ranking. Nor does priority-based stability maximize student average utility; another assignment can increase total stated utility by overriding a priority, exactly why it can be <em>unacceptable</em> to families with entitlements.</p>
+<p>These differences matter for policy comparisons. One might simultaneously report envy rate, unfilled-seat rate, travel time, first-choice rate, concentration measures, and post-enrollment outcomes. No single scalar collapses the legitimate trade-offs. Without an exogenous source of variation, a lower envy rate across years cannot establish a causal improvement in academic learning or student well-being.</p>
+<h2 id="8-problems-and-solutions">8. Problems and solutions</h2>
+<p><strong>Problem A.</strong> North has two seats occupied by Ben and Cy. Ada is assigned South but prefers North. North ranks Ada above Cy and below Ben. Does she have justified envy? <strong>Solution:</strong> yes; <span class="math-inline">\((A,C,N)\)</span> is a witness, despite Ada ranking below Ben.</p>
+<p><strong>Problem B.</strong> In Problem A, North has capacity three and leaves one place open. What additional condition fails? <strong>Solution:</strong> non-wastefulness; an eligible Ada who prefers North should not be assigned South while North has a free seat. There may simultaneously be justified envy and waste.</p>
+<p><strong>Problem C.</strong> Suppose 8 of 100 participants have at least one witness, and they generate 19 distinct triples. What is $E$? <strong>Solution:</strong> <span class="math-inline">\(E=8/100=0.08=8\%\)</span>; 19 is the number of witness triples, not the number of harmed students.</p>
+<p><strong>Problem D.</strong> Suppose a school has <span class="math-inline">\(B\sim_h A\)</span> within a statutory tie class. Does $A$ automatically have justified envy if B gets the seat? <strong>Solution:</strong> no, the strict-priority relation <span class="math-inline">\(A\succ_h B\)</span> is absent. A lottery or another tie policy may still merit separate fairness evaluation.</p>
+<h2 id="9-sources-and-scholarly-checks">9. Sources and scholarly checks</h2>
+<ul>
+<li><a href="https://doi.org/10.1080/00029890.1962.11989827" target="_blank" rel="noopener noreferrer">Gale and Shapley (1962)</a> provides the stability framework that generates the no-priority-blocking condition.</li>
+<li><a href="https://doi.org/10.1257/000282803322157061" target="_blank" rel="noopener noreferrer">Abdulkadiroğlu and Sönmez (2003)</a> analyze school-choice mechanisms and their flaws; their original AEA publication record was checked.</li>
+<li><a href="https://doi.org/10.1086/261272" target="_blank" rel="noopener noreferrer">Roth (1984)</a> motivates the distinct institutional problems of centralized matching.</li>
+</ul>
+<p>See <a href="/concepts/deferred-acceptance/">deferred acceptance</a>, <a href="/concepts/stable-matching/">stable matching</a>, <a href="/concepts/matching-markets/">matching markets</a>, <a href="/concepts/strategy-proof-matching/">strategy-proof matching</a>, and <a href="/years/2012/">2012 Roth–Shapley</a>. All school names and calculations are synthetic. The source records establish publication and broad research scope; the exact local legal priority rules and any empirical impacts of a real district policy require separate verification. <strong>Substantial teaching revision; external review pending.</strong></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/deferred-acceptance/"><span class="related-tag">RELATED CONCEPT</span><strong>Deferred acceptance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/stable-matching/"><span class="related-tag">RELATED CONCEPT</span><strong>Stable matching</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/matching-markets/"><span class="related-tag">RELATED CONCEPT</span><strong>Matching markets</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/strategy-proof-matching/"><span class="related-tag">RELATED CONCEPT</span><strong>Strategy-proof matching</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2012/"><span class="related-tag">NOBEL YEAR · 2012</span><strong>Stable allocations and market design</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-and-normative-scope" class="toc-level-2">1. Definition and normative scope</a><a href="#2-formal-criterion" class="toc-level-2">2. Formal criterion</a><a href="#3-worked-example-an-avoidable-violation" class="toc-level-2">3. Worked example: an avoidable violation</a><a href="#4-a-second-example-no-envy-does-not-imply-no-waste" class="toc-level-2">4. A second example: no envy does not imply no waste</a><a href="#5-measuring-violations-in-actual-assignment-records" class="toc-level-2">5. Measuring violations in actual assignment records</a><a href="#6-equal-priority-and-multiple-criteria" class="toc-level-2">6. Equal priority and multiple criteria</a><a href="#7-relationship-to-strategy-and-welfare" class="toc-level-2">7. Relationship to strategy and welfare</a><a href="#8-problems-and-solutions" class="toc-level-2">8. Problems and solutions</a><a href="#9-sources-and-scholarly-checks" class="toc-level-2">9. Sources and scholarly checks</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

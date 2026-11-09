@@ -1,0 +1,143 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A state price qs is the current cost of receiving one unit of the numeraire in state s at a specified future date, and zero in all other states…">
+  <title>State prices, Arrow securities and the construction of pricing kernels | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/no-arbitrage/">No-arbitrage pricing</a><a class="sidebar-related" href="/concepts/put-call-parity/">Put–call parity</a><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/concepts/risk-neutral-pricing/">Risk-neutral valuation</a><a class="sidebar-related" href="/concepts/replicating-portfolio/">Replicating portfolios</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>State prices, Arrow securities and the construction of pricing kernels</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>State prices, Arrow securities and the construction of pricing kernels</h1><p class="article-deck">Definition. A state price qs is the current cost of receiving one unit of the numeraire in state s at a specified future date, and zero in all other states…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derivation-from-linear-pricing-and-traded-claims">1. Derivation from linear pricing and traded claims</a><a href="#2-solve-the-arrow-prices-from-a-stock-and-a-bond">2. Solve the Arrow prices from a stock and a bond</a><a href="#3-completeness-versus-positivity">3. Completeness versus positivity</a><a href="#4-worked-incomplete-market-price-bounds">4. Worked incomplete-market price bounds</a><a href="#5-economic-interpretation-and-empirical-challenges">5. Economic interpretation and empirical challenges</a><a href="#6-assessment-with-solutions">6. Assessment with solutions</a><a href="#additional-application-units-maturity-and-contract-specifications">Additional application: units, maturity and contract specifications</a><a href="#7-attribution-and-linked-research">7. Attribution and linked research</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A state price <span class="math-inline">\(q_s\)</span> is the current cost of receiving one unit of the numeraire in state $s$ at a specified future date, and zero in all other states. Its relationship to a <em>state-price density</em> depends on how the state space and reference probability measure are specified. In a finite-state model with strictly positive physical probabilities <span class="math-inline">\(p_s\)</span>, the pricing kernel is <span class="math-inline">\(m_s=q_s/p_s\)</span>. A risk-neutral probability is instead <span class="math-inline">\(Q_s=R_fq_s\)</span> when the discount bond is traded. None of these numbers is automatically the actual probability of the state.</p>
+<h2 id="1-derivation-from-linear-pricing-and-traded-claims">1. Derivation from linear pricing and traded claims</h2>
+<p>Suppose there are $n$ mutually exclusive and exhaustive states tomorrow, and a security pays <span class="math-inline">\(X_s\)</span> in state $s$. If one can purchase every Arrow claim, linear no-arbitrage pricing gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(X)=\sum_{s=1}^n q_sX_s.
+\]</div>
+<p>A one-unit riskless claim pays 1 in every state, costs <span class="math-inline">\(\sum_s q_s\)</span>, and has gross return <span class="math-inline">\(R_f=(\sum_s q_s)^{-1}\)</span>. Define <span class="math-inline">\(Q_s=q_s/\sum_jq_j=R_fq_s\)</span>; then <span class="math-inline">\(\sum_s Q_s=1\)</span> and</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(X)=\frac{1}{R_f}\sum_s Q_sX_s=E_Q[X]/R_f.
+\]</div>
+<p>If the actual probability of each state is <span class="math-inline">\(p_s&gt;0\)</span>, <span class="math-inline">\(m_s=q_s/p_s\)</span>, so the same price becomes <span class="math-inline">\(E_P[mX]\)</span>. Thus state prices, risk-neutral expectations and stochastic discount factors are three coordinate descriptions of one positive linear pricing functional, provided the relevant assumptions hold. The word <em>density</em> becomes literal in continuous states, where <span class="math-inline">\(dQ/dP\)</span> is a Radon–Nikodym derivative and the SDF in a one-period model is <span class="math-inline">\((dQ/dP)/R_f\)</span>.</p>
+<h2 id="2-solve-the-arrow-prices-from-a-stock-and-a-bond">2. Solve the Arrow prices from a stock and a bond</h2>
+<p>Take a stock costing 100 and paying 120 after an up move and 90 after a down move. The cost of a claim paying 1 in either state is <span class="math-inline">\(1/1.05\)</span>. Let <span class="math-inline">\(q_u,q_d\)</span> be Arrow prices. They must solve</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+120q_u+90q_d=100,\qquad q_u+q_d=1/1.05.
+\]</div>
+<p>Subtract ninety times the second equation from the first: <span class="math-inline">\(30q_u=100-90/1.05=14.285714\)</span>, so <span class="math-inline">\(q_u=0.476190476\)</span> and <span class="math-inline">\(q_d=0.476190476\)</span>. In this constructed economy the risk-neutral up probability is <span class="math-inline">\(1.05q_u=0.5\)</span> even though the physical up probability can be 0.6. The fact that Arrow prices add to the <em>bond price</em>, not to 1, is a frequent accounting error.</p>
+<p><strong>Synthetic option valuation.</strong> A call with strike 100 pays 20 up and zero down. Its price is <span class="math-inline">\(20q_u\approx9.523810\)</span>. A put pays zero up and 10 down; it costs <span class="math-inline">\(10q_d\approx4.761905\)</span>. Both results match the replicating-portfolio calculations in <a href="/concepts/no-arbitrage/">no-arbitrage</a> and <a href="/concepts/put-call-parity/">put–call parity</a>. No option-pricing model needs the physical probability to obtain those prices in this <em>complete</em> two-state market.</p>
+<h2 id="3-completeness-versus-positivity">3. Completeness versus positivity</h2>
+<p>Write traded payoffs as a matrix $A$ with states as rows, securities as columns, and their prices as a vector $p$. State prices satisfy <span class="math-inline">\(A^\top q=p\)</span>. If the columns of $A$ span all $n$ states, the pricing vector $q$ is unique (given the traded security prices). If the payoff rank is lower than $n$, the equation can have many positive solutions. The absence of arbitrage places positivity restrictions, but does not turn incomplete markets into complete ones.</p>
+<p>For example, with three states and only a riskless bond, prices determine <span class="math-inline">\(q_1+q_2+q_3=1/R_f\)</span>, leaving many positive triples. A new security paying only in state 1 has an interval of admissible prices unless other assets or economic restrictions narrow it. Arbitrarily assuming equal state prices is <strong>not</strong> a theorem. Likewise, if a purported state price is negative while its Arrow claim is traded and freely shortable, buying that claim at a negative price generates a nonnegative payoff and immediate receipts, an arbitrage.</p>
+<h2 id="4-worked-incomplete-market-price-bounds">4. Worked incomplete-market price bounds</h2>
+<p>Suppose only a bond paying one in each of three states trades for <span class="math-inline">\(0.95\)</span>. A hypothetical claim paying 10 in state 1 and zero elsewhere has price <span class="math-inline">\(10q_1\)</span>; positivity and <span class="math-inline">\(q_1+q_2+q_3=0.95\)</span> imply <span class="math-inline">\(0&lt;10q_1&lt;9.5\)</span> if all three Arrow prices are strictly positive. Neither bound is a <em>unique prediction</em>; it is a no-arbitrage range in the underspecified market. Add a second traded claim paying <span class="math-inline">\((1,0,1)\)</span> with price 0.55. Then <span class="math-inline">\(q_1+q_3=0.55\)</span> and <span class="math-inline">\(q_2=0.40\)</span>, but the division of 0.55 between states 1 and 3 remains undetermined. An additional independent claim could complete the system. Price uniqueness requires spanning and appropriately constrained trading, not simply an econometric fit.</p>
+<h2 id="5-economic-interpretation-and-empirical-challenges">5. Economic interpretation and empirical challenges</h2>
+<p>Arrow prices compress both event likelihood and the economic marginal value of money delivered in that event. An expensive disaster claim may be expensive because the disaster is likely, because money in disaster is especially valuable, or both. Extracting physical event probabilities from option prices therefore requires a separate risk-premium model or other data. Inferring complete distributions from finite strike grids further requires smoothing, static-arbitrage constraints, dividend treatment and extrapolation. Risk-neutral densities from liquid options are model- and measurement-dependent approximations, not a direct measurement of investors’ beliefs.</p>
+<p>Discounting also changes with numeraire and maturity. For multiple periods, a density process may be needed; pricing a payoff at maturity $T$ with a time-one density and treating all rates as deterministic can misstate the cash flows. When rates are stochastic, <span class="math-inline">\(P_t=E_t^Q[D_{t,T}X_T]\)</span> uses the stochastic discount factor <span class="math-inline">\(D_{t,T}\)</span>; it cannot generally be simplified to <span class="math-inline">\(e^{-r(T-t)}E^Q[X_T]\)</span> with an arbitrary constant $r$.</p>
+<h2 id="6-assessment-with-solutions">6. Assessment with solutions</h2>
+<p><strong>Question A.</strong> A two-state riskless bond costs 0.8, and Arrow prices are <span class="math-inline">\(q_1=0.3\)</span>, <span class="math-inline">\(q_2=0.5\)</span>. Derive <span class="math-inline">\(R_f\)</span> and risk-neutral probabilities. <strong>Solution:</strong> <span class="math-inline">\(R_f=1.25\)</span>, <span class="math-inline">\(Q=(1.25(0.3),1.25(0.5))=(0.375,0.625)\)</span>. The probabilities sum to one although state prices do not.</p>
+<p><strong>Question B.</strong> Actual state probabilities are <span class="math-inline">\((0.25,0.75)\)</span> for the same example. Find the kernel. <strong>Solution:</strong> <span class="math-inline">\(m=(0.3/0.25,0.5/0.75)=(1.2,0.666667)\)</span>. <span class="math-inline">\(E_P[m]=0.25(1.2)+0.75(0.666667)=0.8\)</span>, as required. The higher physical probability of state 2 does not force a higher kernel there.</p>
+<p><strong>Counterexample.</strong> In a market with unspanned disaster risk, distinct positive kernels can price every observed asset but assign different values to a novel disaster security. Selecting one density by a smoothness penalty is an <em>estimation convention</em>, not evidence of completed markets.</p>
+<h2 id="additional-application-units-maturity-and-contract-specifications">Additional application: units, maturity and contract specifications</h2>
+<p>State prices must be assigned to a date and payoff currency. A promise of one euro tomorrow and a promise of one dollar tomorrow are not the same Arrow security; valuing them requires a currency numeraire and exchange-rate-contingent payoffs. Similarly, a claim paying one dollar at the start of a month is not interchangeable with a claim paying at month-end when funding rates matter. The state-price vector is therefore indexed by both maturity and state, and rolling a short-maturity density into a long horizon requires additional dynamic assumptions. Such bookkeeping is central to pricing credit or insurance contracts with intermediate payments.</p>
+<p>For a simple alternative market with bond price <span class="math-inline">\(0.9\)</span> and state prices <span class="math-inline">\((0.3,0.6)\)</span>, the risk-free gross return is <span class="math-inline">\(1/0.9=1.111111\)</span> and risk-neutral probabilities are <span class="math-inline">\((1/3,2/3)\)</span>. A claim paying <span class="math-inline">\((5,10)\)</span> has value <span class="math-inline">\(0.3(5)+0.6(10)=7.5\)</span>. Its physical expected payoff could be larger or smaller than <span class="math-inline">\(7.5(1.111111)=8.333333\)</span> depending on actual state frequencies. Observing only the price and payoff, without reliable physical probabilities, does not reveal either the expected return or investor risk aversion.</p>
+<h2 id="7-attribution-and-linked-research">7. Attribution and linked research</h2>
+<p>Arrow–Debreu contingent commodities provide the conceptual lineage, while Harrison and Kreps (1979) formalize arbitrage valuation in multiperiod markets and Harrison and Pliska (1981) extend the continuous-trading theory. See <a href="https://doi.org/10.1016/0022-0531(79)90043-7" target="_blank" rel="noopener noreferrer">Harrison–Kreps</a> and <a href="https://doi.org/10.1016/0304-4149(81)90026-0" target="_blank" rel="noopener noreferrer">Harrison–Pliska</a>. For the applied connections, read <a href="/years/1997/">1997 derivatives pricing</a>, <a href="/years/2013/">2013 asset pricing</a>, <a href="/concepts/stochastic-discount-factor/">the SDF</a>, <a href="/concepts/risk-neutral-pricing/">risk-neutral pricing</a>, and <a href="/concepts/replicating-portfolio/">replication</a>.</p>
+<p><strong>Source/provenance distinction:</strong> the historical papers justify particular frameworks, not these invented state prices or bounds. Those are teaching constructions. No real option surface or archival state-price data were reestimated, and all theorems remain subject to specialist assumptions and academic review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/no-arbitrage/"><span class="related-tag">RELATED CONCEPT</span><strong>No-arbitrage pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/put-call-parity/"><span class="related-tag">RELATED CONCEPT</span><strong>Put–call parity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/stochastic-discount-factor/"><span class="related-tag">RELATED CONCEPT</span><strong>Stochastic discount factors</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/risk-neutral-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Risk-neutral valuation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-derivation-from-linear-pricing-and-traded-claims" class="toc-level-2">1. Derivation from linear pricing and traded claims</a><a href="#2-solve-the-arrow-prices-from-a-stock-and-a-bond" class="toc-level-2">2. Solve the Arrow prices from a stock and a bond</a><a href="#3-completeness-versus-positivity" class="toc-level-2">3. Completeness versus positivity</a><a href="#4-worked-incomplete-market-price-bounds" class="toc-level-2">4. Worked incomplete-market price bounds</a><a href="#5-economic-interpretation-and-empirical-challenges" class="toc-level-2">5. Economic interpretation and empirical challenges</a><a href="#6-assessment-with-solutions" class="toc-level-2">6. Assessment with solutions</a><a href="#additional-application-units-maturity-and-contract-specifications" class="toc-level-2">Additional application: units, maturity and contract specifications</a><a href="#7-attribution-and-linked-research" class="toc-level-2">7. Attribution and linked research</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{% extends 'layout.html' %}
+{% from '_macros.html' import icon,topic_icon %}
+{% block main %}
+<section class="home-hero">
+  <div class="container-wide hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow hero-eyebrow"><span class="live-dot"></span> AN OPEN LIBRARY OF ECONOMIC IDEAS</div>
+      <h1>Understand the ideas that <em>shaped economics.</em></h1>
+      <p>Explore Nobel Prize–winning research, discover essential concepts, and connect the theories to the questions they help us answer.</p>
+      <button class="hero-search" type="button" data-open-search>{{icon('search')}}<span>Search economic ideas, laureates, or research…</span><span class="search-shortcut">/</span></button>
+      <div class="hero-paths"><a href="{{url('years/')}}">Explore Nobel years {{icon('arrow')}}</a><a href="{{url('concepts/')}}">Browse 309 concepts {{icon('arrow')}}</a></div>
+    </div>
+    <div class="hero-graphic" aria-hidden="true">
+      <div class="graph-caption"><span class="tiny-dash"></span> THE EVOLUTION OF ECONOMIC THINKING</div>
+      <svg viewBox="0 0 620 460" preserveAspectRatio="xMidYMid meet" fill="none">
+        <defs><linearGradient id="hero-line" x1="0" x2="1"><stop stop-color="#6cbdb1"/><stop offset="1" stop-color="#e8d8ad"/></linearGradient></defs>
+        <g stroke="#78959a" stroke-opacity=".17"><path d="M65 60V410M170 60V410M275 60V410M380 60V410M485 60V410M590 60V410M35 110H590M35 185H590M35 260H590M35 335H590M35 410H590"/></g>
+        <path d="M45 350Q106 344 147 307T255 265T344 209T443 169T566 92" stroke="url(#hero-line)" stroke-width="3.3"/>
+        <path d="M45 369Q120 366 162 340T262 295T365 257T472 214T566 195" stroke="#89a8af" stroke-opacity=".65" stroke-width="1.6" stroke-dasharray="5 6"/>
+        <circle cx="147" cy="307" r="6" fill="#8dd1c3"/><circle cx="255" cy="265" r="6" fill="#8dd1c3"/><circle cx="344" cy="209" r="6" fill="#8dd1c3"/><circle cx="443" cy="169" r="6" fill="#8dd1c3"/><circle cx="566" cy="92" r="6" fill="#f1d4a2"/>
+        <circle cx="443" cy="169" r="18" stroke="#8dd1c3" stroke-opacity=".34"/><circle cx="566" cy="92" r="23" stroke="#e8d8ad" stroke-opacity=".24"/>
+        <g fill="#d2e4e2" font-family="system-ui" font-size="13"><text x="46" y="441">1992</text><text x="268" y="441">2008</text><text x="538" y="441">2026</text><text x="310" y="194">INSIGHT</text><text x="462" y="154">DISCOVERY</text></g>
+      </svg>
+      <div class="graphic-floating"><span>35 years of research</span><strong>One connected library</strong></div>
+    </div>
+  </div>
+  <div class="hero-stats container-wide"><div><strong>35</strong><span>Nobel years</span></div><div><strong>309</strong><span>Concept articles</span></div><div><strong>601</strong><span>Research sources</span></div><div class="stats-note">From foundational questions to advanced models, all in one place.</div></div>
+</section>
+<section class="section-space container-wide" aria-labelledby="explore-title">
+  <div class="section-heading"><div><div class="eyebrow">YOUR STARTING POINT</div><h2 id="explore-title">Explore your way</h2><p>Start with a prize, follow a subject, or look up an idea.</p></div></div>
+  <div class="explore-grid">
+    <a href="{{url('years/')}}" class="explore-card"><span class="card-icon blue">{{icon('calendar')}}</span><span class="explore-count">01 / THE PRIZES</span><h3>Nobel years</h3><p>Journey through the awards from 1992–2026 and the ideas behind each one.</p><span class="card-arrow">Browse Nobel years {{icon('arrow')}}</span></a>
+    <a href="{{url('topics/')}}" class="explore-card"><span class="card-icon teal">{{icon('network')}}</span><span class="explore-count">02 / THE SUBJECTS</span><h3>Research topics</h3><p>See how economics connects across institutions, markets, growth, and more.</p><span class="card-arrow">Explore topics {{icon('arrow')}}</span></a>
+    <a href="{{url('concepts/')}}" class="explore-card"><span class="card-icon amber">{{icon('book')}}</span><span class="explore-count">03 / THE IDEAS</span><h3>Concept encyclopedia</h3><p>Get definitions, models, applications, and worked examples in one place.</p><span class="card-arrow">Browse concepts {{icon('arrow')}}</span></a>
+  </div>
+</section>
+<section class="section-tinted section-space">
+  <div class="container-wide">
+    <div class="section-heading"><div><div class="eyebrow">EXPLORE THE DISCIPLINE</div><h2>Ideas by research topic</h2><p>Follow the connections between Nobel research and essential economic concepts.</p></div><a class="text-link" href="{{url('topics/')}}">All topics {{icon('arrow')}}</a></div>
+    <div class="topic-grid home-topic-grid">
+      {% for t in topics %}<a class="topic-tile" href="{{t.url}}"><span class="topic-tile-icon">{{topic_icon(t.id)}}</span><span class="topic-tile-body"><strong>{{t.name}}</strong><small>{{t.concepts|length}} concepts</small></span>{{icon('chevron','tile-chevron')}}</a>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section-space container-wide">
+  <div class="section-heading"><div><div class="eyebrow">THE NOBEL ARCHIVE</div><h2>Explore recent Nobel research</h2><p>Start with the latest chapters, then travel backward through the archive.</p></div><a class="text-link" href="{{url('years/')}}">All 35 years {{icon('arrow')}}</a></div>
+  <div class="year-feature-grid">{% for y in years[:3] %}<a href="{{y.url}}" class="year-feature"><span class="year-feature-top"><span class="year-number">{{y.year}}</span>{{icon('arrow')}}</span><span class="category-kicker">NOBEL ECONOMIC SCIENCES</span><h3>{{y.prize_research_short}}</h3><p>{{y.laureates|join(' · ')}}</p><span class="year-feature-footer">Read the research chapter {{icon('arrow')}}</span></a>{% endfor %}</div>
+</section>
+<section class="section-space home-concept-strip"><div class="container-wide concept-strip-grid"><div><div class="eyebrow">A MORE DIRECT ROUTE</div><h2>Know what you're looking for?</h2><p>Browse the entire encyclopedia alphabetically, or search for a specific theory, model, or researcher.</p><a href="{{url('concepts/')}}" class="btn btn-dark">Explore all 309 concepts {{icon('arrow')}}</a></div><div class="concept-spotlight"><span class="spotlight-header">START WITH A FOUNDATIONAL IDEA</span>{% for slug in ['adverse-selection','causal-inference','nash-equilibrium','creative-destruction'] %}{% for c in concepts if c.slug==slug %}<a href="{{c.url}}"><span>{{c.title}}</span>{{icon('arrow')}}</a>{% endfor %}{% endfor %}</div></div></section>
+{% endblock %}

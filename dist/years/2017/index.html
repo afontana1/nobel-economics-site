@@ -1,0 +1,535 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="How real choices depart systematically from benchmark models">
+  <title>2017 Nobel Economics | Behavioural economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/behavioral-economics/">Behavioral economics</a><a class="sidebar-related" href="/concepts/mental-accounting/">Mental accounting</a><a class="sidebar-related" href="/concepts/endowment-effect/">Endowment effect</a><a class="sidebar-related" href="/concepts/present-bias/">Present bias, dynamic inconsistency and commitment</a><a class="sidebar-related" href="/concepts/choice-architecture/">Choice architecture</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>2017</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 2017</div><h1>Behavioural economics</h1><p class="article-deck">How real choices depart systematically from benchmark models</p><p class="article-authors">Richard H. Thaler</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 39 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-question-why-dont-people-behave-like-simple-economic-models">1. The question: why don&#39;t people behave like simple economic models?</a><a href="#2-the-baseline-a-rational-choice-benchmark">2. The baseline: a rational-choice benchmark</a><a href="#3-mental-accounting-why-identical-dollars-feel-different">3. Mental accounting: why identical dollars feel different</a><a href="#4-the-endowment-effect-and-loss-aversion">4. The endowment effect and loss aversion</a><a href="#5-self-control-present-bias-and-the-plannerdoer-problem">5. Self-control, present bias, and the planner–doer problem</a><a href="#6-social-preferences-and-perceived-fairness">6. Social preferences and perceived fairness</a><a href="#7-from-diagnosis-to-choice-architecture">7. From diagnosis to choice architecture</a><a href="#8-what-changed-what-it-enabled-and-what-it-did-not-displace">8. What changed, what it enabled, and what it did not displace</a><a href="#9-limitations-and-controversies">9. Limitations and controversies</a><a href="#10-connections-across-nobel-prizes">10. Connections across Nobel prizes</a><a href="#11-advanced-research-workshop-models-evidence-and-welfare">11. Advanced research workshop: models, evidence, and welfare</a><a href="#12-check-your-understanding">12. Check your understanding</a><a href="#13-sources-seminal-papers-and-accessible-routes">13. Sources, seminal papers, and accessible routes</a><a href="#related-foundation-chapters">Related foundation chapters</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Editorial update (v1.2):</strong> Advanced research workshop added; detailed mathematical and empirical claims remain unreviewed by an independent subject specialist. All exercise numbers are hypothetical.</p>
+<p><strong>Laureate:</strong> Richard H. Thaler. <strong>Prize:</strong> for contributions to behavioural economics. <a href="https://www.nobelprize.org/prizes/economic-sciences/2017/summary/" target="_blank" rel="noopener noreferrer">Official Nobel page</a> · <a href="https://www.nobelprize.org/uploads/2018/06/press-108.pdf" target="_blank" rel="noopener noreferrer">Royal Swedish Academy press release (PDF)</a>.</p>
+<blockquote>
+<p><strong>In one sentence:</strong> To understand economic choices, models must sometimes represent how people actually frame decisions, experience gains and losses, and struggle to implement their own long-term plans.</p>
+</blockquote>
+<h2 id="1-the-question-why-dont-people-behave-like-simple-economic-models">1. The question: why don’t people behave like simple economic models?</h2>
+<p>Economics often begins with coherent preferences, constrained optimization, and stable tradeoffs over time. These are useful benchmarks: they make assumptions explicit and permit counterfactual analysis. But people are not always calculators with an unlimited ability to process tradeoffs. They separate money into mental buckets, dislike losing an owned object more than they value gaining it, care about perceived fairness, and make choices today that conflict with their plans for tomorrow.</p>
+<p>Thaler did not single-handedly invent behavioral economics. Important antecedents include Herbert Simon’s bounded rationality and Kahneman and Tversky’s work on judgments, heuristics, and prospect theory. Thaler helped <strong>translate these psychological regularities into recognizable economic problems and practical choice environments</strong>, while pursuing the implications of limited rationality, social preferences, and self-control.</p>
+<p>Our questions are: When do psychologically realistic assumptions alter predicted outcomes? When can a better-designed choice environment improve decisions? When might interventions instead misfire or restrict autonomy?</p>
+<h2 id="2-the-baseline-a-rational-choice-benchmark">2. The baseline: a rational-choice benchmark</h2>
+<p>In a simple one-period model, a consumer chooses a bundle $x$ to maximize utility subject to a budget:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_x\;u(x) \quad \text{subject to}\quad p\cdot x\le m.
+\]</div>
+<p>This is not “wrong” because real people make mistakes. It provides a baseline showing what an agent <strong>would</strong> choose under certain preferences, constraints, and information. Behavioral theories become useful when departures are systematic enough to predict choices, not merely when a researcher finds an anecdote.</p>
+<p>The richer behavioral approach may incorporate reference points, limited attention, nonstandard preferences, and a conflict between current and future selves. It therefore connects to both <a href="/concepts/behavioral-economics/">behavioral economics</a> and <a href="/concepts/incentive-compatibility/">incentive compatibility</a>.</p>
+<h2 id="3-mental-accounting-why-identical-dollars-feel-different">3. Mental accounting: why identical dollars feel different</h2>
+<p>Thaler’s mental-accounting work explores how people assign budgets and transactions to conceptual categories. An unanticipated $100 refund might be spent differently from $100 in wages even though, in a purely fungible financial balance sheet, the purchasing power is identical.</p>
+<h3 id="worked-example-two-concert-tickets">Worked example: two concert tickets</h3>
+<p>Suppose you are willing to spend at most $80 on a concert. In case A, you lose a $40 ticket you already purchased. In case B, you lose a $40 bill on the way to the venue and must still buy a $40 ticket. Your monetary wealth after replacing the ticket in case A or buying one in case B can be compared with an appropriate baseline, but people may respond differently because the missing ticket is booked into the “concert account” whereas the lost cash is booked into a general account.</p>
+<p>The point is <strong>not</strong> that everyone must react this way; it is that frames and categories can matter even when aggregate financial resources are similar. Before concluding someone is making a mistake, examine whether an unobserved preference, inconvenience, or liquidity constraint explains the choice.</p>
+<p>A conceptual accounting rule is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_{\text{perceived}} = \sum_{k=1}^{K} w_k\,u_k(c_k; r_k),
+\]</div>
+<p>where <span class="math-inline">\(c_k\)</span> is consumption charged to account $k$, <span class="math-inline">\(r_k\)</span> a reference point and <span class="math-inline">\(w_k\)</span> an attention weight. <strong>This is our pedagogical schematic, not a quotation of a particular Thaler estimator</strong>. By contrast, a fully fungible model would center the overall constraint on total spending, not isolated account labels.</p>
+<h2 id="4-the-endowment-effect-and-loss-aversion">4. The endowment effect and loss aversion</h2>
+<p>Ownership can change stated valuations. People randomly given a mug in classic laboratory experiments often require more money to give it up than other participants would pay to acquire one. Let <strong>WTA</strong> mean minimum willingness to accept and <strong>WTP</strong> mean maximum willingness to pay. The observed regularity is sometimes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathrm{WTA} &gt; \mathrm{WTP}.
+\]</div>
+<p>Why might this happen? In reference-dependent preferences, losing an owned object is coded as a loss, while acquiring it is a gain. A common simplified value function has greater sensitivity to losses than comparable gains:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+v(z) =
+\begin{cases}
+ z^{\alpha}, &amp; z\ge 0,\\
+ -\lambda(-z)^{\beta}, &amp; z&lt;0,
+\end{cases}
+\qquad \lambda&gt;1.
+\]</div>
+<p>This is a stylized <strong>prospect-theory value function associated with Kahneman and Tversky</strong>, used here to explain an idea influential in Thaler’s work; it should not be falsely credited as a formula invented by Thaler. The parameters govern curvature and loss sensitivity.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A person values receiving an object at a gain score of +$15. Giving up an owned object is psychologically coded as a $15 loss; for the simplest linear illustration set <span class="math-inline">\(\alpha=\beta=1\)</span> and <span class="math-inline">\(\lambda=2\)</span>. Then the gain carries value +15 while the loss has value −30. A financial offer that would comfortably induce acquisition may not induce a sale. These are <strong>illustrative preference scores</strong>, not empirical dollar estimates or a prediction of a particular WTA/WTP ratio.</p>
+<p>The endowment effect is not universal. Trading experience, market institutions, the type of good, experimental design, and expectations about ownership can affect results. Behavioral work earns its value when its boundary conditions are studied openly.</p>
+<h2 id="5-self-control-present-bias-and-the-plannerdoer-problem">5. Self-control, present bias, and the planner–doer problem</h2>
+<p>A person might sincerely want to save more tomorrow while preferring to spend extra money today. Standard exponential discounting gives relative weight <span class="math-inline">\(\delta^t\)</span> to future utility at time $t$. A simple <strong>quasi-hyperbolic</strong>, or <span class="math-inline">\(\beta\text{–}\delta\)</span>, representation distinguishes the present from all future periods:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_t = u(c_t)+\beta\sum_{s=t+1}^{T}\delta^{s-t}u(c_s),\quad 0&lt;\beta\le1,\;0&lt;\delta\le1.
+\]</div>
+<p>When <span class="math-inline">\(\beta&lt;1\)</span>, all later outcomes receive an extra present-relative discount. This formula is a <strong>widely used teaching model of present bias, not the literal equation of every Thaler paper</strong>. Thaler and Hersh Shefrin’s planner–doer framework instead models tension between a long-horizon planner and a short-horizon doer, borrowing ideas from organizational agency.</p>
+<h3 id="worked-example-a-future-savings-commitment">Worked example: a future savings commitment</h3>
+<p>Suppose an employee earns $60,000 annually and currently contributes 3% to retirement, or $1,800. The employee enrolls in a voluntary plan to direct 50% of the next $2,000 pay increase into additional saving. After the raise, annual saving becomes $2,800 and the contribution rate is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{2{,}800}{62{,}000}\approx 4.52\%.
+\]</div>
+<p>The program makes the higher contribution <em>a future, precommitted change</em>, which may be easier to accept than reducing current take-home pay. This illustrates the structure of the Thaler–Benartzi <strong>Save More Tomorrow</strong> approach; it is not a claim about the plan’s actual measured average results. Real participation requires informed consent and an ability to change course.</p>
+<h3 id="worked-example-a-preference-reversal-calculated-step-by-step">Worked example: a preference reversal, calculated step by step</h3>
+<p>The <span class="math-inline">\(\beta\)</span>–<span class="math-inline">\(\delta\)</span> model lets us isolate <em>time inconsistency</em>: the ranking of two future options can change merely because one becomes immediate. Assume two payments are available, $100 at date 1 or $115 at date 2. Set <span class="math-inline">\(\delta=0.98\)</span> and <span class="math-inline">\(\beta=0.80\)</span>. For simplicity utility is linear in dollars, and we ignore other income.</p>
+<p>When the decision-maker evaluates both payments at date 0, neither is immediate:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_0(\$100\text{ at }1)=0.8(0.98)(100)=78.40,
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_0(\$115\text{ at }2)=0.8(0.98)^2(115)=88.3568.
+\]</div>
+<p><strong>At date 0, they plan to wait</strong> for $115. But at date 1 they confront $100 immediately versus $115 one period later:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_1(\$100\text{ now})=100,\qquad U_1(\$115\text{ at }2)=0.8(0.98)(115)=90.16.
+\]</div>
+<p>**At date 1, they take <span class="math-inline">\(100.** The same outcomes are now ranked in the opposite order. With ordinary exponential discounting (\)</span>\beta=1$) and these numerical amounts, the preference is time-consistent: the larger delayed payoff remains preferred. The example does not imply that all apparent reversals are irrational; uncertainty, changing opportunity sets, and liquidity can also account for observed behavior. See <a href="/concepts/quasi-hyperbolic-discounting/">quasi-hyperbolic discounting</a>.</p>
+<h3 id="what-distinguishes-this-from-the-original-plannerdoer-model">What distinguishes this from the original planner–doer model?</h3>
+<p>The above is a <strong>later, compact reduced-form representation</strong> of present bias. Shefrin and Thaler’s planner–doer model instead treats self-control as a tension between a long-run planner and a short-run doer. They answer similar questions but are not algebraically identical. The contribution of the 2017 prize covers a broader research program—including mental accounting and fairness—rather than a single discounting equation.</p>
+<h2 id="6-social-preferences-and-perceived-fairness">6. Social preferences and perceived fairness</h2>
+<p>Economic agents can care not only about their own material payoffs but also about the process and its distributional consequences. A firm may find that a nominal price increase in response to sudden demand provokes a different reaction from an equivalent increase clearly linked to rising input costs. Fairness concerns influence how firms set prices, how wages are negotiated, and when customers punish businesses.</p>
+<p>Do not interpret “people care about fairness” as a precise universal law. A careful account needs a specified norm, relevant reference transaction, context, and testable predictions. Social preferences also appear in game-theoretic bargaining, reciprocity and public-goods studies.</p>
+<h2 id="7-from-diagnosis-to-choice-architecture">7. From diagnosis to choice architecture</h2>
+<p>A <strong>nudge</strong> changes the presentation or structure of choices without banning options or dramatically changing monetary incentives. Examples include setting a sensible retirement savings default with an opt-out, arranging menu information so comparisons are easier, or reminding people of a deadline. Thaler’s research influenced this applied field, developed with collaborators including Cass Sunstein.</p>
+<p><strong>What it is <em>not</em>:</strong> A clever default does not prove what is best for every individual. An ethically responsible intervention must consider welfare, transparency, ease of opting out, privacy, heterogeneity, and whether it preserves meaningful choice. A default that increases enrollment is not automatically evidence of higher lifetime welfare.</p>
+<p>Useful evaluation metrics include enrollment, contribution persistence, account balances net of fees, opt-outs, participant comprehension, and distributional effects. The program’s <em>effect</em> should ideally be estimated by a credible comparison, not inferred from before-and-after changes alone. This links behavioral work to the <strong>2019 and 2021</strong> prizes on experiments and causal inference.</p>
+<h3 id="evidence-audit-what-retirement-studies-actually-establish">Evidence audit: what retirement studies actually establish</h3>
+<p><strong>Observation:</strong> In <a href="https://www.nber.org/papers/w7682" target="_blank" rel="noopener noreferrer">Madrian and Shea (2001)</a>, an employer switched from requiring active enrollment to automatically enrolling workers who could opt out. Participation rose substantially, and many workers kept the default contribution and investment choices. This is evidence that defaults matter, but the study is by <strong>Madrian and Shea, not Thaler</strong>, and the comparison is not a universal randomized estimate of optimal savings.</p>
+<p><strong>Specific intervention:</strong> In <a href="https://www.chicagobooth.edu/research/rustandy/social-impact-research/research-papers/2004/save-more-tomorrow-using-behavioral-economics-to-increase-employee-saving" target="_blank" rel="noopener noreferrer">Thaler and Benartzi’s 2004 Save More Tomorrow study</a>, participants volunteered to allocate future pay increases to savings. In its first implementation, 78% of people offered the program enrolled, 80% of enrollees remained through four raises, and their reported average savings rate rose from 3.5% to 13.6% over 40 months. These are <strong>observed outcomes among a selected group</strong>, not a defensible claim that treatment <em>caused</em> a 10.1-percentage-point increase for all workers.</p>
+<p><strong>Causal assessment:</strong> The <a href="https://beta.dol.gov/research-data/clear/studies/save-more-tomorrowtm-using-behavioral-economics-increase-employee-saving-thaler-benartzi-2004" target="_blank" rel="noopener noreferrer">U.S. Department of Labor CLEAR review</a> assigns that study a <strong>low causal evidence</strong> rating. Participants who opt in can differ from nonparticipants on motivation, time horizons, and other traits. A causal evaluation would ideally use a randomized offer or credible quasi-experimental comparison, follow both groups over time, and measure <em>total</em> retirement wealth net of substitutions and fees.</p>
+<p><strong>The outcome can be mixed:</strong> <a href="https://www.nber.org/papers/w8651" target="_blank" rel="noopener noreferrer">Choi, Laibson, Madrian and Metrick (NBER 2001)</a> show that automatic enrollment raised participation but could anchor workers at low default saving rates and conservative funds. <a href="https://doi.org/10.1093/qje/qju013" target="_blank" rel="noopener noreferrer">Chetty and coauthors (2014)</a>, using Danish administrative records, distinguish active responses to tax subsidies from passive responses to automatic contributions and find that the latter can have much larger effects on accumulated wealth. The settings are distinct: employer-initiated default enrollment, future-raise commitments, and automatic employer contributions should not be conflated.</p>
+<p><strong>What the evidence supports:</strong> choice architecture can strongly affect behavior, sometimes long-term assets. <strong>What it does not by itself show:</strong> that any particular default maximizes individual welfare, or that a result from one employer transfers unchanged to another population.</p>
+<h3 id="implementation-protocol-designing-an-ethical-savings-intervention">Implementation protocol: designing an ethical savings intervention</h3>
+<ol>
+<li><strong>Specify the target:</strong> enrollment, contribution rate, adequacy of retirement resources, or net lifetime welfare. These are different outcomes.</li>
+<li><strong>Define the counterfactual:</strong> status-quo active choice, alternative default, or a simplified neutral enrollment procedure.</li>
+<li><strong>Preserve agency:</strong> explain the default clearly, make opting out and changing contribution rates straightforward, and avoid hidden fees.</li>
+<li><strong>Measure persistence and substitution:</strong> a higher 401(k) contribution may be offset by debt, reduced emergency savings, or lower saving elsewhere.</li>
+<li><strong>Look for heterogeneity:</strong> an appropriate rate for one income or age group may impose hardship on another.</li>
+<li><strong>Make the evidence credible:</strong> randomize or exploit exogenous rollout where possible, pre-specify outcomes, and report confidence intervals and attrition.</li>
+</ol>
+<p>For the language of counterfactual effects and why a simple before/after comparison can mislead, see <a href="/concepts/causal-inference/">causal inference</a>.</p>
+<h3 id="71-going-deeper-what-does-a-nudge-cause-and-for-whom">7.1 Going deeper: what does a nudge <em>cause</em>, and for whom?</h3>
+<p>A default can change what employees choose, but <strong>choice, saving and welfare are three different outcomes</strong>. For retirement programs, separate:</p>
+<ul>
+<li><strong>Take-up:</strong> did an employee enroll at all?</li>
+<li><strong>Contribution flow:</strong> what portion of pay enters a plan at each date?</li>
+<li><strong>Long-run accumulation:</strong> how much stays invested after job changes, withdrawals, fees and tax effects?</li>
+<li><strong>Net household saving:</strong> does the increased plan balance replace other saving, or coincide with higher borrowing?</li>
+<li><strong>Welfare:</strong> do employees end up better off after allowing for liquidity needs and their own informed objectives?</li>
+</ul>
+<p><a href="https://doi.org/10.1162/003355301753265543" target="_blank" rel="noopener noreferrer">Madrian and Shea (2001)</a> document substantially higher 401(k) participation after automatic enrollment, while noting that many workers stick with the default contribution rate and investment allocation. The result concerns studied firms and cohorts; the change in policy was not a universal randomized trial.</p>
+<p>A larger <a href="https://www.nber.org/papers/w32828" target="_blank" rel="noopener noreferrer">2024 NBER study by Choi, Laibson, Cammarota, Lombardo and Beshears</a> revisits automatic policies using nine plans and employee turnover and withdrawals. It estimates that automatic enrollment raises the <strong>steady-state saving rate by about 0.6% of income</strong>, and default auto-escalation by <strong>about 0.3% of income</strong>, in the analyzed settings. These rates are <strong>percentage points of income, not 0.6% or 0.3% growth relative to prior saving</strong>. They should not automatically be summed, since policy design and baselines differ.</p>
+<p><strong>Worked translation.</strong> For someone earning a constant hypothetical $60,000 salary:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+60{,}000\times 0.006=\$360\text{ of additional annual contributions},
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+60{,}000\times 0.003=\$180\text{ of additional annual contributions}.
+\]</div>
+<p>These are <em>scale illustrations</em> from reported average rates, not forecasts for a particular person’s account or evidence that an extra $360 becomes $360 of net wealth. They exclude returns, taxes, vesting, consumption, debt and subsequent withdrawals.</p>
+<h3 id="72-meta-analyses-and-the-scaling-problem">7.2 Meta-analyses and the scaling problem</h3>
+<p>Broad evidence across different nudges can be informative, but pooled effect sizes are not a promise of results for a specific policy.</p>
+<ul>
+<li><a href="https://doi.org/10.1073/pnas.2107346118" target="_blank" rel="noopener noreferrer">Mertens and coauthors (2022; corrected publication)</a> meta-analyzed <strong>212 publications and 447 effect sizes</strong>, reporting average <strong>Cohen’s <span class="math-inline">\(d=0.43\)</span></strong> in the corrected version. The findings vary substantially by intervention and domain, and their analysis discusses publication bias. The <strong>earlier uncorrected figures</strong> of <span class="math-inline">\(d=0.45\)</span> and 455 effect sizes still appear on some unupdated abstracts—use the corrected publisher text for publication.</li>
+<li><a href="https://www.hks.harvard.edu/publications/rcts-scale-comprehensive-evidence-two-nudge-units" target="_blank" rel="noopener noreferrer">DellaVigna and Linos (2022)</a> collected <strong>126 randomized trials covering about 23 million individuals</strong> from two US nudge units. Across those interventions, mean take-up impacts were <strong>1.4 percentage points</strong>, versus <strong>8.7 percentage points</strong> in the academic-journal sample they compared against. The samples contain different interventions and contexts; this comparison is evidence of a scaling and selection problem, not proof that any single intervention shrinks from 8.7 to 1.4 when expanded.</li>
+</ul>
+<p>The meta-analysis measures a <strong>standardized outcome effect</strong>; the nudge-unit study measures <strong>percentage-point changes in take-up</strong>. Their headline numbers are in different units and cannot be ranked directly. A good website article should always give the <strong>outcome, units, time horizon, sample and research design</strong> alongside an effect size.</p>
+<h3 id="73-a-welfare-question-the-enrollment-rate-statistic-cannot-answer">7.3 A welfare question the enrollment-rate statistic cannot answer</h3>
+<p>Imagine two employees facing a default 6% payroll deduction. One intends to save for retirement but postpones paperwork. The other urgently needs current income for rent or high-interest debt. A default that raises contributions may help the first person but hurt the second, even if both are counted as successful enrollments.</p>
+<p>One abstract decision model separates preferred savings <span class="math-inline">\(s_i^*\)</span> from actual default-influenced savings <span class="math-inline">\(s_i(d)\)</span> and the friction <span class="math-inline">\(k_i\)</span> of changing the default $d$:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+W_i(d)=U_i\big(s_i(d)\big)-k_i\,\mathbf{1}\{\text{employee changes default }d\}.
+\]</div>
+<p>This is <strong>our illustrative welfare accounting</strong>, not the model or parameter estimates in an award-winning paper. The planner might prefer a default that reduces errors while preserving easy exits, but it cannot infer an individual’s <span class="math-inline">\(U_i\)</span> from enrollment alone. Some choices may reflect present bias, while others reflect information, real liquidity constraints, or reasonable different preferences. <a href="https://doi.org/10.1257/aer.20130907" target="_blank" rel="noopener noreferrer">Bernheim, Fradkin and Popov (2015)</a> show formally that preferred defaults depend on one’s behavioral model and welfare criterion; zero can be defensible in some specifications. See <a href="/concepts/behavioral-welfare/">behavioral welfare economics</a>.</p>
+<p><strong>Implementation lesson:</strong> assess the full path from enrollment to net saving, record opt-out friction, prespecify equity and liquidity outcomes, and report differences by employee circumstances without treating defaults as personalized financial advice.</p>
+<h3 id="74-an-evidence-quality-ladder-for-behavioral-policy">7.4 An evidence-quality ladder for behavioral policy</h3>
+<table>
+<thead>
+<tr>
+<th>Evidence type</th>
+<th>What it answers</th>
+<th>What it does not establish alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Laboratory experiment</td>
+<td>Is a behavioral mechanism possible under controlled conditions?</td>
+<td>Long-run workplace response or welfare</td>
+</tr>
+<tr>
+<td>Administrative before/after study</td>
+<td>What changed around an employer’s policy switch?</td>
+<td>That no other changes mattered</td>
+</tr>
+<tr>
+<td>Well-run randomized field trial</td>
+<td>Average causal effect of that particular intervention on measured outcomes</td>
+<td>Universal effects in all populations, or welfare absent extra measurement</td>
+</tr>
+<tr>
+<td>Meta-analysis</td>
+<td>How measured effects vary across a research literature</td>
+<td>That the average applies to every design or survives scaling</td>
+</tr>
+<tr>
+<td>Longitudinal account and household data</td>
+<td>Whether savings persist, leak, or displace other assets</td>
+<td>Why the choice occurred unless identification is adequate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Source trace for §§7.1–7.4:</strong> Madrian–Shea (2001), Mertens et al. (2022, corrected), DellaVigna–Linos (2022), Choi et al. (2024), Bernheim–Fradkin–Popov (2015), and the 2017 Nobel scientific background. These papers test <em>applications and extensions</em>; they are not jointly the research for which Thaler won in 2017.</p>
+<h2 id="8-what-changed-what-it-enabled-and-what-it-did-not-displace">8. What changed, what it enabled, and what it did not displace</h2>
+<p>Behavioral research altered the assumption set for many models and brought anomalies into mainstream journals, experiments, and policy evaluation. It influenced consumer protection, retirement-plan design, pricing presentation, financial-product disclosures, behavioral public economics, and parts of behavioral finance.</p>
+<p>It did not render classical optimization useless. If someone consistently makes choices compatible with an ordinary preference model, a more elaborate behavioral explanation may add little. And some apparently irrational behavior disappears once researchers measure fees, search costs, background risks, or constraints more accurately. Sound economic practice compares explanations and identifies where the richer model improves prediction or policy evaluation.</p>
+<p>Research paths opened by these ideas include reference-dependent labor supply, attention and salience in taxation, behavioral industrial organization, financial biases, digital-interface design, heterogeneity in nudges, and welfare analysis when preferences are inconsistent.</p>
+<h2 id="9-limitations-and-controversies">9. Limitations and controversies</h2>
+<ul>
+<li><strong>External validity:</strong> Findings from one laboratory or population may not replicate elsewhere.</li>
+<li><strong>Paternalism:</strong> Who decides the “good” default, and how easy is it to disagree?</li>
+<li><strong>Welfare measurement:</strong> Observed choices can disagree over time. Which choice reveals genuine well-being?</li>
+<li><strong>Equity:</strong> The same intervention can help some groups more than others.</li>
+<li><strong>Model flexibility:</strong> If every error receives a new psychological parameter, the model risks fitting without predicting.</li>
+<li><strong>Complementarity:</strong> Changing a form or default rarely substitutes for fixing low incomes, access barriers, or market power.</li>
+</ul>
+<h2 id="10-connections-across-nobel-prizes">10. Connections across Nobel prizes</h2>
+<ul>
+<li><strong>2002 — Kahneman and Smith:</strong> Psychological judgment and experimental markets; major intellectual predecessors and complements.</li>
+<li><strong>1992 — Becker:</strong> Rational choice applied broadly beyond conventional markets, useful as a contrasting benchmark.</li>
+<li><strong>2019 — Banerjee, Duflo, Kremer:</strong> Experimental methods for establishing whether a specific intervention has its intended effect.</li>
+<li><strong>2021 — Card, Angrist, Imbens:</strong> Identification methods for estimating real-world program impacts.</li>
+<li><strong>2016 — Hart and Holmström:</strong> Incentives and contract design; compare commitment devices with formal contracts.</li>
+</ul>
+<h2 id="11-advanced-research-workshop-models-evidence-and-welfare">11. Advanced research workshop: models, evidence, and welfare</h2>
+<p><strong>How to read this module.</strong> Sections 1–10 gave the narrative and introductory mechanisms. This workshop turns their claims into falsifiable predictions and separates <em>Thaler’s own contributions</em> from neighboring research. Every number below is a <strong>constructed teaching example</strong>, unless a study and sample are explicitly named. This module is not a reproduction of any single laureate paper: it is a systematic synthesis, with differences from the originals flagged.</p>
+<h3 id="111-an-intellectual-map-who-contributed-what-and-what-was-actually-challenged">11.1 An intellectual map: who contributed what, and what was actually challenged?</h3>
+<p>The textbook rational-consumer model is a disciplined <strong>benchmark</strong>, not the proposition that everyone is a flawless calculating machine. If a consumer has fixed preferences, knows prices, faces a budget, and chooses the utility-maximizing affordable bundle, coherent choices can generate strong predictions. Departures from those predictions only become a scientific advance when researchers can identify a <em>repeatable regularity</em>, propose a mechanism, and test that mechanism in settings beyond the initial anecdote.</p>
+<p>Three streams of research converged. Herbert Simon’s bounded rationality emphasized computational limitations. Daniel Kahneman and Amos Tversky studied judgment under uncertainty and developed prospect theory; Kahneman received the 2002 economics prize, shared with experimental economist Vernon Smith. Richard Thaler brought psychological anomalies into economic environments involving market transactions, ownership, saving, and social norms. This division of credit matters: the 2017 award was for <strong>Thaler’s contributions to behavioral economics</strong>, not for the invention of prospect theory, quasi-hyperbolic discounting, or every later nudge. The <a href="https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2017.pdf" target="_blank" rel="noopener noreferrer">Academy’s scientific background</a> identifies bounded rationality, self-control, and social preferences as organizing ideas.</p>
+<p>Several questions should be kept distinct:</p>
+<ol>
+<li><strong>Descriptive:</strong> What choice is likely? A default may predict plan enrollment even with no change in financial incentives.</li>
+<li><strong>Causal:</strong> Did a different default itself cause the change? We need assignment or identification, not a before–after anecdote.</li>
+<li><strong>Normative:</strong> Is the induced change good for the people affected? That requires a welfare criterion, not merely a higher observed take-up rate.</li>
+<li><strong>Institutional:</strong> Does a policy that worked in one firm remain effective across job changes, liquidity needs, and different incomes?</li>
+</ol>
+<p>The phrase <em>irrationality</em> often conceals the central economic problem. An individual can be rational relative to unusual preferences (valuing fairness, avoiding losses); make errors because of attention or information; or hold multiple selves’ preferences that conflict over time. These explanations imply different interventions. If someone genuinely prefers liquidity, automatically locking their money away could harm rather than help them. If they have difficulty completing paperwork but want to save, lowering enrollment friction could help without changing the underlying feasible set.</p>
+<h3 id="112-a-formal-model-of-ownership-and-reference-dependent-value">11.2 A formal model of ownership and reference-dependent value</h3>
+<p>Begin with a good worth $v$ units of ordinary consumption utility to the person. Assume money enters utility linearly, a favorable change in ownership provides $v$, and relinquishing an owned item is encoded as a loss weighted by <span class="math-inline">\(\lambda&gt;1\)</span>. This is a <strong>deliberately minimal reference-point model</strong>, not the full cumulative prospect theory of Kahneman and Tversky, nor a structural estimate from a mug experiment:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(m,q\mid r)=m+v(q-r)_+-\lambda v(r-q)_+,
+\]</div>
+<p>where <span class="math-inline">\(q\in\{0,1\}\)</span> indicates ownership and <span class="math-inline">\(r\in\{0,1\}\)</span> is the ownership reference point. Here <span class="math-inline">\(x_+=\max\{x,0\}\)</span>; $m$ is money after any transaction; and the special loss adjustment applies to the good, <strong>not</strong> to money. This last restriction prevents double-counting loss aversion when calculating prices.</p>
+<p>For a person who does <strong>not</strong> initially own the good (<span class="math-inline">\(r=0\)</span>), acquisition creates utility $v$ and costs $p$ money. Their maximum willingness to pay is obtained by comparing buying and not buying:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(m-p,1\mid0)-U(m,0\mid0)=v-p\ge0\quad\Longrightarrow\quad WTP=v.
+\]</div>
+<p>For an owner (<span class="math-inline">\(r=1\)</span>), sale generates price $p$ and the perceived ownership loss <span class="math-inline">\(\lambda v\)</span>. Their minimum willingness to accept is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(m+p,0\mid1)-U(m,1\mid1)=p-\lambda v\ge0
+\quad\Longrightarrow\quad WTA=\lambda v.
+\]</div>
+<p>Thus the <strong>hypothetical</strong> case <span class="math-inline">\(v=8\)</span>, <span class="math-inline">\(\lambda=2\)</span> gives <span class="math-inline">\(WTP=8\)</span> and <span class="math-inline">\(WTA=16\)</span>. An immediate transfer of ownership can change which side of the reference point is perceived as a loss without any change in the object’s physical properties. The model predicts less trade than a frictionless benchmark when valuations are close.</p>
+<p><strong>Why this is an explanatory model, not a theorem about all trade.</strong> In experiments, expectations, procedures used to elicit valuations, experience, attachment, and other frictions can also affect reported prices and observed exchanges. A high WTA/WTP ratio alone does not identify a unique psychological parameter <span class="math-inline">\(\lambda\)</span>. A serious empirical design changes ownership exogenously, controls transaction costs and wealth effects, and compares consumption goods with goods held for exchange. The 1990 mug and token experiments of <strong>Kahneman, Knetsch, and Thaler</strong> are particularly relevant. See the <a href="https://www.journals.uchicago.edu/toc/jpe/1990/98/6" target="_blank" rel="noopener noreferrer">1990 <em>Journal of Political Economy</em> journal record</a>. The result is not that <em>all</em> owners irrationally overvalue possessions or that frictionless arbitrage is impossible.</p>
+<p><strong>Connection to the Coase theorem.</strong> Under its strict assumptions—well-defined and transferable property rights, negligible bargaining costs, and conventional stable valuations—the assignment of initial ownership need not prevent efficient exchange. In the reference-dependent model, assignment changes valuations themselves; the condition required for the standard invariance intuition is no longer guaranteed. This is a more precise statement than saying simply that behavioral economics “disproved” the Coase theorem.</p>
+<h3 id="113-mental-accounts-are-economically-consequential-when-they-constrain-choices">11.3 Mental accounts are economically consequential when they constrain choices</h3>
+<p>Ordinary money is <strong>fungible</strong>: one unrestricted dollar finances the same purchase as any other. An economic <em>mental account</em> is a cognitive label that may induce a person to treat earmarked dollars differently even when the budget constraint does not require that treatment. Mental accounts can also assist self-control; hence observing separate budgets does not prove a mistake.</p>
+<p>A simple conventional consumer chooses entertainment $e$, food $f$, and other consumption $z$ under one combined constraint:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_{e,f,z\ge0}u(e,f,z)\quad\text{subject to}\quad p_ee+p_ff+p_zz\le M.
+\]</div>
+<p>A mental-budget version imposes independent caps (which may be soft, costly to transfer between, or rigid):</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_ee\le B_e,\qquad p_ff\le B_f,\qquad p_zz\le B_z,\qquad
+B_e+B_f+B_z=M.
+\]</div>
+<p>The constrained choice set is smaller. Unless these caps create valuable commitment benefits or reflect genuine categorical preferences, they can prevent the highest-utility bundle. <strong>Worked illustration:</strong> a household has $30 unspent in its entertainment budget and a $30 shortfall in groceries. The actual overall cash constraint permits reallocating the $30. A rigid mental account rejects the transfer. But if the entertainment envelope is a deliberately chosen precommitment protecting leisure expenditure from other demands, judging its welfare effect requires the household’s long-run objectives.</p>
+<p>Thaler also distinguished <strong>acquisition utility</strong>—value of the good minus what is paid—from <strong>transaction utility</strong>—the sense of receiving a bargain or paying too much relative to a reference price. A transparent stylized objective is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V_{\mathrm{buy}}=v-p+\theta(r-p),
+\]</div>
+<p>where $v$ is intrinsic use value, $p$ is purchase price, $r$ is a reference or expected price, and <span class="math-inline">\(\theta\)</span> measures the importance of a bargain relative to consumption value. Suppose <span class="math-inline">\(v=18\)</span>, <span class="math-inline">\(p=12\)</span>, <span class="math-inline">\(\theta=\tfrac12\)</span>. If <span class="math-inline">\(r=10\)</span>, evaluation is <span class="math-inline">\(18-12+\tfrac12(10-12)=5\)</span>; if <span class="math-inline">\(r=16\)</span>, the same purchase gives <span class="math-inline">\(18-12+\tfrac12(16-12)=8\)</span>. The store’s framing or posted comparison can influence the perceived bargain, <strong>even when the product and actual price do not change</strong>. We have intentionally linearized transaction utility for teaching; the original 1985 paper has a richer formulation and embeds these ideas in prospect-theory-style coding. See <a href="https://doi.org/10.1287/mksc.4.3.199" target="_blank" rel="noopener noreferrer">Thaler (1985)</a>.</p>
+<p>Three distinctions improve interpretation. A reference price can update with repeated observation, so scarcity promotions may lose power. A high stated comparison price may be unconvincing, so one cannot presume it is believed. And unusually large spending responses could arise from liquidity constraints, advertising, or genuine price information rather than accounting categories. Thaler and Shefrin’s <a href="https://doi.org/10.1111/j.1465-7295.1988.tb01520.x" target="_blank" rel="noopener noreferrer">behavioral life-cycle hypothesis</a> instead treats the <em>nonfungibility</em> of current income, current assets, and future income as a major reason consumption may diverge from the classical lifetime-budget model.</p>
+<h3 id="114-time-inconsistency-deriving-a-preference-reversal-rather-than-naming-it">11.4 Time inconsistency: deriving a preference reversal rather than naming it</h3>
+<p>With exponential discounting, a decision maker evaluates a stream of utilities at date $t$ as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_t=\sum_{k=0}^{T-t}\delta^k u_{t+k},\qquad 0&lt;\delta\le1.
+\]</div>
+<p>The tradeoff between dates <span class="math-inline">\(t+1\)</span> and <span class="math-inline">\(t+2\)</span> is governed by the same <span class="math-inline">\(\delta\)</span> whether considered at date $t$ or <span class="math-inline">\(t+1\)</span>. Time inconsistency enters when the <em>immediate future</em> receives an extra discount. A common reduced-form approximation, associated especially with later work by <strong>Laibson</strong> and other researchers, is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_t^{\beta\delta}=u_t+\beta\sum_{k=1}^{T-t}\delta^k u_{t+k},
+\qquad 0&lt;\beta\le1.
+\]</div>
+<p>This is <strong>not</strong> an equation claimed to be Thaler and Shefrin’s original planner–doer mechanism. It is a teaching device that lets us quantify the self-control problem they helped frame. When <span class="math-inline">\(\beta&lt;1\)</span>, tomorrow is distant when judged today but becomes the privileged present when tomorrow arrives.</p>
+<p><strong>A fully worked commitment problem.</strong> At date $1$, completing paperwork will cost $4 units of current utility, and it will deliver $8 units at date $2$. Let <span class="math-inline">\(\beta=0.5\)</span> and <span class="math-inline">\(\delta=0.95\)</span>. At date $1$, the person’s evaluation is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta U_1=-4+0.5(0.95)(8)=-0.20.
+\]</div>
+<p>The person will <strong>not</strong> do the paperwork without commitment. At date $0$, however, the same date-1 task has both its cost and its subsequent benefit in the future, so the date-0 value of committing to the task is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta U_0=\beta\delta(-4)+\beta\delta^2(8)
+=0.5(0.95)(-4+0.95\cdot8)=1.71.
+\]</div>
+<p>At date $0$ the person would prefer that their date-1 self complete the paperwork; at date $1$ they refuse. A commitment device with an up-front utility cost strictly below <span class="math-inline">\(1.71\)</span> would be worthwhile under <strong>date-0 welfare</strong>. This is a genuine preference reversal, not merely a person choosing a reward over a delayed reward. But choosing the date-0 self as the normative authority is a substantive welfare assumption, not a theorem.</p>
+<p><strong>Sophisticated versus naïve present bias.</strong> A sophisticated person anticipates the later reversal and may seek automatic transfers, deadlines, or restrictions before temptation arrives. A naïve person predicts their future self will follow the earlier plan and may not adopt commitment. Both can appear to “intend to save” on a survey, but their policy responses differ. Compare Thaler and Shefrin’s <a href="https://doi.org/10.1086/260971" target="_blank" rel="noopener noreferrer">self-control framework (1981)</a> and the later formal account in <a href="https://doi.org/10.1162/003355397555253" target="_blank" rel="noopener noreferrer">Laibson (1997)</a>. The first models a tension between planner and doer; the second places time-inconsistent preferences into a dynamic savings environment with potentially useful illiquid assets.</p>
+<p>A crucial counterexample is an individual with <span class="math-inline">\(\beta=1\)</span>. Then date-1 evaluation is <span class="math-inline">\(-4+0.95(8)=3.60&gt;0\)</span>, so the paperwork is completed without commitment. Paying for a binding commitment device would deliver no benefit under these parameters. Heterogeneity in <span class="math-inline">\(\beta\)</span> and administrative cost is therefore central to real policy analysis.</p>
+<h3 id="115-fairness-bargaining-and-the-limits-of-self-interest">11.5 Fairness, bargaining, and the limits of self-interest</h3>
+<p>Standard games often specify monetary payoffs as the only argument of utility. But consider a dictator who receives $10 and can give $g$ to another person. Under <span class="math-inline">\(U=10-g\)</span>, the dictator gives $0$. If the dictator dislikes advantageous inequality, a parsimonious <strong>later</strong> model, developed by <strong>Fehr and Schmidt (1999)</strong> rather than Thaler himself, is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_i=x_i-\alpha_i\max\{x_j-x_i,0\}
+-\beta_i\max\{x_i-x_j,0\},
+\qquad \alpha_i\ge\beta_i,\quad 0\le\beta_i&lt;1.
+\]</div>
+<p>In the dictator example <span class="math-inline">\(x_i=10-g\)</span> and <span class="math-inline">\(x_j=g\)</span>. Let <span class="math-inline">\(\alpha_i=0.8\)</span>, <span class="math-inline">\(\beta_i=0.6\)</span>, with <span class="math-inline">\(g\in[0,10]\)</span>. For <span class="math-inline">\(g\le5\)</span>, the dictator is ahead, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_i=10-g-0.6(10-2g)=4+0.2g.
+\]</div>
+<p>For <span class="math-inline">\(g\ge5\)</span> the dictator is behind, giving</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_i=10-g-0.8(2g-10)=18-2.6g.
+\]</div>
+<p>Consequently <span class="math-inline">\(U_i\)</span> rises toward <span class="math-inline">\(g=5\)</span> from the left and falls after <span class="math-inline">\(g=5\)</span>; the preferred gift is $5$. This model rationalizes sharing without needing altruism proportional to the recipient’s wealth. It does <strong>not</strong> assert that every experimental subject has these parameters, or that Thaler developed this later model. It shows how Thaler’s research on perceived fairness and experimental social preferences helped make nonmonetary payoffs economically credible.</p>
+<p>The underlying evidence has limits. The amount shared in a laboratory may depend on anonymity, stakes, subject pools, framing, experimenter demand, or whether a reciprocal action is possible. Fairness in business settings also depends on entitlement: customers may judge a price increase after a cost shock differently from the same increase during a surge in demand. That pattern is discussed in <a href="https://doi.org/10.1086/296367" target="_blank" rel="noopener noreferrer">Kahneman, Knetsch and Thaler (1986)</a>. A regulator should not translate a laboratory gift directly into a universal coefficient on inequality aversion.</p>
+<h3 id="116-evaluation-when-higher-participation-conceals-lower-saving">11.6 Evaluation: when higher participation conceals lower saving</h3>
+<p>Suppose two hypothetical employers each have 1,000 eligible workers. Under active enrollment, <span class="math-inline">\(55\%\)</span> participate, and participants contribute <span class="math-inline">\(6\%\)</span> of pay. Under a new default, <span class="math-inline">\(85\%\)</span> participate, but participants remain at a <span class="math-inline">\(3\%\)</span> contribution rate. Ignoring tax, employer match and salary variation, average worker contributions as a share of eligible payroll are:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\bar s_{\mathrm{active}}=0.55(0.06)=0.033=3.3\%,
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\bar s_{\mathrm{default}}=0.85(0.03)=0.0255=2.55\%.
+\]</div>
+<p>Participation rises 30 percentage points while average contributions <strong>fall by 0.75 percentage points of eligible payroll</strong>. This is not a forecast or a claim about actual firms. It demonstrates logically why participation and retirement wealth are different outcomes. Defaults can change both the probability of saving and the intensive margin: how much a saver contributes, which fund they choose, and how long contributions remain invested.</p>
+<p>A credible evaluation should report at least: eligible-worker participation, contribution levels, portfolio allocations, employer match, plan balances net of withdrawals and fees, debt and liquid assets, and effects by income and tenure. The outcome horizon matters. Workers leave firms, cash out balances, or encounter debt and liquidity emergencies. A rise in payroll deduction need not equal a corresponding increase in <strong>total household wealth</strong>, because workers can borrow or draw down other assets.</p>
+<p><strong>Source-specific evidence.</strong> <a href="https://doi.org/10.1162/003355301753265543" target="_blank" rel="noopener noreferrer">Madrian and Shea (2001)</a> document substantially higher participation with automatic 401(k) enrollment and persistence at default rates/funds in their studied setting. <a href="https://doi.org/10.1086/380085" target="_blank" rel="noopener noreferrer">Thaler and Benartzi (2004)</a> develop and study Save More Tomorrow, a commitment framework directing part of future pay increases toward retirement saving. These are foundational demonstrations, not universal long-run treatment effects. <a href="https://doi.org/10.1257/aer.20210881" target="_blank" rel="noopener noreferrer">Choukhmane (2025)</a>, using plan data and a UK panel, reports that short-run auto-enrollment effects attenuate over longer horizons and explores distributional effects and a structural lifecycle model. <a href="https://www.nber.org/papers/w32828" target="_blank" rel="noopener noreferrer">Choi and collaborators (2024)</a> likewise find that job mobility, withdrawals, and opt-outs substantially diminish steady-state savings effects in nine plans. Those later studies do not render all default policies ineffective: they show why persistence and welfare must be estimated rather than inferred from first-year adoption.</p>
+<h3 id="117-from-a-plausible-mechanism-to-identified-policy-effects">11.7 From a plausible mechanism to identified policy effects</h3>
+<p>For a randomized intervention, let <span class="math-inline">\(Y_i(1)\)</span> and <span class="math-inline">\(Y_i(0)\)</span> be the same individual’s potential outcome under a new default and under an active-choice regime. The average treatment effect is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE=\mathbb E[Y_i(1)-Y_i(0)].
+\]</div>
+<p>Randomization makes the difference in sample means an unbiased or approximately unbiased estimator under the design’s sampling assumptions. It does not guarantee that everyone benefits or that a result extrapolates to another country. If assignment is at the employer or office level, standard errors must account for that clustering. If the intervention changes messages but not the automatic action under inaction, it should not be called a default in the strict sense.</p>
+<p>A simple <strong>illustrative</strong> randomized design enrolls 1,000 people in each arm. Suppose 620 of the control arm and 740 of the treatment arm completed enrollment. The observed intention-to-treat estimate is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat{ATE}=740/1000-620/1000=0.12.
+\]</div>
+<p>Using independent Bernoulli outcomes and ignoring clustering, the estimated standard error is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+SE=\sqrt{\frac{0.74(0.26)}{1000}+\frac{0.62(0.38)}{1000}}
+\approx0.0207.
+\]</div>
+<p>The approximate <span class="math-inline">\(95\%\)</span> normal interval is <span class="math-inline">\(0.12\pm1.96(0.0207)\)</span>, or about <strong>7.95 to 16.05 percentage points</strong>. This quantifies uncertainty about the <em>enrollment</em> effect under that design. It is not a confidence interval for lifetime welfare, actual wealth, or the effect in other populations.</p>
+<p>Real scale matters. DellaVigna and Linos examine <a href="https://doi.org/10.3982/ECTA18709" target="_blank" rel="noopener noreferrer">126 randomized trials covering about 23 million individuals</a> from two large U.S. nudge units. They report average take-up effects of <strong>1.4 percentage points</strong> in those implementation trials versus <strong>8.7 percentage points</strong> in their academic-study comparison set, analyzing study differences, power, and selective publication. That does not imply that every nudge has an effect of exactly 1.4 points; the interventions and subjects vary, and the evaluated outcome is often immediate take-up. It <strong>does</strong> caution against importing a large effect from a small, published trial into an entire government program.</p>
+<p><strong>Policy implementation checklist.</strong> Define the target failure before changing the default; specify which action happens if the person does nothing; pre-register the primary outcome and follow-up period; measure administrative and switching costs; evaluate retention and distributional effects; test the ease of opting out; and audit whether the intervention misleads or disadvantages people who genuinely prefer another option. Where alternatives are hard to understand, a simpler form or neutral recommendation may outperform covert framing.</p>
+<h3 id="118-why-behavioral-welfare-economics-is-difficult">11.8 Why behavioral welfare economics is difficult</h3>
+<p>Traditional revealed-preference welfare analysis often treats an individual’s observed choice as evidence that the chosen option is best for them among available options. Yet if the same person makes conflicting choices under economically irrelevant frames, which choice should guide welfare? There is no automatic answer.</p>
+<p>Take two equally feasible retirement options, $A$ and $B$. With opt-in enrollment the person chooses $A$; with opt-out enrollment they retain $B$. A social planner could favor $B$ because it increases future assets, but the individual may need liquidity for medical bills or housing. Alternatively they may have intended to choose $B$ all along but procrastinated. <strong>More saving</strong> is not a complete normative objective; welfare requires the person’s consumption tradeoffs, constraints, and beliefs. Even opt-out rates can mislead, since the costs of opting out, perceived endorsement, and limited understanding change the meaning of inaction.</p>
+<p><a href="https://doi.org/10.1162/qjec.2009.124.1.51" target="_blank" rel="noopener noreferrer"><strong>Bernheim and Rangel (2009)</strong></a> develop a behavioral-welfare framework based on choices that remain unambiguous across conditions. This is <em>later research</em>, not a model invented by Thaler, and it illustrates how behavioral economics forced economists to reconsider when observed choices reveal welfare. One can also elicit informed preferences, examine choices after cooling-off periods, or use explicit commitment demand, but each method adds assumptions.</p>
+<p>Two major ethical risks follow. First, <strong>planner error</strong>: officials may impose their own preferred outcome while claiming to repair a decision error. Second, <strong>commercial manipulation</strong>: companies can use default and framing techniques to increase fees, exploit inertia, or suppress comparison shopping. Thaler’s insights are mechanisms that can be used constructively or opportunistically. Good choice architecture should have transparent purposes, easy reversal, auditable outcomes, and accountability for who gains and loses.</p>
+<h3 id="119-mini-research-guide-what-each-primary-study-establishes">11.9 Mini research guide: what each primary study establishes</h3>
+<table>
+<thead>
+<tr>
+<th>Research work</th>
+<th>Design / contribution</th>
+<th>Properly limited inference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/0167-2681(80)90051-7" target="_blank" rel="noopener noreferrer">Thaler (1980)</a></td>
+<td>Conceptual analysis of consumer anomalies</td>
+<td>Positive models may predict systematic deviations from the conventional benchmark; anomalies do not by themselves identify one model.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1287/mksc.4.3.199" target="_blank" rel="noopener noreferrer">Thaler (1985)</a></td>
+<td>Mental accounts and transaction utility</td>
+<td>The perceived bargain can matter beyond acquisition value; a stylized transaction-utility equation is a pedagogical reconstruction.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1086/260971" target="_blank" rel="noopener noreferrer">Shefrin and Thaler (1981)</a>; <a href="https://doi.org/10.1111/j.1465-7295.1988.tb01520.x" target="_blank" rel="noopener noreferrer">Shefrin and Thaler (1988)</a></td>
+<td>Planner–doer and behavioral lifecycle theories</td>
+<td>Self-control and nonfungible mental accounts can influence saving; the <span class="math-inline">\(\beta\)</span>–<span class="math-inline">\(\delta\)</span> example above belongs to a later modeling tradition.</td>
+</tr>
+<tr>
+<td><a href="https://www.journals.uchicago.edu/toc/jpe/1990/98/6" target="_blank" rel="noopener noreferrer">Kahneman, Knetsch and Thaler (1990)</a></td>
+<td>Experimental ownership/trading comparison</td>
+<td>Ownership allocation can change trading and valuation in those experimental designs; extrapolation to durable market behavior needs care.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1086/380085" target="_blank" rel="noopener noreferrer">Thaler and Benartzi (2004)</a></td>
+<td>Savings commitment architecture</td>
+<td>An appealing program can overcome self-control frictions in studied circumstances; it is not a randomized lifetime welfare estimate.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1162/003355301753265543" target="_blank" rel="noopener noreferrer">Madrian and Shea (2001)</a></td>
+<td>Employer automatic-enrollment evidence</td>
+<td>Default enrollment is strongly associated with increased plan participation and anchoring at the default in studied cohorts.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.3982/ECTA18709" target="_blank" rel="noopener noreferrer">DellaVigna and Linos (2022)</a></td>
+<td>Large-scale intervention meta-evidence</td>
+<td>Average treatment effects in policy deployment can be much smaller than in selected academic studies.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1257/aer.20210881" target="_blank" rel="noopener noreferrer">Choukhmane (2025)</a></td>
+<td>Retirement saving dynamics and structural model</td>
+<td>Short-run default effects need not persist unchanged into medium-run balances or welfare.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="1110-fully-solved-exercises">11.10 Fully solved exercises</h3>
+<p><strong>Exercise A — reference points and trade.</strong> A buyer values a newly acquired object at $12, while a current owner has the same baseline use value but has loss multiplier <span class="math-inline">\(\lambda=1.5\)</span>. Assuming the one-good model in §11.2, compute willingness to pay, willingness to accept, and the interval without voluntary bilateral exchange. <strong>Solution:</strong> <span class="math-inline">\(WTP=12\)</span>, <span class="math-inline">\(WTA=1.5(12)=18\)</span>. If buyer and seller have these identical baseline use values, no transfer price in <span class="math-inline">\([12,18)\)</span> satisfies both. At <span class="math-inline">\(p=18\)</span> the seller is just indifferent while the buyer does not buy; there is no mutually beneficial trade. This is conditional on the stated reference-dependent preferences, not a market-efficiency claim in settings with private valuations or wealth effects.</p>
+<p><strong>Exercise B — transaction utility.</strong> Use <span class="math-inline">\(v=18\)</span>, <span class="math-inline">\(p=12\)</span>, <span class="math-inline">\(\theta=0.5\)</span>. Find the highest $p$ that would be accepted if reference price <span class="math-inline">\(r=10\)</span> and <span class="math-inline">\(V_{\mathrm{buy}}\ge0\)</span>. <strong>Solution:</strong> <span class="math-inline">\(18-p+0.5(10-p)\ge0\)</span> implies <span class="math-inline">\(23-1.5p\ge0\)</span>, so <span class="math-inline">\(p\le23/1.5\approx15.33\)</span>. By comparison, without the transaction component the person would accept <span class="math-inline">\(p\le18\)</span>. The apparent inversion (a lower cutoff under a low reference price) follows because the buyer evaluates a price above the anchor as a bad deal. If $r$ were manipulable, the inference requires testing whether people actually believe it.</p>
+<p><strong>Exercise C — a sophisticated procrastinator.</strong> Repeat §11.4 with <span class="math-inline">\(\beta=0.8\)</span>, <span class="math-inline">\(\delta=0.95\)</span>, task cost $4$ at date 1 and benefit $8$ at date 2. <strong>Solution:</strong> date-1 value is <span class="math-inline">\(-4+0.8(0.95)(8)=2.08&gt;0\)</span>; the individual acts, even without commitment. Date-0 evaluation of the plan is <span class="math-inline">\(0.8(0.95)(-4+0.95\cdot8)=2.736\)</span>. The existence of a positive date-0 value is not sufficient evidence of a self-control problem—here the future self agrees.</p>
+<p><strong>Exercise D — inequality aversion.</strong> In a $10 dictator game let <span class="math-inline">\(\beta_i=0.3\)</span> and <span class="math-inline">\(\alpha_i=0.8\)</span>. What gift is predicted? <strong>Solution:</strong> for <span class="math-inline">\(g\le5\)</span>, <span class="math-inline">\(U_i=10-g-0.3(10-2g)=7-0.4g\)</span>, falling in $g$; for <span class="math-inline">\(g\ge5\)</span>, <span class="math-inline">\(U_i=18-2.6g\)</span>, also falling. The optimum is <span class="math-inline">\(g=0\)</span>. Compare this with <span class="math-inline">\(\beta_i=0.6\)</span> in §11.5: a modest change in social-preference parameters changes the predicted allocation.</p>
+<p><strong>Exercise E — default enrollment versus payroll saving.</strong> Enrollment changes from 55% at a 6% contribution rate to 85% at a 3% rate. Compute the mean contribution-rate effect in percentage points of payroll. <strong>Solution:</strong> <span class="math-inline">\(0.85(0.03)-0.55(0.06)=-0.0075\)</span>, a <strong>0.75-percentage-point decrease</strong> in the mean payroll deduction among all eligible workers. No implication about net household assets follows without information about offsetting saving, borrowing, taxes, matches, or withdrawals.</p>
+<p><strong>Exercise F — confidence interval and effective sample size.</strong> With 1,000 independent individuals per arm, 740 and 620 enroll. Reproduce the standard error and name one reason it could be understated in a workplace trial. <strong>Solution:</strong> the estimated difference is <span class="math-inline">\(0.12\)</span>; <span class="math-inline">\(SE\approx\sqrt{0.74(0.26)/1000+0.62(0.38)/1000}=0.0207\)</span>. If entire workplaces rather than individuals are randomized, outcomes within each workplace are correlated. Treating workers as independent exaggerates the information in the sample; a cluster-aware analysis is needed.</p>
+<h3 id="1111-research-frontiers-and-unresolved-questions">11.11 Research frontiers and unresolved questions</h3>
+<p>A sophisticated behavioral research program is not “find another bias.” It asks which models have <strong>out-of-sample predictive validity</strong>, whether a mechanism persists in experienced markets, how behavior changes under learning and feedback, and which interventions increase welfare rather than a convenient administrative metric. Relevant connections include <a href="/years/2002/">Kahneman and Smith’s 2002 work</a>, <a href="/years/2016/">the 2016 prize on contractual incentives</a>, and <a href="/years/2021/">the 2021 prize on causal inference</a>. Behavioral explanations must compete with price, income, information, strategic interaction and institutional alternatives. The goal is not to replace all optimizing models with psychology, but to make <em>predictive assumptions accountable to evidence</em>.</p>
+<h3 id="1112-connecting-three-different-psychological-mechanisms-in-one-decision">11.12 Connecting three different psychological mechanisms in one decision</h3>
+<p>The preceding derivations are deliberately separate because <strong>one observed choice may fit more than one behavioral explanation</strong>. Imagine a worker does not enroll in a pension plan. The behavioral mechanisms could be: (i) present bias (enrollment cost now versus distant benefit), (ii) choice overload (too many funds), (iii) inattention (the form is never read), (iv) ambiguity aversion (uncertainty about investments), or (v) an intentional choice to retain liquidity. A default can shift enrollment in all five settings even though the welfare prediction differs. Designing a policy responsibly demands a diagnostic rather than treating every failure to enroll as procrastination.</p>
+<p>Consider a stylized enrollment decision with immediate paperwork effort $c$, expected lifetime financial advantage $B$ measured in current-value units, and perceived hassle $a$. An exponential discounter enrolls when <span class="math-inline">\(B\ge c+a\)</span>. A present-biased agent may act as though the delayed advantage is worth only <span class="math-inline">\(\beta B\)</span>, enrolling when</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\beta B\ge c+a.
+\]</div>
+<p>An inattentive individual may not evaluate the decision at all, so changing <span class="math-inline">\(\beta\)</span> in the model cannot explain their behavior. A liquidity-constrained worker can have a negative <strong>true</strong> net advantage $B$ from locking up salary despite attractive tax provisions. If <span class="math-inline">\(B=100\)</span>, <span class="math-inline">\(c+a=20\)</span>, then a worker with <span class="math-inline">\(\beta=0.1\)</span> rejects enrollment under the present-bias representation (<span class="math-inline">\(10&lt;20\)</span>), while a worker with <span class="math-inline">\(\beta=0.8\)</span> accepts (<span class="math-inline">\(80&gt;20\)</span>). But a cash-strapped worker with <span class="math-inline">\(B=-10\)</span> should rationally reject enrollment for any positive <span class="math-inline">\(c+a\)</span> and <span class="math-inline">\(\beta&gt;0\)</span>.</p>
+<p>A useful research design crosses policy instruments. A reminder targets inattention, simpler comparison targets cognitive burden, reimbursement of administrative effort targets immediate costs, and a commitment option targets temporal conflict. Estimating which treatment works for which population helps distinguish the models. Even then, the treatments may not be <em>exclusive</em>: reminders can also convey endorsement, and reducing paperwork can change perceived risk. The strongest design tests manipulation checks and actual behavior over multiple periods, rather than inferring unobserved psychology from a single signup rate.</p>
+<h3 id="1113-a-deeper-evidence-reading-lesson-treatment-effect-heterogeneity">11.13 A deeper evidence-reading lesson: treatment-effect heterogeneity</h3>
+<p>A headline average hides distributional effects. Let <span class="math-inline">\(\tau_i=Y_i(1)-Y_i(0)\)</span> be the treatment effect for worker $i$. The program’s average effect <span class="math-inline">\(\mathbb E[\tau_i]\)</span> could be positive even if the people harmed are disproportionately those with low earnings or high debt. Suppose in a constructed population 70% gain <span class="math-inline">\(+4\)</span> units of welfare from a default and 30% lose <span class="math-inline">\(-5\)</span>. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[\tau_i]=0.7(4)+0.3(-5)=1.3&gt;0.
+\]</div>
+<p>The average is positive while nearly a third lose. This immediately raises questions about who can opt out, how easy that is, and whether the alternative default is regressive. An optional program that preserves meaningful choice may dominate a mandatory program even when the mean outcome is the same. Conversely, an apparently free opt-out can still impose attention and bureaucratic costs that are concentrated on vulnerable users.</p>
+<p>In a real evaluation, analysts should pre-specify subgroups only when theoretically motivated, apply appropriate uncertainty corrections when testing many outcomes, report counts as well as percentages, and check that observed treatment heterogeneity is not driven solely by differential attrition. A policy’s <strong>intention-to-treat</strong> effect tells us the consequence of being offered or assigned the environment, not necessarily the effect of actually receiving the financial product. Selection into compliance creates additional causal questions, connecting directly to the <a href="/years/2021/">2021 chapter on instrumental variables and LATE</a>. A careful behavioral economist uses this causal toolkit in addition to psychological theory.</p>
+<h3 id="1114-behavioral-finance-investor-psychology-versus-an-equilibrium-asset-price">11.14 Behavioral finance: investor psychology versus an equilibrium asset price</h3>
+<p>Thaler’s work also helped make financial markets a serious setting for tests of behavioral hypotheses. In a market, the question is not simply whether a particular person makes a mistake. Prices aggregate the demands of many people, and sophisticated traders may try to profit from predictable mispricing. A theory of an investor’s cognitive error therefore needs a second step: <strong>why doesn’t competition immediately eliminate the price effect?</strong> Information costs, funding limits, short-sale constraints, fundamental risk, and the timing of correction may prevent a seemingly attractive trade from being riskless.</p>
+<p>With Werner De Bondt, Thaler investigated <strong>stock-market overreaction</strong>, asking whether stocks with unusually poor past returns subsequently outperform stocks with unusually strong past returns. The <a href="https://doi.org/10.1111/j.1540-6261.1985.tb05004.x" target="_blank" rel="noopener noreferrer">1985 <em>Journal of Finance</em> paper</a> reports return reversals in the historical NYSE data studied and interprets the pattern as consistent with excessive reaction to salient news. It is vital to state the inferential limit: a profitable-looking historical strategy does <strong>not</strong> by itself prove psychological overreaction. The predicted returns may compensate for risk missed by the benchmark, reflect seasonality or selection, or be eroded by real trading costs. Subsequent testing must confront out-of-sample periods, alternative risk models, and changes in market participants’ behavior.</p>
+<p>The canonical asset-pricing comparison, explored in the <a href="/years/2013/">2013 Nobel chapter</a>, is that asset prices reflect discounted expectations of future payoffs and that an apparent anomaly can arise from either <strong>expectation errors</strong> or <strong>variation in discount rates</strong>. A simplified present-value identity is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=\mathbb E_t\!\left[\sum_{j=1}^{\infty}M_{t,t+j}D_{t+j}\right],
+\]</div>
+<p>where $D$ denotes future cash distributions and $M$ a stochastic discount factor. Behavioral finance tries to specify mechanisms through which beliefs, attention, or preferences influence the expectations embedded in <span class="math-inline">\(P_t\)</span>—but empirical tests have to distinguish these channels from rational changes in $M$. This is why a pattern of reversal is evidence to investigate, not a proof of irrationality.</p>
+<p><strong>An illustrative return calculation:</strong> suppose a prior-loser portfolio grows from $100 to $126 over three years, while a prior-winner portfolio grows from $100 to $111. The cumulative gross-return difference is <span class="math-inline">\(26\%-11\%=15\)</span> percentage points. That number alone tells us neither the difference in factor-adjusted abnormal return nor a realizable after-cost trading profit. If the loser portfolio has larger exposure to recession risk or unusually high trading costs, investors may rationally require a higher expected return. To claim a behavioral anomaly, the researcher must measure these counterfactual risks and market frictions and explain why a psychological signal predicts what remains.</p>
+<p>This line of work illustrates the long research chain: psychology proposes systematic decision patterns; behavioral finance proposes aggregation and limits-to-arbitrage mechanisms; financial econometrics provides tests; and welfare economics asks whether any regulation or investor-protection intervention is justified. The lesson is not to replace market theory with anecdotes but to make competing theories answer to the same data.</p>
+<h2 id="12-check-your-understanding">12. Check your understanding</h2>
+<ol>
+<li>Does finding that two people spend the same windfall differently automatically prove mental accounting? <strong>No</strong>: first rule out constraints and context.</li>
+<li>Does an endowment effect logically mean nobody can buy and sell mugs? <strong>No</strong>: trading can still occur, but the volume and reservation prices may differ.</li>
+<li>Is an opt-out default necessarily welfare improving? <strong>No</strong>: distinguish take-up from long-term benefits.</li>
+<li>What does <span class="math-inline">\(\beta&lt;1\)</span> do in a <span class="math-inline">\(\beta\text{–}\delta\)</span> model? <strong>It adds present bias</strong> relative to exponential discounting.</li>
+</ol>
+<h2 id="13-sources-seminal-papers-and-accessible-routes">13. Sources, seminal papers, and accessible routes</h2>
+<ol>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2017/summary/" target="_blank" rel="noopener noreferrer">2017 Nobel Prize page</a> and <a href="https://www.nobelprize.org/uploads/2018/06/press-108.pdf" target="_blank" rel="noopener noreferrer">official press release PDF</a>.</li>
+<li>Thaler (1980), “Toward a Positive Theory of Consumer Choice,” <em>Journal of Economic Behavior &amp; Organization</em>, 1(1), 39–60. <a href="https://doi.org/10.1016/0167-2681(80)90051-7" target="_blank" rel="noopener noreferrer">DOI</a> · <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/thaler-jebo1980.pdf" target="_blank" rel="noopener noreferrer">public university-hosted reading PDF</a> (not cleared for republishing).</li>
+<li>Shefrin and Thaler (1981), “An Economic Theory of Self-Control,” <em>Journal of Political Economy</em>, 89(2), 392–406. <a href="https://doi.org/10.1086/260971" target="_blank" rel="noopener noreferrer">DOI</a> · <a href="https://www.nber.org/papers/w0208" target="_blank" rel="noopener noreferrer">NBER working paper record</a>.</li>
+<li>Kahneman, Knetsch, and Thaler (1990), “Experimental Tests of the Endowment Effect and the Coase Theorem,” <em>Journal of Political Economy</em>, 98(6), 1325–1348. <a href="https://scholar.google.com/scholar?q=Kahneman+Knetsch+Thaler+1990+Experimental+Tests+Endowment+Effect" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</li>
+<li>Thaler and Benartzi (2004), “Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving,” <em>Journal of Political Economy</em>, 112(S1), S164–S187. <a href="https://doi.org/10.1086/380085" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+<li>Madrian, Brigitte C., and Dennis F. Shea (2001), “The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior,” <em>Quarterly Journal of Economics</em>, 116(4), 1149–1187. <a href="https://www.nber.org/papers/w7682" target="_blank" rel="noopener noreferrer">NBER record</a> · <a href="https://doi.org/10.1162/003355301753265543" target="_blank" rel="noopener noreferrer">DOI</a>. Useful independent precursor evidence.</li>
+<li>Choi, James J., David Laibson, Brigitte Madrian, and Andrew Metrick (2001), “For Better or For Worse: Default Effects and 401(k) Savings Behavior.” <a href="https://www.nber.org/papers/w8651" target="_blank" rel="noopener noreferrer">NBER paper</a>. Shows possible default-rate downsides.</li>
+<li>Chetty, Raj, and coauthors (2014), “Active vs. Passive Decisions and Crowd-Out in Retirement Savings Accounts,” <em>Quarterly Journal of Economics</em>, 129(3), 1141–1219. <a href="https://doi.org/10.1093/qje/qju013" target="_blank" rel="noopener noreferrer">DOI / abstract</a> · <a href="https://www.nber.org/papers/w18565" target="_blank" rel="noopener noreferrer">NBER working paper</a>.</li>
+<li>U.S. Department of Labor, CLEAR evidence review of Thaler and Benartzi (2004), <a href="https://beta.dol.gov/research-data/clear/studies/save-more-tomorrowtm-using-behavioral-economics-increase-employee-saving-thaler-benartzi-2004" target="_blank" rel="noopener noreferrer">study review</a>. Rates the causal evidence low; do not mistake that for proof the program has no effects.</li>
+<li><a href="https://scholar.google.com/scholar?q=Richard+H+Thaler+mental+accounting+behavioral+economics" target="_blank" rel="noopener noreferrer">Search Richard Thaler’s wider academic literature on Google Scholar</a>.</li>
+</ol>
+<h2 id="related-foundation-chapters">Related foundation chapters</h2>
+<p><a href="/years/1992/">1992 Becker</a> · <a href="/years/2002/">2002 Kahneman and Smith</a></p>
+<h3 id="additional-verified-research-routes-v12">Additional verified research routes (v1.2)</h3>
+<ul>
+<li><a href="https://doi.org/10.1287/mksc.4.3.199" target="_blank" rel="noopener noreferrer">1985 Thaler — mental accounting and transaction utility</a>: examine framing and reference price assumptions.</li>
+<li><a href="https://doi.org/10.1111/j.1540-6261.1985.tb05004.x" target="_blank" rel="noopener noreferrer">1985 De Bondt and Thaler — market overreaction</a>: distinguish reversal patterns from an identified investor-error mechanism.</li>
+<li><a href="https://doi.org/10.1111/j.1465-7295.1988.tb01520.x" target="_blank" rel="noopener noreferrer">1988 Shefrin and Thaler — behavioral life cycle</a>: mental accounts and saving.</li>
+<li><a href="https://doi.org/10.1162/qjec.2009.124.1.51" target="_blank" rel="noopener noreferrer">2009 Bernheim and Rangel — behavioral welfare</a>: welfare conclusions when choices depend on circumstances.</li>
+<li><a href="https://doi.org/10.3982/ECTA18709" target="_blank" rel="noopener noreferrer">2022 DellaVigna and Linos — nudges at scale</a>: external validity and publication-selection concerns.</li>
+<li><a href="https://doi.org/10.1257/aer.20210881" target="_blank" rel="noopener noreferrer">2025 Choukhmane — retirement default dynamics</a>: distinguish signups from long-run balances and inequality.</li>
+</ul>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/behavioral-economics/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mental-accounting/"><span class="related-tag">RELATED CONCEPT</span><strong>Mental accounting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/endowment-effect/"><span class="related-tag">RELATED CONCEPT</span><strong>Endowment effect</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/present-bias/"><span class="related-tag">RELATED CONCEPT</span><strong>Present bias, dynamic inconsistency and commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/choice-architecture/"><span class="related-tag">RELATED CONCEPT</span><strong>Choice architecture</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-question-why-dont-people-behave-like-simple-economic-models" class="toc-level-2">1. The question: why don&#39;t people behave like simple economic models?</a><a href="#2-the-baseline-a-rational-choice-benchmark" class="toc-level-2">2. The baseline: a rational-choice benchmark</a><a href="#3-mental-accounting-why-identical-dollars-feel-different" class="toc-level-2">3. Mental accounting: why identical dollars feel different</a><a href="#worked-example-two-concert-tickets" class="toc-level-3">Worked example: two concert tickets</a><a href="#4-the-endowment-effect-and-loss-aversion" class="toc-level-2">4. The endowment effect and loss aversion</a><a href="#worked-example" class="toc-level-3">Worked example</a><a href="#5-self-control-present-bias-and-the-plannerdoer-problem" class="toc-level-2">5. Self-control, present bias, and the planner–doer problem</a><a href="#worked-example-a-future-savings-commitment" class="toc-level-3">Worked example: a future savings commitment</a><a href="#worked-example-a-preference-reversal-calculated-step-by-step" class="toc-level-3">Worked example: a preference reversal, calculated step by step</a><a href="#what-distinguishes-this-from-the-original-plannerdoer-model" class="toc-level-3">What distinguishes this from the original planner–doer model?</a><a href="#6-social-preferences-and-perceived-fairness" class="toc-level-2">6. Social preferences and perceived fairness</a><a href="#7-from-diagnosis-to-choice-architecture" class="toc-level-2">7. From diagnosis to choice architecture</a><a href="#evidence-audit-what-retirement-studies-actually-establish" class="toc-level-3">Evidence audit: what retirement studies actually establish</a><a href="#implementation-protocol-designing-an-ethical-savings-intervention" class="toc-level-3">Implementation protocol: designing an ethical savings intervention</a><a href="#71-going-deeper-what-does-a-nudge-cause-and-for-whom" class="toc-level-3">7.1 Going deeper: what does a nudge cause, and for whom?</a><a href="#72-meta-analyses-and-the-scaling-problem" class="toc-level-3">7.2 Meta-analyses and the scaling problem</a><a href="#73-a-welfare-question-the-enrollment-rate-statistic-cannot-answer" class="toc-level-3">7.3 A welfare question the enrollment-rate statistic cannot answer</a><a href="#74-an-evidence-quality-ladder-for-behavioral-policy" class="toc-level-3">7.4 An evidence-quality ladder for behavioral policy</a><a href="#8-what-changed-what-it-enabled-and-what-it-did-not-displace" class="toc-level-2">8. What changed, what it enabled, and what it did not displace</a><a href="#9-limitations-and-controversies" class="toc-level-2">9. Limitations and controversies</a><a href="#10-connections-across-nobel-prizes" class="toc-level-2">10. Connections across Nobel prizes</a><a href="#11-advanced-research-workshop-models-evidence-and-welfare" class="toc-level-2">11. Advanced research workshop: models, evidence, and welfare</a><a href="#111-an-intellectual-map-who-contributed-what-and-what-was-actually-challenged" class="toc-level-3">11.1 An intellectual map: who contributed what, and what was actually challenged?</a><a href="#112-a-formal-model-of-ownership-and-reference-dependent-value" class="toc-level-3">11.2 A formal model of ownership and reference-dependent value</a><a href="#113-mental-accounts-are-economically-consequential-when-they-constrain-choices" class="toc-level-3">11.3 Mental accounts are economically consequential when they constrain choices</a><a href="#114-time-inconsistency-deriving-a-preference-reversal-rather-than-naming-it" class="toc-level-3">11.4 Time inconsistency: deriving a preference reversal rather than naming it</a><a href="#115-fairness-bargaining-and-the-limits-of-self-interest" class="toc-level-3">11.5 Fairness, bargaining, and the limits of self-interest</a><a href="#116-evaluation-when-higher-participation-conceals-lower-saving" class="toc-level-3">11.6 Evaluation: when higher participation conceals lower saving</a><a href="#117-from-a-plausible-mechanism-to-identified-policy-effects" class="toc-level-3">11.7 From a plausible mechanism to identified policy effects</a><a href="#118-why-behavioral-welfare-economics-is-difficult" class="toc-level-3">11.8 Why behavioral welfare economics is difficult</a><a href="#119-mini-research-guide-what-each-primary-study-establishes" class="toc-level-3">11.9 Mini research guide: what each primary study establishes</a><a href="#1110-fully-solved-exercises" class="toc-level-3">11.10 Fully solved exercises</a><a href="#1111-research-frontiers-and-unresolved-questions" class="toc-level-3">11.11 Research frontiers and unresolved questions</a><a href="#1112-connecting-three-different-psychological-mechanisms-in-one-decision" class="toc-level-3">11.12 Connecting three different psychological mechanisms in one decision</a><a href="#1113-a-deeper-evidence-reading-lesson-treatment-effect-heterogeneity" class="toc-level-3">11.13 A deeper evidence-reading lesson: treatment-effect heterogeneity</a><a href="#1114-behavioral-finance-investor-psychology-versus-an-equilibrium-asset-price" class="toc-level-3">11.14 Behavioral finance: investor psychology versus an equilibrium asset price</a><a href="#12-check-your-understanding" class="toc-level-2">12. Check your understanding</a><a href="#13-sources-seminal-papers-and-accessible-routes" class="toc-level-2">13. Sources, seminal papers, and accessible routes</a><a href="#related-foundation-chapters" class="toc-level-2">Related foundation chapters</a><a href="#additional-verified-research-routes-v12" class="toc-level-3">Additional verified research routes (v1.2)</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

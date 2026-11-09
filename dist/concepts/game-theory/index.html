@@ -1,0 +1,199 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Game theory studies how decision-makers behave when what one agent receives depends on the choices of others. Its unit of analysis is a specified game, not an…">
+  <title>Game theory | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/nash-equilibrium/">Nash equilibrium</a><a class="sidebar-related" href="/concepts/subgame-perfect-equilibrium/">Subgame-perfect equilibrium</a><a class="sidebar-related" href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a><a class="sidebar-related" href="/concepts/repeated-games/">Repeated games</a><a class="sidebar-related" href="/concepts/vcg-mechanism/">VCG mechanism</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a><a class="sidebar-related" href="/years/2005/">2005 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Game theory</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Game theory: formal strategic interdependence in economics</h1><p class="article-deck">Game theory studies how decision-makers behave when what one agent receives depends on the choices of others. Its unit of analysis is a specified game, not an…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 8 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-a-model-of-decisions-that-depend-on-other-decisions">1. A model of decisions that depend on other decisions</a><a href="#2-three-basic-representations">2. Three basic representations</a><a href="#3-solved-example-a-dominance-and-the-prisoners-dilemma">3. Solved example A: dominance and the prisoner&#39;s dilemma</a><a href="#4-solved-example-b-strategic-substitutes-in-a-quantity-game">4. Solved example B: strategic substitutes in a quantity game</a><a href="#5-the-difference-between-nash-dominance-equilibrium-selection-and-welfare">5. The difference between Nash, dominance, equilibrium selection and welfare</a><a href="#6-information-commitments-and-beliefs">6. Information, commitments and beliefs</a><a href="#7-how-an-empirical-economist-uses-and-tests-a-game">7. How an empirical economist uses and tests a game</a><a href="#8-practice-problems-and-solutions">8. Practice problems and solutions</a><a href="#primary-source-lineage-and-review-boundaries">Primary-source lineage and review boundaries</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-a-model-of-decisions-that-depend-on-other-decisions">1. A model of decisions that depend on other decisions</h2>
+<p><strong>Game theory</strong> studies how decision-makers behave when what one agent receives depends on the choices of others. Its unit of analysis is a specified <strong>game</strong>, not an unqualified claim that every interaction is competitive. Some games contain conflicts of interest; others permit cooperation, coordination, bargaining, or common-gain outcomes. The mathematics can represent individuals, firms, governments, social groups or algorithmic agents, but a rigorous application must identify whose objectives are modeled and which actions are feasible.</p>
+<p>An economic game should answer five questions before any solution is proposed: <strong>Who moves? What can each player choose? Who knows what, and when? How do combinations of actions affect payoffs? What are the rules and institutions that constrain behavior?</strong> A prediction based on an incomplete answer may be meaningless. For example, a pricing game has different incentives if firms observe rival prices before choosing, if prices are simultaneous, or if firms repeatedly meet with a threat of future reprisal.</p>
+<p>Formal game theory grew from several strands. Cournot’s duopoly model anticipated best-response reasoning; von Neumann’s work on zero-sum games and his book with Morgenstern developed a general mathematical framework; Nash defined a general noncooperative equilibrium; Harsanyi modeled hidden types; Selten refined sequential rationality. Later research developed repeated games, information economics, mechanism design, matching, bargaining, auction theory and cooperative coalition formation. The Nobel chapters for <a href="/years/1994/">1994</a>, <a href="/years/2005/">2005</a>, <a href="/years/2007/">2007</a>, <a href="/years/2012/">2012</a> and <a href="/years/2020/">2020</a> illustrate distinct research programs rather than one universal theorem.</p>
+<h2 id="2-three-basic-representations">2. Three basic representations</h2>
+<p><strong>Normal form:</strong> players <span class="math-inline">\(i\in N\)</span> simultaneously choose <span class="math-inline">\(s_i\in S_i\)</span>, or choose strategies without observing opponents’ current actions. Each has payoff <span class="math-inline">\(u_i(s_1,\ldots,s_n)\)</span>. A <a href="/concepts/nash-equilibrium/">Nash equilibrium</a> is a profile of mutual best responses:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u_i(s_i^*,s_{-i}^*)\geq u_i(s_i,s_{-i}^*)\quad\forall i,\forall s_i\in S_i.
+\]</div>
+<p><strong>Extensive form:</strong> the game is represented as a tree of histories and decision nodes, with information sets describing what players can distinguish. Strategies prescribe moves at <em>all</em> histories where a player may act, including ones not reached in equilibrium. <a href="/concepts/subgame-perfect-equilibrium/">Subgame-perfect equilibrium</a> and sequential refinements ask for appropriate rationality after possible histories.</p>
+<p><strong>Bayesian form:</strong> Nature selects types (for example, a bidder’s valuation), each player observes specified information, and strategies map private types into actions. A <a href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a> requires type-dependent expected-utility maximization. These representations are not mutually exclusive: an extensive-form game can contain incomplete information and therefore require Bayesian beliefs at information sets.</p>
+<p>Games also differ between <strong>noncooperative</strong> analysis, which specifies individual strategies and deviations under given rules, and <strong>cooperative</strong> analysis, which asks about coalitions, feasible value allocation and stability of group agreements. A <em>cooperative game</em> is not simply a noncooperative game with friendly players; the feasible commitments and solution objects differ.</p>
+<h2 id="3-solved-example-a-dominance-and-the-prisoners-dilemma">3. Solved example A: dominance and the prisoner’s dilemma</h2>
+<p>Consider the stage-game payoff table below, where the first number is row’s payoff and the second is column’s:</p>
+<table>
+<thead>
+<tr>
+<th>Row / Column</th>
+<th style="text-align:right">Cooperate</th>
+<th style="text-align:right">Defect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cooperate</td>
+<td style="text-align:right">(3,3)</td>
+<td style="text-align:right">(0,5)</td>
+</tr>
+<tr>
+<td>Defect</td>
+<td style="text-align:right">(5,0)</td>
+<td style="text-align:right">(1,1)</td>
+</tr>
+</tbody>
+</table>
+<p>For each player, Defect strictly dominates Cooperate: if the other cooperates, defection gives 5 instead of 3; if the other defects, it gives 1 instead of 0. Hence (Defect, Defect) is the <strong>unique Nash equilibrium</strong>, with payoff (1,1). Yet (Cooperate, Cooperate) gives each player 3, so the unique equilibrium is Pareto dominated. This is why an equilibrium concept is not a welfare theorem.</p>
+<p>A strict dominant strategy remains optimal independent of what the other player does, whereas Nash equilibrium generally requires only a best response <strong>to the particular equilibrium behavior</strong>. In games without dominant strategies, calculating one player’s best response while ignoring the rivals’ incentives can produce inconsistent proposals.</p>
+<p>Now repeat the same game indefinitely with public monitoring and discount factor <span class="math-inline">\(\delta\)</span>. If both players use grim-trigger strategies, cooperation is an equilibrium path when <span class="math-inline">\(\delta\geq1/2\)</span> as shown in <a href="/concepts/repeated-games/">repeated games</a>. The change in outcome is due to a <em>change in the game</em>—a longer horizon and history-dependent strategies—not a contradiction of the single-game equilibrium result.</p>
+<h2 id="4-solved-example-b-strategic-substitutes-in-a-quantity-game">4. Solved example B: strategic substitutes in a quantity game</h2>
+<p>Suppose two identical producers face inverse demand <span class="math-inline">\(P=100-q_1-q_2\)</span> and constant marginal cost 20. Each producer’s payoff is <span class="math-inline">\(\pi_i=(80-q_i-q_j)q_i\)</span>. The best-response function is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+q_i=\max\{0,(80-q_j)/2\}.
+\]</div>
+<p>Because the best response slopes downward with rival quantity, quantities are <strong>strategic substitutes</strong> in this model: when a rival supplies more, my optimal supply falls. Solving the two interior first-order conditions gives <span class="math-inline">\(q_1=q_2=80/3\)</span>. Market price is <span class="math-inline">\(140/3\)</span> and profit is <span class="math-inline">\(6400/9\)</span> per firm. The quantity calculation does not require firms to explicitly speak or coordinate. Contrast <a href="/concepts/nash-equilibrium/">Cournot in the Nash article</a> with the leader/follower sequence in <a href="/concepts/subgame-perfect-equilibrium/">subgame perfection</a>, where observability and commitment change the solution.</p>
+<p>Strategic complementarity is different: in a standard coordination game, a rival choosing standard A may make choosing A more attractive for me. Many models—technology adoption, financial networks, tax competition, research races—depend on whether actions reinforce or offset one another. Neither category establishes a universal market outcome without the full payoff specification.</p>
+<h2 id="5-the-difference-between-nash-dominance-equilibrium-selection-and-welfare">5. The difference between Nash, dominance, equilibrium selection and welfare</h2>
+<p>A solution concept is a filter over strategy profiles, not a comprehensive forecast. Strict dominance is a strong exclusion criterion. Nash equilibrium enforces consistency of unilateral best responses. Subgame perfection tests credible dynamic strategies. Bayesian equilibrium enforces best responses conditional on private information; correlated equilibrium enforces obedience to signals from a mediator. Bargaining solutions and cooperative cores address different collective decision objects.</p>
+<p>Multiple equilibria create a <strong>selection</strong> question. If two firms can coordinate on either of two incompatible technological standards, each can have an incentive to use the standard it expects the other to choose. Game theory shows which expectations are self-consistent, but history, institutions, communication and policy may decide the actual choice. A mathematically attractive equilibrium may be unreachable when players cannot coordinate or learn its requirements.</p>
+<p>An equilibrium also need not maximize <strong>total surplus</strong>. In monopoly and oligopoly, privately optimal markups may create deadweight loss. In collusive repeated games, privately stable high prices can reduce consumer welfare. Conversely, an appropriately designed rule can make individually optimal reporting support an efficient allocation under strong assumptions: see <a href="/concepts/vcg-mechanism/">VCG</a>, a result of <a href="/concepts/mechanism-design/">mechanism design</a>. Such results are conditional on how payments, feasibility and information are modeled.</p>
+<h2 id="6-information-commitments-and-beliefs">6. Information, commitments and beliefs</h2>
+<p>Players may lack information about rival costs, preferences, signal accuracy or even available actions. If the private variables are modeled as types, Bayesian best-response conditions are needed. In sequential games, it also matters which histories players can observe and what they believe after unexpected moves. Off-path beliefs can support implausible threats unless the equilibrium refinement restricts them.</p>
+<p>Contracts, property rights, repeated relationships, public announcements, credible penalties and market rules change payoffs and feasible actions. <strong>Commitment</strong> is useful only if an agent cannot profitably renege when the later decision arrives. Mere public promises do not necessarily do this. Game theory is most useful when it asks <em>which mechanism makes a claimed threat or promise incentive compatible?</em>, rather than simply saying players interact strategically.</p>
+<h2 id="7-how-an-empirical-economist-uses-and-tests-a-game">7. How an empirical economist uses and tests a game</h2>
+<p>The empirical task is not just to place labels on participants. Analysts need data on actions and outcomes, a credible measurement strategy for payoffs and information, and a way to distinguish alternative models. If competing firms set similar prices, this could reflect tacit collusion, common production costs, shared demand shocks or regulatory price floors. Observed outcomes rarely reveal which mechanism operated without further assumptions or variation.</p>
+<p>Laboratory studies can assign payoffs and information experimentally and test whether players learn, reason backward or use type-contingent strategies. Field experiments can change information or rules but may not identify every unobserved expectation. Structural economic models impose equilibrium restrictions to infer demand or types from observations; such conclusions depend on the chosen equilibrium, functional forms and exclusion restrictions. Predictive success across policy regimes is a stronger test than fitting one historical game.</p>
+<p>Political, social and labor applications add ethical stakes. A stable bargain may allocate power unfairly; designing a profitable auction may leave vulnerable groups excluded; using equilibrium only as a standard of <strong>consistency</strong> avoids equating self-interest with social desirability. Policy advice needs welfare measures, distributional impacts, legal constraints, dynamics and empirical evidence.</p>
+<h2 id="8-practice-problems-and-solutions">8. Practice problems and solutions</h2>
+<p><strong>Problem 1.</strong> In the prisoner’s dilemma, change the payoff for mutual defection from (1,1) to (<span class="math-inline">\(-1,-1\)</span>), leaving all other payoffs fixed. Is Defect still strictly dominant? <strong>Solution:</strong> against cooperation, Defect gives 5 rather than 3; against defection, Defect now gives <span class="math-inline">\(-1\)</span> rather than Cooperate’s 0. There is no dominant strategy. The earlier unique-equilibrium proof no longer applies. Check new best responses before naming any equilibrium.</p>
+<p><strong>Problem 2.</strong> In the Cournot game, suppose the opponent produces 20. Find your best response and profit. <strong>Solution:</strong> <span class="math-inline">\(q_i=(80-20)/2=30\)</span>. Price is <span class="math-inline">\(100-20-30=50\)</span>; margin is <span class="math-inline">\(50-20=30\)</span>, so profit is 900. At that opponent quantity, choosing <span class="math-inline">\(q_i=80/3\)</span> instead is not optimal: the best response changed when the rival deviated.</p>
+<p><strong>Problem 3.</strong> Can a mechanism be efficient but not budget-balanced? <strong>Solution:</strong> yes. In the <a href="/concepts/vcg-mechanism/">VCG public-project example</a>, an efficient <span class="math-inline">\(100\)</span> project gets selected because private benefits total 140, yet pivot payments total only 40. The efficiency claim and the financing constraint are logically distinct.</p>
+<h2 id="primary-source-lineage-and-review-boundaries">Primary-source lineage and review boundaries</h2>
+<table>
+<thead>
+<tr>
+<th>Research claim</th>
+<th>Reading route</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finite noncooperative equilibrium existence</td>
+<td><a href="https://doi.org/10.1073/pnas.36.1.48" target="_blank" rel="noopener noreferrer">Nash (1950), <em>PNAS</em></a></td>
+<td>Original research record and argument outline checked</td>
+</tr>
+<tr>
+<td>Incomplete-information strategic modeling</td>
+<td><a href="https://doi.org/10.1287/mnsc.14.3.159" target="_blank" rel="noopener noreferrer">Harsanyi (1967), <em>Management Science</em></a></td>
+<td>Publisher metadata/abstract checked</td>
+</tr>
+<tr>
+<td>Matching as a distinct market-design problem</td>
+<td><a href="https://doi.org/10.1080/00029890.1962.11989827" target="_blank" rel="noopener noreferrer">Gale and Shapley (1962)</a></td>
+<td>Original-paper bibliographic record checked</td>
+</tr>
+<tr>
+<td>Prisoner’s dilemma and duopoly examples</td>
+<td>Explicit classroom models above</td>
+<td>Recalculated, not historical empirical results</td>
+</tr>
+</tbody>
+</table>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/subgame-perfect-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Subgame-perfect equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bayesian-nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Bayesian Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/repeated-games/"><span class="related-tag">RELATED CONCEPT</span><strong>Repeated games</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2005/"><span class="related-tag">NOBEL YEAR · 2005</span><strong>Conflict and cooperation through game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-a-model-of-decisions-that-depend-on-other-decisions" class="toc-level-2">1. A model of decisions that depend on other decisions</a><a href="#2-three-basic-representations" class="toc-level-2">2. Three basic representations</a><a href="#3-solved-example-a-dominance-and-the-prisoners-dilemma" class="toc-level-2">3. Solved example A: dominance and the prisoner&#39;s dilemma</a><a href="#4-solved-example-b-strategic-substitutes-in-a-quantity-game" class="toc-level-2">4. Solved example B: strategic substitutes in a quantity game</a><a href="#5-the-difference-between-nash-dominance-equilibrium-selection-and-welfare" class="toc-level-2">5. The difference between Nash, dominance, equilibrium selection and welfare</a><a href="#6-information-commitments-and-beliefs" class="toc-level-2">6. Information, commitments and beliefs</a><a href="#7-how-an-empirical-economist-uses-and-tests-a-game" class="toc-level-2">7. How an empirical economist uses and tests a game</a><a href="#8-practice-problems-and-solutions" class="toc-level-2">8. Practice problems and solutions</a><a href="#primary-source-lineage-and-review-boundaries" class="toc-level-2">Primary-source lineage and review boundaries</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

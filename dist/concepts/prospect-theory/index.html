@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Prospect theory is a descriptive account of choices under risk in which outcomes are evaluated as changes relative to a reference point, gains and…">
+  <title>Prospect theory | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/behavioral-economics/">Behavioral economics</a><a class="sidebar-related" href="/concepts/behavioral-welfare/">Behavioral welfare economics</a><a class="sidebar-related" href="/concepts/consumer-welfare/">Consumer welfare</a><a class="sidebar-related" href="/concepts/cost-benefit-analysis/">Cost–benefit analysis</a><a class="sidebar-related" href="/concepts/mental-accounting/">Mental accounting</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Prospect theory</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Prospect theory: reference-dependent risky choice and probability weighting</h1><p class="article-deck">Definition. Prospect theory is a descriptive account of choices under risk in which outcomes are evaluated as changes relative to a reference point, gains and…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#research-lineage-and-competing-specifications">Research lineage and competing specifications</a><a href="#reference-dependent-valuation">Reference-dependent valuation</a><a href="#decision-weights-are-not-probabilities">Decision weights are not probabilities</a><a href="#framing-certainty-effects-and-stochastic-choice">Framing, certainty effects and stochastic choice</a><a href="#welfare-markets-and-boundary-conditions">Welfare, markets and boundary conditions</a><a href="#additional-numerical-example-reference-shift">Additional numerical example: reference shift</a><a href="#more-technical-caution-identification-and-scaling">More technical caution: identification and scaling</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#source-by-claim-guide">Source-by-claim guide</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Prospect theory is a descriptive account of choices under risk in which outcomes are evaluated as changes relative to a reference point, gains and losses may have different slopes, and decision weights can differ from objective probabilities. It is not simply the observation that people dislike losses: outcome framing and nonlinear probability weighting are separate ingredients. The framework is distinct from normative expected-utility theory, which evaluates final consequences with probability-weighted utility.</p>
+<h2 id="research-lineage-and-competing-specifications">Research lineage and competing specifications</h2>
+<p>Kahneman and Tversky’s <a href="https://doi.org/10.2307/1914185" target="_blank" rel="noopener noreferrer">1979 article</a> introduced the original prospect-theory framework; Tversky and Kahneman’s <a href="https://doi.org/10.1007/BF00122574" target="_blank" rel="noopener noreferrer">1992 cumulative extension</a> changed the weighting construction to handle more general distributions and avoid some pathologies. The toy formulas below illustrate their central intuitions but are not a complete axiomatization. The <a href="/years/2002/">2002 Nobel chapter</a> discusses why descriptive choice evidence mattered; <a href="/concepts/behavioral-economics/">behavioral economics</a> gives a broader methodological setting.</p>
+<h2 id="reference-dependent-valuation">Reference-dependent valuation</h2>
+<p>A standard stylization for a change <span class="math-inline">\(z=x-r\)</span> relative to reference $r$ is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ v(z)=\begin{cases}z^\alpha,&amp;z\ge0,\\-\lambda(-z)^\beta,&amp;z&lt;0,\end{cases}\quad 0&lt;\alpha,\beta\le1,\ \lambda&gt;1.
+\]</div>
+<p>The curvature parameters capture diminishing sensitivity, while <span class="math-inline">\(\lambda\)</span> indicates greater sensitivity to losses at comparable magnitudes when evaluated near the reference point. It does <strong>not</strong> assert that every person has the same <span class="math-inline">\(\lambda\)</span> or that identical estimated values apply to large-stakes decisions. The reference point itself may depend on expectations, endowments, aspiration or contract terms; identifying it from choices requires more than observing the choice alone.</p>
+<p>Take the particularly transparent case <span class="math-inline">\(\alpha=\beta=1\)</span>, <span class="math-inline">\(\lambda=2\)</span> and reference wealth <span class="math-inline">\(r=0\)</span>. A <span class="math-inline">\(50\%\)</span> chance of gaining <span class="math-inline">\(200\)</span> and <span class="math-inline">\(50\%\)</span> chance of losing <span class="math-inline">\(100\)</span> has expected monetary change <span class="math-inline">\(0.5(200)+0.5(-100)=50\)</span>. With <em>linear</em> probability weighting its prospect score is <span class="math-inline">\(0.5(200)+0.5(-200)=0\)</span>: an agent indifferent at this calibration despite positive expected money. If the loss instead equals <span class="math-inline">\(120\)</span>, the prospect score becomes <span class="math-inline">\(100-120=-20\)</span>. These are <strong>synthetic illustrative values</strong>, not experimentally estimated preference parameters.</p>
+<h2 id="decision-weights-are-not-probabilities">Decision weights are not probabilities</h2>
+<p>For a simple two-outcome nonnegative gain lottery with best outcome <span class="math-inline">\(x_H\)</span>, worse outcome <span class="math-inline">\(x_L\ge0\)</span> and probability $p$ of the best, a cumulative-prospect representation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ V=w^+(p)v(x_H)+[1-w^+(p)]v(x_L),
+\]</div>
+<p>where <span class="math-inline">\(w^+(0)=0\)</span>, <span class="math-inline">\(w^+(1)=1\)</span> and <span class="math-inline">\(w^+\)</span> may be nonlinear. For outcomes entirely in losses, use a potentially different loss weighting function <span class="math-inline">\(w^-\)</span>. For mixed gains and losses, the decision weights apply to ranked gain and loss branches separately; arbitrary application of <span class="math-inline">\(w(p)\)</span> to each event can result in weights summing incorrectly. For multi-outcome gain lotteries, the decision weight on ordered outcome <span class="math-inline">\(x_j\)</span> is the difference of two cumulative upper-tail weights, not simply <span class="math-inline">\(w(p_j)\)</span>.</p>
+<p>For a gain lottery of <span class="math-inline">\(100\)</span> with probability <span class="math-inline">\(0.10\)</span> and zero otherwise, linear $v$ yields expected money <span class="math-inline">\(10\)</span>. If the decision weight of the gain is <span class="math-inline">\(w^+(0.10)=0.18\)</span>, the illustrative score is <span class="math-inline">\(18\)</span>. A decision weight is not a subjective forecast that the event objectively occurs with probability <span class="math-inline">\(18\%\)</span>; the same person can know its probability exactly while placing extra decision weight on its consequence. Preference parameters and belief miscalibration must be measured separately.</p>
+<h2 id="framing-certainty-effects-and-stochastic-choice">Framing, certainty effects and stochastic choice</h2>
+<p>Changing a presentation from lives saved to lives lost can alter the reference point and how options are grouped. Such patterns cannot, by themselves, prove that an individual’s stable preference ordering has been violated: people may interpret framings as supplying different information. A rigorous experiment holds the consequences and information constant, randomly varies framing, and documents comprehension and carryover effects. Certainty effects refer to disproportionate valuation of moving to or from certainty, not an arbitrary preference for all safe outcomes.</p>
+<p>A stochastic estimate could posit <span class="math-inline">\(P(A)=\{1+\exp[-\kappa(V(A)-V(B))]\}^{-1}\)</span>, with inverse-temperature <span class="math-inline">\(\kappa&gt;0\)</span>. This choice rule is an <strong>additional statistical layer</strong>, not a fundamental prospect-theory axiom. Parameters cannot be uniquely inferred if reference points, decision weights and error variance freely change for every choice. Cross-validated predictions and out-of-sample stability are important.</p>
+<h2 id="welfare-markets-and-boundary-conditions">Welfare, markets and boundary conditions</h2>
+<p>Prospect theory is principally a <em>positive</em> model: it predicts some choices and judgments. The model does not itself designate the reference point that welfare policy ought to use, nor does it prove that a given lottery is morally desirable. Agents may rationally insure because of consumption needs, not solely because of loss aversion. Insurance premiums, transaction costs, liquidity constraints and heterogeneous beliefs can mimic or offset prospect-style patterns. In financial markets, aggregate asset prices also reflect equilibrium and selection effects, so individual laboratory estimates cannot simply be inserted into an asset-pricing equation without further assumptions.</p>
+<p>Under repeated small-stakes choices, learning or market discipline may attenuate some framing effects, while other patterns may persist. Evidence varies by elicitation method and domain. For applied welfare analysis consult <a href="/concepts/behavioral-welfare/">behavioral welfare</a>, <a href="/concepts/consumer-welfare/">consumer welfare</a> and <a href="/concepts/cost-benefit-analysis/">cost–benefit analysis</a>; each needs an explicit normative criterion.</p>
+<h2 id="additional-numerical-example-reference-shift">Additional numerical example: reference shift</h2>
+<p>Suppose a person considers an outcome of wealth <span class="math-inline">\(120\)</span> or <span class="math-inline">\(80\)</span>, equally likely. At reference <span class="math-inline">\(100\)</span> and linear gain/loss segments with <span class="math-inline">\(\lambda=2\)</span>, the changes are <span class="math-inline">\(+20\)</span> and <span class="math-inline">\(-20\)</span>, so the score is <span class="math-inline">\(10-20=-10\)</span>. At reference <span class="math-inline">\(80\)</span>, the changes are <span class="math-inline">\(+40\)</span> and $0$, so the score becomes <span class="math-inline">\(20\)</span>. The two scores cannot be interpreted as a change in money paid: the final outcomes and probabilities were identical. The change concerns evaluation. With nonlinear curvature or separate decision weights, the numeric amounts differ, but the exercise illustrates how identification depends on a known reference.</p>
+<h2 id="more-technical-caution-identification-and-scaling">More technical caution: identification and scaling</h2>
+<p>The same risky-choice frequency can be fitted by different combinations of utility curvature, loss aversion, reference point and stochastic choice noise. If an agent rejects a small mixed gamble, one model attributes the rejection to a steep loss segment; another might attribute it to background consumption risk or misunderstanding. Estimation therefore benefits from multiple stakes, both pure-gain and mixed lotteries, explicit comprehension checks, and replication in choices outside the original experimental session. The decision-weighting function requires observations at several distinct probabilities: measuring only <span class="math-inline">\(p=0.5\)</span> does not identify its shape near rare events.</p>
+<p>For practical calibration, a prospect <em>score</em> should be compared to the score of a sure payment using the same reference point; a numerical score such as <span class="math-inline">\(18\)</span> in a square-root utility specification is not $18 of cash. The certainty equivalent solves <span class="math-inline">\(v(CE-r)=V\)</span> on the relevant gain/loss branch and depends on the normalization of $v$. Empirical surveys frequently ask for willingness to pay, but payment elicitation introduces incentive and wealth effects. Consequently a descriptive model predicting lottery choice cannot be carried directly into public cost–benefit analysis without a separately justified welfare interpretation. Readers should report the chosen weighting functional form, branch conventions, utility scale and prediction uncertainty.</p>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>1. Loss-aversion break-even.</strong> With equally likely gain <span class="math-inline">\(G=90\)</span> and loss <span class="math-inline">\(L=45\)</span> and linear segments, solve for indifference. <strong>Solution:</strong> <span class="math-inline">\(0.5G-0.5\lambda L=0\)</span> implies <span class="math-inline">\(\lambda=G/L=2\)</span>. This assumes equal decision weights; otherwise the threshold changes.</p>
+<p><strong>2. Two-outcome weighting.</strong> Suppose a gain lottery pays <span class="math-inline">\(80\)</span> with <span class="math-inline">\(p=0.2\)</span>, otherwise $0$, and <span class="math-inline">\(w^+(0.2)=0.3\)</span>. With <span class="math-inline">\(v(x)=\sqrt{x}\)</span>, compare prospect score with probability-weighted utility of changes. <strong>Solution:</strong> <span class="math-inline">\(0.3\sqrt{80}\approx2.683\)</span> versus <span class="math-inline">\(0.2\sqrt{80}\approx1.789\)</span>. Neither number is a dollar valuation without a decision-equivalent transformation.</p>
+<p><strong>3. Empirical design.</strong> If switching from gain to loss framing changes purchase probability, what else must be checked? <strong>Solution:</strong> equivalence of feasible consequences, subject understanding, beliefs, order effects and whether the measured change persists after learning.</p>
+<h2 id="source-by-claim-guide">Source-by-claim guide</h2>
+<ul>
+<li>Kahneman and Tversky (1979), <a href="https://doi.org/10.2307/1914185" target="_blank" rel="noopener noreferrer">original prospect theory</a>: reference dependence, value function and weighting, not the toy calibrations here.</li>
+<li>Tversky and Kahneman (1992), <a href="https://doi.org/10.1007/BF00122574" target="_blank" rel="noopener noreferrer">cumulative prospect theory</a>: rank-dependent weights for uncertainty.</li>
+<li><a href="/concepts/mental-accounting/">Mental accounting</a>, <a href="/concepts/present-bias/">present bias</a>, <a href="/concepts/choice-architecture/">choice architecture</a>, <a href="/years/2002/">2002</a>, <a href="/years/2017/">2017</a>.</li>
+</ul>
+<p><strong>Provenance:</strong> Worked numbers are synthetic and must not be cited as published estimates. Proof fidelity and parameter robustness remain to be independently reviewed.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/behavioral-economics/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/behavioral-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral welfare economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/consumer-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Consumer welfare</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cost-benefit-analysis/"><span class="related-tag">RELATED CONCEPT</span><strong>Cost–benefit analysis</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#research-lineage-and-competing-specifications" class="toc-level-2">Research lineage and competing specifications</a><a href="#reference-dependent-valuation" class="toc-level-2">Reference-dependent valuation</a><a href="#decision-weights-are-not-probabilities" class="toc-level-2">Decision weights are not probabilities</a><a href="#framing-certainty-effects-and-stochastic-choice" class="toc-level-2">Framing, certainty effects and stochastic choice</a><a href="#welfare-markets-and-boundary-conditions" class="toc-level-2">Welfare, markets and boundary conditions</a><a href="#additional-numerical-example-reference-shift" class="toc-level-2">Additional numerical example: reference shift</a><a href="#more-technical-caution-identification-and-scaling" class="toc-level-2">More technical caution: identification and scaling</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#source-by-claim-guide" class="toc-level-2">Source-by-claim guide</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

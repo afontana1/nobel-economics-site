@@ -1,0 +1,172 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="In auctions with uncertain quality, bidders&#39; estimates are often related because they reflect the same underlying geology, resale market or regulatory…">
+  <title>Affiliated signals | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/common-value-auctions/">Common-value auctions</a><a class="sidebar-related" href="/concepts/winners-curse/">Winner&#39;s curse</a><a class="sidebar-related" href="/concepts/linkage-principle/">Linkage principle</a><a class="sidebar-related" href="/concepts/revenue-equivalence/">Revenue equivalence</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2020/">2020 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Affiliated signals</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Affiliated signals: positive dependence and information in auctions</h1><p class="article-deck">In auctions with uncertain quality, bidders&#39; estimates are often related because they reflect the same underlying geology, resale market or regulatory…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-correlation-is-not-quite-enough">1. Why “correlation” is not quite enough</a><a href="#2-formal-definition">2. Formal definition</a><a href="#3-worked-example-a-hidden-common-quality-creates-affiliation">3. Worked example A: hidden common quality creates affiliation</a><a href="#4-worked-example-b-a-diagnostic-for-violation">4. Worked example B: a diagnostic for violation</a><a href="#5-why-dependence-affects-strategic-bidding">5. Why dependence affects strategic bidding</a><a href="#6-empirical-tests-and-research-design">6. Empirical tests and research design</a><a href="#7-exercises-with-solutions">7. Exercises with solutions</a><a href="#8-sources-and-audit-limitations">8. Sources and audit limitations</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-why-correlation-is-not-quite-enough">1. Why “correlation” is not quite enough</h2>
+<p>In auctions with uncertain quality, bidders’ estimates are often related because they reflect the same underlying geology, resale market or regulatory environment. <strong>Affiliation</strong> is a strong positive-dependence condition used by Milgrom and Weber (1982) to study how bids, information disclosure and auction formats interact. Roughly, a high realization of one signal makes high realizations of other signals more likely in a likelihood-ratio sense, not merely in a covariance sense. It matters because the winner learns indirectly about other bidders’ signals and the value of an object may depend on those signals.</p>
+<p>Affiliation is stricter than pairwise positive correlation. Confusing the two is a common mathematical mistake. See <a href="/concepts/common-value-auctions/">common-value auctions</a>, <a href="/concepts/winners-curse/">winner’s curse</a>, <a href="/concepts/linkage-principle/">linkage principle</a>, and the <a href="/years/2020/">2020 Nobel chapter</a>.</p>
+<h2 id="2-formal-definition">2. Formal definition</h2>
+<p>For a vector of discrete signals <span class="math-inline">\(S=(S_1,\ldots,S_n)\)</span> with joint probability mass <span class="math-inline">\(f(s)&gt;0\)</span> on an ordered support, affiliation (the multivariate total positivity of order 2, or MTP<span class="math-inline">\(_2\)</span> condition) means</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+f(s\vee t)f(s\wedge t)\ge f(s)f(t),
+\]</div>
+<p>for any two signal vectors <span class="math-inline">\(s,t\)</span>, where <span class="math-inline">\(s\vee t\)</span> and <span class="math-inline">\(s\wedge t\)</span> take componentwise maxima and minima. For two binary signals, the requirement reduces to the cross-product inequality</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(H,H)P(L,L)\ge P(H,L)P(L,H).
+\]</div>
+<p>In a continuously differentiable two-signal density that is strictly positive on a rectangular support, the log-supermodularity condition <span class="math-inline">\(\partial^2\log f(s_1,s_2)/(\partial s_1\partial s_2)\ge0\)</span> is a convenient sufficient/equivalent local characterization under the regularity and support assumptions. One must not infer such a condition from the sign of a single sample covariance.</p>
+<h2 id="3-worked-example-a-hidden-common-quality-creates-affiliation">3. Worked example A: hidden common quality creates affiliation</h2>
+<p>Let <span class="math-inline">\(V\in\{0,100\}\)</span> have prior probability <span class="math-inline">\(1/2\)</span> for either value. Conditional on $V$, each of two signals <span class="math-inline">\(S_i\in\{L,H\}\)</span> is correct with probability <span class="math-inline">\(.75\)</span>; the signals are conditionally independent. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+P(H,H)&amp;=\tfrac12(.75^2+.25^2)=.3125,\\
+P(L,L)&amp;=.3125,\\
+P(H,L)&amp;=P(L,H)=\tfrac12(.75\cdot.25+.25\cdot.75)=.1875.
+\end{aligned}
+\]</div>
+<p>The affiliation inequality is <span class="math-inline">\(.3125^2\ge .1875^2\)</span>, strictly. Marginally <span class="math-inline">\(P(H)=.5\)</span> and the joint high probability .3125 exceeds the independence benchmark .25. Conditional probability</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(S_2=H\mid S_1=H)=.3125/.5=.625,
+\]</div>
+<p>whereas <span class="math-inline">\(P(S_2=H\mid S_1=L)=.1875/.5=.375\)</span>. Observing a favorable signal makes another favorable signal more probable. But the two signals are <strong>not</strong> independent in the unconditional distribution even though they are independent given $V$.</p>
+<p>For a bidder with high signal, posterior probability that <span class="math-inline">\(V=100\)</span> is <span class="math-inline">\(.75\)</span>. Learning the other signal was low reduces the posterior to <span class="math-inline">\(.5\)</span>; learning it was high raises it to <span class="math-inline">\(.9\)</span>. Thus winning when the rival’s bid reveals a low signal can reduce conditional value—precisely the <a href="/concepts/winners-curse/">winner’s-curse</a> calculation. The example is synthetic, not estimated from field data.</p>
+<h2 id="4-worked-example-b-a-diagnostic-for-violation">4. Worked example B: a diagnostic for violation</h2>
+<p>Consider a joint distribution of two binary signals with <span class="math-inline">\(P(H,H)=.10\)</span>, <span class="math-inline">\(P(L,L)=.10\)</span> and <span class="math-inline">\(P(H,L)=P(L,H)=.40\)</span>. This is a valid table because the four cells sum to one, but it violates affiliation: <span class="math-inline">\(.10(.10)=.01&lt;.16=.40(.40)\)</span>. Conditional probabilities tell the same story:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(S_2=H\mid S_1=H)=.1/.5=.2,
+\qquad P(S_2=H\mid S_1=L)=.4/.5=.8.
+\]</div>
+<p>A favorable first signal now makes a favorable second signal <em>less</em> likely. One cannot apply a revenue ranking derived for affiliated signals to this distribution. In multi-signal systems, checking all pairwise covariances is likewise insufficient to prove the full MTP<span class="math-inline">\(_2\)</span> property.</p>
+<h2 id="5-why-dependence-affects-strategic-bidding">5. Why dependence affects strategic bidding</h2>
+<p>Suppose the object’s value for bidder $i$ is <span class="math-inline">\(v_i(S_i,S_{-i})\)</span>, increasing with relevant signals. A bidder who only observes <span class="math-inline">\(s_i\)</span> must maximize expected profit using the conditional distribution <span class="math-inline">\(f(s_{-i}\mid s_i)\)</span>, not the unconditional distribution. Moreover the event of winning imposes inequalities on rivals’ bidding signals, further truncating that distribution. For a first-price payment <span class="math-inline">\(b_i\)</span>, the objective is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Pi_i(b_i\mid s_i)=
+\Pr(W_i\mid s_i,b_i)
+\big[\mathbb E[v_i\mid s_i,W_i,b_i]-b_i\big].
+\]</div>
+<p>The winner probability, conditional value and information in price vary together with the bid. This explains why a blanket rule such as “bid the conditional mean” fails in many common-value settings. In an English auction, bidder dropout prices may transmit information not available in a sealed bid, though extracting it requires an equilibrium model. This is one reason <a href="/concepts/revenue-equivalence/">revenue equivalence</a> can fail outside private-value assumptions.</p>
+<h2 id="6-empirical-tests-and-research-design">6. Empirical tests and research design</h2>
+<p>Empirically, signals are rarely observed in full; auction data usually contain bids, identities, reserve prices and sometimes final resale values, not all private geological or cost assessments. Testing positive covariance of winning bids is not testing affiliation of <strong>private signals</strong>. Endogenous entry, common public announcements, selection, and dynamic learning can produce correlated bids even with conditionally independent underlying private information. Structural auction estimation requires a specified information model and credible identification assumptions; data on both winners and losers are often essential.</p>
+<p>A laboratory experiment could randomize common-value draws and reveal private signals of known accuracy, then compare bidding and post-auction losses under different disclosure rules. However, student laboratory participants are not automatically representative of professional bidders managing real budgets. Public policy evaluation should separately consider revenue, allocation quality, information equity, collusion opportunities and the costs of disclosure.</p>
+<h3 id="derivation-why-the-two-binary-variable-condition-is-especially-transparent">Derivation: why the two-binary-variable condition is especially transparent</h3>
+<p>For two binary signals, let the four cells be <span class="math-inline">\(a=P(HH)\)</span>, <span class="math-inline">\(b=P(HL)\)</span>, <span class="math-inline">\(c=P(LH)\)</span> and <span class="math-inline">\(d=P(LL)\)</span>. The conditional probability of observing <span class="math-inline">\(S_2=H\)</span> is <span class="math-inline">\(a/(a+b)\)</span> after <span class="math-inline">\(S_1=H\)</span>, versus <span class="math-inline">\(c/(c+d)\)</span> after <span class="math-inline">\(S_1=L\)</span>. With positive denominators,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{a}{a+b}\ge\frac{c}{c+d}
+\quad\Longleftrightarrow\quad ad\ge bc.
+\]</div>
+<p>Thus the affiliation determinant corresponds exactly to monotone conditional high-signal probabilities in the <strong>two-by-two</strong> case. For many ordered categories, the lattice inequalities are more demanding than a single pairwise correlation. Discrete distributions with structural zeros need extra care because ratios may be undefined even when cross-product inequalities are meaningful.</p>
+<p>In applications, the substantive content is a <strong>joint information structure</strong>: the auctioneer and analyst must say which information is commonly observed, which is private, what bidders know about other bidders’ precision, and how public signals change that knowledge. Two bidders can hold beliefs correlated because they respond to the same news without an auction possessing the full Milgrom–Weber symmetry and affiliation conditions. An empirical analyst who observes only accepted bids may estimate a positively selected sample of signals; that is not an estimate of the original joint distribution.</p>
+<h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
+<p><strong>Exercise 1.</strong> Using the <span class="math-inline">\(0.3125/0.1875\)</span> table, compute <span class="math-inline">\(\operatorname{Cov}(\mathbf1\{S_1=H\},\mathbf1\{S_2=H\})\)</span>. <strong>Solution:</strong> <span class="math-inline">\(P(H,H)-P(H)^2=.3125-.25=.0625\)</span>. This confirms positive covariance in this case; it is not, by itself, a general test for MTP<span class="math-inline">\(_2\)</span> in higher dimensions.</p>
+<p><strong>Exercise 2.</strong> Suppose binary signal probabilities are <span class="math-inline">\((HH,HL,LH,LL)=(.3,.2,.2,.3)\)</span>. Is this table affiliated? <strong>Solution:</strong> <span class="math-inline">\(.3(.3)=.09\ge.04=.2(.2)\)</span>, so yes in the two-binary-variable case. Marginals are <span class="math-inline">\(.5\)</span>; the high-high covariance is <span class="math-inline">\(.3-.25=.05\)</span>.</p>
+<p><strong>Exercise 3.</strong> Does sharing a noisy common macroeconomic forecast necessarily prove signals are affiliated? <strong>Solution:</strong> no. Depending on the joint dependence structure, transformations and additional private shocks, pairwise correlations may be positive while the required lattice inequalities fail. One must check a suitable joint distribution or a structural sufficient condition.</p>
+<h2 id="8-sources-and-audit-limitations">8. Sources and audit limitations</h2>
+<ul>
+<li><a href="https://www.cs.princeton.edu/courses/archive/spr09/cos444/papers/milgrom_weber82.pdf" target="_blank" rel="noopener noreferrer">Milgrom and Weber (1982), <em>A Theory of Auctions and Competitive Bidding</em></a>: original model, affiliation and auction-format analysis; research copy consulted.</li>
+<li><a href="https://www.nobelprize.org/uploads/2020/09/advanced-economicsciencesprize2020.pdf" target="_blank" rel="noopener noreferrer">Nobel 2020 research background</a>: research synthesis and historical context.</li>
+<li><a href="https://doi.org/10.1111/j.1540-6261.1961.tb02789.x" target="_blank" rel="noopener noreferrer">Vickrey (1961)</a>: earlier private-value auction foundation, not a statement of affiliation itself.</li>
+</ul>
+<p>All probability tables are invented pedagogical examples and not empirical distributions. The claimed source lineage is checked at the publication level, but a full comparison of affiliation theorem hypotheses and a statistical replication remain to be done.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/common-value-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Common-value auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/winners-curse/"><span class="related-tag">RELATED CONCEPT</span><strong>Winner&#39;s curse</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/linkage-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Linkage principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/revenue-equivalence/"><span class="related-tag">RELATED CONCEPT</span><strong>Revenue equivalence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2020/"><span class="related-tag">NOBEL YEAR · 2020</span><strong>Auction theory and new auction formats</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-why-correlation-is-not-quite-enough" class="toc-level-2">1. Why “correlation” is not quite enough</a><a href="#2-formal-definition" class="toc-level-2">2. Formal definition</a><a href="#3-worked-example-a-hidden-common-quality-creates-affiliation" class="toc-level-2">3. Worked example A: hidden common quality creates affiliation</a><a href="#4-worked-example-b-a-diagnostic-for-violation" class="toc-level-2">4. Worked example B: a diagnostic for violation</a><a href="#5-why-dependence-affects-strategic-bidding" class="toc-level-2">5. Why dependence affects strategic bidding</a><a href="#6-empirical-tests-and-research-design" class="toc-level-2">6. Empirical tests and research design</a><a href="#derivation-why-the-two-binary-variable-condition-is-especially-transparent" class="toc-level-3">Derivation: why the two-binary-variable condition is especially transparent</a><a href="#7-exercises-with-solutions" class="toc-level-2">7. Exercises with solutions</a><a href="#8-sources-and-audit-limitations" class="toc-level-2">8. Sources and audit limitations</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

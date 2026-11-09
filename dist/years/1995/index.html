@@ -1,0 +1,527 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Why policy changes alter behavior and historical relationships">
+  <title>1995 Nobel Economics | Rational expectations and macroeconomic policy</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/rational-expectations/">Rational expectations</a><a class="sidebar-related" href="/concepts/lucas-critique/">Lucas critique</a><a class="sidebar-related" href="/concepts/policy-invariance/">Policy invariance and structural counterfactuals</a><a class="sidebar-related" href="/concepts/surprise-supply/">Surprise supply</a><a class="sidebar-related" href="/concepts/consumption-smoothing/">Consumption smoothing</a><a class="sidebar-related" href="/concepts/euler-equation/">Euler equation</a><a class="sidebar-related" href="/concepts/expectations-augmented-phillips/">Expectations-augmented Phillips curve</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>1995</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 1995</div><h1>Rational expectations and macroeconomic policy</h1><p class="article-deck">Why policy changes alter behavior and historical relationships</p><p class="article-authors">Robert E. Lucas Jr.</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 37 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-puzzle-why-a-successful-looking-relationship-can-disappear">1. The puzzle: why a successful-looking relationship can disappear</a><a href="#2-what-rational-expectations-doesand-does-notmean">2. What “rational expectations” does—and does not—mean</a><a href="#3-formal-model-expected-versus-unexpected-inflation">3. Formal model: expected versus unexpected inflation</a><a href="#4-lucas-critique-the-deeper-policy-evaluation-problem">4. Lucas critique: the deeper policy-evaluation problem</a><a href="#5-how-the-research-changed-methodology">5. How the research changed methodology</a><a href="#6-what-it-solved-replaced-and-enabled">6. What it solved, replaced, and enabled</a><a href="#7-evidence-limits-and-competing-interpretations">7. Evidence, limits, and competing interpretations</a><a href="#8-exercises-with-answers">8. Exercises with answers</a><a href="#9-primary-research-and-reading">9. Primary research and reading</a><a href="#10-why-the-research-was-a-turning-point-rather-than-just-a-better-phillips-curve">10. Why the research was a turning point rather than just a better Phillips curve</a><a href="#11-rational-expectations-as-a-testable-conditional-restriction">11. Rational expectations as a testable conditional restriction</a><a href="#12-a-complete-signal-extraction-mechanism-behind-monetary-surprises">12. A complete signal-extraction mechanism behind monetary surprises</a><a href="#13-deriving-the-lucas-critique-from-household-optimization">13. Deriving the Lucas critique from household optimization</a><a href="#14-policy-rules-equilibrium-and-why-systematic-surprise-cannot-be-a-free-lunch">14. Policy rules, equilibrium and why systematic surprise cannot be a free lunch</a><a href="#15-lucass-1973-international-evidenceand-the-empirical-challenge">15. Lucas&#39;s 1973 international evidence—and the empirical challenge</a><a href="#16-a-deeper-contribution-the-lucas-tree-and-forward-looking-asset-prices">16. A deeper contribution: the Lucas tree and forward-looking asset prices</a><a href="#17-solving-the-dynamic-expectations-problem-rather-than-assuming-a-forecast">17. Solving the dynamic expectations problem rather than assuming a forecast</a><a href="#18-from-lucas-to-dynamic-general-equilibriumand-the-danger-of-misattribution">18. From Lucas to dynamic general equilibrium—and the danger of misattribution</a><a href="#19-what-was-displaced-what-survived-and-what-later-research-overturned">19. What was displaced, what survived, and what later research overturned</a><a href="#20-a-research-methods-laboratory-what-would-falsify-the-teaching-models">20. A research methods laboratory: what would falsify the teaching models?</a><a href="#21-twelve-solved-problems-from-conditional-forecasts-to-policy-counterfactuals">21. Twelve solved problems: from conditional forecasts to policy counterfactuals</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Official motivation:</strong> “for having developed and applied the hypothesis of rational expectations, and thereby having transformed macroeconomic analysis and deepened our understanding of economic policy.” <a href="https://www.nobelprize.org/prizes/economic-sciences/1995/summary/" target="_blank" rel="noopener noreferrer">Nobel prize summary</a> · <a href="https://voices.uchicago.edu/robertelucas/nobel-prize/" target="_blank" rel="noopener noreferrer">University of Chicago prize record</a>.</p>
+<blockquote>
+<p><strong>Central idea:</strong> You cannot reliably evaluate a <em>new</em> economic policy by assuming people will continue behaving just as they did under the <em>old</em> one.</p>
+</blockquote>
+<p><strong>Reading levels:</strong> Sections 1–2 give the intuition; 3–5 work through formal mechanisms; 6–9 connect the results to institutions, evidence, and debate. All numeric examples are invented and deliberately simplified.</p>
+<h2 id="1-the-puzzle-why-a-successful-looking-relationship-can-disappear">1. The puzzle: why a successful-looking relationship can disappear</h2>
+<p>Suppose a policymaker finds that, historically, unexpectedly high inflation often coincided with temporarily high production. It is tempting to infer: <em>choose higher inflation, and production will remain higher</em>. Lucas argued that this leap is unsafe. If people know that higher inflation is the new rule, wage bargains, price setting, and financial contracts adjust. A correlation seen under one policy environment need not survive a deliberate change in that environment.</p>
+<p>Economists already understood that expectations mattered; John Muth formalized the rational-expectations hypothesis in 1961, and Edmund Phelps and Milton Friedman had emphasized the expectation-dependent Phillips curve. Lucas made the expectations hypothesis operational in equilibrium macroeconomics and, crucially, in the <strong>evaluation of policy changes</strong>. His 1976 critique challenged the use of historically fitted behavioral equations whose coefficients were silently assumed constant after a policy shift. <a href="https://doi.org/10.1016/S0167-2231(76)80003-6" target="_blank" rel="noopener noreferrer">Lucas (1976)</a>; <a href="https://www.minneapolisfed.org/research/quarterly-review/nobel-laureate-robert-e-lucas-jr-architect-of-modern-macroeconomics" target="_blank" rel="noopener noreferrer">Federal Reserve Bank of Minneapolis retrospective</a>.</p>
+<h2 id="2-what-rational-expectations-doesand-does-notmean">2. What “rational expectations” does—and does not—mean</h2>
+<p>Under <a href="/concepts/rational-expectations/">rational expectations</a>, an agent’s forecast is consistent with the probability structure of the model and the information the agent can use. This <strong>does not</strong> mean people know the future, never make mistakes, calculate perfectly, or share identical information. It means forecast errors are not systematically predictable with the model’s specified information set.</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t(x_{t+1})=E(x_{t+1}\mid\mathcal I_t), \qquad
+x_{t+1}=E_t(x_{t+1})+\varepsilon_{t+1},\quad E_t(\varepsilon_{t+1})=0.
+\]</div>
+<p>The conditional-expectation equation is a <strong>model restriction</strong>, not a claim that every real household uses an optimal statistical forecasting algorithm. In practice, economists consider rational inattention, learning, behavioral biases, unequal information and surveys of expectations as alternatives or extensions.</p>
+<h2 id="3-formal-model-expected-versus-unexpected-inflation">3. Formal model: expected versus unexpected inflation</h2>
+<p>A stylized <em>surprise-supply</em> relationship illustrates the difference between inflation and an inflation <strong>surprise</strong>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y_t-y_t^n=\alpha\big(\pi_t-E_{t-1}\pi_t\big)+u_t,\qquad \alpha&gt;0.
+\]</div>
+<p>Here <span class="math-inline">\(y_t-y_t^n\)</span> is the output gap from a reference level, <span class="math-inline">\(\pi_t\)</span> inflation, <span class="math-inline">\(E_{t-1}\pi_t\)</span> inflation expected before the period, and <span class="math-inline">\(u_t\)</span> a separate shock. This is a <strong>teaching reduction</strong>, inspired by Lucas’s monetary-surprise tradition; it is neither a literal summary of all Lucas models nor a universal empirical law.</p>
+<h3 id="worked-example-a-surprise-versus-announced-inflation">Worked example A: surprise versus announced inflation</h3>
+<p>Set <span class="math-inline">\(\alpha=0.5\)</span> (percentage-point output response per percentage-point inflation surprise) and <span class="math-inline">\(u_t=0\)</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th style="text-align:right">Expected inflation</th>
+<th style="text-align:right">Actual inflation</th>
+<th style="text-align:right">Inflation surprise</th>
+<th style="text-align:right">Output gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An unexpected one-time expansion</td>
+<td style="text-align:right">2%</td>
+<td style="text-align:right">5%</td>
+<td style="text-align:right">3 points</td>
+<td style="text-align:right">+1.5%</td>
+</tr>
+<tr>
+<td>A fully anticipated 5% inflation regime</td>
+<td style="text-align:right">5%</td>
+<td style="text-align:right">5%</td>
+<td style="text-align:right">0 points</td>
+<td style="text-align:right">0%</td>
+</tr>
+</tbody>
+</table>
+<p>The arithmetic is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+0.5(5-2)=1.5\quad\text{versus}\quad0.5(5-5)=0.
+\]</div>
+<p>Thus <strong>persistent predictable inflation is not the same as persistently surprising people</strong>. An economy’s actual response can also involve nominal rigidities, information frictions, financial constraints and other shocks; the table isolates one mechanism rather than forecasting a real country.</p>
+<h2 id="4-lucas-critique-the-deeper-policy-evaluation-problem">4. Lucas critique: the deeper policy-evaluation problem</h2>
+<p>A pre-Lucas econometrician might estimate a spending rule <span class="math-inline">\(C_t=a+bY_t\)</span> from past consumption and income. But $b$ could encode expectations about taxes, job security, future income or policy. Changing those policy rules can change the conditional behavior represented by $b$. A model’s coefficients are therefore not automatically <a href="/concepts/policy-invariance/">policy invariant</a>.</p>
+<p>A household’s forward-looking budget illustrates the mechanism. Consider two dates, perfect borrowing/lending at zero interest, certain incomes <span class="math-inline">\(Y_0\)</span> and <span class="math-inline">\(Y_1\)</span>, and preferences</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_{c_0,c_1}\; \ln c_0+\beta\ln c_1
+\quad\text{subject to}\quad c_0+c_1=Y_0+Y_1=W.
+\]</div>
+<p>The first-order condition is <span class="math-inline">\(c_1=\beta c_0\)</span>. Hence:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c_0=\frac{W}{1+\beta},\qquad c_1=\frac{\beta W}{1+\beta}.
+\]</div>
+<h3 id="worked-example-b-why-expected-future-income-moves-todays-spending">Worked example B: why expected future income moves today’s spending</h3>
+<p>Take <span class="math-inline">\(\beta=1\)</span>, <span class="math-inline">\(Y_0=80\)</span> and <span class="math-inline">\(Y_1=120\)</span>. Then <span class="math-inline">\(W=200\)</span> and optimal consumption is <span class="math-inline">\(100\)</span> in each period. Suppose credible news raises <em>next period’s income</em> from <span class="math-inline">\(120\)</span> to $140 while today’s income remains <span class="math-inline">\(80\)</span>. The household now chooses <span class="math-inline">\(c_0=c_1=110\)</span>—consumption rises <strong>today</strong>, before that new income is received. The consumer borrows <span class="math-inline">\(30\)</span> today instead of <span class="math-inline">\(20\)</span>. A mechanically estimated rule that reacts only to current income would miss the change.</p>
+<p>This is a frictionless <strong>two-period consumption-smoothing illustration</strong>, not a claim that Lucas originated the permanent-income idea. See <a href="/concepts/consumption-smoothing/">consumption smoothing</a> and the <a href="/years/2026/">2026 Hall–Woodford chapter</a>. In real households, borrowing limits and uncertainty can prevent this response.</p>
+<h2 id="5-how-the-research-changed-methodology">5. How the research changed methodology</h2>
+<p>Instead of simply extending historical macro relationships unchanged into new regimes, economists increasingly specify:</p>
+<ol>
+<li><strong>Objectives and constraints</strong> of households and firms, including intertemporal tradeoffs.</li>
+<li><strong>Expectations formation</strong> and the rules governing the economy.</li>
+<li><strong>An equilibrium</strong> in which people’s decisions and policy choices are jointly compatible.</li>
+<li><strong>A counterfactual policy experiment</strong> in which people are allowed to adjust their behavior to the announced rules.</li>
+</ol>
+<p>These are aspirations of <em>structural</em> modeling, not a guarantee that any single estimated model is genuinely policy invariant. “Microfounded” models can still be misspecified and may omit inequality, financial distress, or institutional detail. Lucas’s work also developed monetary equilibrium and asset-pricing models; the famous critique is one influence among several.</p>
+<h2 id="6-what-it-solved-replaced-and-enabled">6. What it solved, replaced, and enabled</h2>
+<ul>
+<li><strong>Solved conceptually:</strong> exposed the inconsistency of treating estimated macro behavioral coefficients as fixed when the policymaking rules that helped generate them change.</li>
+<li><strong>Challenged:</strong> mechanical policy simulations based on unchanging reduced-form relationships; it did <strong>not</strong> prove that all discretionary stabilization fails.</li>
+<li><strong>Enabled:</strong> rational-expectations econometrics, dynamic general-equilibrium models, explicit credibility analysis, and the structural design of policy counterfactuals.</li>
+<li><strong>Modern application:</strong> central banks compare policy scenarios using models in which expected interest rates, inflation and demand can adjust to their announcements; analysts also use surveys and quasi-experiments to check model predictions.</li>
+</ul>
+<p>Follow the intellectual route to <a href="/years/2004/">2004 Kydland–Prescott</a> (policy credibility), <a href="/years/2006/">2006 Phelps</a> (expectations and unemployment), <a href="/years/2011/">2011 Sargent–Sims</a> (identifying policy shocks), and <a href="/years/2026/">2026 Hall–Woodford</a> (microfounded stabilization). Lucas’s monetary-surprise mechanism and Woodford’s sticky-price model are different theories, despite their shared attention to expectations.</p>
+<h2 id="7-evidence-limits-and-competing-interpretations">7. Evidence, limits, and competing interpretations</h2>
+<ul>
+<li><strong>Information and learning:</strong> actual beliefs differ across households and firms; forecasts can exhibit persistent, measurable biases.</li>
+<li><strong>Sticky prices and wages:</strong> fully anticipated monetary policy can have real effects when nominal prices adjust gradually; rational expectations does not by itself imply short-run monetary neutrality.</li>
+<li><strong>Institutional change:</strong> taxes, credit access, regulations and labor contracts can change alongside policy, complicating “structural” prediction.</li>
+<li><strong>Empirical identification:</strong> a good model should explain data out of sample and survive changes in policy regimes; calibration alone is not causal proof.</li>
+<li><strong>Magnitude:</strong> the size and duration of monetary nonneutrality are empirical questions, not settled by the simple surprise equation.</li>
+</ul>
+<h2 id="8-exercises-with-answers">8. Exercises with answers</h2>
+<ol>
+<li><strong>Inflation surprise:</strong> with <span class="math-inline">\(\alpha=0.4\)</span>, expected inflation 3%, actual 6%, and no other shocks, the output gap is <span class="math-inline">\(0.4(6-3)=1.2\)</span> percentage points.</li>
+<li><strong>Forward-looking spending:</strong> in the two-date log-utility model with <span class="math-inline">\(\beta=1\)</span> and lifetime income 240, consumption is <span class="math-inline">\(120\)</span> each date. If only the timing of income changes, not the sum, the optimal quantities do not change under the model’s assumptions.</li>
+<li><strong>Policy critique:</strong> Why is a historical coefficient on current income insufficient for predicting a <em>permanent</em> tax cut? Because the cut can change expected future income and choices, hence the observed slope itself.</li>
+<li><strong>Limit:</strong> If borrowing is forbidden and <span class="math-inline">\(Y_0=80\)</span>, the example’s immediate <span class="math-inline">\(110\)</span> consumption is infeasible; perfect capital-market access was essential.</li>
+</ol>
+<h2 id="9-primary-research-and-reading">9. Primary research and reading</h2>
+<ol>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/1995/summary/" target="_blank" rel="noopener noreferrer">Official 1995 prize page</a> and <a href="https://www.nobelprize.org/prizes/economic-sciences/1995/lucas/lecture/" target="_blank" rel="noopener noreferrer">Lucas’s Nobel lecture, <em>Monetary Neutrality</em></a> — public Nobel materials.</li>
+<li>Lucas (1976), <a href="https://doi.org/10.1016/S0167-2231(76)80003-6" target="_blank" rel="noopener noreferrer">“Econometric Policy Evaluation: A Critique”</a>, <em>Carnegie-Rochester Conference Series</em> 1:19–46 — original publisher record, possibly paywalled.</li>
+<li>Lucas (1972), <a href="https://doi.org/10.1016/0022-0531(72)90142-1" target="_blank" rel="noopener noreferrer">“Expectations and the Neutrality of Money”</a>, <em>Journal of Economic Theory</em> 4(2):103–124 — original research; publisher may require access.</li>
+<li><a href="https://www.minneapolisfed.org/research/quarterly-review/nobel-laureate-robert-e-lucas-jr-architect-of-modern-macroeconomics" target="_blank" rel="noopener noreferrer">Federal Reserve Bank of Minneapolis retrospective on Lucas</a> — accessible explanation and historical assessment.</li>
+<li><a href="https://www.lib.uchicago.edu/research/help/bibliographies/nobels/lucas/" target="_blank" rel="noopener noreferrer">University of Chicago’s curated Lucas bibliography</a> and <a href="https://scholar.google.com/scholar?q=Robert+Lucas+econometric+policy+evaluation+rational+expectations" target="_blank" rel="noopener noreferrer">Google Scholar discovery</a>.</li>
+</ol>
+<p><strong>Related concepts:</strong> <a href="/concepts/rational-expectations-orthogonality/">Rational-expectations orthogonality</a> · <a href="/concepts/lucas-signal-extraction/">Lucas signal extraction</a> · <a href="/concepts/rational-expectations/">Rational expectations</a> · <a href="/concepts/lucas-critique/">Lucas critique</a> · <a href="/concepts/policy-invariance/">Policy invariance</a> · <a href="/concepts/surprise-supply/">Surprise supply</a> · <a href="/concepts/consumption-smoothing/">Consumption smoothing</a>.</p>
+<hr>
+<h1 id="part-ii-advanced-teaching-chapter-the-lucas-revolution-in-macroeconomics">Part II. Advanced teaching chapter: the Lucas revolution in macroeconomics</h1>
+<blockquote>
+<p><strong>Status of this part:</strong> An original pedagogical reconstruction of the mechanisms and intellectual legacy, not a reproduction of Lucas’s published equations. Individual historical and empirical claims point to original papers or authoritative retrospective sources. Percentages and parameters in the exercises are illustrative, not estimates.</p>
+</blockquote>
+<h2 id="10-why-the-research-was-a-turning-point-rather-than-just-a-better-phillips-curve">10. Why the research was a turning point rather than just a better Phillips curve</h2>
+<p>Economics before the 1970s already contained several important ideas about expectations. Irving Fisher had connected nominal interest rates to anticipated inflation; Milton Friedman and Edmund Phelps argued that wage setters would adapt to expected inflation; John Muth gave the rational-expectations hypothesis its explicit formulation in 1961. Lucas did <strong>not</strong> invent the premise that workers and investors look forward. What he supplied was a way to incorporate information and beliefs consistently into a market-clearing model and to carry that reasoning into the evaluation of policy regimes. The Nobel committee’s award was for the development and application of rational expectations, not merely for one isolated paper or for a claim that all recessions are monetary. <a href="https://www.nobelprize.org/prizes/economic-sciences/1995/summary/" target="_blank" rel="noopener noreferrer">Nobel 1995 motivation</a>; <a href="https://www.nobelprize.org/uploads/2018/06/lucas-lecture.pdf" target="_blank" rel="noopener noreferrer">Lucas’s Nobel lecture</a>.</p>
+<p>A classical econometric policy exercise might estimate consumption, investment, wage and price equations using postwar data, alter a government-spending or monetary-policy variable, and extrapolate the historical response. If a country’s average inflation was low throughout the estimation sample but the policy simulation imposed chronic high inflation, it was precisely the <strong>population of expectations and decisions behind the estimated equations</strong> that could change. An estimated equation can be an excellent description of what happened under a given rule yet a poor map of behavior under a different rule. The objection is deeper than saying policymakers should use newer data. Updating coefficients after a policy shift may tell us that something changed <em>after the fact</em>; it does not by itself permit a reliable beforehand counterfactual.</p>
+<p>Three distinctions are foundational:</p>
+<ul>
+<li><strong>Statistical fit versus structural interpretation.</strong> A fitted parameter may summarize several decisions, information constraints and institutions. A structural parameter purports to characterize something stable about preferences, technology or a physical constraint. Even a structural-looking parameter can change if the model omits relevant margins.</li>
+<li><strong>Predicting the next observation versus predicting a new regime.</strong> A forecasting equation might do well so long as the policy rule remains familiar. A regime change requires the researcher to model how private agents respond to the altered incentives and beliefs.</li>
+<li><strong>An unexpected shock versus an announced policy rule.</strong> The same realized inflation rate can produce different outcomes depending on the information available when decisions were made. That is a claim about the source and timing of information, not a claim that ordinary people are infallible.</li>
+</ul>
+<p>The historical target was not one economist’s equation. It was the broad practice of treating behavioral relationships estimated under one system of policy as constants in counterfactuals that intentionally change that system. Modern structural macroeconomics—the policy models associated with <a href="/years/2004/">Kydland and Prescott in 2004</a>, monetary stabilization in <a href="/years/2026/">2026</a>, and expectation-sensitive empirical analysis in <a href="/years/2011/">2011</a>—inherits this methodological challenge even when their conclusions disagree with Lucas’s early monetary models.</p>
+<h2 id="11-rational-expectations-as-a-testable-conditional-restriction">11. Rational expectations as a testable conditional restriction</h2>
+<p>Let <span class="math-inline">\(x_{t+1}\)</span> be next period’s inflation, wage, dividend or output. Write <span class="math-inline">\(\mathcal I_t\)</span> for an explicitly described information set at date $t$. A model-consistent forecast is the conditional expectation <span class="math-inline">\(m_t=E[x_{t+1}\mid\mathcal I_t]\)</span>. Its error is <span class="math-inline">\(e_{t+1}=x_{t+1}-m_t\)</span>. The defining orthogonality condition is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[e_{t+1}z_t]=0\qquad\text{for every integrable instrument }z_t\text{ measurable with respect to }\mathcal I_t.
+\]</div>
+<p>This follows from iterated expectations: <span class="math-inline">\(E[(x-E[x\mid\mathcal I])z]=E\{z E[x-E[x\mid\mathcal I]\mid\mathcal I]\}=0\)</span>. The error may be large and unpredictable; at a one-step horizon, if the information set includes past errors, the martingale-difference restriction also rules out serial correlation with those past errors. Overlapping forecast horizons or misspecification complicate observed serial patterns. What the theoretical restriction rules out is a predictable error <em>using information the modeled agent actually possessed and processed optimally</em>. A nonzero correlation between realized errors and publicly known variables is a potential test failure, but only if the variables belong to the information set in the first place and measurement is credible.</p>
+<p>A subtle point: a rational expectation is not necessarily the <strong>true conditional mean</strong> in a misspecified economic model. Rational expectations impose internal consistency between agents’ beliefs and the model’s stochastic equilibrium. Testing such a restriction confronts the joint hypothesis that the probability law, the information set and the relevant structural model are correct. The scholar should not infer irrationality from a single bad forecast or from an unexpectedly high inflation year.</p>
+<h3 id="111-bayesian-forecasting-example-with-numbers">11.1 Bayesian forecasting example with numbers</h3>
+<p>Suppose a one-period payoff $x$ has prior mean <span class="math-inline">\(10\)</span> and prior variance $9$. An agent observes <span class="math-inline">\(s=x+\eta\)</span> where the observation error <span class="math-inline">\(\eta\)</span> has mean zero, variance $4$, and is independent of $x$; assume Gaussian variables. Conditional expectation is a precision-weighted average:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[x\mid s]=10+\frac{9}{9+4}(s-10).
+\]</div>
+<p>If the signal reads <span class="math-inline">\(14\)</span>, the forecast is <span class="math-inline">\(10+(9/13)4=12.76923\)</span>. It is not 14, because the signal is noisy. The conditional variance is <span class="math-inline">\(9(4)/(13)=2.76923\)</span>. A second household with much noisier information should forecast differently even if both are perfectly rational within their respective models. The practical relevance is that survey respondents’ different information, attention and incentives matter when testing expectations. This elementary Gaussian formula is an illustration of rational inference; it is <strong>not</strong> Lucas’s original 1972 islands-equilibrium derivation.</p>
+<h3 id="112-adaptive-versus-model-consistent-beliefs">11.2 Adaptive versus model-consistent beliefs</h3>
+<p>An adaptive forecasting rule such as <span class="math-inline">\(\pi_{t+1}^{e}=\pi_t^e+\gamma(\pi_t-\pi_t^e)\)</span> changes the forecast after observed mistakes. It may perform well in a stable environment, but it generally does not immediately recognize a newly credible policy rule. A rational-expectations model instead incorporates the announced regime into the probability law. Neither hypothesis is universally empirically correct: Bayesian learning and gradual-information-updating models can explain slow adjustment even when agents are trying to learn. Empirical surveys of household and firm inflation expectations frequently motivate the latter models.</p>
+<h2 id="12-a-complete-signal-extraction-mechanism-behind-monetary-surprises">12. A complete signal-extraction mechanism behind monetary surprises</h2>
+<p>The shortened surprise-supply equation in Part I is a reduced-form teaching device. To see the economic reasoning beneath it, imagine many geographically separated markets or firms. Each seller observes its own nominal price <span class="math-inline">\(p_i\)</span> but cannot immediately observe the economy-wide nominal price level $p$. A nominal increase in <span class="math-inline">\(p_i\)</span> may signal stronger demand for that seller’s output relative to others—or merely a simultaneous monetary increase in all prices. If the seller confuses the two, output can move when aggregate prices change unexpectedly even without mechanical money illusion.</p>
+<p>For an analytically tractable reconstruction, normalize the prior average aggregate price to zero and suppose:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_i=p+z_i,\qquad p\sim N(0,\sigma_p^2),\qquad z_i\sim N(0,\sigma_z^2),\qquad p\perp z_i.
+\]</div>
+<p>Here <span class="math-inline">\(z_i\)</span> is a relative-price disturbance. From a seller’s observation alone, the optimal estimate of the aggregate price is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[p\mid p_i]=\underbrace{\frac{\sigma_p^2}{\sigma_p^2+\sigma_z^2}}_{\kappa_p}p_i.
+\]</div>
+<p>The perceived <em>real</em> relative-price signal is <span class="math-inline">\(p_i-E[p\mid p_i]=(1-\kappa_p)p_i\)</span>. Suppose the seller’s supply deviation from normal is proportional to that perceived relative price:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y_i-\bar y_i=\eta[p_i-E(p\mid p_i)],\qquad\eta&gt;0.
+\]</div>
+<p>Average across a continuum of markets whose <span class="math-inline">\(z_i\)</span> disturbances sum to zero. The aggregate output response is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y-\bar y=\eta\frac{\sigma_z^2}{\sigma_p^2+\sigma_z^2}p.
+\]</div>
+<p>More generally, with a nonzero conditional expected aggregate price <span class="math-inline">\(E_{t-1}p\)</span>, replace $p$ by <span class="math-inline">\(p-E_{t-1}p\)</span>. The coefficient is <em>not purely technological</em>: it depends on the relative amount of common-price volatility and idiosyncratic-price volatility. This is the essential learning point. A policy regime that changes aggregate nominal volatility can change the coefficient connecting nominal surprises with real output. In a full monetary equilibrium the distributions of prices, signals and supply also have to be mutually compatible; this Gaussian construction isolates the information channel and should not be attributed verbatim to Lucas’s 1972 paper. <a href="https://doi.org/10.1016/0022-0531(72)90142-1" target="_blank" rel="noopener noreferrer">Lucas 1972</a>.</p>
+<h3 id="worked-derivation-a-regime-changes-the-surprise-coefficient">Worked derivation: a regime changes the surprise coefficient</h3>
+<p>Take <span class="math-inline">\(\eta=2\)</span>, <span class="math-inline">\(\sigma_z^2=9\)</span>, and initially <span class="math-inline">\(\sigma_p^2=1\)</span>. The surprise coefficient is <span class="math-inline">\(2(9/10)=1.8\)</span>. If inflation policy becomes less predictable so common nominal volatility rises to <span class="math-inline">\(\sigma_p^2=9\)</span> while <span class="math-inline">\(\sigma_z^2\)</span> stays 9, the coefficient becomes <span class="math-inline">\(2(9/18)=1\)</span>. The same one-unit surprise is associated with <em>less</em> output response because sellers now assign more of an unusual local price to a general price-level movement. The calculation is illustrative and not a historical estimate.</p>
+<p>More informative public aggregate-price statistics would also change the posterior. If firms immediately observed $p$, they could remove the common movement; this particular misperception-driven effect would vanish. That does not prove every monetary effect would vanish, because contracts, nominal rigidity, financial channels or other frictions may remain.</p>
+<h3 id="where-the-inference-can-go-wrong">Where the inference can go wrong</h3>
+<ol>
+<li>Firms do not literally live on identical islands; many observe indices, competitors’ posted prices and credit conditions.</li>
+<li>Aggregate shocks can affect production through the real cost of finance, capital utilization or sticky wages, independently of confused relative prices.</li>
+<li>The implied covariance of output and inflation is endogenous to the mix and variance of shocks. A regression coefficient is not by itself evidence for signal extraction.</li>
+<li>Lucas’s own 1995 lecture acknowledged that the specific monetary models of the 1970s were not satisfactory complete accounts of business cycles. The award recognized their transformational methods and insights, not empirical perfection. <a href="https://www.nobelprize.org/uploads/2018/06/lucas-lecture.pdf" target="_blank" rel="noopener noreferrer">Lecture</a>.</li>
+</ol>
+<h2 id="13-deriving-the-lucas-critique-from-household-optimization">13. Deriving the Lucas critique from household optimization</h2>
+<p>A transparent example shows how a stable-looking consumption regression can change under a tax-policy regime shift. Consider a two-date household maximizing <span class="math-inline">\(\ln c_0+\beta\ln c_1\)</span> with gross interest <span class="math-inline">\(R=1+r\)</span>, disposable incomes <span class="math-inline">\(y_0\)</span> and <span class="math-inline">\(y_1\)</span>, and no borrowing limit. Intertemporal feasibility is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c_0+\frac{c_1}{R}=y_0+\frac{y_1}{R}=W.
+\]</div>
+<p>The first-order conditions imply <span class="math-inline">\(c_1=\beta R c_0\)</span>. Substitution yields:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c_0=\frac{W}{1+\beta},\qquad c_1=\frac{\beta R W}{1+\beta}.
+\]</div>
+<p>Suppose the government pays a current transfer $T$ but will finance part of it by a later tax <span class="math-inline">\(\tau_1\)</span>. If <span class="math-inline">\(\tau_1=R T\)</span> is credible and there are no liquidity constraints, lifetime disposable resources do not change: <span class="math-inline">\(\Delta W=T-\tau_1/R=0\)</span>. The household saves the transfer. If instead a credible permanent fiscal reform increases lifetime after-tax resources by $T$, then <span class="math-inline">\(\Delta c_0=T/(1+\beta)\)</span>. The same measured <em>current income change</em> can be associated with zero contemporaneous consumption change under a financed transfer or a positive change under a genuine wealth increase. Thus one parameter in a regression of current spending on current income can hide several policy-dependent channels.</p>
+<p>This is <strong>not a claim that Ricardian equivalence always holds</strong>. Finite lives, redistribution, distortionary taxation, imperfect credit access, uncertainty, or changed public services can break the comparison. A counterfactual model must state which features are in its budget constraints.</p>
+<h3 id="131-a-structural-parameter-versus-a-reduced-form-parameter">13.1 A structural parameter versus a reduced-form parameter</h3>
+<p>Let a structural consumption rule be <span class="math-inline">\(c_t=h(W_t;\beta,R,B_t)\)</span>, where <span class="math-inline">\(B_t\)</span> summarizes borrowing constraints. Let <span class="math-inline">\(W_t\)</span> depend on the fiscal regime $g$ and expected future taxes. If a researcher estimates <span class="math-inline">\(c_t=a_g+b_g y_t+v_t\)</span>, the slope is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+b_g=\frac{\operatorname{Cov}_g[c_t,y_t]}{\operatorname{Var}_g[y_t]}.
+\]</div>
+<p>Even if preference parameter <span class="math-inline">\(\beta\)</span> is unchanged, <span class="math-inline">\(b_g\)</span> may change when the regime changes the information in current earnings about future earnings, the tax schedule, or the prevalence of binding borrowing limits. The subscript $g$ emphasizes that <em>moments in a regression belong to a data-generating regime</em>. A coefficient is policy invariant only under additional conditions; calling an equation “microfounded” does not magically supply those conditions.</p>
+<h3 id="worked-example-income-persistence-changes-a-regression-slope">Worked example: income persistence changes a regression slope</h3>
+<p>Assume a simplified consumption rule <span class="math-inline">\(c_t=0.5(y_t+E_t y_{t+1})\)</span> and expected future income <span class="math-inline">\(E_t y_{t+1}=\rho y_t\)</span>, with the variables measured as deviations from their means and <span class="math-inline">\(\rho\)</span> known. Then:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c_t=\frac{1+\rho}{2}y_t.
+\]</div>
+<p>For <span class="math-inline">\(\rho=0.2\)</span>, the reduced-form slope is <span class="math-inline">\(0.6\)</span>. For <span class="math-inline">\(\rho=0.8\)</span> it is <span class="math-inline">\(0.9\)</span>. A tax change that makes a given current-income change more persistent could alter that slope without changing the half-and-half consumption weights. The example deliberately holds fixed interest and preferences to expose just the expectations channel. In real policy work, the persistence parameter must be estimated or modeled and is itself subject to identification problems.</p>
+<h2 id="14-policy-rules-equilibrium-and-why-systematic-surprise-cannot-be-a-free-lunch">14. Policy rules, equilibrium and why systematic surprise cannot be a free lunch</h2>
+<p>In a simple linear surprise-output relationship,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_t=\alpha(\pi_t-\pi_t^e)+\varepsilon_t,
+\]</div>
+<p>agents with rational expectations know the policymaker’s public rule and recognize systematic attempted inflation. A deterministic rule <span class="math-inline">\(\pi_t=\bar\pi\)</span> implies <span class="math-inline">\(\pi_t^e=\bar\pi\)</span> and no equilibrium inflation surprise. To create a surprise repeatedly, the policymaker would have to exploit information not anticipated by agents or change the distribution of policy. Once the distribution or the incentives become known, beliefs adapt; a fixed nominal expansion cannot routinely masquerade as unexpected.</p>
+<p>This argument is often confused with the much stronger—and false as a universal proposition—claim that monetary policy has no real effects. The surprise-supply model presupposes its own price flexibility and information structure. In a sticky-price New Keynesian model, the <strong>anticipated path</strong> of future interest rates and inflation can affect current consumption and pricing through Euler equations and forward-looking Phillips curves. Rational expectations appear in both models. Their different monetary predictions stem from the frictions, not from an acceptance or rejection of forward-looking choices. See <a href="/years/2026/">2026</a> and the <a href="/concepts/new-keynesian-phillips/">new Keynesian Phillips curve</a>.</p>
+<p>A different distinction concerns <em>predictable intervention conditional on newly arriving information</em>. A central bank can follow a transparent rule that reacts to an unpredictable financial shock. Conditional reactions can stabilize activity without relying on persistently fooling wage setters. Rules need not be constant numbers; they can be state-contingent functions of observed macro conditions.</p>
+<h2 id="15-lucass-1973-international-evidenceand-the-empirical-challenge">15. Lucas’s 1973 international evidence—and the empirical challenge</h2>
+<p>Lucas’s 1973 <em>Some International Evidence on Output–Inflation Tradeoffs</em> examined annual output and inflation time series for 18 countries over 1951–1967, asking how inflation regimes relate to the apparent output–inflation tradeoff. A core theoretical implication was that the response to an unexpected nominal disturbance would vary with the variance and informational content of aggregate nominal changes. The paper is a historic example of using cross-country patterns to connect equilibrium information structures to macroeconomic slopes. <a href="https://www.aeaweb.org/aer/top20/63.3.326-334.pdf" target="_blank" rel="noopener noreferrer">Original article hosted by the American Economic Association</a>.</p>
+<p>There are limits to the inference. Countries with volatile inflation often differ in fiscal institutions, wage bargaining, openness, production, conflict and monetary credibility. Observed inflation is itself endogenous to policy and economic shocks. Data quality and country sample selection matter. Even if the cross-country correlations match a model’s predicted sign, other mechanisms may produce them. They do not prove the entire real-business-cycle or monetary-neutrality account.</p>
+<p>The 1970s inflation shocks and changes in macro policy strengthened the demand for models whose coefficients might survive regime shifts. Yet the Lucas critique is not easily tested by a single time-series break: it predicts parameter instability <strong>where a policy change alters private optimal behavior</strong>, not indiscriminate instability for every coefficient. Later macro research tests policy-parameter changes, expectation surveys, household decisions, monetary transmission and out-of-sample structural forecasts. Those studies show that beliefs and institutions can move but often reject the strongest instantaneous-information and frictionless-market versions of early models.</p>
+<h3 id="a-practical-empirical-research-design">A practical empirical research design</h3>
+<p>Suppose two countries credibly change their inflation-target regimes at different times. An investigator could (i) document timing and credibility using independent announcements and market instruments; (ii) estimate forecast formation from survey or bond expectations; (iii) inspect breaks in wage and price setting; and (iv) test whether an estimated macro response changes in ways predicted ex ante by a model. Even then, comparison groups, simultaneous fiscal reforms, selection and anticipation complicate causal identification. Random assignment of national monetary regimes is not available. The credible question is not “did the regression line move?” alone, but “did a change in the policy rule shift expectations and decisions along a quantitatively credible channel?”</p>
+<h2 id="16-a-deeper-contribution-the-lucas-tree-and-forward-looking-asset-prices">16. A deeper contribution: the Lucas tree and forward-looking asset prices</h2>
+<p>Lucas’s intellectual influence extended beyond the 1976 critique. In <em>Asset Prices in an Exchange Economy</em> (1978), he derived asset prices in a dynamic competitive exchange economy in which households value claims on future uncertain endowments. A tree yields a dividend <span class="math-inline">\(d_{t+1}\)</span>, and a share purchased today is resold next period at <span class="math-inline">\(p_{t+1}\)</span>. Under differentiable expected utility, the household’s consumption Euler condition implies an asset-pricing equation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u&#x27;(c_t)p_t=\beta E_t\left[u&#x27;(c_{t+1})(p_{t+1}+d_{t+1})\right].
+\]</div>
+<p>Divide by marginal utility today and define the <em>stochastic discount factor</em> <span class="math-inline">\(m_{t+1}=\beta u&#x27;(c_{t+1})/u&#x27;(c_t)\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_t=E_t\left[m_{t+1}(p_{t+1}+d_{t+1})\right].
+\]</div>
+<p>The asset’s payoff is more valuable in states where consumption is scarce, because marginal utility is high. This is an economic link between risk, consumer welfare and equilibrium prices, not merely an accounting identity. It also connects Lucas to the 2013 prize for Fama, Hansen and Shiller; see <a href="/years/2013/">asset pricing</a> and <a href="/concepts/present-value-asset-pricing/">present-value asset pricing</a>. <a href="https://doi.org/10.2307/1913837" target="_blank" rel="noopener noreferrer">Lucas (1978), original article</a>.</p>
+<h3 id="worked-example-pricing-a-one-period-risky-claim">Worked example: pricing a one-period risky claim</h3>
+<p>Let <span class="math-inline">\(\beta=0.95\)</span> and utility be logarithmic, <span class="math-inline">\(u(c)=\ln c\)</span>. Consumption is 100 today and equally likely to be 80 or 120 tomorrow. A security delivers 10 units tomorrow in either state and expires, so its price is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_0=0.95\left[\tfrac12(100/80)10+\tfrac12(100/120)10\right]=9.895833\ldots.
+\]</div>
+<p>If instead the claim pays 10 <em>only in the low-consumption state</em>, its price is <span class="math-inline">\(0.95(0.5)(100/80)(10)=5.9375\)</span>. A claim paying 10 only in the high-consumption state costs <span class="math-inline">\(0.95(0.5)(100/120)(10)=3.95833\)</span>. The nominal probability of either payoff is the same; state-dependent marginal utility makes the prices different. These prices require representative-agent consumption and complete specification of the states—assumptions, not measurements.</p>
+<p>The familiar equity-premium puzzle developed later, notably by Rajnish Mehra and Edward Prescott (1985), questions whether standard consumption-based models with plausible risk aversion match observed returns. Their critique is later research, not a flaw Lucas claimed to solve in 1978. This distinction helps explain why a methodological revolution can remain influential when the simplest empirical model versions are rejected.</p>
+<h2 id="17-solving-the-dynamic-expectations-problem-rather-than-assuming-a-forecast">17. Solving the dynamic expectations problem rather than assuming a forecast</h2>
+<p>A dynamic equation containing <span class="math-inline">\(E_t x_{t+1}\)</span> is not solved simply by putting its next-period historical value into a spreadsheet. The expectation must be consistent with the equilibrium law of motion <em>generated by the policy rule</em>. Consider the forward-looking relation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_t=aE_t x_{t+1}+b z_t,
+\]</div>
+<p>where <span class="math-inline">\(0&lt;a&lt;1\)</span>, $b$ is a constant, and the forcing variable follows <span class="math-inline">\(z_{t+1}=\rho z_t+\epsilon_{t+1}\)</span> with <span class="math-inline">\(|\rho|&lt;1\)</span> and <span class="math-inline">\(E_t\epsilon_{t+1}=0\)</span>. Guess a stationary solution <span class="math-inline">\(x_t=c z_t\)</span> and use <span class="math-inline">\(E_t x_{t+1}=c\rho z_t\)</span>. Substitution gives <span class="math-inline">\(c=a c\rho+b\)</span>, so:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c=\frac{b}{1-a\rho},\qquad x_t=\frac{b}{1-a\rho}z_t.
+\]</div>
+<p>The decision today depends on how persistent future conditions are expected to be. If <span class="math-inline">\(a=0.8\)</span>, <span class="math-inline">\(b=1\)</span> and <span class="math-inline">\(\rho=0.5\)</span>, then <span class="math-inline">\(c=1/(1-0.4)=1.66667\)</span>. If a policy regime makes <span class="math-inline">\(z_t\)</span> more persistent, say <span class="math-inline">\(\rho=0.9\)</span>, then <span class="math-inline">\(c=1/(1-0.72)=3.57143\)</span>. The exact same current value of <span class="math-inline">\(z_t\)</span> produces more than twice the response. The equation’s structural coefficient $a$ has not changed; the <strong>equilibrium mapping from observed policy variable to outcome</strong> has. This is a compact illustration of the Lucas critique in a genuinely forward-looking model.</p>
+<p>By forward iteration,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_t=b\sum_{j=0}^{\infty}a^j E_t z_{t+j}
+=b z_t\sum_{j=0}^{\infty}(a\rho)^j
+=\frac{b}{1-a\rho}z_t.
+\]</div>
+<p>The convergence condition <span class="math-inline">\(|a\rho|&lt;1\)</span> is essential. Without a suitable boundary or transversality condition, such equations may admit additional nonfundamental or explosive components. Equilibrium selection is not an automatic by-product of rational expectations. The technical problem became central in later dynamic stochastic general-equilibrium modeling and in monetary-policy determinacy research.</p>
+<h3 id="171-a-policy-rule-experiment-with-changed-expectations">17.1 A policy-rule experiment with changed expectations</h3>
+<p>Imagine <span class="math-inline">\(z_t\)</span> describes a government subsidy that is temporarily positive. If recipients believe it decays rapidly (<span class="math-inline">\(\rho=0.3\)</span>), they may make small durable investments. If they interpret an otherwise identical announcement as long-lasting (<span class="math-inline">\(\rho=0.9\)</span>), more investment can be justified today. Researchers comparing the two policies must change the entire expected path, not just the subsidy entry for the current quarter. The lesson applies to exchange-rate pegs, temporary tax incentives, expected monetary tightening, carbon taxes, or announced changes in retirement eligibility.</p>
+<h3 id="172-why-solving-rational-expectations-is-not-enough">17.2 Why solving “rational expectations” is not enough</h3>
+<p>The assumed forecasting information matters. If an announcement is not credible, agents may assign a probability to reversal; if some firms learn with delay, they may forecast a mixture of future rules; if credit constraints bind, forward-looking choices need not match the frictionless optimum. Solving <span class="math-inline">\(x_t=cz_t\)</span> gives a benchmark <strong>conditional on the posited regime and information structure</strong>, not a license to ignore disagreement about those assumptions.</p>
+<h2 id="18-from-lucas-to-dynamic-general-equilibriumand-the-danger-of-misattribution">18. From Lucas to dynamic general equilibrium—and the danger of misattribution</h2>
+<p>There is a recognizable intellectual sequence, but each step has different authors. Muth introduced rational expectations in a microeconomic setting; Friedman and Phelps articulated the natural-rate and expected-inflation arguments; Lucas created monetary-equilibrium and policy-evaluation applications; Sargent and Wallace developed related policy-effectiveness results; Kydland and Prescott made dynamic quantitative general equilibrium and credibility central; later New Keynesian economists added nominal adjustment frictions and active monetary stabilization. The <strong>1995 prize recognizes Lucas</strong>, not every result in that lineage.</p>
+<p>A practical structural model generally has (1) a household objective and intertemporal constraint; (2) firms’ production and pricing decisions; (3) stochastic driving processes; (4) an explicit government or central-bank rule; (5) equilibrium conditions; and (6) a solution and estimation procedure. A change in policy requires resolving the model because expected wages, prices and asset returns may all move. This is hard: the resulting parameter estimates may depend on functional-form choices, aggregates, the treatment of heterogeneity, the historical regime, data revisions and the selected shock processes.</p>
+<p><strong>The Lucas critique is a methodological warning, not a proof that any structurally estimated model is immune to itself.</strong> A model can be misspecified about the shift in beliefs; a supposedly stable preference parameter can proxy for omitted demographic change; a policy maker’s actions can affect the information structure in ways the researcher did not include. Contemporary economists sometimes use robust statistics, local projections or experimental variation to estimate particular policy effects, while structural models remain valuable for extrapolation. The two approaches should test one another where possible.</p>
+<h2 id="19-what-was-displaced-what-survived-and-what-later-research-overturned">19. What was displaced, what survived, and what later research overturned</h2>
+<p>It would be false to write that Lucas “replaced Keynesian economics.” Research on aggregate demand, coordination failures and nominal contracts survived. What changed decisively was the <strong>burden of justification</strong> for models claiming to evaluate novel policies. Good applied work increasingly asks which coefficients can reasonably remain fixed and how expectations enter the counterfactual. Some traditional Keynesian conclusions returned inside explicitly forward-looking, optimizing models when sticky prices and other frictions were restored. In other words, the methodological tools survived major shifts in the interpretation of business cycles.</p>
+<p>Likewise, the strong “only unexpected money matters” proposition was not a universal implication of rational expectations. Evidence of sticky prices, delayed information processing, balance-sheet effects and interest-sensitive spending offers channels through which <strong>expected</strong> policy changes affect real decisions. Lucas’s own Nobel lecture distinguishes the historically important monetary-surprise insight from the failure of any one 1970s model to explain business cycles satisfactorily. Later identification of monetary-policy shocks and expectation effects belongs in the chapters on <a href="/years/2011/">Sargent and Sims</a>, <a href="/years/2004/">Kydland and Prescott</a>, and <a href="/years/2026/">Hall and Woodford</a>, not under a single Lucas authorship label.</p>
+<p>Another common overstatement is that rational expectations say all prices are always “correct.” An internally consistent forecast of future dividends can coexist with risk premia, constrained trading, incomplete information, market power or asset-price volatility. Rationality at the individual level also does not establish Pareto efficiency; that requires competitive-market and complete-market conditions that many actual economies do not satisfy.</p>
+<h2 id="20-a-research-methods-laboratory-what-would-falsify-the-teaching-models">20. A research methods laboratory: what would falsify the teaching models?</h2>
+<p><strong>Laboratory A: Orthogonality.</strong> Obtain an inflation forecast series that is available <em>before</em> the realization. Regress its error <span class="math-inline">\(\pi_{t+1}-\pi^e_{t+1}\)</span> on pre-forecast information such as an announced target, lagged inflation, oil prices and available interest rates. Significant coefficients suggest predictable error relative to that information set. But consider whether respondents actually knew and interpreted the regressors, whether expectations are point forecasts or distributions, whether forecasters changed, and whether survey reporting itself introduces error.</p>
+<p><strong>Laboratory B: Regime invariance.</strong> Estimate a historical relationship between consumption and current disposable income in a period of mostly temporary income shocks. Compare the relationship during a policy episode dominated by long-lasting income changes. A changed slope is consistent with the intertemporal model but not unique evidence for it; changing credit constraints, tax progressivity and population composition can shift the slope too. Test whether forecasted future income explains the break as predicted.</p>
+<p><strong>Laboratory C: Signal extraction.</strong> In firm-level data, estimate whether production responds more to product-specific relative price increases than to aggregate-price movements. Compare industries with different costs of observing aggregate conditions. A Lucas-islands mechanism predicts stronger real responses where relative-price changes are harder to distinguish from aggregate movements. But inventory dynamics, demand contracts and supplier capacity also produce heterogeneous supply elasticities. The inference needs instruments or another credible strategy to separate common and relative shocks.</p>
+<p><strong>Laboratory D: Asset prices.</strong> Use dividend, consumption and return series to compare stochastic-discount-factor predictions with observed excess returns. Estimate whether securities paying in low-consumption states are more valuable, while accounting for heterogeneity and rare risks. This extends Lucas’s 1978 framework into a broader asset-pricing literature; it does not test the 1976 critique directly.</p>
+<p>A meaningful empirical appendix to a finished chapter would supply precise datasets, variable definitions, reproducible scripts, sample restrictions and robust sensitivity analyses. Here we state the research designs and their limitations; no empirical replication was conducted for this release.</p>
+<h2 id="21-twelve-solved-problems-from-conditional-forecasts-to-policy-counterfactuals">21. Twelve solved problems: from conditional forecasts to policy counterfactuals</h2>
+<h3 id="problem-1-forecast-error-orthogonality">Problem 1 — Forecast error orthogonality</h3>
+<p>Assume <span class="math-inline">\(E_t x_{t+1}=4+0.5z_t\)</span> and the actual realization is <span class="math-inline">\(x_{t+1}=4+0.5z_t+\varepsilon_{t+1}\)</span>, where <span class="math-inline">\(E_t\varepsilon_{t+1}=0\)</span>. Show the slope when regressing the forecast error on <span class="math-inline">\(z_t\)</span>. The error is exactly <span class="math-inline">\(\varepsilon_{t+1}\)</span>. Its covariance with the measurable <span class="math-inline">\(z_t\)</span> is zero, hence its population OLS slope is <span class="math-inline">\(0/\operatorname{Var}(z_t)=0\)</span> when the denominator is positive. A finite-sample slope need not be exactly zero.</p>
+<h3 id="problem-2-updating-after-a-noisy-price-signal">Problem 2 — Updating after a noisy price signal</h3>
+<p>A seller’s aggregate-price variance is 4 and local-price variance is 12. The best estimate of aggregate price after observing local price 6 is <span class="math-inline">\([4/(4+12)]6=1.5\)</span>, taking both prior means as zero. The perceived relative price is <span class="math-inline">\(6-1.5=4.5\)</span>. Changing the common-price variance to 12 changes the aggregate-price estimate to $3$ and perceived relative price to $3$. This isolates how regime uncertainty changes the supply signal.</p>
+<h3 id="problem-3-the-output-response-in-the-stylized-islands-model">Problem 3 — The output response in the stylized islands model</h3>
+<p>With supply sensitivity <span class="math-inline">\(\eta=1.5\)</span>, <span class="math-inline">\(\sigma_z^2=6\)</span>, and <span class="math-inline">\(\sigma_p^2=3\)</span>, the coefficient is <span class="math-inline">\(1.5\times6/9=1\)</span>. A two-unit aggregate surprise yields an aggregate output deviation of 2 units. Doubling <span class="math-inline">\(\sigma_p^2\)</span> to 6 makes the coefficient <span class="math-inline">\(0.75\)</span>, so the same unexpected movement yields 1.5 units. Do not infer percentages without defining the units of the log variables.</p>
+<h3 id="problem-4-rational-expectations-and-anticipated-inflation">Problem 4 — Rational expectations and anticipated inflation</h3>
+<p>With <span class="math-inline">\(x=0.4(\pi-\pi^e)\)</span> and an announced, fully credible 6% inflation rule, <span class="math-inline">\(\pi^e=6\%\)</span> and <span class="math-inline">\(x=0\)</span>. If inflation is unexpectedly 8%, <span class="math-inline">\(x=0.4(8-6)=0.8\)</span> percentage points in the chosen units. An observed 8% inflation year alone does not identify whether the surprise was two points.</p>
+<h3 id="problem-5-an-income-transfer-that-is-fully-financed">Problem 5 — An income transfer that is fully financed</h3>
+<p>Set <span class="math-inline">\(\beta=1\)</span>, <span class="math-inline">\(R=1.05\)</span>, and a transfer today <span class="math-inline">\(T=10\)</span> financed by a tax of <span class="math-inline">\(10.5\)</span> next period. The change in lifetime resources is <span class="math-inline">\(10-10.5/1.05=0\)</span>, so the model predicts no change in optimal present consumption. A credit-constrained household might consume more today, violating the key frictionless assumption—not the arithmetic.</p>
+<h3 id="problem-6-a-change-in-income-persistence">Problem 6 — A change in income persistence</h3>
+<p>With <span class="math-inline">\(c=0.5(y+E y&#x27;)\)</span> and <span class="math-inline">\(E y&#x27;=\rho y\)</span>, <span class="math-inline">\(\rho=0.2\)</span> gives <span class="math-inline">\(c=0.6y\)</span> and <span class="math-inline">\(\rho=0.8\)</span> gives <span class="math-inline">\(c=0.9y\)</span>. For a current deviation <span class="math-inline">\(y=100\)</span>, the predicted consumptions are 60 and 90 in the model’s units. A naive policy simulation using only the earlier <span class="math-inline">\(0.6\)</span> coefficient understates the latter response by 30.</p>
+<h3 id="problem-7-forward-looking-equilibrium">Problem 7 — Forward-looking equilibrium</h3>
+<p>For <span class="math-inline">\(x_t=0.6E_tx_{t+1}+2z_t\)</span> and <span class="math-inline">\(E_tz_{t+1}=0.75z_t\)</span>, the solution is <span class="math-inline">\(x_t=2/[1-(0.6)(0.75)]z_t=3.63636z_t\)</span>. This coefficient changes to <span class="math-inline">\(2/[1-(0.6)(0.9)]=4.34783\)</span> if the policy variable becomes more persistent. Verify by substituting into the original equation.</p>
+<h3 id="problem-8-interpreting-covariance-as-a-forecast-test">Problem 8 — Interpreting covariance as a forecast test</h3>
+<p>Suppose forecast errors $e$ have variance 4, public signal $z$ variance 9, and <span class="math-inline">\(\operatorname{Cov}(e,z)=1.8\)</span>. Population OLS of $e$ on $z$ gives slope <span class="math-inline">\(1.8/9=0.2\)</span>. This violates the strict rational-expectations orthogonality condition <em>if</em> $z$ was in the information set and measurement is correct. It is not proof that every individual forecast was irrational.</p>
+<h3 id="problem-9-lucas-tree-price">Problem 9 — Lucas-tree price</h3>
+<p>With log utility, <span class="math-inline">\(\beta=0.96\)</span>, consumption today 100 and next-period consumption states 50 and 150 with probabilities 0.25 and 0.75, a certain dividend of 4 tomorrow is worth <span class="math-inline">\(0.96\,[0.25(100/50)4+0.75(100/150)4]=3.84\)</span>. A risk-neutral pricing shortcut using only <span class="math-inline">\(0.96E[d]=3.84\)</span> happens to give the same result in this <em>particular constructed example</em>, because expected marginal-utility ratio is one; generally it does not. Change the probabilities to 0.5 and 0.5 and the price becomes <span class="math-inline">\(5.12\)</span>, making the distinction visible. Both examples ignore continuation value.</p>
+<h3 id="problem-10-do-two-identical-inflation-data-points-imply-identical-output">Problem 10 — Do two identical inflation data points imply identical output?</h3>
+<p>No. If realized inflation is 5% in both years but the first was expected at 2% and the second at 5%, the surprise terms are 3 and 0 percentage points. Furthermore, monetary and real shocks may differ across years. The fact that raw data show equal <span class="math-inline">\(\pi\)</span> contains insufficient information to evaluate the surprise-output equation.</p>
+<h3 id="problem-11-an-equilibrium-is-not-an-identified-causal-effect">Problem 11 — An equilibrium is not an identified causal effect</h3>
+<p>An estimated positive correlation between unexpected inflation and output does not by itself identify a causal supply slope. Supply shocks can affect both variables; the expectations measure can contain errors; and policymakers may react to output. A credible empirical design requires a model and exogenous variation in unexpected nominal disturbances, or a defensible instrument with an exclusion restriction.</p>
+<h3 id="problem-12-can-a-model-survive-its-own-policy-critique">Problem 12 — Can a model survive its own policy critique?</h3>
+<p>Suppose an optimizing household model fixes utility curvature but incorrectly assumes everyone borrows freely. A sudden credit-crunch policy changes who is constrained, and the model predicts little contemporaneous spending effect. The model fails because its <strong>constraints</strong> were incomplete, even if the preference parameter was stable. Structural consistency is an obligation to specify decision-relevant conditions, not an automatic guarantee of forecasting performance.</p>
+<h2 id="22-further-reading-primary-results-successors-and-checks">22. Further reading: primary results, successors and checks</h2>
+<p>The reading sequence is deliberately separated into original contributions, surrounding foundations and later developments. Publisher links may require library access; the Nobel lecture and some institutional repositories provide legal reading routes. No copyrighted publisher PDFs are redistributed with the project.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Role in the argument</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Robert E. Lucas Jr. (1972), <em>Expectations and the Neutrality of Money</em>, <em>Journal of Economic Theory</em> 4:103–124</td>
+<td>Foundational equilibrium model of information and monetary nonneutrality</td>
+<td><a href="https://doi.org/10.1016/0022-0531(72)90142-1" target="_blank" rel="noopener noreferrer">DOI/publisher</a></td>
+</tr>
+<tr>
+<td>Lucas (1973), <em>Some International Evidence on Output–Inflation Tradeoffs</em>, <em>AER</em> 63:326–334</td>
+<td>Cross-country test of model-implied variation in output–inflation relation</td>
+<td><a href="https://www.aeaweb.org/aer/top20/63.3.326-334.pdf" target="_blank" rel="noopener noreferrer">AEA-hosted original PDF</a></td>
+</tr>
+<tr>
+<td>Lucas (1976), <em>Econometric Policy Evaluation: A Critique</em>, <em>Carnegie-Rochester</em> 1:19–46</td>
+<td>Invariance problem of policy counterfactuals</td>
+<td><a href="https://doi.org/10.1016/S0167-2231(76)80003-6" target="_blank" rel="noopener noreferrer">DOI</a></td>
+</tr>
+<tr>
+<td>Lucas (1978), <em>Asset Prices in an Exchange Economy</em>, <em>Econometrica</em> 46:1429–1445</td>
+<td>Forward-looking equilibrium asset pricing</td>
+<td><a href="https://doi.org/10.2307/1913837" target="_blank" rel="noopener noreferrer">DOI</a></td>
+</tr>
+<tr>
+<td>Lucas (1995), <em>Monetary Neutrality</em>, Nobel lecture</td>
+<td>Author’s retrospective and qualifications</td>
+<td><a href="https://www.nobelprize.org/uploads/2018/06/lucas-lecture.pdf" target="_blank" rel="noopener noreferrer">Open Nobel PDF</a></td>
+</tr>
+<tr>
+<td>Muth (1961), <em>Rational Expectations and the Theory of Price Movements</em></td>
+<td>Earlier formal rational-expectations hypothesis</td>
+<td><a href="https://scholar.google.com/scholar?q=Muth+1961+Rational+Expectations+and+the+Theory+of+Price+Movements" target="_blank" rel="noopener noreferrer">Scholar search</a></td>
+</tr>
+<tr>
+<td>Friedman (1968), <em>The Role of Monetary Policy</em>; Phelps (1967–68)</td>
+<td>Natural-rate and expectation-augmented policy tradeoffs</td>
+<td><a href="https://scholar.google.com/scholar?q=Milton+Friedman+1968+Role+of+Monetary+Policy" target="_blank" rel="noopener noreferrer">Friedman Scholar</a> · <a href="/years/2006/">2006 Phelps chapter</a></td>
+</tr>
+<tr>
+<td>Kydland and Prescott (1977, 1982)</td>
+<td>Credibility and operational dynamic equilibrium</td>
+<td><a href="/years/2004/">2004 Nobel chapter</a></td>
+</tr>
+<tr>
+<td>Mehra and Prescott (1985), <em>The Equity Premium: A Puzzle</em></td>
+<td>Later challenge to basic consumption-based asset pricing</td>
+<td><a href="https://doi.org/10.1016/0304-3932(85)90061-3" target="_blank" rel="noopener noreferrer">DOI</a></td>
+</tr>
+<tr>
+<td>Nobel Prize in Economic Sciences (1995), scientific background</td>
+<td>Official research motivation</td>
+<td><a href="https://www.nobelprize.org/prizes/economic-sciences/1995/advanced-information/" target="_blank" rel="noopener noreferrer">Nobel archive</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="221-what-a-future-scholarly-review-must-still-do">22.1 What a future scholarly review must still do</h3>
+<p>A reviewer should compare the Gaussian signal-reconstruction line by line with Lucas (1972), distinguish a textbook <em>reduction</em> from the equilibrium assumptions in that paper, and assess the original parameter estimates in the 1973 data. A second reviewer should evaluate whether the structural-counterfactual examples convey the right general principle without overclaiming observational identification. Finally, a specialist in asset pricing should check the Lucas-tree assumptions and later empirical interpretations. The numerical examples are hand-built and checked separately, but the chapter has <strong>not</strong> received independent academic peer review or a new empirical replication.</p>
+<h2 id="23-teaching-case-interpreting-an-inflation-target-announcement">23. Teaching case: interpreting an inflation-target announcement</h2>
+<p>Imagine a central bank announces a durable change from a high-inflation practice to a lower inflation target. A weak analysis might draw a historical line relating inflation to unemployment, insert the lower inflation number and forecast employment from the old slope. A Lucas-consistent analysis instead separates at least four questions.</p>
+<p>First, <strong>how credible is the announcement?</strong> Some people believe the new policy will last; others expect reversal. Their contractual decisions reflect these probabilities. Second, <strong>what are the frictions?</strong> Firms may have prices fixed for months, borrowers may owe nominal debts, and workers may negotiate wages on different dates. Third, <strong>how does the policy get implemented?</strong> A predictable change in the nominal interest-rate path is not the same as an unanticipated monetary disturbance. Fourth, <strong>what else changes at the same time?</strong> Tax rules, commodity prices, financial stress, international capital flows and policy communication can all affect the result.</p>
+<p>A simple probability calculation makes credibility concrete. Suppose a household believes the new 2% target will hold with probability 0.75 but that inflation will revert to 6% with probability 0.25. Its expected next-period inflation is <span class="math-inline">\(0.75(2)+0.25(6)=3\)</span> percent, not the announced 2%. If the central bank establishes an enforceable regime that raises the assessed probability of compliance to 0.95, expected inflation falls to <span class="math-inline">\(0.95(2)+0.05(6)=2.2\)</span> percent, even if current realized inflation has not yet changed. A conditional probability is a belief used in the calculation, not a measurement of actual policy credibility. And simply changing expected inflation cannot determine real output without a pricing and labor-market model.</p>
+<p>The case also illustrates why <strong>the policy itself is not the treatment variable in a standard controlled experiment</strong>. A regime announcement changes information and incentives for many actors at once. A researcher cannot assume a unit in one regime behaves like the same unit in another with unchanged expectations. Better evaluation combines institutional timing, high-frequency financial prices, expectation surveys, micro evidence on contracts and structural cross-checks. Even then, simultaneous changes can thwart causal inference.</p>
+<h2 id="24-glossary-of-key-distinctions">24. Glossary of key distinctions</h2>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Precise meaning</th>
+<th>Common mistake to avoid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rational expectations</td>
+<td>Beliefs consistent with a specified equilibrium model and information set</td>
+<td>Mistaking the condition for perfect foresight</td>
+</tr>
+<tr>
+<td>Forecast error</td>
+<td>Realization minus information-conditional forecast</td>
+<td>Treating every large error as irrationality</td>
+</tr>
+<tr>
+<td>Lucas critique</td>
+<td>Warning that behavior-dependent reduced-form parameters may shift when policy rules shift</td>
+<td>Claiming all statistical models are useless</td>
+</tr>
+<tr>
+<td>Structural parameter</td>
+<td>Parameter intended to describe a relatively policy-stable preference, technology or constraint</td>
+<td>Assuming any microfounded parameter is automatically invariant</td>
+</tr>
+<tr>
+<td>Monetary surprise</td>
+<td>Unanticipated part of a nominal policy outcome relative to a specified information set</td>
+<td>Treating high inflation as the same thing as surprise inflation</td>
+</tr>
+<tr>
+<td>Signal extraction</td>
+<td>Inferring a common movement from noisy local information</td>
+<td>Assuming local information explains every recession</td>
+</tr>
+<tr>
+<td>Regime</td>
+<td>A rule or institutional process governing choices and expectations</td>
+<td>Confusing a new one-time shock with a change in rule</td>
+</tr>
+<tr>
+<td>Stochastic discount factor</td>
+<td>State-dependent marginal-utility value of future payoffs</td>
+<td>Assuming all equally likely payoffs have equal prices</td>
+</tr>
+</tbody>
+</table>
+<h2 id="25-chapter-synthesis">25. Chapter synthesis</h2>
+<p>The Nobel-winning contribution was a change in how economists ask a policy question: the agents affected by policy do not remain passive when its rules change. They form beliefs, optimize under constraints and alter contracts and investments. The resulting economic relationships depend on information and on the environment in which they were measured. Lucas’s work does <strong>not</strong> imply that everyone forecasts correctly, that inflation is harmless, that demand management is always ineffective, or that models with microfoundations are infallible. It does require that serious policy analysis treat expectations and institutional rules as part of the economy itself. His 1972, 1973, 1976 and 1978 papers show several different facets of that agenda; the Nobel lecture explicitly warns against overidentifying the achievement with any single early monetary business-cycle model.</p>
+<p><strong>End-of-chapter study path:</strong> explain the Gaussian signal calculation without algebra; derive the two-date consumption response; show how the forward-looking solution changes with <span class="math-inline">\(\rho\)</span>; calculate the state-dependent price of a Lucas-tree payoff; then identify at least three empirical conditions under which the simple models would not describe a real policy change. A reader able to perform those steps should understand more than the slogan “expectations matter.”</p>
+<h2 id="26-an-advanced-two-policy-counterfactual-why-coefficients-depend-on-the-regime">26. An advanced two-policy counterfactual: why coefficients depend on the regime</h2>
+<p>Consider a government considering two policies that deliver the same one-period cash transfer of 100 to each household. Under <strong>Policy T</strong>, the transfer is explicitly temporary and later financed by a lump-sum tax. Under <strong>Policy P</strong>, a credible reform permanently increases the household’s after-tax income and is financed without reversing the original gain (for instance, through a permanent increase in productivity or a transfer from an outside endowment in this hypothetical example). A regression on current disposable income can record a 100-unit increase in either case, but the intertemporal budget effects differ. In the simplest two-date model with <span class="math-inline">\(\beta=1\)</span> and zero interest, a temporary transfer followed by a fully compensating tax adds zero lifetime wealth and causes zero optimal consumption increase. A true 100-unit lifetime-wealth gain causes consumption in each date to rise by 50.</p>
+<p>Now introduce a borrowing constraint. A household with income 50 today and 150 tomorrow would like, with <span class="math-inline">\(\beta=1\)</span>, to consume 100 in each period, borrowing 50 today. If the borrowing constraint prohibits debt, it must consume at most 50 now. A <em>temporary</em> current transfer of 100 raises its available resources to 150 immediately; even when later taxation lowers future wealth by 100 and lifetime resources stay unchanged, the household can now implement its preferred 100 today. In that case its current spending can rise by 50 despite the zero change in lifetime wealth. The same policy can therefore have different effects on two households solely because one faces a different financial constraint. The Lucas-critique question is not just whether agents anticipate future taxes but also whether a model has correctly described their available choices.</p>
+<p>This yields four empirically distinct cases: unrestricted and fully financed, unrestricted and wealth-enhancing, constrained and fully financed, and constrained and wealth-enhancing. A single average propensity to consume cannot in general summarize the four responses after the mixture of households or fiscal rules changes. Modern heterogeneous-agent macroeconomics develops this point formally, although that is <em>later research</em> rather than Lucas’s original 1976 model. The useful bridge is conceptual: a policy counterfactual should recompute the distribution of feasible decisions and beliefs, not mechanically reuse yesterday’s average coefficients.</p>
+<h3 id="261-what-data-would-distinguish-the-channels">26.1 What data would distinguish the channels?</h3>
+<p>A serious analyst could compare consumption responses by liquid wealth, access to credit, stated expectations of future taxes, permanence of announced benefits, and payment timing. Randomly assigned transfer timing may identify a short-run cash-on-hand effect within an eligible population, but it does not by itself establish the effect of a permanent nation-wide fiscal regime. Survey expectations can test whether recipients recognize a promised future liability; banking records can document actual borrowing constraints. Administrative tax data can reveal whether the apparent transfer changes the expected lifetime tax burden. Each design supplies some information, but there is no costless substitute for explicitly defining the counterfactual policy.</p>
+<h2 id="27-a-more-careful-interpretation-of-lucass-intellectual-legacy">27. A more careful interpretation of Lucas’s intellectual legacy</h2>
+<p>Lucas’s research contributed to the development of equilibrium macroeconomics, rational-expectations econometrics, dynamic programming and asset pricing. His name is attached to an enduring policy-evaluation critique because it is a general warning about data-generating regimes. The warning has survived widespread empirical rejection of simple perfect-information or flexible-price business-cycle models. For example, a New Keynesian central-bank model may predict sizable effects of a fully anticipated rate cut because the economy has nominal rigidities; nevertheless, its model of private expectations must also change when the interest-rate rule changes. The policy-invariance principle and a specific monetary-neutrality prediction are not interchangeable.</p>
+<p>The research also changed how historical evidence should be used. A statistical association is most useful when interpreted relative to a stable institution and a clearly specified shock. If policymakers adopt an entirely new exchange-rate regime, if financial contracts become indexed to inflation, or if agents can suddenly access real-time information, relationships derived under the old arrangement need reexamination. Some parameters may remain sufficiently stable to make simpler empirical methods informative; others will not. Deciding which is which is a scientific problem to be investigated, not an ideological conclusion delivered by the Lucas critique alone.</p>
+<p>A reader who has mastered this chapter should be able to separate (a) the <em>information hypothesis</em>—agents use available information, (b) the <em>economic mechanism</em>—prices, wages and output respond to beliefs given frictions, © the <em>counterfactual method</em>—solve behavior again under a changed policy, and (d) the <em>evidence question</em>—whether the model’s predictions survive historical and microeconomic tests. Those four distinctions prevent many common misinterpretations of the 1995 prize.</p>
+<h2 id="editorial-status-and-open-checks">Editorial status and open checks</h2>
+<p><strong>Deep-revision teaching manuscript, not independently academically reviewed.</strong> The two stylized models are teaching devices, not complete reproductions of Lucas’s original equilibrium economies. A subsequent review should add 1970s empirical output–inflation evidence, papers testing the critique, and competing models of information rigidity.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/rational-expectations/"><span class="related-tag">RELATED CONCEPT</span><strong>Rational expectations</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/lucas-critique/"><span class="related-tag">RELATED CONCEPT</span><strong>Lucas critique</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/policy-invariance/"><span class="related-tag">RELATED CONCEPT</span><strong>Policy invariance and structural counterfactuals</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/surprise-supply/"><span class="related-tag">RELATED CONCEPT</span><strong>Surprise supply</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/consumption-smoothing/"><span class="related-tag">RELATED CONCEPT</span><strong>Consumption smoothing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/euler-equation/"><span class="related-tag">RELATED CONCEPT</span><strong>Euler equation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-puzzle-why-a-successful-looking-relationship-can-disappear" class="toc-level-2">1. The puzzle: why a successful-looking relationship can disappear</a><a href="#2-what-rational-expectations-doesand-does-notmean" class="toc-level-2">2. What “rational expectations” does—and does not—mean</a><a href="#3-formal-model-expected-versus-unexpected-inflation" class="toc-level-2">3. Formal model: expected versus unexpected inflation</a><a href="#worked-example-a-surprise-versus-announced-inflation" class="toc-level-3">Worked example A: surprise versus announced inflation</a><a href="#4-lucas-critique-the-deeper-policy-evaluation-problem" class="toc-level-2">4. Lucas critique: the deeper policy-evaluation problem</a><a href="#worked-example-b-why-expected-future-income-moves-todays-spending" class="toc-level-3">Worked example B: why expected future income moves today&#39;s spending</a><a href="#5-how-the-research-changed-methodology" class="toc-level-2">5. How the research changed methodology</a><a href="#6-what-it-solved-replaced-and-enabled" class="toc-level-2">6. What it solved, replaced, and enabled</a><a href="#7-evidence-limits-and-competing-interpretations" class="toc-level-2">7. Evidence, limits, and competing interpretations</a><a href="#8-exercises-with-answers" class="toc-level-2">8. Exercises with answers</a><a href="#9-primary-research-and-reading" class="toc-level-2">9. Primary research and reading</a><a href="#10-why-the-research-was-a-turning-point-rather-than-just-a-better-phillips-curve" class="toc-level-2">10. Why the research was a turning point rather than just a better Phillips curve</a><a href="#11-rational-expectations-as-a-testable-conditional-restriction" class="toc-level-2">11. Rational expectations as a testable conditional restriction</a><a href="#111-bayesian-forecasting-example-with-numbers" class="toc-level-3">11.1 Bayesian forecasting example with numbers</a><a href="#112-adaptive-versus-model-consistent-beliefs" class="toc-level-3">11.2 Adaptive versus model-consistent beliefs</a><a href="#12-a-complete-signal-extraction-mechanism-behind-monetary-surprises" class="toc-level-2">12. A complete signal-extraction mechanism behind monetary surprises</a><a href="#worked-derivation-a-regime-changes-the-surprise-coefficient" class="toc-level-3">Worked derivation: a regime changes the surprise coefficient</a><a href="#where-the-inference-can-go-wrong" class="toc-level-3">Where the inference can go wrong</a><a href="#13-deriving-the-lucas-critique-from-household-optimization" class="toc-level-2">13. Deriving the Lucas critique from household optimization</a><a href="#131-a-structural-parameter-versus-a-reduced-form-parameter" class="toc-level-3">13.1 A structural parameter versus a reduced-form parameter</a><a href="#worked-example-income-persistence-changes-a-regression-slope" class="toc-level-3">Worked example: income persistence changes a regression slope</a><a href="#14-policy-rules-equilibrium-and-why-systematic-surprise-cannot-be-a-free-lunch" class="toc-level-2">14. Policy rules, equilibrium and why systematic surprise cannot be a free lunch</a><a href="#15-lucass-1973-international-evidenceand-the-empirical-challenge" class="toc-level-2">15. Lucas&#39;s 1973 international evidence—and the empirical challenge</a><a href="#a-practical-empirical-research-design" class="toc-level-3">A practical empirical research design</a><a href="#16-a-deeper-contribution-the-lucas-tree-and-forward-looking-asset-prices" class="toc-level-2">16. A deeper contribution: the Lucas tree and forward-looking asset prices</a><a href="#worked-example-pricing-a-one-period-risky-claim" class="toc-level-3">Worked example: pricing a one-period risky claim</a><a href="#17-solving-the-dynamic-expectations-problem-rather-than-assuming-a-forecast" class="toc-level-2">17. Solving the dynamic expectations problem rather than assuming a forecast</a><a href="#171-a-policy-rule-experiment-with-changed-expectations" class="toc-level-3">17.1 A policy-rule experiment with changed expectations</a><a href="#172-why-solving-rational-expectations-is-not-enough" class="toc-level-3">17.2 Why solving “rational expectations” is not enough</a><a href="#18-from-lucas-to-dynamic-general-equilibriumand-the-danger-of-misattribution" class="toc-level-2">18. From Lucas to dynamic general equilibrium—and the danger of misattribution</a><a href="#19-what-was-displaced-what-survived-and-what-later-research-overturned" class="toc-level-2">19. What was displaced, what survived, and what later research overturned</a><a href="#20-a-research-methods-laboratory-what-would-falsify-the-teaching-models" class="toc-level-2">20. A research methods laboratory: what would falsify the teaching models?</a><a href="#21-twelve-solved-problems-from-conditional-forecasts-to-policy-counterfactuals" class="toc-level-2">21. Twelve solved problems: from conditional forecasts to policy counterfactuals</a><a href="#problem-1-forecast-error-orthogonality" class="toc-level-3">Problem 1 — Forecast error orthogonality</a><a href="#problem-2-updating-after-a-noisy-price-signal" class="toc-level-3">Problem 2 — Updating after a noisy price signal</a><a href="#problem-3-the-output-response-in-the-stylized-islands-model" class="toc-level-3">Problem 3 — The output response in the stylized islands model</a><a href="#problem-4-rational-expectations-and-anticipated-inflation" class="toc-level-3">Problem 4 — Rational expectations and anticipated inflation</a><a href="#problem-5-an-income-transfer-that-is-fully-financed" class="toc-level-3">Problem 5 — An income transfer that is fully financed</a><a href="#problem-6-a-change-in-income-persistence" class="toc-level-3">Problem 6 — A change in income persistence</a><a href="#problem-7-forward-looking-equilibrium" class="toc-level-3">Problem 7 — Forward-looking equilibrium</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

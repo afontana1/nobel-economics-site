@@ -1,0 +1,181 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="With screening, the less-informed side—an insurer, employer, regulator, lender or seller—designs a set of options, and privately informed counterparties choose…">
+  <title>Screening | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/signaling/">Signaling</a><a class="sidebar-related" href="/concepts/adverse-selection/">Adverse selection</a><a class="sidebar-related" href="/concepts/moral-hazard/">Moral hazard</a><a class="sidebar-related" href="/concepts/incentive-compatibility/">Incentive compatibility</a><a class="sidebar-related" href="/concepts/competitive-insurance-equilibria/">Competitive insurance under adverse selection</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2001/">2001 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Screening</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Screening: menus, self-selection and distortions from hidden types</h1><p class="article-deck">With screening, the less-informed side—an insurer, employer, regulator, lender or seller—designs a set of options, and privately informed counterparties choose…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 7 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-what-makes-screening-different-from-signaling">1. What makes screening different from signaling?</a><a href="#2-screening-with-two-values-and-a-quality-menu-full-derivation">2. Screening with two values and a quality menu: full derivation</a><a href="#3-efficiency-comparison-why-the-low-type-gets-distorted-quality">3. Efficiency comparison: why the low type gets distorted quality</a><a href="#4-solved-example-b-insurance-self-selection-and-expected-claims">4. Solved example B: insurance self-selection and expected claims</a><a href="#5-the-single-crossing-condition-and-what-breaks-it">5. The single-crossing condition and what breaks it</a><a href="#6-evidence-policy-and-diagnostic-limitations">6. Evidence, policy and diagnostic limitations</a><a href="#7-exercises-with-solutions">7. Exercises with solutions</a><a href="#source-by-claim-ledger-and-editorial-status">Source-by-claim ledger and editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-what-makes-screening-different-from-signaling">1. What makes screening different from signaling?</h2>
+<p>With <strong>screening</strong>, the less-informed side—an insurer, employer, regulator, lender or seller—designs a set of options, and privately informed counterparties choose among them. With <a href="/concepts/signaling/">signaling</a>, the informed party chooses an observable action on its own initiative. Both depend on incentive constraints, but the timing and designer’s choices differ. Price/quality menus, deductibles, warranties, loan contracts and public procurement bids can reveal information <em>through the choices they induce</em>.</p>
+<p>Let a buyer’s private type be <span class="math-inline">\(\theta\)</span>, a seller deliver quality $q$, and the buyer pay $p$. Under quasilinear preferences, utility is <span class="math-inline">\(U(\theta,q,p)=\theta q-p\)</span>, and seller cost is <span class="math-inline">\(C(q)\)</span>. A menu <span class="math-inline">\(\{(q_L,p_L),(q_H,p_H)\}\)</span> induces sorting only if each type prefers the intended item, and each would rather participate than take its outside option. These requirements are <strong>incentive compatibility (IC)</strong> and <strong>individual rationality (IR)</strong>. A contract menu can be perfectly well defined but fail to sort, or sort in an inefficient way.</p>
+<p>The <a href="/years/2001/">2001 Nobel chapter</a> examines adverse selection; <a href="/years/2014/">2014 Tirole</a> studies regulation with private costs; <a href="/years/2016/">2016 Hart–Holmström</a> connects hidden information to contracts. These are related contexts, not claims that every screening model is the same.</p>
+<h2 id="2-screening-with-two-values-and-a-quality-menu-full-derivation">2. Screening with two values and a quality menu: full derivation</h2>
+<p>Assume buyers are equally likely to have <span class="math-inline">\(\theta_L=6\)</span> or <span class="math-inline">\(\theta_H=10\)</span>. Each buys at most one quality unit <span class="math-inline">\(q\geq0\)</span>, seller cost is <span class="math-inline">\(C(q)=q^2/2\)</span>, and buyer’s outside utility is zero. There is no income effect, resale or quality uncertainty, and the seller commits to its announced menu.</p>
+<p>The four central constraints are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+\text{IR}_L:&amp;\quad 6q_L-p_L\geq0;\\
+\text{IR}_H:&amp;\quad 10q_H-p_H\geq0;\\
+\text{IC}_L:&amp;\quad 6q_L-p_L\geq6q_H-p_H;\\
+\text{IC}_H:&amp;\quad 10q_H-p_H\geq10q_L-p_L.
+\end{aligned}
+\]</div>
+<p>Under the usual ordering <span class="math-inline">\(q_H\geq q_L\)</span>, the low-type IR and high-type IC bind at an optimal separating menu in this particular setup. Low type’s payment is <span class="math-inline">\(p_L=6q_L\)</span> and high type’s rent from imitating low is <span class="math-inline">\(10q_L-p_L=4q_L\)</span>. Hence the highest feasible high-type payment consistent with its IC is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_H=10q_H-4q_L.
+\]</div>
+<p>Substitute these transfers into expected profit:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+\mathbb E[\pi]&amp;=\tfrac12[p_L-C(q_L)]+\tfrac12[p_H-C(q_H)]\\
+&amp;=\tfrac12\big[2q_L-q_L^2/2+10q_H-q_H^2/2\big].
+\end{aligned}
+\]</div>
+<p>The first-order conditions are <span class="math-inline">\(2-q_L=0\)</span> and <span class="math-inline">\(10-q_H=0\)</span>. Strict concavity of this objective confirms a unique interior optimum within the specified separating regime: <strong><span class="math-inline">\(q_L=2\)</span>, <span class="math-inline">\(q_H=10\)</span></strong>. Payments are <span class="math-inline">\(p_L=12\)</span> and <span class="math-inline">\(p_H=100-8=92\)</span>. Low type gets <span class="math-inline">\(6(2)-12=0\)</span>; high type gets <span class="math-inline">\(10(10)-92=8\)</span>. If high pretends low, its payoff is <span class="math-inline">\(10(2)-12=8\)</span>, so the high IC binds. If low pretends high, its payoff is <span class="math-inline">\(6(10)-92=-32\)</span>, below zero. High IR holds with slack, and low IC holds strictly. The high type is <strong>indifferent</strong> between its own contract and the low contract, so implementation of the exact menu requires an explicit tie-breaking convention in favor of the high contract; alternatively, reduce <span class="math-inline">\(p_H\)</span> by a small <span class="math-inline">\(\varepsilon&gt;0\)</span> to make high-type selection strict, giving up a correspondingly small amount of profit. At the optimum, the binding IC creates weak rather than strict self-selection.</p>
+<p>Seller profits are <span class="math-inline">\(12-C(2)=12-2=10\)</span> from a low buyer and <span class="math-inline">\(92-C(10)=92-50=42\)</span> from a high buyer; expected profit is <strong>26</strong>. Check the second-order and ordering conditions: the objective is strictly concave, <span class="math-inline">\(q_H=10\geq2\)</span>, all prices and qualities are feasible, and the excluded pooling or nonparticipation possibilities must be checked separately if the parameter regime changes.</p>
+<h2 id="3-efficiency-comparison-why-the-low-type-gets-distorted-quality">3. Efficiency comparison: why the low type gets distorted quality</h2>
+<p>If types were observable, the seller could select first-best quality from <span class="math-inline">\(\theta=C&#x27;(q)=q\)</span>, giving <span class="math-inline">\(q_L^{FB}=6\)</span> and <span class="math-inline">\(q_H^{FB}=10\)</span>. With type-specific take-it-or-leave-it prices extracting all buyer surplus, seller profits would be <span class="math-inline">\(6(6)-18=18\)</span> from low and <span class="math-inline">\(10(10)-50=50\)</span> from high, or expected <strong>34</strong>. Under hidden types and screening, profit drops to 26 and low type receives quality 2 instead of 6. The quality distortion is an instrument to reduce the rent that a high-type buyer can obtain by pretending to be low.</p>
+<p>To see the tradeoff algebraically, raising <span class="math-inline">\(q_L\)</span> by one unit increases low-type revenue net of cost at the margin by <span class="math-inline">\(6-q_L\)</span>, but it also increases the high type’s imitation rent by <span class="math-inline">\(\theta_H-\theta_L=4\)</span>. With equal type probabilities, the seller chooses <span class="math-inline">\(q_L\)</span> to balance these effects; here <span class="math-inline">\(6-q_L-4=0\)</span>, so <span class="math-inline">\(q_L=2\)</span>. In other screening models, the optimal distortion, which types earn rents, or whether the market has equilibrium at all depends on distributions, curvature, competition and contract exclusivity.</p>
+<p>This toy monopoly-quality model is <strong>not</strong> the competitive-insurance model of Rothschild and Stiglitz. Their 1976 analysis shows that under certain conditions competitive insurance equilibria can fail to exist and that offered contract menus can have surprising selection properties. It would be an error to use this monopolist’s first-order condition as a theorem about competitive insurance.</p>
+<h2 id="4-solved-example-b-insurance-self-selection-and-expected-claims">4. Solved example B: insurance self-selection and expected claims</h2>
+<p>An insurer faces two exogenous accident probabilities: low risk <span class="math-inline">\(p_L=0.01\)</span>, high risk <span class="math-inline">\(p_H=0.10\)</span>, and a covered loss of <span class="math-inline">\(10{,}000\)</span>. Expected claims costs for full coverage are <span class="math-inline">\(100\)</span> and <span class="math-inline">\(1{,}000\)</span> respectively, before administrative expenses, capital costs and risk loading. A single premium of <span class="math-inline">\(550\)</span> would exactly cover average expected claims <em>only if</em> the pool were half each risk type and everybody bought. If low-risk consumers depart because the price exceeds their willingness to pay, average cost among remaining purchasers rises. This is <a href="/concepts/adverse-selection/">adverse selection</a>, not merely a high actuarial mean.</p>
+<p>An insurer can instead offer a premium/deductible menu. Whether it separates types requires specifying each type’s expected utility over consumption in accident and nonaccident states. A high-risk person may value a low-deductible contract more, but risk preferences and wealth can alter the ordering. We cannot infer incentive compatibility from <span class="math-inline">\(100\)</span> and <span class="math-inline">\(1{,}000\)</span> alone: these numbers determine expected payouts, not the marginal utility of insurance. For a competitive equilibrium, one must further assess whether an entrant could profitably offer a different contract to attract a subset of customers.</p>
+<p>This is a deliberate failure test of an overly simple statement sometimes seen in short glossaries: <em>different risk types have different expected losses, therefore an offered menu screens them</em>. It does not follow without the IC and IR inequalities and an explicit model of choice.</p>
+<h2 id="5-the-single-crossing-condition-and-what-breaks-it">5. The single-crossing condition and what breaks it</h2>
+<p>For <span class="math-inline">\(U(\theta,q,p)=\theta q-p\)</span>, increasing $q$ by a unit is worth more to the high type because <span class="math-inline">\(\partial^2 U/\partial\theta\partial q=1&gt;0\)</span>. This <strong>single-crossing</strong> structure supports ordered choices <span class="math-inline">\(q_H\geq q_L\)</span>. If preferences cross repeatedly, a two-option monotone menu may not implement intended sorting. If there are several private dimensions—risk probability and risk aversion, for example—simple sorting by a single scalar type can fail. Hidden effort changes loss probabilities after insurance is purchased, creating <strong>moral hazard</strong> in addition to ex ante selection.</p>
+<p>Screening can have distributional consequences: low types often receive degraded quality or reduced insurance to deter imitation; high types may receive information rents. These are statements about the specified incentive problem, not recommendations to degrade real services without comparing alternatives and distributional objectives.</p>
+<h2 id="6-evidence-policy-and-diagnostic-limitations">6. Evidence, policy and diagnostic limitations</h2>
+<p>Evidence for screening requires more than showing that purchasers of different contracts have different outcomes. Differences can arise because types select, because the contract changes subsequent behavior, or because eligibility rules are correlated with unobserved health or wealth. Useful designs can include randomized contract offerings, premium changes, risk-adjusted claims records, and tests of whether coverage is positively associated with realized risk. Even a measured positive coverage–risk correlation is not a universal signature of adverse selection: heterogeneous risk preferences may reverse it.</p>
+<p>Regulatory screening has similar problems. A low-cost firm may accept a high-powered incentive contract while a high-cost firm chooses a reimbursement contract, but the observed choice is meaningful only relative to the available options, cost measures and firms’ outside opportunities. Welfare analysis must include effort, rents, administrative cost, investment, access, and possible exclusion.</p>
+<h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
+<p><strong>Exercise 1.</strong> In the quality model, if the low-type probability is <span class="math-inline">\(\lambda\in(0,1)\)</span>, derive <span class="math-inline">\(q_L\)</span> assuming the same constraints bind and a separating interior solution persists. <strong>Solution:</strong> seller profit is <span class="math-inline">\(\lambda[6q_L-q_L^2/2]+(1-\lambda)[10q_H-4q_L-q_H^2/2]\)</span>. Low-quality FOC is <span class="math-inline">\(\lambda(6-q_L)-4(1-\lambda)=0\)</span>, so <span class="math-inline">\(q_L=6-4(1-\lambda)/\lambda\)</span> truncated at zero if the boundary binds; <span class="math-inline">\(q_H=10\)</span>. For <span class="math-inline">\(\lambda=1/2\)</span>, <span class="math-inline">\(q_L=2\)</span> as above. If the expression becomes negative, the assumed interior solution is invalid and market coverage must be reoptimized.</p>
+<p><strong>Exercise 2.</strong> At <span class="math-inline">\(q_L=2\)</span> and <span class="math-inline">\(q_H=10\)</span>, can the seller raise <span class="math-inline">\(p_H\)</span> to 93? <strong>Solution:</strong> high utility becomes 7, but imitating the low contract still gives 8, so the high type would switch. High IC is violated.</p>
+<p><strong>Exercise 3.</strong> The average expected insurance cost for a 50–50 pool is <span class="math-inline">\(550\)</span>. If only high risks buy at price <span class="math-inline">\(550\)</span>, what is expected underwriting profit per policy, excluding expenses? <strong>Solution:</strong> premium <span class="math-inline">\(550\)</span> less expected claim cost <span class="math-inline">\(1{,}000\)</span> equals <strong><span class="math-inline">\(-450\)</span></strong>. The original pooling break-even calculation was not robust to self-selection.</p>
+<h2 id="source-by-claim-ledger-and-editorial-status">Source-by-claim ledger and editorial status</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Research route</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Competitive insurance may sort and equilibrium may fail</td>
+<td><a href="https://doi.org/10.2307/1885326" target="_blank" rel="noopener noreferrer">Rothschild and Stiglitz (1976), <em>QJE</em></a></td>
+<td>Publisher metadata and abstract checked, no original-data replication</td>
+</tr>
+<tr>
+<td>General asymmetric-information and incentives context</td>
+<td><a href="https://www.nobelprize.org/prizes/economic-sciences/2001/summary/" target="_blank" rel="noopener noreferrer">2001 Nobel Prize</a></td>
+<td>Institutional context</td>
+</tr>
+<tr>
+<td>Quality-menu solution and risk arithmetic</td>
+<td>Newly authored simplified teaching examples</td>
+<td>Independently checkable, <strong>not taken from Rothschild–Stiglitz</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status:</strong> substantial, unreviewed concept revision (8 November 2026). Related: <a href="/concepts/signaling/">signaling</a> · <a href="/concepts/adverse-selection/">adverse selection</a> · <a href="/concepts/moral-hazard/">moral hazard</a> · <a href="/concepts/incentive-compatibility/">incentive compatibility</a> · <a href="/concepts/competitive-insurance-equilibria/">competitive insurance equilibria</a> · <a href="/concepts/contract-theory/">contract theory</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/signaling/"><span class="related-tag">RELATED CONCEPT</span><strong>Signaling</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/adverse-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Adverse selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/moral-hazard/"><span class="related-tag">RELATED CONCEPT</span><strong>Moral hazard</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/incentive-compatibility/"><span class="related-tag">RELATED CONCEPT</span><strong>Incentive compatibility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2001/"><span class="related-tag">NOBEL YEAR · 2001</span><strong>Markets with asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-what-makes-screening-different-from-signaling" class="toc-level-2">1. What makes screening different from signaling?</a><a href="#2-screening-with-two-values-and-a-quality-menu-full-derivation" class="toc-level-2">2. Screening with two values and a quality menu: full derivation</a><a href="#3-efficiency-comparison-why-the-low-type-gets-distorted-quality" class="toc-level-2">3. Efficiency comparison: why the low type gets distorted quality</a><a href="#4-solved-example-b-insurance-self-selection-and-expected-claims" class="toc-level-2">4. Solved example B: insurance self-selection and expected claims</a><a href="#5-the-single-crossing-condition-and-what-breaks-it" class="toc-level-2">5. The single-crossing condition and what breaks it</a><a href="#6-evidence-policy-and-diagnostic-limitations" class="toc-level-2">6. Evidence, policy and diagnostic limitations</a><a href="#7-exercises-with-solutions" class="toc-level-2">7. Exercises with solutions</a><a href="#source-by-claim-ledger-and-editorial-status" class="toc-level-2">Source-by-claim ledger and editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

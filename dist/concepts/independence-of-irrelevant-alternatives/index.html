@@ -1,0 +1,139 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Independence of irrelevant alternatives (IIA) in Arrow&#39;s social-choice framework states that society&#39;s ordering of two alternatives must depend…">
+  <title>Independence of irrelevant alternatives | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/social-choice/">Social choice</a><a class="sidebar-related" href="/concepts/median-voter-theorem/">Median-voter theorem</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Independence of irrelevant alternatives</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Independence of irrelevant alternatives: Arrow&#39;s pairwise consistency axiom</h1><p class="article-deck">Definition. Independence of irrelevant alternatives (IIA) in Arrow&#39;s social-choice framework states that society&#39;s ordering of two alternatives must depend…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-formal-pairwise-formulation">1. Formal pairwise formulation</a><a href="#2-a-fully-worked-borda-violation">2. A fully worked Borda violation</a><a href="#3-what-pairwise-majority-does-differently">3. What pairwise majority does differently</a><a href="#4-arrows-theorem-is-conditional-not-nihilistic">4. Arrow&#39;s theorem is conditional, not nihilistic</a><a href="#5-distinguishing-ordinal-aggregation-from-probabilistic-choice">5. Distinguishing ordinal aggregation from probabilistic choice</a><a href="#6-strategic-nominations-and-agenda-changes">6. Strategic nominations and agenda changes</a><a href="#7-limits-and-evaluation-criteria">7. Limits and evaluation criteria</a><a href="#8-exercises-and-solutions">8. Exercises and solutions</a><a href="#9-sources-and-scholarly-boundary">9. Sources and scholarly boundary</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> <strong>Independence of irrelevant alternatives (IIA)</strong> in Arrow’s social-choice framework states that society’s ordering of two alternatives must depend only on how each individual ranks those <strong>same two alternatives</strong>, not on how the individuals rank other options. This is a condition on a preference-aggregation rule across possible preference profiles. It is different from the Luce/conditional-logit statistical “IIA” restriction on substitution odds and from the informal slogan that adding a candidate should never change an election winner. See <a href="/concepts/social-choice/">social choice</a>, <a href="/concepts/median-voter-theorem/">median-voter theorem</a> and <a href="/years/2007/">2007</a>.</p>
+<h2 id="1-formal-pairwise-formulation">1. Formal pairwise formulation</h2>
+<p>Let $F$ map every profile <span class="math-inline">\(R=(R_1,\ldots,R_n)\)</span> of individual complete rankings over alternatives $X$ into a social ranking <span class="math-inline">\(F(R)\)</span>. Choose two alternatives <span class="math-inline">\(A,B\in X\)</span>, and consider two profiles $R$ and <span class="math-inline">\(R&#x27;\)</span>. Arrow-style IIA requires that if each person’s comparison between $A$ and $B$ is identical across the profiles, the <em>social</em> comparison between $A$ and $B$ must also be identical:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\left[\forall i:\ R_i|_{\{A,B\}}=R&#x27;_i|_{\{A,B\}}\right]
+\ \Longrightarrow\ F(R)|_{\{A,B\}}=F(R&#x27;)|_{\{A,B\}}.
+\]</div>
+<p>This says nothing about other pairwise social comparisons, which can change when voters reposition another alternative. A stricter ranking-rule requirement of complete transitive outcomes makes the axiom influential: it seeks to construct a coherent collective ordering while disallowing information about third options from affecting a given pair.</p>
+<h2 id="2-a-fully-worked-borda-violation">2. A fully worked Borda violation</h2>
+<p>Use three alternatives <span class="math-inline">\(A,B,C\)</span>, and award 2, 1, 0 Borda points for first, second and third place. There are five voters. Profile P has three voters ranking <span class="math-inline">\(A&gt;B&gt;C\)</span> and two ranking <span class="math-inline">\(B&gt;C&gt;A\)</span>. Under P, $A$ scores <span class="math-inline">\(3\times2+2\times0=6\)</span>, while $B$ scores <span class="math-inline">\(3\times1+2\times2=7\)</span>; society ranks $B$ above $A$ by score.</p>
+<p>Now construct profile P’ where the <strong>same first three voters</strong> rank <span class="math-inline">\(A&gt;C&gt;B\)</span> and the same other two rank <span class="math-inline">\(B&gt;A&gt;C\)</span>. Every voter has kept the <strong>same pairwise ranking of $A$ and $B$</strong>: three still prefer $A$ to $B$ and two prefer $B$ to $A$. But in P’, $A$ scores <span class="math-inline">\(3\times2+2\times1=8\)</span>, while $B$ scores <span class="math-inline">\(3\times0+2\times2=4\)</span>. Society now ranks $A$ above $B$. Only voters’ placement of $C$ changed relative to the pair, and the Borda comparison flipped. This is a valid violation of Arrow IIA, not merely a difference in which option happens to win.</p>
+<h2 id="3-what-pairwise-majority-does-differently">3. What pairwise majority does differently</h2>
+<p>A pairwise majority comparison between $A$ and $B$ counts only voters who prefer $A$ to $B$ versus the reverse. In both profiles above, three prefer $A$ and two prefer $B$, so pairwise majority ranks $A$ above $B$ in both, satisfying this instance of pairwise independence. In fact, the pairwise-majority relation respects Arrow’s IIA condition as a binary comparison rule. The difficulty is that across three or more alternatives the majority relation can be <strong>cyclic</strong>, violating transitivity and failing to produce a coherent complete social ranking on some preference profiles.</p>
+<p>Thus IIA is neither an absurd condition nor a universally achievable design objective without costs. Borda sacrifices pairwise independence to exploit richer ranking information, while unrestricted majority comparisons sacrifice global transitivity. <a href="/concepts/social-choice/">Arrow’s theorem</a> formalizes why a particular collection of attractive requirements cannot all be secured on the unrestricted ordinal domain.</p>
+<h2 id="4-arrows-theorem-is-conditional-not-nihilistic">4. Arrow’s theorem is conditional, not nihilistic</h2>
+<p>In a standard statement, an aggregation rule with at least three alternatives cannot simultaneously have universal domain, a complete transitive social ranking, respect for unanimous preferences, IIA and non-dictatorship. Universal domain admits <strong>every</strong> logically coherent individual ranking. If society limits admissible preferences to a single-peaked domain on one dimension, majority voting acquires strong properties. If society instead uses cardinal utilities, deliberative weights or lotteries, the formal problem changes.</p>
+<p>No escape is free: excluding some preference profiles may be empirically implausible; relaxing IIA may produce sensitivity to nominations; allowing incomplete social rankings may leave certain choices unresolved; and cardinal comparisons require strong measurement and normative assumptions. A sound institutional analysis reports which axioms are prioritized and why, rather than claiming to have solved a theorem by changing definitions silently.</p>
+<h2 id="5-distinguishing-ordinal-aggregation-from-probabilistic-choice">5. Distinguishing ordinal aggregation from probabilistic choice</h2>
+<p>Econometrics and marketing also use “IIA” for a property of certain discrete-choice models. Under multinomial logit, the odds of choosing option $A$ rather than $B$ have a special structure under the assumed independent extreme-value disturbances, and may be unaffected by the attributes or existence of a third option in certain conditional comparisons. That statistical restriction is <strong>not</strong> Arrow’s condition, though the words sound alike. Substitution among closely related alternatives (e.g. two similar bus routes) can make simple logit predictions unreasonable.</p>
+<p>A graduate reader should identify which domain is under discussion: individual random utility and probabilistic market shares, or a collective social ordering constructed from ordinal voter rankings. The tests and implications differ. It is misleading to use failure of a multinomial-logit odds restriction as empirical evidence for Arrow’s impossibility theorem, or vice versa.</p>
+<h2 id="6-strategic-nominations-and-agenda-changes">6. Strategic nominations and agenda changes</h2>
+<p>Borda’s IIA violation can make candidate entry relevant even when citizens’ direct preferences among incumbents do not change. A politician may welcome a third alternative that reshuffles points in their favor or oppose a similar candidate that changes rank allocations. Pairwise majority avoids that particular sensitivity in each comparison but can create agenda dependence under cycles. A sequential amendment procedure may therefore select different final winners depending on which proposals face each other first.</p>
+<p>Manipulation also depends on strategic voting rather than just nomination. Under unrestricted deterministic choice with three or more outcomes, <a href="https://doi.org/10.2307/1914083" target="_blank" rel="noopener noreferrer">Gibbard (1973)</a> and <a href="https://doi.org/10.1016/0022-0531(75)90050-2" target="_blank" rel="noopener noreferrer">Satterthwaite (1975)</a> establish major limitations on strategy-proof, non-dictatorial mechanisms under their domains. IIA and strategy-proofness are distinct properties; an IIA-violating rule is not necessarily manipulable in every particular election, and a particular sincere ballot does not establish strategy-proofness.</p>
+<h2 id="7-limits-and-evaluation-criteria">7. Limits and evaluation criteria</h2>
+<p>A social institution can reasonably value deliberation, representation, proportionality or minority protection more than pairwise independence. Elections may select a representative rather than determine a coherent ordering over every policy. Committees can use negotiation and side payments, though those tools raise different distributive and information questions. Arrow’s axiom provides a precise way to detect dependence on unrelated preference information, not a universal performance index for governance.</p>
+<p>In empirical work, voter preferences may be unknown and inferred from choices under campaign effects, media framing or limited information. Changing candidate sets can change what citizens actually prefer through new information; in that case comparing observed ballots before and after entry does not necessarily hold individual pairwise preferences fixed, as the IIA axiom requires. A valid test or illustration needs to distinguish preference changes from changes in the aggregation rule’s output holding those preferences constant.</p>
+<h2 id="8-exercises-and-solutions">8. Exercises and solutions</h2>
+<p><strong>A. Compute Borda P.</strong> Three <span class="math-inline">\(A&gt;B&gt;C\)</span> and two <span class="math-inline">\(B&gt;C&gt;A\)</span> voters: what are $A$ and $B$ scores? <strong>Solution:</strong> <span class="math-inline">\(A=6\)</span> and <span class="math-inline">\(B=7\)</span>, so $B$ outranks $A$.</p>
+<p><strong>B. Compute Borda P’.</strong> Replace rankings by three <span class="math-inline">\(A&gt;C&gt;B\)</span> and two <span class="math-inline">\(B&gt;A&gt;C\)</span>, keeping each person’s $A<span class="math-inline">\(-versus-\)</span>B$ relation. <strong>Solution:</strong> <span class="math-inline">\(A=8\)</span>, <span class="math-inline">\(B=4\)</span>; the social pairwise ranking flips, violating IIA.</p>
+<p><strong>C. Majority comparison.</strong> In both profiles, which candidate wins the pairwise $A$ versus $B$ contest? <strong>Solution:</strong> $A$ wins 3–2 in both. Pairwise independence does not guarantee transitivity across all pairs.</p>
+<h2 id="9-sources-and-scholarly-boundary">9. Sources and scholarly boundary</h2>
+<p><a href="https://www.nobelprize.org/uploads/2018/06/arrow-lecture.pdf" target="_blank" rel="noopener noreferrer">Arrow’s Nobel lecture</a> discusses the motivation for independence and the impossibility theorem; the <a href="https://plato.stanford.edu/entries/arrows-theorem/" target="_blank" rel="noopener noreferrer">Stanford Encyclopedia of Philosophy analysis</a> distinguishes formulations of the axiom. <a href="https://doi.org/10.2307/1914083" target="_blank" rel="noopener noreferrer">Gibbard (1973)</a> and <a href="https://doi.org/10.1016/0022-0531(75)90050-2" target="_blank" rel="noopener noreferrer">Satterthwaite (1975)</a> address related—but separate—strategy-proofness impossibility results. The five-voter Borda profiles are original synthetic demonstrations and are checked in the release script. This is a pedagogical overview, not a replacement for full formal axiomatic proofs or an empirical study of voting behavior.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/social-choice/"><span class="related-tag">RELATED CONCEPT</span><strong>Social choice</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/median-voter-theorem/"><span class="related-tag">RELATED CONCEPT</span><strong>Median-voter theorem</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-formal-pairwise-formulation" class="toc-level-2">1. Formal pairwise formulation</a><a href="#2-a-fully-worked-borda-violation" class="toc-level-2">2. A fully worked Borda violation</a><a href="#3-what-pairwise-majority-does-differently" class="toc-level-2">3. What pairwise majority does differently</a><a href="#4-arrows-theorem-is-conditional-not-nihilistic" class="toc-level-2">4. Arrow&#39;s theorem is conditional, not nihilistic</a><a href="#5-distinguishing-ordinal-aggregation-from-probabilistic-choice" class="toc-level-2">5. Distinguishing ordinal aggregation from probabilistic choice</a><a href="#6-strategic-nominations-and-agenda-changes" class="toc-level-2">6. Strategic nominations and agenda changes</a><a href="#7-limits-and-evaluation-criteria" class="toc-level-2">7. Limits and evaluation criteria</a><a href="#8-exercises-and-solutions" class="toc-level-2">8. Exercises and solutions</a><a href="#9-sources-and-scholarly-boundary" class="toc-level-2">9. Sources and scholarly boundary</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

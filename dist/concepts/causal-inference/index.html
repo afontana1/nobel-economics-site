@@ -1,0 +1,156 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Causal inference is the attempt to determine how an intervention changes an outcome compared with what would have happened without that intervention for the…">
+  <title>Causal inference | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a><a class="sidebar-related" href="/concepts/natural-experiment/">Natural experiments</a><a class="sidebar-related" href="/concepts/difference-in-differences/">Difference-in-differences</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a><a class="sidebar-related" href="/years/2024/">2024 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Causal inference</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Causal inference: counterfactual questions, identification and credible evidence</h1><p class="article-deck">Causal inference is the attempt to determine how an intervention changes an outcome compared with what would have happened without that intervention for the…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#define-the-causal-question-before-using-data">Define the causal question before using data</a><a href="#the-selection-bias-decomposition">The selection-bias decomposition</a><a href="#assumptions-behind-standardization">Assumptions behind standardization</a><a href="#worked-example-1-standardization-versus-a-misleading-mean-difference">Worked example 1: standardization versus a misleading mean difference</a><a href="#worked-example-2-assignment-receipt-and-a-local-effect">Worked example 2: assignment, receipt and a local effect</a><a href="#research-designs-and-their-failure-modes">Research designs and their failure modes</a><a href="#welfare-ethics-and-transportability">Welfare, ethics and transportability</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-with-solutions">Exercises with solutions</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="define-the-causal-question-before-using-data">Define the causal question before using data</h2>
+<p><strong>Causal inference</strong> is the attempt to determine how an intervention changes an outcome compared with what would have happened <em>without that intervention</em> for the same target units. This is different from predicting outcomes or observing associations. A well-posed question specifies the intervention, alternative, outcome, population, timing, and whether one person’s treatment can affect another person’s outcome. For example, estimating the effect of offering training is not the same estimand as the effect of attending training or the effect of mandating training for everyone.</p>
+<p>For binary treatment <span class="math-inline">\(D_i\in\{0,1\}\)</span>, define potential outcomes <span class="math-inline">\(Y_i(1)\)</span> and <span class="math-inline">\(Y_i(0)\)</span>. Individual treatment effect is <span class="math-inline">\(\tau_i=Y_i(1)-Y_i(0)\)</span>; a population average treatment effect is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE=E\left[Y_i(1)-Y_i(0)\right].
+\]</div>
+<p>Only one treatment state is usually realized for an individual, so both outcomes cannot be observed simultaneously at the same time. Under <strong>consistency</strong> and a well-defined treatment, observed outcome is <span class="math-inline">\(Y_i=D_iY_i(1)+(1-D_i)Y_i(0)\)</span>. Without a credible way to identify the missing counterfactual distribution, an average difference in observed outcomes need not measure a causal effect. See <a href="/concepts/instrumental-variables/">instrumental variables</a>, <a href="/concepts/natural-experiment/">natural experiment</a>, <a href="/concepts/difference-in-differences/">difference-in-differences</a>, <a href="/concepts/external-validity/">external validity</a>, and the <a href="/years/2021/">2021 Nobel chapter</a>.</p>
+<h2 id="the-selection-bias-decomposition">The selection-bias decomposition</h2>
+<p>Define the average treatment effect on the treated as <span class="math-inline">\(ATT=E[Y(1)-Y(0)\mid D=1]\)</span>. Add and subtract the treated group’s unobserved mean under no treatment to obtain</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+E[Y\mid D=1]-E[Y\mid D=0]
+&amp;=E[Y(1)\mid D=1]-E[Y(0)\mid D=0]\\
+&amp;=ATT+\{E[Y(0)\mid D=1]-E[Y(0)\mid D=0]\}.
+\end{aligned}
+\]</div>
+<p>The term in braces is a selection difference in <em>untreated potential outcomes</em>. It can be positive, negative or zero, and is generally unobserved. Thus the raw comparison does not identify ATT unless this term vanishes by design or defensible assumptions. Even if it vanishes, ATT may differ from ATE when effects are heterogeneous across participants and nonparticipants.</p>
+<p>The key question is not simply whether one can control for many covariates. It is whether a proposed adjustment set consists of suitable <strong>pre-treatment causes</strong> and blocks all relevant confounding paths without opening collider paths or removing part of the treatment effect through a mediator. Conditioning on post-treatment variables can bias an otherwise credible design.</p>
+<h2 id="assumptions-behind-standardization">Assumptions behind standardization</h2>
+<p>For observational identification using measured pretreatment covariates $X$, a familiar sufficient set of assumptions is: <strong>conditional exchangeability</strong> <span class="math-inline">\((Y(0),Y(1))\perp D\mid X\)</span>; <strong>positivity</strong> <span class="math-inline">\(0&lt;P(D=1\mid X=x)&lt;1\)</span> wherever the target population has support; and <strong>consistency</strong> for a defined treatment version. Absence of interference is often added for the simple individual potential-outcomes notation. Under these conditions, an average causal effect can be identified by the standardization formula</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE=E_X\left[E[Y\mid D=1,X]-E[Y\mid D=0,X]\right].
+\]</div>
+<p>The inner expectations are observed conditional means; the outer expectation uses the <strong>target population’s</strong> distribution of $X$. Exchangeability is not testable from treated-control balance alone, since unmeasured confounders may remain. Positivity can fail when particular kinds of people are never eligible for one of the two treatments. Consistency can fail as a useful approximation when the label “treatment” hides materially different interventions.</p>
+<h2 id="worked-example-1-standardization-versus-a-misleading-mean-difference">Worked example 1: standardization versus a misleading mean difference</h2>
+<p>Suppose 60% of the target population is in a low-baseline-earnings group and 40% in a high-baseline-earnings group. Within the low group, the mean earnings are 12 if treated and 10 if untreated; within the high group, means are 30 if treated and 26 if untreated. Assume these differences identify causal effects <em>within each group</em> because conditional exchangeability holds. The stratum-specific effects are 2 and 4, so the population ATE is <span class="math-inline">\(.6(2)+.4(4)=2.8\)</span>.</p>
+<p>Now suppose <strong>80% of observed treated workers</strong> are high-baseline, but <strong>only 20% of observed untreated workers</strong> are high-baseline. The raw observed treated mean is <span class="math-inline">\(.2(12)+.8(30)=26.4\)</span>, while the observed control mean is <span class="math-inline">\(.8(10)+.2(26)=13.2\)</span>. The naive difference is 13.2, far larger than the standardized ATE 2.8. The example’s composition imbalances explain the discrepancy; neither value is real-world earnings evidence.</p>
+<p>The ATT, weighting effects by treated-group composition, equals <span class="math-inline">\(.2(2)+.8(4)=3.6\)</span>. The treated group’s counterfactual untreated mean is <span class="math-inline">\(.2(10)+.8(26)=22.8\)</span>. The selection term is <span class="math-inline">\(22.8-13.2=9.6\)</span>, and the decomposition checks: <span class="math-inline">\(ATT+\text{selection}=3.6+9.6=13.2\)</span>. This calculation demonstrates why one must label the <strong>target estimand</strong>, the adjustment population and the source of unconfoundedness instead of conflating ATT and ATE.</p>
+<h2 id="worked-example-2-assignment-receipt-and-a-local-effect">Worked example 2: assignment, receipt and a local effect</h2>
+<p>Randomly offer a training program to 100 applicants and assign 100 to control. Suppose mean outcomes are 42 in the offer arm and 39 in control; the difference is <span class="math-inline">\(ITT_Y=42-39=3\)</span> outcome units. If 75% of those offered attend and none of the controls attend, the corresponding treatment-receipt difference is <span class="math-inline">\(ITT_D=.75\)</span>. Under suitable additional assumptions—random offer, exclusion of direct offer effects, monotonic compliance, a nonzero first stage and no interference—the Wald ratio is <span class="math-inline">\(3/.75=4\)</span>. This represents an average receipt effect for <strong>people whose participation was changed by the offer</strong>, not automatically the effect for everyone.</p>
+<p>Offering a program could itself improve morale, provide useful information or affect social networks, breaking the exclusion restriction. Attrition might also vary by arm, making the measured means incomparable even with initial randomization. Assignment to treatment and treatment actually received must not be silently merged.</p>
+<h2 id="research-designs-and-their-failure-modes">Research designs and their failure modes</h2>
+<p>Randomized trials make assignment independent of potential outcomes <strong>in expectation</strong> when properly implemented; finite samples may be imbalanced, and noncompliance, missing outcomes and spillovers complicate analysis. A difference-in-differences design requires a defensible counterfactual trend condition, not just comparable baseline levels. Regression discontinuity requires continuity of appropriate potential-outcome relationships at the cutoff and careful attention to manipulation and local interpretation. Instrumental variables require a relevant, exogenous instrument and credible exclusion; the resulting effect may be local to compliers. Structural models impose further functional and behavioral restrictions. These methods answer different questions and can be complementary.</p>
+<p>Statistical significance does not establish identification. Very precise estimates can be precisely wrong if assumptions fail. Conversely, credible studies may have wide uncertainty intervals. Reporting should distinguish statistical sampling uncertainty from specification uncertainty, measurement problems, effect heterogeneity, publication selection, and external validity.</p>
+<h2 id="welfare-ethics-and-transportability">Welfare, ethics and transportability</h2>
+<p>An intervention that increases average earnings by 3 could still cost more than 3 to provide, displace other workers, or harm a subgroup. Costs, distributional weights, spillovers, lost leisure, and long-term adjustment belong in a separate welfare calculation. Transporting effects to another location requires studying differences in treatment delivery, populations and institutions; a randomized estimate in one setting is not universally portable by virtue of randomization alone.</p>
+<p>When interference is significant—vaccination, networks, environmental policy, market-level trade shocks—an individual’s potential outcome may depend on others’ assignments. One must redefine the estimand (such as a policy-level effect), model exposure, or use designs that address spillovers explicitly. The traditional two-potential-outcome shorthand is then inadequate on its own.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1037/h0037350" target="_blank" rel="noopener noreferrer">Rubin (1974), <em>Estimating Causal Effects of Treatments in Randomized and Nonrandomized Studies</em></a>: potential-outcome treatment-effect research lineage and experimental/observational distinctions.</li>
+<li><a href="https://miguelhernan.org/whatifbook" target="_blank" rel="noopener noreferrer">Hernán and Robins, <em>Causal Inference: What If</em></a>: accessible treatment of consistency, exchangeability, positivity, and longitudinal identification assumptions; a methodological synthesis, not the origin of every design.</li>
+<li><a href="https://doi.org/10.2307/2291629" target="_blank" rel="noopener noreferrer">Angrist, Imbens and Rubin (1996)</a>: causal interpretation of instrumental-variable estimates under imperfect compliance. The two worked examples above are synthetic and were not taken from these papers.</li>
+</ul>
+<h2 id="exercises-with-solutions">Exercises with solutions</h2>
+<p><strong>Exercise 1.</strong> If an observed treated-control difference is 6 and the untreated-potential-outcome selection term is +4, what is ATT? <strong>Solution:</strong> <span class="math-inline">\(ATT=6-4=2\)</span>; this is not necessarily ATE.</p>
+<p><strong>Exercise 2.</strong> With stratum population weights <span class="math-inline">\(.25\)</span> and <span class="math-inline">\(.75\)</span>, and effects 8 and 0, what is ATE? <strong>Solution:</strong> <span class="math-inline">\(.25(8)+.75(0)=2\)</span>. Using weights from only treated participants instead would generally estimate a different quantity.</p>
+<p><strong>Exercise 3.</strong> If a randomized offer raises the outcome by 2 and uptake by <span class="math-inline">\(.5\)</span>, can <span class="math-inline">\(2/.5=4\)</span> be called the ATE unconditionally? <strong>Solution:</strong> No. Under exclusion, monotonicity, random assignment and other IV conditions it is the effect for compliers, which may differ from population ATE.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Version 5.4 — substantive editorial revision, not a certified causal analysis.</strong> The bibliographic identities and methodological scope of cited works were checked; examples were independently recalculated. No empirical dataset was analyzed and no claim that a particular observational design satisfies its assumptions has been established.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/instrumental-variables/"><span class="related-tag">RELATED CONCEPT</span><strong>Instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-experiment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural experiments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/difference-in-differences/"><span class="related-tag">RELATED CONCEPT</span><strong>Difference-in-differences</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/external-validity/"><span class="related-tag">RELATED CONCEPT</span><strong>External validity, transportability, and scaling economic evidence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2024/"><span class="related-tag">NOBEL YEAR · 2024</span><strong>Institutions and prosperity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#define-the-causal-question-before-using-data" class="toc-level-2">Define the causal question before using data</a><a href="#the-selection-bias-decomposition" class="toc-level-2">The selection-bias decomposition</a><a href="#assumptions-behind-standardization" class="toc-level-2">Assumptions behind standardization</a><a href="#worked-example-1-standardization-versus-a-misleading-mean-difference" class="toc-level-2">Worked example 1: standardization versus a misleading mean difference</a><a href="#worked-example-2-assignment-receipt-and-a-local-effect" class="toc-level-2">Worked example 2: assignment, receipt and a local effect</a><a href="#research-designs-and-their-failure-modes" class="toc-level-2">Research designs and their failure modes</a><a href="#welfare-ethics-and-transportability" class="toc-level-2">Welfare, ethics and transportability</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-with-solutions" class="toc-level-2">Exercises with solutions</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

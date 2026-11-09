@@ -1,0 +1,163 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Portfolio choice is the household or investor problem of selecting risky and safer claims to balance consumption opportunities, expected return…">
+  <title>Portfolio choice | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/concepts/mean-variance-frontier/">Mean–variance frontiers</a><a class="sidebar-related" href="/concepts/capital-asset-pricing-model/">Capital asset pricing model</a><a class="sidebar-related" href="/concepts/factor-pricing/">Factor pricing</a><a class="sidebar-related" href="/concepts/consumption-smoothing/">Consumption smoothing</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Portfolio choice</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Portfolio choice: risk aversion, dynamic allocation and intertemporal constraints</h1><p class="article-deck">Definition. Portfolio choice is the household or investor problem of selecting risky and safer claims to balance consumption opportunities, expected return…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-one-period-expected-utility">1. One-period expected utility</a><a href="#2-derive-the-familiar-continuous-time-risky-share">2. Derive the familiar continuous-time risky share</a><a href="#3-fully-worked-allocation-examples">3. Fully worked allocation examples</a><a href="#4-portfolio-choice-across-the-life-cycle">4. Portfolio choice across the life cycle</a><a href="#5-rebalancing-dynamic-hedging-and-model-uncertainty">5. Rebalancing, dynamic hedging and model uncertainty</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#sources-and-connections">Sources and connections</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Portfolio choice is the household or investor problem of selecting risky and safer claims to balance consumption opportunities, expected return, uncertainty and exposure to bad states. The optimum depends on preferences, available assets, income risk, investment horizon, liquidity constraints and the probability law for returns. A one-period mean–variance optimum is a useful benchmark, but portfolio choice in an economic life cycle is a joint saving, insurance and asset-allocation problem.</p>
+<h2 id="1-one-period-expected-utility">1. One-period expected utility</h2>
+<p>A simple investor starts with wealth <span class="math-inline">\(W_0\)</span>, invests fraction $w$ in a risky asset with random gross return $R$, and <span class="math-inline">\(1-w\)</span> in a safe claim with gross return <span class="math-inline">\(R_f\)</span>. Terminal wealth is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+W_1=W_0\{wR+(1-w)R_f\}.
+\]</div>
+<p>An expected-utility investor chooses $w$ to maximize <span class="math-inline">\(E[u(W_1)]\)</span>. Differentiating at an interior optimum yields</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E\left[u&#x27;(W_1)W_0(R-R_f)\right]=0.
+\]</div>
+<p>The marginal utility of wealth weights investment returns <em>more heavily in bad states</em>. Thus a risky asset with high arithmetic average return can be undesirable if it loses wealth when the investor most needs consumption. Quadratic mean–variance preferences approximate this problem under explicit assumptions; they do not capture every preference over skewness, fat tails or background risk.</p>
+<p>With constraints <span class="math-inline">\(0\le w\le1\)</span>, the optimality condition becomes a Kuhn–Tucker inequality at a boundary rather than zero interior derivative. Borrowing constraints, collateral needs and emergency liquidity can lead a rational household to hold a lower risky fraction than an unconstrained model suggests.</p>
+<h2 id="2-derive-the-familiar-continuous-time-risky-share">2. Derive the familiar continuous-time risky share</h2>
+<p>In the simplest Merton-style continuous-time setup, a safe asset earns rate $r$ and risky price follows</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{dS_t}{S_t}=\mu\,dt+\sigma\,dW_t,
+\]</div>
+<p>with constant investment opportunities and CRRA utility <span class="math-inline">\(u(W)=W^{1-\gamma}/(1-\gamma)\)</span> for <span class="math-inline">\(\gamma&gt;0\)</span> and <span class="math-inline">\(\gamma\ne1\)</span> (log utility is the continuous limit). In a pure terminal-wealth problem with no constraints and no labor income, an investor placing fraction <span class="math-inline">\(\pi\)</span> of current wealth in the risky asset has wealth drift <span class="math-inline">\(r+\pi(\mu-r)\)</span> and diffusion <span class="math-inline">\(\pi\sigma\)</span>. Applying Itô’s lemma to expected power utility, the relevant local optimization term is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi(\mu-r)-\frac{\gamma}{2}\pi^2\sigma^2.
+\]</div>
+<p>Differentiating gives the well-known <em>myopic demand</em>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi^*=\frac{\mu-r}{\gamma\sigma^2}.
+\]</div>
+<p>This result is not a universal asset-allocation recommendation. It assumes a continuous diffusion, no transaction costs, a stationary investment opportunity set, constant risk aversion parameter and unconstrained access to borrowing or shorting. With predictable changes in expected returns, investors may additionally hold <em>intertemporal hedging portfolios</em>, which Merton’s broader model studies.</p>
+<h2 id="3-fully-worked-allocation-examples">3. Fully worked allocation examples</h2>
+<p><strong>Synthetic case A.</strong> Let risky expected <em>instantaneous</em> return <span class="math-inline">\(\mu=0.08\)</span>, safe rate <span class="math-inline">\(r=0.02\)</span>, volatility <span class="math-inline">\(\sigma=0.20\)</span>, and relative risk aversion <span class="math-inline">\(\gamma=3\)</span>. The benchmark risky share is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi^*=\frac{0.08-0.02}{3(0.20)^2}
+=\frac{0.06}{0.12}=0.50.
+\]</div>
+<p>So the unconstrained model invests half of financial wealth in the risky asset. This 50% is not a guaranteed optimal allocation for someone with labor income, taxes or liquidity needs; the parameter values are invented, and even under the exact diffusion model the realized risky investment can lose value.</p>
+<p><strong>Synthetic case B — different risk aversion.</strong> Keeping the opportunity set fixed but raising <span class="math-inline">\(\gamma\)</span> from 3 to 6 halves the share to <span class="math-inline">\(0.25\)</span>. Lowering <span class="math-inline">\(\gamma\)</span> to 1 yields <span class="math-inline">\(1.5\)</span>, implying 150% risky exposure financed partly by borrowing. If the investor faces a no-borrowing constraint, the feasible optimum is at most 100%. Therefore the formula by itself is not a feasible trading instruction.</p>
+<p><strong>Synthetic case C — higher risk.</strong> With <span class="math-inline">\(\sigma=0.30\)</span>, <span class="math-inline">\(\gamma=3\)</span> and the same risk premium of 6 points, the risky fraction becomes <span class="math-inline">\(0.06/[3(0.09)]\simeq0.2222\)</span>. A volatility increase lowers the myopic fraction, holding expected return and all other inputs fixed. Empirical changes in volatility can coincide with changes in risk premia and so need not generate this comparative static in real data.</p>
+<h2 id="4-portfolio-choice-across-the-life-cycle">4. Portfolio choice across the life cycle</h2>
+<p>Actual financial decisions also allocate consumption across dates. A two-period problem can maximize <span class="math-inline">\(u(c_0)+\beta E[u(c_1)]\)</span>, subject to a budget linking consumption, saving and portfolio returns. The Euler condition values an incremental risky payoff by its covariance with future marginal utility. In a frictionless optimum, for each freely traded asset</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+1=E_t\left[\beta\frac{u&#x27;(c_{t+1})}{u&#x27;(c_t)}R_{i,t+1}\right].
+\]</div>
+<p>This is the same <a href="/concepts/stochastic-discount-factor/">stochastic discount factor</a> used to price securities from consumption allocations. Constraints introduce wedges: an investor unable to borrow cannot always smooth consumption even if expected returns are attractive. Nontradable labor income can act as implicit exposure to the business cycle; the true risky balance sheet must include this background risk rather than only brokerage-account positions.</p>
+<p>Long horizons do not universally justify higher equity shares. The prediction depends on return predictability, state persistence, preferences, liabilities and the rebalancing policy. A household saving for tuition in two years and a pension with inflation-linked liabilities face different consumption risks, even at equal financial wealth. Tail losses and illiquidity can matter more than a sample covariance estimate.</p>
+<h2 id="5-rebalancing-dynamic-hedging-and-model-uncertainty">5. Rebalancing, dynamic hedging and model uncertainty</h2>
+<p>A constant target weight is not a buy-and-hold strategy: after market gains the risky weight rises unless shares are sold, and after losses it falls unless new risk is purchased. Rebalancing incurs costs and can be infeasible under price gaps or market closures. The theoretical continuous-time control assumes frictionless adjustment; practical policies must specify a timing or tolerance band, taxes and spreads. Portfolio diversification controls exposure to individual shocks but cannot remove economy-wide risk that is correlated across securities.</p>
+<p>The key statistical difficulty is estimation of <span class="math-inline">\(\mu\)</span> and <span class="math-inline">\(\sigma\)</span>: tiny changes in estimated premia can dramatically alter <span class="math-inline">\(\pi^*\)</span> because the formula divides by variance. Historical expected returns are uncertain, and a high Sharpe ratio from a short sample may reflect lucky draws. Robust portfolio research reports sensitivity to input beliefs, tail scenarios, parameter uncertainty, borrowing rates and constraint changes. The underlying expected-utility approach is normative only conditional on a specified preference function; it cannot determine each person’s risk aversion from data without additional identification.</p>
+<h2 id="6-solved-exercises">6. Solved exercises</h2>
+<p><strong>Exercise 1.</strong> Let <span class="math-inline">\(\mu=0.07\)</span>, <span class="math-inline">\(r=0.03\)</span>, <span class="math-inline">\(\sigma=0.20\)</span> and <span class="math-inline">\(\gamma=2\)</span>. Compute the unconstrained risky share. <strong>Solution:</strong> <span class="math-inline">\(\pi=0.04/[2(0.04)]=0.5\)</span>.</p>
+<p><strong>Exercise 2.</strong> Suppose the same investor must keep at least 70% in the safe asset. What fraction is feasible? <strong>Solution:</strong> A 70% safe minimum implies risky fraction no greater than 30%; with a single risky asset and a positive desired unconstrained share of 50%, the constraint binds at 30%, assuming no other issues.</p>
+<p><strong>Exercise 3.</strong> Why does a constant target 60% equity weight require trading after a large equity price increase? <strong>Solution:</strong> Equity’s portfolio share rises above 60% while the safe asset’s share falls, so maintaining the target requires selling equity or buying safe assets (subject to contributions and other cash flows). This is a dynamic rule, not buy-and-hold.</p>
+<h2 id="sources-and-connections">Sources and connections</h2>
+<ul>
+<li>Markowitz (1952), <a href="https://doi.org/10.1111/j.1540-6261.1952.tb01525.x" target="_blank" rel="noopener noreferrer"><em>Portfolio Selection</em></a>: portfolio risk-return tradeoffs.</li>
+<li>Merton (1971), <a href="https://doi.org/10.1016/0022-0531(71)90038-X" target="_blank" rel="noopener noreferrer"><em>Optimum Consumption and Portfolio Rules in a Continuous-Time Model</em></a>: continuous-time dynamic portfolio choice.</li>
+<li>Hansen and Jagannathan (1991), <a href="https://doi.org/10.1086/261749" target="_blank" rel="noopener noreferrer"><em>Implications of Security Market Data for Models of Dynamic Economies</em></a>: restrictions connecting marginal utility and traded-asset moments.</li>
+</ul>
+<p>See <a href="/concepts/mean-variance-frontier/">mean–variance frontier</a>, <a href="/concepts/capital-asset-pricing-model/">CAPM</a>, <a href="/concepts/factor-pricing/">factor pricing</a>, <a href="/concepts/consumption-smoothing/">consumption smoothing</a>, and the <a href="/years/1997/">1997 Nobel chapter</a>. Numerical portfolios are <strong>synthetic teaching illustrations</strong>; the preference model is not individual financial advice or an empirical replication of the primary publications.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/stochastic-discount-factor/"><span class="related-tag">RELATED CONCEPT</span><strong>Stochastic discount factors</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mean-variance-frontier/"><span class="related-tag">RELATED CONCEPT</span><strong>Mean–variance frontiers</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/capital-asset-pricing-model/"><span class="related-tag">RELATED CONCEPT</span><strong>Capital asset pricing model</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/factor-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Factor pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-one-period-expected-utility" class="toc-level-2">1. One-period expected utility</a><a href="#2-derive-the-familiar-continuous-time-risky-share" class="toc-level-2">2. Derive the familiar continuous-time risky share</a><a href="#3-fully-worked-allocation-examples" class="toc-level-2">3. Fully worked allocation examples</a><a href="#4-portfolio-choice-across-the-life-cycle" class="toc-level-2">4. Portfolio choice across the life cycle</a><a href="#5-rebalancing-dynamic-hedging-and-model-uncertainty" class="toc-level-2">5. Rebalancing, dynamic hedging and model uncertainty</a><a href="#6-solved-exercises" class="toc-level-2">6. Solved exercises</a><a href="#sources-and-connections" class="toc-level-2">Sources and connections</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

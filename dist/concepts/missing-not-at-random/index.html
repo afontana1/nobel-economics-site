@@ -1,0 +1,139 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Outcome data are missing not at random (MNAR) relative to a chosen collection of observed covariates when the probability of observing an outcome…">
+  <title>Missing not at random | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/survey-attrition/">Survey attrition</a><a class="sidebar-related" href="/concepts/sample-selection-models/">Sample-selection models</a><a class="sidebar-related" href="/concepts/partial-identification/">Partial identification</a><a class="sidebar-related" href="/concepts/inverse-probability-weighting/">Inverse-probability weighting</a><a class="sidebar-related" href="/years/2015/">2015 Nobel chapter</a><a class="sidebar-related" href="/years/2019/">2019 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Missing not at random</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Missing not at random: when nonresponse depends on unseen outcomes</h1><p class="article-deck">Definition. Outcome data are missing not at random (MNAR) relative to a chosen collection of observed covariates when the probability of observing an outcome…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-three-mechanisms-and-a-selection-model">1. Three mechanisms and a selection model</a><a href="#2-worked-tipping-point-sensitivity">2. Worked tipping-point sensitivity</a><a href="#3-identification-alternatives-and-their-costs">3. Identification alternatives and their costs</a><a href="#4-practical-reporting-and-robustness">4. Practical reporting and robustness</a><a href="#5-solved-exercises-and-counterexamples">5. Solved exercises and counterexamples</a><a href="#research-sources-neighbors-and-provenance">Research sources, neighbors, and provenance</a><a href="#6-nonresponse-sensitivity-as-a-family-of-estimands">6. Nonresponse sensitivity as a family of estimands</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Outcome data are <em>missing not at random</em> (MNAR) relative to a chosen collection of observed covariates when the probability of observing an outcome still depends on its unobserved value or other unobserved information. Under missing at random (MAR), conditioning on recorded covariates suffices for the response mechanism to ignore the missing outcome. These are assumptions about unobserved comparisons; a diagnostic test using respondents alone generally cannot verify either one.</p>
+<h2 id="1-three-mechanisms-and-a-selection-model">1. Three mechanisms and a selection model</h2>
+<p>Let $Y$ denote the target outcome, $X$ recorded characteristics, and <span class="math-inline">\(R=1\)</span> when $Y$ is observed. Missing completely at random means $R$ independent of <span class="math-inline">\((Y,X)\)</span>; MAR means <span class="math-inline">\(P(R=1\mid Y,X)=P(R=1\mid X)\)</span>; MNAR permits dependence on $Y$ even after fixing $X$. A typical selection model parameterizes:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{logit}P(R=1\mid Y,X)=\alpha+X&#x27;\gamma+\delta Y.
+\]</div>
+<p>If <span class="math-inline">\(\delta\ne0\)</span>, individuals with otherwise identical observed covariates can respond differently depending on their latent outcome. Respondents do not reveal <span class="math-inline">\(\delta\)</span> directly, since the required $Y$ values are missing for nonrespondents. A missingness model fitted to responders only cannot identify this parameter without extra distributional assumptions, a validation sample, follow-up randomization, or a defensible instrument for response.</p>
+<p>A pattern-mixture formulation instead specifies the missing-outcome distribution directly. For means, let <span class="math-inline">\(\mu_1=E[Y\mid R=1]\)</span> and <span class="math-inline">\(\mu_0=E[Y\mid R=0]\)</span>. With response rate $p$, the target mean is an identity:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y]=p\mu_1+(1-p)\mu_0.
+\]</div>
+<p>The observed data identify $p$ and <span class="math-inline">\(\mu_1\)</span>, not <span class="math-inline">\(\mu_0\)</span>. A sensitivity parameter <span class="math-inline">\(\Delta=\mu_0-\mu_1\)</span> yields <span class="math-inline">\(E[Y]=\mu_1+(1-p)\Delta\)</span>. This transparent decomposition often communicates uncertainty better than assigning a single imputed value to everyone who disappeared.</p>
+<h2 id="2-worked-tipping-point-sensitivity">2. Worked tipping-point sensitivity</h2>
+<p>Suppose a synthetic earnings survey retains 75% of participants and respondent mean earnings equal 40. Assuming MAR without conditioning would suggest 40. If nonrespondents are believed to average 8 less, set <span class="math-inline">\(\Delta=-8\)</span>; then the full mean is <span class="math-inline">\(40+0.25(-8)=38\)</span>. If they average 20 less, the full mean is 35. These figures are alternative <em>assumptions</em> about missing units, not estimates of their actual outcomes.</p>
+<p>For a constructed two-arm study, suppose treatment response is 80% with respondent mean 50, and control response is 90% with respondent mean 45. Let the unobserved mean among nonrespondents be 10 less than observed in each arm. Treatment full mean is <span class="math-inline">\(.8(50)+.2(40)=48\)</span>, control mean <span class="math-inline">\(.9(45)+.1(35)=44\)</span>, giving an adjusted difference 4 rather than the complete-case difference 5. If the treatment deficit is 30 and the control deficit is 0, the full means become 44 and 45, reversing the apparent effect. The assignment might be randomized, but outcome availability is not.</p>
+<h2 id="3-identification-alternatives-and-their-costs">3. Identification alternatives and their costs</h2>
+<p>With a known outcome support <span class="math-inline">\(Y\in[L,U]\)</span>, assumption-free mean bounds are <span class="math-inline">\(p\mu_1+(1-p)L\le E[Y]\le p\mu_1+(1-p)U\)</span>. For the 75%-response example on a defensible hypothetical <span class="math-inline">\([0,100]\)</span> scale, the bounds are <span class="math-inline">\([30,55]\)</span>. If earnings genuinely can exceed 100 or be negative, those artificial support bounds do not apply to raw earnings. One might instead bound top-coded or transformed earnings, clearly naming the different estimand.</p>
+<p>Administrative data linkage, randomized intensive tracking, repeated outcome measurements, or credible proxy models can narrow uncertainty but introduce their own measurement and privacy issues. Inverse-probability weights correct MAR under correct response probabilities and positivity; they do not automatically correct MNAR. Multiple imputation drawn from a MAR model carries the MAR assumption into every imputed dataset. Adding twenty imputations does not produce twenty independent sources of identifying information.</p>
+<h2 id="4-practical-reporting-and-robustness">4. Practical reporting and robustness</h2>
+<p>A responsible report separates <em>who was scheduled to be observed</em> from <em>who actually supplied usable data</em>. Present response rates by assignment, geography, cohort, risk score and treatment timing, not just one overall percentage. Compare baseline measures among respondents and nonrespondents, while acknowledging that agreement on observed covariates does not settle unobserved-outcome selection. State whether an outcome is missing, undefined, censored, or recorded as zero. Assess worst-case bounds, principled sensitivity ranges for <span class="math-inline">\(\Delta\)</span>, and the smallest deviation from MAR needed to overturn the substantive conclusion.</p>
+<p>A selection-model or shared-parameter approach can posit a joint model of response and outcomes; a pattern-mixture approach can state alternative distributions for nonresponse. Neither earns empirical credibility solely through convergence or model fit on observed outcomes. When a policy changes migration, mortality, employment, or access to data systems, availability of outcomes is itself potentially post-treatment. Colliders introduced by conditioning on response may create apparent associations even when the treatment is randomized.</p>
+<h2 id="5-solved-exercises-and-counterexamples">5. Solved exercises and counterexamples</h2>
+<p><strong>Exercise A.</strong> At <span class="math-inline">\(p=.6\)</span>, <span class="math-inline">\(\mu_1=20\)</span>, <span class="math-inline">\(\Delta=-5\)</span>, full mean <span class="math-inline">\(20+.4(-5)=18\)</span>. <strong>Exercise B.</strong> If <span class="math-inline">\(Y\in[0,40]\)</span>, <span class="math-inline">\(p=.6\)</span>, respondent mean 20, possible full means lie in <span class="math-inline">\([12,28]\)</span> without additional assumptions. <strong>Exercise C.</strong> A treatment changes participation but not potential wages, yet participant-only mean wages rise. This is compatible with pure compositional selection; the change in observed wages does not by itself identify the effect on offered wages. <strong>Exercise D.</strong> Would randomizing reminder intensity necessarily identify missing wages? Only if reminders change <em>observability</em> without altering underlying earnings and satisfy the intended instrumental assumptions.</p>
+<p><strong>Failure case:</strong> An analyst claims that ten imputation chains plus a nonresponse regression “solve” missing data. If both rely on MAR when nonresponse responds to unseen outcomes, their precision reflects model assumptions rather than recovered information.</p>
+<h2 id="research-sources-neighbors-and-provenance">Research sources, neighbors, and provenance</h2>
+<p>Heckman (1979), <a href="https://ideas.repec.org/a/ecm/emetrp/v47y1979i1p153-61.html" target="_blank" rel="noopener noreferrer">selection bias and outcomes</a>; Lee (2009), <a href="https://doi.org/10.1111/j.1467-937X.2009.00536.x" target="_blank" rel="noopener noreferrer">bounds with treatment-dependent selection</a>. Read <a href="/concepts/survey-attrition/">survey attrition</a>, <a href="/concepts/sample-selection-models/">sample-selection models</a>, <a href="/concepts/partial-identification/">partial identification</a>, <a href="/concepts/inverse-probability-weighting/">inverse-probability weighting</a>, and <a href="/years/2019/">2019 experimental-development chapter</a>.</p>
+<p>All values are synthetic and the illustrative response mechanism is not claimed as an original study’s measured process. Specialist review of identification and empirically plausible sensitivity ranges remains pending.</p>
+<h2 id="6-nonresponse-sensitivity-as-a-family-of-estimands">6. Nonresponse sensitivity as a family of estimands</h2>
+<p>It is useful to draw a <em>tipping-point curve</em>. Set the hypothetical nonrespondent mean difference <span class="math-inline">\(\Delta\)</span> on the horizontal axis and the implied population effect on the vertical axis. The curve is linear for one group, with slope <span class="math-inline">\(1-p\)</span>. Thus when nonresponse is small, moderately different missing outcomes may have limited impact on the mean, but when nonresponse is extensive, the same range of assumptions can dominate the conclusion. For two treatment arms, the effect depends on two sensitivity parameters and their potentially correlated institutional causes. Displaying a two-dimensional grid can be more honest than assuming the same deficit for both groups.</p>
+<p><strong>Solved tipping-point calculation.</strong> In the example with treatment respondent mean 50 and response <span class="math-inline">\(.8\)</span>, and control respondent mean 45 and response <span class="math-inline">\(.9\)</span>, write treatment deficit $a$ and control deficit $b$ relative to respondents. The full mean effect is <span class="math-inline">\(5-.2a+.1b\)</span>. It crosses zero when <span class="math-inline">\(.2a-.1b=5\)</span>. If control nonrespondents resemble respondents (<span class="math-inline">\(b=0\)</span>), treatment nonrespondents need to average 25 less (<span class="math-inline">\(a=25\)</span>) to erase the observed treatment advantage. The calculation says what unobserved difference would be required, not how plausible it is. Substantive evidence about migration, employment or illness is needed to evaluate plausibility.</p>
+<p>The analysis should also distinguish sensitivity to <em>missing covariates</em> from missing outcomes. When a baseline confounder is missing, conditioning on observed covariates may not establish exchangeability. Even if outcome response is MAR conditional on a complete covariate set, missing covariates may require a separate model and additional information. If treatment affects whether the outcome is defined at all—such as a wage among employed people—one may need principal-stratum or bounding estimands rather than impute an undefined wage as zero.</p>
+<p>External follow-up information is especially valuable. A random intensive-contact subsample of nonrespondents can partially validate imputation and reveal how outcome distributions differ, but only if contacted outcomes are measured comparably and intensive contact does not itself affect the measured outcome. Administrative matching is not automatically complete: matchability can be selective, creating a second layer of missingness. Report those selection steps as separate stages of the data-generating process.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/survey-attrition/"><span class="related-tag">RELATED CONCEPT</span><strong>Survey attrition</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/sample-selection-models/"><span class="related-tag">RELATED CONCEPT</span><strong>Sample-selection models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/partial-identification/"><span class="related-tag">RELATED CONCEPT</span><strong>Partial identification</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/inverse-probability-weighting/"><span class="related-tag">RELATED CONCEPT</span><strong>Inverse-probability weighting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2015/"><span class="related-tag">NOBEL YEAR · 2015</span><strong>Consumption, poverty and welfare</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2019/"><span class="related-tag">NOBEL YEAR · 2019</span><strong>Experimental approaches to alleviating global poverty</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-three-mechanisms-and-a-selection-model" class="toc-level-2">1. Three mechanisms and a selection model</a><a href="#2-worked-tipping-point-sensitivity" class="toc-level-2">2. Worked tipping-point sensitivity</a><a href="#3-identification-alternatives-and-their-costs" class="toc-level-2">3. Identification alternatives and their costs</a><a href="#4-practical-reporting-and-robustness" class="toc-level-2">4. Practical reporting and robustness</a><a href="#5-solved-exercises-and-counterexamples" class="toc-level-2">5. Solved exercises and counterexamples</a><a href="#research-sources-neighbors-and-provenance" class="toc-level-2">Research sources, neighbors, and provenance</a><a href="#6-nonresponse-sensitivity-as-a-family-of-estimands" class="toc-level-2">6. Nonresponse sensitivity as a family of estimands</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

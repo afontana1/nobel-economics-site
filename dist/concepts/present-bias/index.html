@@ -1,0 +1,138 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Present bias is a preference pattern in which an immediate outcome receives disproportionately high weight relative to delayed outcomes compared…">
+  <title>Present bias, dynamic inconsistency and commitment | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/quasi-hyperbolic-discounting/">Quasi-hyperbolic discounting</a><a class="sidebar-related" href="/concepts/behavioral-welfare/">Behavioral welfare economics</a><a class="sidebar-related" href="/concepts/choice-architecture/">Choice architecture</a><a class="sidebar-related" href="/concepts/mental-accounting/">Mental accounting</a><a class="sidebar-related" href="/concepts/prospect-theory/">Prospect theory</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Present bias, dynamic inconsistency and commitment</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Present bias, dynamic inconsistency and commitment</h1><p class="article-deck">Definition. Present bias is a preference pattern in which an immediate outcome receives disproportionately high weight relative to delayed outcomes compared…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#time-preferences-as-a-precise-intertemporal-model">Time preferences as a precise intertemporal model</a><a href="#worked-reversal-why-the-same-person-plans-differently">Worked reversal: why the same person plans differently</a><a href="#sophistication-naivety-and-commitment">Sophistication, naivety and commitment</a><a href="#empirical-identification-and-alternative-explanations">Empirical identification and alternative explanations</a><a href="#welfare-and-public-policy">Welfare and public policy</a><a href="#identification-under-risk-and-changing-circumstances">Identification under risk and changing circumstances</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#source-by-claim-map-and-further-reading">Source-by-claim map and further reading</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Present bias is a preference pattern in which an immediate outcome receives disproportionately high weight relative to delayed outcomes compared with the same trade-off viewed entirely from an earlier date. It should not be confused with ordinary impatience: exponential discounting can value the present more than the future while remaining dynamically consistent. Neither observed procrastination nor high borrowing alone establishes present bias; uncertainty, constraints and fluctuating income can produce similar behavior.</p>
+<h2 id="time-preferences-as-a-precise-intertemporal-model">Time preferences as a precise intertemporal model</h2>
+<p>Exponential discounting uses <span class="math-inline">\(U_t=\sum_{k=0}^T\delta^k u(c_{t+k})\)</span>, with <span class="math-inline">\(0&lt;\delta\le1\)</span>. A common quasi-hyperbolic or <span class="math-inline">\(\beta\)</span>–<span class="math-inline">\(\delta\)</span> representation instead assigns special weight to all future periods:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ U_t=u(c_t)+\beta\sum_{k=1}^T\delta^k u(c_{t+k}),\qquad0&lt;\beta\le1.
+\]</div>
+<p>The <span class="math-inline">\(\beta\)</span> factor lowers the weight on every future period from the perspective of the present self; when the future period becomes current, that factor disappears for its instantaneous payoff. With <span class="math-inline">\(\beta&lt;1\)</span>, plans can reverse even if information and opportunities remain unchanged. The representation is an analytically tractable <em>approximation</em> to behavior, not a physiological law about time perception. <a href="https://doi.org/10.1162/003355397555253" target="_blank" rel="noopener noreferrer">Laibson’s 1997 model</a> developed consequences for liquidity and commitment; see also <a href="/concepts/quasi-hyperbolic-discounting/">quasi-hyperbolic discounting</a> and the <a href="/years/2017/">2017 prize chapter</a>.</p>
+<h2 id="worked-reversal-why-the-same-person-plans-differently">Worked reversal: why the same person plans differently</h2>
+<p>At date 0 an agent chooses between receiving $90 at date 1 or $110 at date 2; take <span class="math-inline">\(\beta=0.6\)</span>, <span class="math-inline">\(\delta=0.95\)</span> and linear utility. The date-0 evaluations are <span class="math-inline">\(0.6(0.95)(90)=51.30\)</span> and <span class="math-inline">\(0.6(0.95^2)(110)=59.565\)</span>. Planning at date 0 favors waiting until date 2. At date 1 the first payment is immediate and valued at <span class="math-inline">\(90\)</span>; the later <span class="math-inline">\(110\)</span> is evaluated as <span class="math-inline">\(0.6(0.95)(110)=62.70\)</span>. Thus the date-1 self takes <span class="math-inline">\(90\)</span>. No price or preference parameter changed: the reference date moved, generating <em>dynamic inconsistency</em>.</p>
+<p>An exponential discounter with the same <span class="math-inline">\(\delta\)</span> would compare <span class="math-inline">\(90\)</span> with <span class="math-inline">\(0.95(110)=104.5\)</span> at date 1 and would still wait. The example demonstrates a mathematical mechanism, not an inference that all real choices follow this calibration. The values are synthetic, and linear utility suppresses wealth effects and risk aversion.</p>
+<h2 id="sophistication-naivety-and-commitment">Sophistication, naivety and commitment</h2>
+<p>A <strong>sophisticated</strong> present-biased agent anticipates future reversals and may voluntarily accept a penalty, automatic transfer or illiquid savings vehicle. A <strong>naive</strong> agent mispredicts future patience, so may repeatedly postpone action without purchasing commitment. These types can behave differently in a contract market even with identical <span class="math-inline">\(\beta\)</span> and <span class="math-inline">\(\delta\)</span>. The strength of commitment demand depends on perceived benefit, future shocks, option value of liquidity and the credibility of penalties.</p>
+<p>To illustrate the economics of commitment, suppose the date-0 self values eventual waiting <span class="math-inline">\(8.265\)</span> more than early receipt in date-0 discounted utility (<span class="math-inline">\(59.565-51.30\)</span>). A precommitment device that irrevocably removes the date-1 <span class="math-inline">\(90\)</span> option may preserve the planned outcome, but a fee above <span class="math-inline">\(8.265\)</span> paid in <em>date-0 utility units</em> could eliminate that gain. The dollar threshold cannot be transplanted mechanically to a real contract because fee timing and utility curvature matter. Commitment may harm people who face unpredictable emergencies; an optimal product trades off temptation control with insurance against liquidity shocks.</p>
+<h2 id="empirical-identification-and-alternative-explanations">Empirical identification and alternative explanations</h2>
+<p>Researchers can elicit date-0 plans and observe actual date-1 decisions, vary how long people must wait, and offer costly commitment opportunities. However, a failure to follow plans may reflect new information, unanticipated income shocks, changes in health or changing opportunity costs. Experiments should minimize these explanations, record states and expectations, and distinguish payments that are genuinely immediate from payments subject to identical administrative processing. An observed near-term discount rate greater than a long-term rate is not sufficient if outcomes differ in credibility or transaction costs.</p>
+<p>Structural estimates based on repeated choice tasks must specify utility curvature and expectations; otherwise inferred <span class="math-inline">\(\beta\)</span> can absorb unrelated risk or uncertainty. Market behavior is also selected: people who choose commitment are unlikely to represent every consumer. Credible estimates require appropriate controls, follow-up and measurement of unintended restrictions. A policy that increases automatic saving may simultaneously reduce liquid balances and increase expensive credit use.</p>
+<h2 id="welfare-and-public-policy">Welfare and public policy</h2>
+<p>Whose preferences determine welfare: the long-run planner, the date-1 chooser, or the sequence of selves? There is no automatic answer supplied by the positive model. Some applications privilege an informed long-run objective; others seek choices robust to disagreement among selves. Reversible defaults can help with small administrative barriers but also lock individuals into inappropriate fees or investment risks if opting out is difficult. <a href="/concepts/behavioral-welfare/">Behavioral welfare</a> asks which choices are normatively relevant, and <a href="/concepts/choice-architecture/">choice architecture</a> evaluates how institutions shape opportunities.</p>
+<p>Present bias can be mitigated by reminders, deadlines, automatic enrollment, precommitment contracts or changing choice timing. Each intervention has a different mechanism and therefore needs a different evaluation. A reminder may address forgetfulness, not temptation. Making an option irreversible raises ethical concerns even when the average savings rate rises. Equity matters: people with unstable employment may rationally value flexibility more than those with predictable cash flows.</p>
+<h2 id="identification-under-risk-and-changing-circumstances">Identification under risk and changing circumstances</h2>
+<p>A calendar-based experiment can create apparent reversals even for an exponential discounter when payments due ‘now’ are delivered in cash but later payments require a risky bank transfer. Equalizing transaction costs, delivery mechanisms, trust and information across dates is essential. Researchers should separately measure choices about effort, consumption and money: receiving cash later, taking leisure later and postponing medical treatment may not share one discount parameter. Hyperbolic-looking patterns in aggregate data can also arise from heterogeneous exponential discounters, uncertain mortality or unanticipated liquidity constraints.</p>
+<p>The formal prediction makes a useful falsification exercise. An agent choosing a larger delayed payoff from date 0 but reversing at date 1 should not be classified as present-biased if the interest rate, delivery guarantee or expected income changed between those dates. A policy experiment could elicit a binding date-0 plan with and without an opt-in commitment account, then measure both take-up and realized utility-relevant outcomes. Sophisticated agents may refuse commitment rationally when shocks are frequent; a low commitment take-up rate does not refute present bias. Report the fraction who could make an informed choice, whether the device was reversible, and the costs of locking up liquidity.</p>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>1. Reversal condition.</strong> With date-1 amount $A$ and date-2 amount $B$, derive conditions for a date-0 plan to wait but date-1 temptation to take $A$. <strong>Solution:</strong> date 0 chooses $B$ if <span class="math-inline">\(\delta B&gt;A\)</span>, since <span class="math-inline">\(\beta\delta\)</span> cancels; date 1 chooses $A$ if <span class="math-inline">\(A&gt;\beta\delta B\)</span>. Therefore <span class="math-inline">\(\beta\delta B&lt;A&lt;\delta B\)</span> is the reversal range.</p>
+<p><strong>2. Check the example.</strong> For <span class="math-inline">\(\beta=0.6\)</span>, <span class="math-inline">\(\delta=0.95\)</span>, <span class="math-inline">\(B=110\)</span>, calculate the range. <strong>Solution:</strong> <span class="math-inline">\(62.70&lt;A&lt;104.50\)</span>; <span class="math-inline">\(A=90\)</span> satisfies both inequalities.</p>
+<p><strong>3. Competing interpretation.</strong> A worker delays a course registration after losing income. <strong>Solution:</strong> the delay could be optimal adjustment to a new budget constraint, not evidence of inconsistent discounting. Reconstruct expected resources before assigning a psychological mechanism.</p>
+<h2 id="source-by-claim-map-and-further-reading">Source-by-claim map and further reading</h2>
+<ul>
+<li>Laibson, <a href="https://doi.org/10.1162/003355397555253" target="_blank" rel="noopener noreferrer"><em>Golden Eggs and Hyperbolic Discounting</em> (1997)</a>: liquid versus illiquid assets and time inconsistency.</li>
+<li><a href="/years/2017/">2017 Thaler</a>; <a href="/concepts/mental-accounting/">mental accounting</a>, <a href="/concepts/prospect-theory/">prospect theory</a>, <a href="/concepts/behavioral-economics/">behavioral economics</a>, <a href="/concepts/consumer-welfare/">consumer welfare</a>.</li>
+</ul>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/quasi-hyperbolic-discounting/"><span class="related-tag">RELATED CONCEPT</span><strong>Quasi-hyperbolic discounting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/behavioral-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral welfare economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/choice-architecture/"><span class="related-tag">RELATED CONCEPT</span><strong>Choice architecture</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mental-accounting/"><span class="related-tag">RELATED CONCEPT</span><strong>Mental accounting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#time-preferences-as-a-precise-intertemporal-model" class="toc-level-2">Time preferences as a precise intertemporal model</a><a href="#worked-reversal-why-the-same-person-plans-differently" class="toc-level-2">Worked reversal: why the same person plans differently</a><a href="#sophistication-naivety-and-commitment" class="toc-level-2">Sophistication, naivety and commitment</a><a href="#empirical-identification-and-alternative-explanations" class="toc-level-2">Empirical identification and alternative explanations</a><a href="#welfare-and-public-policy" class="toc-level-2">Welfare and public policy</a><a href="#identification-under-risk-and-changing-circumstances" class="toc-level-2">Identification under risk and changing circumstances</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#source-by-claim-map-and-further-reading" class="toc-level-2">Source-by-claim map and further reading</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

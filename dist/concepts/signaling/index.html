@@ -1,0 +1,178 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="An employer cannot directly observe each applicant&#39;s productive ability; a lender may not know a firm&#39;s default risk; a buyer may not know product durability…">
+  <title>Signaling | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a><a class="sidebar-related" href="/concepts/screening/">Screening</a><a class="sidebar-related" href="/concepts/adverse-selection/">Adverse selection</a><a class="sidebar-related" href="/concepts/education-signaling-and-human-capital/">Education</a><a class="sidebar-related" href="/concepts/incentive-compatibility/">Incentive compatibility</a><a class="sidebar-related" href="/years/2001/">2001 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Signaling</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Signaling: credible information from actions rather than declarations</h1><p class="article-deck">An employer cannot directly observe each applicant&#39;s productive ability; a lender may not know a firm&#39;s default risk; a buyer may not know product durability…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-information-problem">1. The information problem</a><a href="#2-solved-example-a-schooling-as-a-costly-signal">2. Solved example A: schooling as a costly signal</a><a href="#3-solved-example-b-a-quality-warranty-with-type-dependent-costs">3. Solved example B: a quality warranty with type-dependent costs</a><a href="#4-deriving-a-generalized-single-crossing-condition">4. Deriving a generalized single-crossing condition</a><a href="#5-evidence-and-identification-questions">5. Evidence and identification questions</a><a href="#6-exercises-and-complete-solutions">6. Exercises and complete solutions</a><a href="#sources-interpretation-and-provenance">Sources, interpretation and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-information-problem">1. The information problem</h2>
+<p>An employer cannot directly observe each applicant’s productive ability; a lender may not know a firm’s default risk; a buyer may not know product durability. A <strong>signal</strong> is a voluntary observable action chosen by the <em>informed</em> side that may reveal something about a privately known type. It differs from <strong>screening</strong>, where the less-informed party proposes a menu designed to induce type separation. The important issue is <strong>incentive compatibility</strong>, not whether the signal is expensive in absolute terms: types must face sufficiently different costs or rewards of signaling for their choices to separate.</p>
+<p>A basic signaling game has nature draw a sender type <span class="math-inline">\(\theta\)</span>, the sender privately observe it and choose signal $s$, and the receiver observe $s$ and take action $a$. Payoffs depend on <span class="math-inline">\(\theta\)</span>, $s$ and $a$. In a labor-market example, the receiver’s action is a wage offer, the signal is a credential, and the sender incurs the credential’s cost. With signaling, the sender acts <strong>before</strong> the receiver chooses based on the message, so a static <a href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a> is often inadequate for analyzing beliefs off the equilibrium path; one typically studies perfect Bayesian or sequential equilibria.</p>
+<p>A <strong>separating equilibrium</strong> maps different types to different signals, permitting the receiver to infer type on path. A <strong>pooling equilibrium</strong> gives multiple types the same signal and does not reveal their identity in that way. A <strong>semi-separating</strong> equilibrium has some randomized signaling or incomplete revelation. None of these alone says the signal is socially productive.</p>
+<h2 id="2-solved-example-a-schooling-as-a-costly-signal">2. Solved example A: schooling as a costly signal</h2>
+<p>Suppose workers are either high productivity $H$ with output worth 100 or low productivity $L$ with output worth 60. Employers compete and pay expected productivity conditional on observed education $e$. Assume education has <strong>no direct productivity benefit</strong> in this teaching model, but costs differ:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c_H(e)=e/2,\qquad c_L(e)=e,\qquad e\geq0.
+\]</div>
+<p>Propose a separating outcome: type $L$ chooses <span class="math-inline">\(e=0\)</span> and receives wage 60; type $H$ chooses <span class="math-inline">\(e^*=60\)</span> and receives wage 100. To keep the low type from imitating high, we need</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+60-c_L(0)\geq100-c_L(e^*)\quad\Longleftrightarrow\quad e^*\geq40.
+\]</div>
+<p>To induce the high type to choose the credential rather than imitate low, require</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+100-c_H(e^*)\geq60-c_H(0)\quad\Longleftrightarrow\quad e^*\leq80.
+\]</div>
+<p>Therefore a separating candidate satisfies <span class="math-inline">\(40\leq e^*\leq80\)</span>. At <span class="math-inline">\(e^*=60\)</span>, high-type payoff is <span class="math-inline">\(100-30=70\)</span>, exceeding 60 without signaling; low-type payoff from pretending high would be <span class="math-inline">\(100-60=40\)</span>, below the 60 available without schooling. The proposed signals are consistent with these two incentive checks. The complete equilibrium also needs receiver beliefs and wages for <strong>every possible off-path education level</strong>, not only 0 and 60. For example, a specified off-path belief that any other $e$ comes from the low type induces wage 60 elsewhere, preventing profitable deviations in this discretely supported construction (provided competition really implements those wages).</p>
+<p>Different off-path beliefs can support different separating or pooling outcomes. Refinements may rule out some outcomes, but the simple incentive interval alone does not choose a unique <span class="math-inline">\(e^*\)</span>. In the example, education 60 is socially costly and does not produce output; a perfect-information assignment could pay types their true productivities without spending resources on the credential. That <strong>wasteful signaling conclusion is specific to the assumed no-human-capital model</strong>. Real schooling also develops skills, provides networks and signals multiple attributes.</p>
+<h2 id="3-solved-example-b-a-quality-warranty-with-type-dependent-costs">3. Solved example B: a quality warranty with type-dependent costs</h2>
+<p>A durable-goods seller privately knows whether its product is high or low quality. Suppose offering a verifiable warranty increases a buyer’s willingness to pay by 20. Administering and honoring this warranty costs the high-quality seller 10 and the low-quality seller 30, in expected present value. Relative to not offering a warranty, the high type gains <span class="math-inline">\(20-10=10\)</span>; the low type loses <span class="math-inline">\(20-30=-10\)</span>. A warranty can therefore separate these types if buyers believe that only high types choose it and if prices accurately reflect that belief.</p>
+<p>Now suppose the low-quality seller’s expected warranty cost falls to 15. It also gains 5 from offering the warranty; the proposed separation fails because the low type wants to imitate. This is a counterexample to the claim that <em>any</em> costly warranty is informative. Whether a warranty signals quality depends on technology, enforcement, product replacement, consumer attention and the receiver’s beliefs. A credible certification mark with independent testing may be <strong>verification</strong>, not simply a costly self-selected signal.</p>
+<h2 id="4-deriving-a-generalized-single-crossing-condition">4. Deriving a generalized single-crossing condition</h2>
+<p>Let <span class="math-inline">\(w_H&gt;w_L\)</span> be the wages associated with high and low signals, and assume signal cost is <span class="math-inline">\(c_\theta(s)\)</span> with <span class="math-inline">\(s_H&gt;s_L\)</span>. The low type must not prefer the high signal:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w_L-c_L(s_L)\geq w_H-c_L(s_H),
+\]</div>
+<p>or <span class="math-inline">\(w_H-w_L\leq c_L(s_H)-c_L(s_L)\)</span>. The high type must not prefer the low signal:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w_H-c_H(s_H)\geq w_L-c_H(s_L),
+\]</div>
+<p>or <span class="math-inline">\(w_H-w_L\geq c_H(s_H)-c_H(s_L)\)</span>. Together,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+c_H(s_H)-c_H(s_L)\leq w_H-w_L\leq c_L(s_H)-c_L(s_L).
+\]</div>
+<p>Thus separation is possible when the high type has the smaller <strong>incremental</strong> cost of sending the stronger signal. The single-crossing property makes the inequalities consistent. High signal expense by itself is insufficient: if both types pay identical costs, the employer’s high wage generally attracts both. A binding participation option and the receiver’s equilibrium response must also be included in a full game.</p>
+<h2 id="5-evidence-and-identification-questions">5. Evidence and identification questions</h2>
+<p>Spence’s influential 1973 analysis provided a framework for job-market signaling. It did <strong>not</strong> establish that all educational wage premiums are pure signaling. Empirically, education raises productivity through skill formation and may signal ability; these mechanisms can coexist. A study of the return to an additional credential must separate certification effects from knowledge gains, selection, experience and institutional hiring screens. Regression discontinuities at credential thresholds, random variation in certification access, and information experiments can isolate some channels, but each design has assumptions and limited populations.</p>
+<p>A <strong>sheepskin effect</strong>—a wage jump when a degree is completed—can be consistent with certification signaling, but need not prove it: degree completion may also track discrete skill gains or employer eligibility rules. A product warranty can raise demand through <strong>actual insurance and service quality</strong>, even if it conveys no hidden information. Signals can also exclude disadvantaged groups when their costs differ for reasons unrelated to productive type, so welfare and distributional evaluation must ask who bears signaling costs.</p>
+<h2 id="6-exercises-and-complete-solutions">6. Exercises and complete solutions</h2>
+<p><strong>Exercise 1.</strong> In the schooling model let <span class="math-inline">\(c_H(e)=e/4\)</span>, <span class="math-inline">\(c_L(e)=e\)</span>, with the same wage gap 40. Find the separating interval. <strong>Solution:</strong> low IC requires <span class="math-inline">\(e\geq40\)</span>; high IC requires <span class="math-inline">\(e/4\leq40\)</span>, or <span class="math-inline">\(e\leq160\)</span>. Hence <span class="math-inline">\(e\in[40,160]\)</span> can satisfy the two on-path constraints, subject to receiver beliefs and off-path deviations.</p>
+<p><strong>Exercise 2.</strong> A warranty raises price by 15, costs high types 8 and low types 20. Can the high type signal through warranties? <strong>Solution:</strong> high incremental return <span class="math-inline">\(15-8=7&gt;0\)</span>; low incremental return <span class="math-inline">\(15-20=-5&lt;0\)</span>. Yes as an incentive-compatible separating candidate, assuming buyers pay the premium only when the warranty conveys the hypothesized information and all other strategies are checked.</p>
+<p><strong>Exercise 3.</strong> Is a certificate a signal if an independent test perfectly reveals product quality? <strong>Solution:</strong> the action can transmit information, but the mechanism is closer to verifiable disclosure/testing than type-dependent <strong>costly signaling</strong>. The distinction matters for how a low-quality seller might imitate or manipulate the result.</p>
+<h2 id="sources-interpretation-and-provenance">Sources, interpretation and provenance</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Research source</th>
+<th>Limit of verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Education as a market signal under asymmetric information</td>
+<td><a href="https://doi.org/10.2307/1882010" target="_blank" rel="noopener noreferrer">Spence (1973), <em>Job Market Signaling</em>, QJE 87:355–374</a></td>
+<td>Publisher metadata, abstract and research lineage checked; full empirical validation not implied</td>
+</tr>
+<tr>
+<td>2001 prize connection to asymmetric-information economics</td>
+<td><a href="https://www.nobelprize.org/prizes/economic-sciences/2001/summary/" target="_blank" rel="noopener noreferrer">2001 Nobel Prize</a></td>
+<td>Institutional attribution</td>
+</tr>
+<tr>
+<td>Wage intervals and warranty examples</td>
+<td>Explicit pedagogical models constructed above</td>
+<td>Arithmetic independently checkable; figures are <strong>not</strong> wage or warranty observations</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Status:</strong> substantial, unreviewed concept manuscript (8 November 2026). Related: <a href="/concepts/screening/">screening</a> · <a href="/concepts/adverse-selection/">adverse selection</a> · <a href="/concepts/education-signaling-and-human-capital/">education signaling and human capital</a> · <a href="/concepts/incentive-compatibility/">incentive compatibility</a> · <a href="/years/2001/">2001 chapter</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/bayesian-nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Bayesian Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/screening/"><span class="related-tag">RELATED CONCEPT</span><strong>Screening</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/adverse-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Adverse selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/education-signaling-and-human-capital/"><span class="related-tag">RELATED CONCEPT</span><strong>Education</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2001/"><span class="related-tag">NOBEL YEAR · 2001</span><strong>Markets with asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-information-problem" class="toc-level-2">1. The information problem</a><a href="#2-solved-example-a-schooling-as-a-costly-signal" class="toc-level-2">2. Solved example A: schooling as a costly signal</a><a href="#3-solved-example-b-a-quality-warranty-with-type-dependent-costs" class="toc-level-2">3. Solved example B: a quality warranty with type-dependent costs</a><a href="#4-deriving-a-generalized-single-crossing-condition" class="toc-level-2">4. Deriving a generalized single-crossing condition</a><a href="#5-evidence-and-identification-questions" class="toc-level-2">5. Evidence and identification questions</a><a href="#6-exercises-and-complete-solutions" class="toc-level-2">6. Exercises and complete solutions</a><a href="#sources-interpretation-and-provenance" class="toc-level-2">Sources, interpretation and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

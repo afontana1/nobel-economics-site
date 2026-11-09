@@ -1,0 +1,155 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="The golden rule asks which sustainable capital intensity maximizes consumption per effective worker on a steady path. The Ramsey problem asks which feasible…">
+  <title>Golden rule versus Ramsey | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/growth-accounting/">Growth accounting</a><a class="sidebar-related" href="/concepts/golden-rule-capital/">Golden-rule capital</a><a class="sidebar-related" href="/years/2006/">2006 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Golden rule versus Ramsey</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Golden rule versus Ramsey: steady consumption and discounted welfare</h1><p class="article-deck">The golden rule asks which sustainable capital intensity maximizes consumption per effective worker on a steady path. The Ramsey problem asks which feasible…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#two-optimization-questions-not-two-contradictory-theories">Two optimization questions, not two contradictory theories</a><a href="#a-shared-production-framework">A shared production framework</a><a href="#a-ramsey-objective-and-euler-condition">A Ramsey objective and Euler condition</a><a href="#solved-example-1-the-two-steady-state-choices-differ">Solved example 1: the two steady-state choices differ</a><a href="#solved-example-2-a-special-equality-case">Solved example 2: a special equality case</a><a href="#counterexample-and-boundary-conditions">Counterexample and boundary conditions</a><a href="#intergenerational-interpretation">Intergenerational interpretation</a><a href="#measuring-inputs-and-policy-implications">Measuring inputs and policy implications</a><a href="#sources-and-attribution">Sources and attribution</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#editorial-provenance">Editorial provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="two-optimization-questions-not-two-contradictory-theories">Two optimization questions, not two contradictory theories</h2>
+<p>The <strong>golden rule</strong> asks which sustainable capital intensity maximizes consumption per effective worker on a steady path. The <strong>Ramsey</strong> problem asks which feasible path of consumption and capital maximizes an explicitly specified discounted utility objective over time. They typically recommend different long-run capital intensities because saving one more unit today has a current opportunity cost while the future return arrives over many periods. Ramsey’s formulation includes a discount rate and the curvature of utility; the golden-rule steady-consumption condition does not.</p>
+<p>Compare the measured returns discussed in <a href="/concepts/growth-accounting/">growth accounting</a>. The relevant intellectual lineage includes Ramsey’s 1928 optimal-saving analysis, Solow’s 1956 neoclassical accumulation model, Phelps’s 1961 golden rule, and subsequent optimal-growth work including Cass and Koopmans. These results are associated with different articles and should not be attributed to a single prize citation. The <a href="/years/2006/">2006 Nobel chapter</a> addresses Phelps’s research, while <a href="/concepts/golden-rule-capital/">golden-rule capital</a> explains the steady-consumption calculation and Ramsey optimal growth expands the dynamic optimization.</p>
+<h2 id="a-shared-production-framework">A shared production framework</h2>
+<p>Let production per effective worker be <span class="math-inline">\(f(k)\)</span>, with positive diminishing marginal product; let $n$ denote population growth, $g$ labor-efficiency growth, and <span class="math-inline">\(\delta\)</span> depreciation. The effective-worker resource equation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\dot k=f(k)-c-(n+g+\delta)k.
+\]</div>
+<p>Holding $k$ constant, sustainable consumption is <span class="math-inline">\(c^{ss}=f(k)-(n+g+\delta)k\)</span>. Maximizing this with respect to $k$ gives the golden-rule condition</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ f&#x27;(k_{GR})=n+g+\delta.
+\]</div>
+<p>This is a physical tradeoff: extra productive output is set equal to the replacement investment needed to hold capital per effective worker constant. It contains no impatience or direct valuation of the transition.</p>
+<h2 id="a-ramsey-objective-and-euler-condition">A Ramsey objective and Euler condition</h2>
+<p>Consider an infinitely lived representative household with per-capita consumption <span class="math-inline">\(C(t)\)</span>, CRRA utility <span class="math-inline">\(u(C)=(C^{1-\sigma}-1)/(1-\sigma)\)</span> for <span class="math-inline">\(\sigma&gt;0\)</span> and <span class="math-inline">\(\sigma\ne1\)</span> (or <span class="math-inline">\(u(C)=\log C\)</span> at <span class="math-inline">\(\sigma=1\)</span>), and discount rate <span class="math-inline">\(\rho&gt;0\)</span>. Assume standard interior solutions, competitive rental markets and the usual no-Ponzi and transversality restrictions. A canonical Ramsey Euler equation for <em>per-capita</em> consumption is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\dot C}{C}=\frac{1}{\sigma}\big[f&#x27;(k)-\delta-\rho\big].
+\]</div>
+<p>On a balanced-growth path, per-capita consumption grows at the exogenous labor-efficiency rate $g$. Imposing <span class="math-inline">\(\dot C/C=g\)</span> produces the Ramsey modified-golden-rule condition</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ f&#x27;(k_R)=\delta+\rho+\sigma g.
+\]</div>
+<p>Notice that population growth $n$ enters the capital resource requirement but not this Euler equation under the stated household-welfare normalization and market assumptions. Different demographic welfare objectives and intergenerational aggregation rules may change the dynamic conditions. Writing the two expressions side by side shows that the Ramsey condition generally differs from <span class="math-inline">\(f&#x27;(k_{GR})=\delta+n+g\)</span>.</p>
+<h2 id="solved-example-1-the-two-steady-state-choices-differ">Solved example 1: the two steady-state choices differ</h2>
+<p>Take <span class="math-inline">\(f(k)=\sqrt{k}\)</span>, <span class="math-inline">\(n=0.02\)</span>, <span class="math-inline">\(g=0\)</span>, <span class="math-inline">\(\delta=0.05\)</span>, <span class="math-inline">\(\rho=0.04\)</span>, and <span class="math-inline">\(\sigma=2\)</span>. The golden-rule marginal product is <span class="math-inline">\(n+g+\delta=0.07\)</span>. Since <span class="math-inline">\(f&#x27;=1/(2\sqrt{k})\)</span>, <span class="math-inline">\(k_{GR}=(0.5/0.07)^2\approx51.02\)</span>. The Ramsey required marginal product is <span class="math-inline">\(\delta+\rho+\sigma g=0.09\)</span>, implying <span class="math-inline">\(k_R=(0.5/0.09)^2\approx30.86\)</span>. Because marginal product declines with $k$, the Ramsey stock is lower. Golden-rule steady consumption is approximately <span class="math-inline">\(\sqrt{51.02}-0.07(51.02)=3.5714\)</span>; Ramsey’s steady consumption is <span class="math-inline">\(\sqrt{30.86}-0.07(30.86)\approx3.3951\)</span>. The fact that the Ramsey path may generate <em>lower eventual consumption</em> is compatible with its higher discounted lifetime utility under the specified assumptions.</p>
+<h2 id="solved-example-2-a-special-equality-case">Solved example 2: a special equality case</h2>
+<p>If labor-efficiency growth is zero and <span class="math-inline">\(n=\rho=0.03\)</span>, with depreciation <span class="math-inline">\(\delta=0.05\)</span>, then both rules require <span class="math-inline">\(f&#x27;(k)=0.08\)</span> regardless of <span class="math-inline">\(\sigma\)</span>. With <span class="math-inline">\(f(k)=\sqrt{k}\)</span>, both yield <span class="math-inline">\(k=(0.5/0.08)^2=39.0625\)</span>. In the more general balanced-growth algebra, equality of the two steady-state targets requires <span class="math-inline">\(n+g=\rho+\sigma g\)</span>, or <span class="math-inline">\(\rho=n+(1-\sigma)g\)</span>. That is a particular parameter restriction, not a deep equivalence of welfare objectives.</p>
+<h2 id="counterexample-and-boundary-conditions">Counterexample and boundary conditions</h2>
+<p>Suppose policymakers observe that capital per effective worker is below the golden-rule level. It does not follow that forcing current households to save enough to reach that stock rapidly will improve their welfare. A family whose consumption is near subsistence may value a small current unit much more highly than an extra unit far in the future. Ramsey preferences give a formal weight to the time profile; distributional and ethical questions remain even with a representative household. The social value of future generations can be represented in different ways, which changes the answer.</p>
+<p>One must also check whether an interior solution and balanced-growth path exist. Borrowing constraints, irreversible investment, multiple types of capital, government debt, environmental constraints, market power, and uncertain returns invalidate simple textbook shortcuts. Neither formula alone decides whether a country’s observed investment rate is above or below its social optimum. In an open economy, domestic capital can be financed from abroad; national saving is not equal to domestic capital formation period by period.</p>
+<h2 id="intergenerational-interpretation">Intergenerational interpretation</h2>
+<p>The Ramsey objective typically places utility from later dates at a smaller present weight through positive time discounting. There is no single ethically mandatory discount rate, and the distinction between social time preference and market investment returns becomes especially important for very long-lived projects. A golden-rule comparison can illuminate sustainable physical possibilities while remaining silent about how to weigh present poverty against future prosperity. Researchers should therefore state the welfare criterion before labeling any allocation over- or under-accumulated.</p>
+<h2 id="measuring-inputs-and-policy-implications">Measuring inputs and policy implications</h2>
+<p>Estimating a marginal <em>social</em> product requires prices, depreciation and production elasticities, none of which is observed without modeling assumptions. Aggregate capital may include buildings, machines, software and intangible assets with very different economic lives. Estimating <span class="math-inline">\(\rho\)</span> and <span class="math-inline">\(\sigma\)</span> from consumer behavior is also difficult; interest rates reflect risk, liquidity, taxation and institutional conditions. The representative-agent Ramsey equation cannot reproduce all heterogeneous household saving patterns.</p>
+<p>Pension policy, capital taxation, infrastructure investment and public debt can change accumulation and intergenerational allocation. Their welfare appraisal should evaluate the whole transition, including financing, risks and who receives capital income. A mechanically higher long-run consumption level does not demonstrate that every generation benefits. Ramsey planning itself is not beyond criticism: welfare weights, discounting and intergenerational ethics are explicit normative assumptions.</p>
+<h2 id="sources-and-attribution">Sources and attribution</h2>
+<ul>
+<li><a href="https://doi.org/10.2307/2224098" target="_blank" rel="noopener noreferrer">Ramsey (1928), <em>A Mathematical Theory of Saving</em></a>: foundations of intertemporal optimal saving.</li>
+<li><a href="https://www.jstor.org/stable/1812790" target="_blank" rel="noopener noreferrer">Phelps (1961), <em>The Golden Rule of Accumulation</em></a>: steady-consumption accumulation benchmark.</li>
+<li><a href="https://doi.org/10.2307/1884513" target="_blank" rel="noopener noreferrer">Solow (1956), <em>A Contribution to the Theory of Economic Growth</em></a>: aggregate capital accumulation in neoclassical growth.</li>
+<li><a href="https://doi.org/10.1111/ecoj.12229" target="_blank" rel="noopener noreferrer">Attanasio (2015), <em>Frank Ramsey’s A Mathematical Theory of Saving</em></a>: modern scholarly interpretation of Ramsey’s lineage, not an original 1928 result.</li>
+</ul>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> With <span class="math-inline">\(n=0.01\)</span>, <span class="math-inline">\(g=0\)</span>, <span class="math-inline">\(\delta=0.06\)</span>, and <span class="math-inline">\(\rho=0.04\)</span>, what marginal products characterize the two steady states? <strong>Solution:</strong> golden rule <span class="math-inline">\(0.01+0.06=0.07\)</span>; Ramsey <span class="math-inline">\(0.04+0.06=0.10\)</span>.</p>
+<p><strong>Exercise 2.</strong> Holding <span class="math-inline">\(n,g,\delta\)</span> fixed, if <span class="math-inline">\(\rho\)</span> rises, what happens to Ramsey <span class="math-inline">\(k_R\)</span> for a strictly concave technology? <strong>Solution:</strong> the target marginal product rises, so capital intensity falls as long as the interior solution exists.</p>
+<p><strong>Exercise 3.</strong> Does a larger <span class="math-inline">\(c^{ss}(k_{GR})\)</span> imply a greater utility for every household today? <strong>Solution:</strong> no. The path requires transitional resource sacrifices, households differ, and the golden rule does not specify time preferences or distributional weights.</p>
+<h2 id="editorial-provenance">Editorial provenance</h2>
+<p>This is an <strong>unreviewed teaching manuscript</strong>. The Euler equation depends on canonical household and market assumptions; all parameters are synthetic. Full proof of dynamic optimality requires conditions beyond the steady-state identities reported here.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/growth-accounting/"><span class="related-tag">RELATED CONCEPT</span><strong>Growth accounting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/golden-rule-capital/"><span class="related-tag">RELATED CONCEPT</span><strong>Golden-rule capital</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2006/"><span class="related-tag">NOBEL YEAR · 2006</span><strong>Intertemporal tradeoffs in macroeconomic policy</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#two-optimization-questions-not-two-contradictory-theories" class="toc-level-2">Two optimization questions, not two contradictory theories</a><a href="#a-shared-production-framework" class="toc-level-2">A shared production framework</a><a href="#a-ramsey-objective-and-euler-condition" class="toc-level-2">A Ramsey objective and Euler condition</a><a href="#solved-example-1-the-two-steady-state-choices-differ" class="toc-level-2">Solved example 1: the two steady-state choices differ</a><a href="#solved-example-2-a-special-equality-case" class="toc-level-2">Solved example 2: a special equality case</a><a href="#counterexample-and-boundary-conditions" class="toc-level-2">Counterexample and boundary conditions</a><a href="#intergenerational-interpretation" class="toc-level-2">Intergenerational interpretation</a><a href="#measuring-inputs-and-policy-implications" class="toc-level-2">Measuring inputs and policy implications</a><a href="#sources-and-attribution" class="toc-level-2">Sources and attribution</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#editorial-provenance" class="toc-level-2">Editorial provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

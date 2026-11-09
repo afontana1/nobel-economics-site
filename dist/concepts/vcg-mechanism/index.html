@@ -1,0 +1,182 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="When a public authority or auctioneer must allocate scarce goods, each participant may know its own valuation better than the designer does. A…">
+  <title>VCG mechanism | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/combinatorial-auctions/">Combinatorial auctions</a><a class="sidebar-related" href="/concepts/mechanism-design/">Mechanism design</a><a class="sidebar-related" href="/concepts/revelation-principle/">Revelation principle</a><a class="sidebar-related" href="/concepts/incentive-compatibility/">Incentive compatibility</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>VCG mechanism</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>VCG mechanism: truthfulness through externality payments</h1><p class="article-deck">When a public authority or auctioneer must allocate scarce goods, each participant may know its own valuation better than the designer does. A…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-design-problem-and-its-assumptions">1. The design problem and its assumptions</a><a href="#2-derivation-why-truthful-reporting-is-dominant">2. Derivation: why truthful reporting is dominant</a><a href="#3-solved-example-a-the-second-price-sealed-bid-auction">3. Solved example A: the second-price sealed-bid auction</a><a href="#4-solved-example-b-a-public-project-and-a-budget-deficit">4. Solved example B: a public project and a budget deficit</a><a href="#5-conditions-and-limitations-that-matter-in-practice">5. Conditions and limitations that matter in practice</a><a href="#6-exercises-and-verified-solutions">6. Exercises and verified solutions</a><a href="#attribution-and-source-by-claim-map">Attribution and source-by-claim map</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-design-problem-and-its-assumptions">1. The design problem and its assumptions</h2>
+<p>When a public authority or auctioneer must allocate scarce goods, each participant may know its own valuation better than the designer does. A <strong>Vickrey–Clarke–Groves (VCG)</strong> mechanism chooses an allocation maximizing the sum of <em>reported</em> quasilinear values and charges transfers chosen so that truthful reporting is a <strong>weakly dominant strategy</strong> under the model’s assumptions. Its defining trick is to make an individual’s payoff equal to aggregate surplus, apart from a term unaffected by their own report.</p>
+<p>Set $N$ of agents, feasible alternatives <span class="math-inline">\(x\in X\)</span>, and private valuation <span class="math-inline">\(v_i(x)\)</span> measured in transferable money units. An agent’s quasilinear utility is <span class="math-inline">\(v_i(x)-p_i\)</span> if <span class="math-inline">\(p_i\)</span> is a payment <strong>by</strong> that agent. Reports are <span class="math-inline">\(\hat v_i\)</span>. The mechanism selects</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x^*(\hat v)\in\arg\max_{x\in X}\sum_{j\in N}\hat v_j(x).
+\]</div>
+<p>For Clarke <strong>pivot</strong> payments, agent $i$ pays the difference between maximal welfare others could achieve without $i$ and the actual welfare obtained by others in the chosen allocation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_i(\hat v)=\max_{x\in X_{-i}}\sum_{j\ne i}\hat v_j(x)-\sum_{j\ne i}\hat v_j(x^*(\hat v)).
+\]</div>
+<p>The definition of <span class="math-inline">\(X_{-i}\)</span> must specify the feasible alternatives when agent $i$ is absent; agents other than $i$, including a government cost account where applicable, must be represented consistently. In a conventional private-goods allocation, it is common to use the same alternatives with agent $i$'s allocation forced to be empty. Public-project calculations below instead explicitly include project cost as a fixed social cost so the accounting is unambiguous.</p>
+<p>The broader Groves class permits other payment terms <span class="math-inline">\(h_i(\hat v_{-i})\)</span> depending only on other agents’ reports. Pivot payments are one useful selection, not the only truthful transfer rule.</p>
+<h2 id="2-derivation-why-truthful-reporting-is-dominant">2. Derivation: why truthful reporting is dominant</h2>
+<p>Hold the reports of everyone except $i$ fixed, and let the true type of agent $i$ be <span class="math-inline">\(v_i\)</span>. Under a Groves transfer <span class="math-inline">\(p_i=h_i(\hat v_{-i})-\sum_{j\ne i}\hat v_j(x^*)\)</span>, the agent’s realized utility is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+u_i&amp;=v_i(x^*)-p_i\\
+&amp;=v_i(x^*)+\sum_{j\ne i}\hat v_j(x^*)-h_i(\hat v_{-i}).
+\end{aligned}
+\]</div>
+<p>The final term cannot be changed by $i$'s report. If it reports <span class="math-inline">\(v_i\)</span> truthfully, the allocation rule selects an <span class="math-inline">\(x^*\)</span> that maximizes precisely the variable part of this utility, <span class="math-inline">\(v_i(x)+\sum_{j\ne i}\hat v_j(x)\)</span>, over feasible $x$. Any misreport can only select an alternative with weakly lower true utility. Thus truthfulness is <strong>weakly dominant</strong> regardless of what others report. The argument requires that the designer can maximize the reported objective, that reported types cover actual valuations in the relevant domain, and that utility is quasilinear. It is not a blanket guarantee against collusion, false identities, budget constraints, or externalities omitted from valuations.</p>
+<h2 id="3-solved-example-a-the-second-price-sealed-bid-auction">3. Solved example A: the second-price sealed-bid auction</h2>
+<p>One item is available to three bidders with private values <span class="math-inline">\(v_1=100\)</span>, <span class="math-inline">\(v_2=80\)</span>, <span class="math-inline">\(v_3=50\)</span>; each bidder wants at most one item, and the item has zero seller cost. The efficient assignment goes to bidder 1. Without bidder 1, the other bidders can obtain maximum welfare 80 by giving the item to bidder 2; with bidder 1 present, the other bidders get zero value. The pivot payment is <strong>80</strong>. Bidder 1’s utility is <span class="math-inline">\(100-80=20\)</span>. Losers pay zero because their presence does not reduce the maximal surplus attainable by others under this allocation.</p>
+<p>If bidder 1 reports 120 instead of 100, they still win and pay 80, gaining nothing. If they report 70, bidder 2 wins, so bidder 1 gets zero rather than 20. This illustrates why paying the <strong>second-highest bid</strong>, rather than one’s own, eliminates the basic first-price incentive to shade in a conventional private-value single-item setting. Truth-telling is weakly, not strictly, dominant: various false bids may lead to exactly the same outcome and payment.</p>
+<h2 id="4-solved-example-b-a-public-project-and-a-budget-deficit">4. Solved example B: a public project and a budget deficit</h2>
+<p>A project costs the authority <span class="math-inline">\(100\)</span> and would generate private benefits <span class="math-inline">\((v_1,v_2,v_3)=(70,50,20)\)</span>. The efficient decision is to build because total benefit is <span class="math-inline">\(140&gt;100\)</span>. Include the project cost in social welfare: <span class="math-inline">\(W(x)=x(v_1+v_2+v_3-100)\)</span> with <span class="math-inline">\(x\in\{0,1\}\)</span>. The pivot charge to each citizen compares the welfare of <strong>other citizens net of the project’s cost</strong> with and without that citizen’s participation.</p>
+<p>Without citizen 1, benefits from citizens 2 and 3 total 70, less than cost 100; the optimal decision is not to build, giving others welfare zero. When the project is built in citizen 1’s presence, those others plus the project-cost account have welfare <span class="math-inline">\(50+20-100=-30\)</span>. Thus <span class="math-inline">\(p_1=0-(-30)=30\)</span>.</p>
+<p>Without citizen 2, total remaining benefits equal 90 and project welfare is negative, so optimal other-agent welfare is zero. Under the chosen build outcome, others plus cost account have <span class="math-inline">\(70+20-100=-10\)</span>, hence <span class="math-inline">\(p_2=10\)</span>. Without citizen 3, the two remaining values sum to 120, already enough to build; other welfare is 20 with or without citizen 3, so <span class="math-inline">\(p_3=0\)</span>. The authority collects <strong><span class="math-inline">\(40\)</span></strong>, only part of the <span class="math-inline">\(100\)</span> construction cost; <strong><span class="math-inline">\(60\)</span> of external finance is needed</strong> if the authority must pay the contractor. The pivot calculation does not demonstrate fiscal self-financing.</p>
+<p>Citizen 1’s net utility is <span class="math-inline">\(70-30=40\)</span>, citizen 2’s is <span class="math-inline">\(50-10=40\)</span>, and citizen 3’s is 20. All are nonnegative here. The aggregate fiscal deficit is a property of this teaching instance, not proof that every VCG mechanism has a deficit. Payment balance depends on the domain, outside options and feasible transfers.</p>
+<h2 id="5-conditions-and-limitations-that-matter-in-practice">5. Conditions and limitations that matter in practice</h2>
+<p><strong>Efficiency versus budget balance:</strong> VCG implements welfare maximization among the modeled alternatives under truthful reports, but the payment rule generally does not ensure revenues equal costs or seller requirements. Some settings have surplus revenue; others create deficits. Mechanism design seeks tradeoffs across efficiency, incentives, participation and financial feasibility.</p>
+<p><strong>Collusion and false names:</strong> The dominant-strategy proof compares <em>one agent’s unilateral misreport</em> holding others’ reports fixed. It does not rule out coordinated deviations by groups or bidding through multiple identities. In auctions with complementarities, VCG payments can be vulnerable to manipulation and can create outcomes outside the core; <a href="/concepts/combinatorial-auctions/">combinatorial auctions</a> compares alternative payment designs.</p>
+<p><strong>Externalities and distribution:</strong> If an allocation affects unreported third parties, optimizing summed submitted valuations does not necessarily maximize <em>social</em> welfare. If a bidder has a binding budget, can default on payments, or values losing rivals’ allocations, quasilinearity and private-value assumptions may fail. Implementing exact welfare maximization can be computationally difficult with many packages.</p>
+<p><strong>Empirical evaluation:</strong> Researchers can measure allocation, revenue, bidding costs, participant entry, bid shading and outcomes under alternative payment rules. Observed truthfulness is hard to identify from bids alone because true valuations are private. Laboratory experiments can vary rules while keeping assigned values known, but real auctions include learning, common values, financing constraints and legal restrictions. Robustness and distribution matter as much as formal incentive claims.</p>
+<h2 id="6-exercises-and-verified-solutions">6. Exercises and verified solutions</h2>
+<p><strong>Exercise 1.</strong> In the one-item auction, replace the losing values 80 and 50 with 95 and 60. What does bidder 1 pay when their value remains 100? <strong>Solution:</strong> 95, the value of the best alternative bidder. Their utility is 5. If their actual value were 90, the highest-valued bidder would instead be the bidder with value 95, and truthful bidding makes the 90-valued bidder lose and pay zero.</p>
+<p><strong>Exercise 2.</strong> In the public project example, remove citizen 3 before deciding, but keep citizens 1 and 2. Does the efficient project proceed? <strong>Solution:</strong> yes: <span class="math-inline">\(70+50-100=20&gt;0\)</span>. That is why citizen 3’s pivot charge is zero in the original example; this answer does not imply citizen 3 places no value on the project.</p>
+<p><strong>Exercise 3.</strong> Explain in one equation why a bidder cannot profit from a unilateral misreport under the Groves rule. <strong>Solution:</strong> their payoff equals <span class="math-inline">\(v_i(x^*)+\sum_{j\ne i}\hat v_j(x^*)-h_i(\hat v_{-i})\)</span>, and truthful reporting causes <span class="math-inline">\(x^*\)</span> to maximize the first two terms. <span class="math-inline">\(h_i\)</span> does not depend on their report, so no misreport produces a strict improvement.</p>
+<h2 id="attribution-and-source-by-claim-map">Attribution and source-by-claim map</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Foundational reading</th>
+<th>Evidence scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Second-price single-item incentive idea</td>
+<td><a href="https://doi.org/10.1111/j.1540-6261.1961.tb02789.x" target="_blank" rel="noopener noreferrer">Vickrey (1961), <em>The Journal of Finance</em> 16:8–37</a></td>
+<td>Publisher bibliographic record verified</td>
+</tr>
+<tr>
+<td>Public-goods incentive transfers</td>
+<td><a href="https://doi.org/10.1007/BF01726210" target="_blank" rel="noopener noreferrer">Clarke (1971), <em>Public Choice</em> 11:17–33</a></td>
+<td>Publisher record verified</td>
+</tr>
+<tr>
+<td>General Groves-family transfers</td>
+<td>Groves (1973), <em>Incentives in Teams</em>, <em>Econometrica</em> 41:617–631</td>
+<td>Bibliographic attribution; full article proof not independently audited</td>
+</tr>
+<tr>
+<td>Single-item and public-project pivot numerics</td>
+<td>Synthetic models in this article</td>
+<td>Recalculated by release checker; not historical auction statistics</td>
+</tr>
+<tr>
+<td>Broader mechanism-design context</td>
+<td><a href="https://www.nobelprize.org/prizes/economic-sciences/2007/summary/" target="_blank" rel="noopener noreferrer">2007 Nobel Prize</a></td>
+<td>Institutional context</td>
+</tr>
+</tbody>
+</table>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/combinatorial-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Combinatorial auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mechanism-design/"><span class="related-tag">RELATED CONCEPT</span><strong>Mechanism design</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/revelation-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Revelation principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/incentive-compatibility/"><span class="related-tag">RELATED CONCEPT</span><strong>Incentive compatibility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-design-problem-and-its-assumptions" class="toc-level-2">1. The design problem and its assumptions</a><a href="#2-derivation-why-truthful-reporting-is-dominant" class="toc-level-2">2. Derivation: why truthful reporting is dominant</a><a href="#3-solved-example-a-the-second-price-sealed-bid-auction" class="toc-level-2">3. Solved example A: the second-price sealed-bid auction</a><a href="#4-solved-example-b-a-public-project-and-a-budget-deficit" class="toc-level-2">4. Solved example B: a public project and a budget deficit</a><a href="#5-conditions-and-limitations-that-matter-in-practice" class="toc-level-2">5. Conditions and limitations that matter in practice</a><a href="#6-exercises-and-verified-solutions" class="toc-level-2">6. Exercises and verified solutions</a><a href="#attribution-and-source-by-claim-map" class="toc-level-2">Attribution and source-by-claim map</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

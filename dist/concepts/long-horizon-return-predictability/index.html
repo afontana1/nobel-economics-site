@@ -1,0 +1,152 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Question. Can a valuation ratio observed today help forecast the cumulative return earned over several years? Return predictability concerns conditional…">
+  <title>Long-horizon return predictability | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/efficient-markets-hypothesis/">Efficient markets</a><a class="sidebar-related" href="/concepts/joint-hypothesis-problem/">The joint-hypothesis problem in tests of market efficiency</a><a class="sidebar-related" href="/concepts/present-value-asset-pricing/">Present-value asset pricing</a><a class="sidebar-related" href="/concepts/excess-volatility/">Excess volatility</a><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Long-horizon return predictability</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Long-horizon return predictability: present-value identities and statistical inference</h1><p class="article-deck">Question. Can a valuation ratio observed today help forecast the cumulative return earned over several years? Return predictability concerns conditional…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-set-up-a-correctly-timed-forecast">1. Set up a correctly timed forecast</a><a href="#2-derive-the-economic-present-value-restriction">2. Derive the economic present-value restriction</a><a href="#3-two-worked-calculations-and-the-distinction-between-them">3. Two worked calculations, and the distinction between them</a><a href="#4-why-long-horizons-invite-misleading-significance">4. Why long horizons invite misleading significance</a><a href="#5-interpretation-identification-and-empirical-research">5. Interpretation, identification and empirical research</a><a href="#6-solved-exercises-and-research-checks">6. Solved exercises and research checks</a><a href="#sources-boundaries-and-connections">Sources, boundaries, and connections</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Question.</strong> Can a valuation ratio observed today help forecast the cumulative return earned over several years? Return predictability concerns conditional expected returns, not a guarantee that prices will fall, the ability to time a particular crash, or a trading strategy net of costs. The horizon matters: a statistically detectable relationship over ten years can provide little information about next month’s price direction. The seminal Campbell–Shiller research connects forecastable returns to a present-value accounting restriction. The Nobel 2013 contribution of Fama, Hansen and Shiller reflects different but complementary approaches to testing prices and expected returns.</p>
+<h2 id="1-set-up-a-correctly-timed-forecast">1. Set up a correctly timed forecast</h2>
+<p>Let <span class="math-inline">\(P_t\)</span> be the ex-dividend price and <span class="math-inline">\(D_{t+1}\)</span> the dividend paid between dates $t$ and <span class="math-inline">\(t+1\)</span>. The gross realized return is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R_{t+1}=\frac{P_{t+1}+D_{t+1}}{P_t},\qquad r_{t+1}=\log R_{t+1}.
+\]</div>
+<p>A one-year predictive regression might be <span class="math-inline">\(r_{t+1}=a+b x_t+\varepsilon_{t+1}\)</span>, where <span class="math-inline">\(x_t=\log(P_t/D_t)\)</span> is observable at date $t$ and the estimated error is a future innovation. Forecasting <em>cumulative</em> log returns requires defining the target explicitly:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+r_{t,t+h}=\sum_{j=1}^{h} r_{t+j}=a_h+b_h x_t+u_{t,t+h}.
+\]</div>
+<p>An $h$-year sum is not an annualized arithmetic return. The annualized geometric gross return is <span class="math-inline">\(\exp(r_{t,t+h}/h)\)</span>. If forecasts are formed monthly for five-year outcomes, adjacent dependent variables share 59 months of returns, producing strongly autocorrelated regression errors even if monthly unexpected returns themselves are independent. An ordinary IID t-test is not valid. Horizon-specific HAC methods, a carefully justified block bootstrap, or simulation under a fitted persistent-regressor model address parts of the problem, but do not automatically resolve small-sample bias.</p>
+<h2 id="2-derive-the-economic-present-value-restriction">2. Derive the economic present-value restriction</h2>
+<p>Write <span class="math-inline">\(p_t=\log P_t\)</span>, <span class="math-inline">\(d_t=\log D_t\)</span> and <span class="math-inline">\(x_t=p_t-d_t\)</span>. A first-order log-linearization of the exact gross-return identity around a representative price-dividend ratio gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+r_{t+1}\simeq\kappa+\rho x_{t+1}+\Delta d_{t+1}-x_t,
+\]</div>
+<p>where <span class="math-inline">\(0&lt;\rho&lt;1\)</span> is determined by the chosen linearization point. Rearranging, taking expectations conditional on time-$t$ information, and recursively substituting yields</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_t\simeq\frac{\kappa}{1-\rho}
++E_t\sum_{j=1}^{\infty}\rho^{j-1}
+\left(\Delta d_{t+j}-r_{t+j}\right)
++\lim_{J\to\infty}\rho^J E_t x_{t+J}.
+\]</div>
+<p>The final term disappears only under an appropriate transversality/no-explosive-bubble restriction. This is not an unrestricted identity that proves price efficiency or that all valuation variation must forecast returns. It says that a high price relative to dividends must be reconciled with expected dividend growth, expected future returns, or a non-negligible terminal component. A <em>negative</em> coefficient of the log price-dividend ratio in a return forecast is compatible with variation in expected discount rates. By contrast, it does not alone establish mispricing.</p>
+<h2 id="3-two-worked-calculations-and-the-distinction-between-them">3. Two worked calculations, and the distinction between them</h2>
+<p><strong>Worked case A — returns are compounded, not added.</strong> A synthetic investment grows 10% in year one and falls 5% in year two. Its two-year gross return is <span class="math-inline">\(1.10\times0.95=1.045\)</span>, so its total return is 4.5% and its annualized geometric return is <span class="math-inline">\(\sqrt{1.045}-1\simeq2.225\%\)</span>. Adding 10 and -5 to announce a 5% investment return would be wrong. In log form, <span class="math-inline">\(\log(1.10)+\log(0.95)=\log(1.045)\)</span> exactly.</p>
+<p><strong>Worked case B — a <em>conditional forecast</em>, not a realized outcome.</strong> Suppose an invented one-year regression estimates <span class="math-inline">\(\widehat E_t[r_{t+1}]=0.08-0.03x_t\)</span>. At <span class="math-inline">\(x_t=1.5\)</span>, predicted log return is <span class="math-inline">\(0.035\)</span> or a predicted gross return of <span class="math-inline">\(e^{0.035}\simeq1.03562\)</span>. At <span class="math-inline">\(x_t=2\)</span>, predicted log return is 0.02. The <em>difference</em> in forecasts is 1.5 log percentage points, not a deterministic trading gain. Neither standard errors nor transaction costs have been specified, and the regression can change across samples.</p>
+<p><strong>Counterexample — dividend growth rather than returns.</strong> Assume an economy in which <span class="math-inline">\(r_{t+j}\)</span> is conditionally constant but expected future dividends vary. The present-value relation permits variation in <span class="math-inline">\(x_t\)</span> even though return predictability is absent. Therefore observing a fluctuating price-dividend ratio does not logically imply profitable return timing. Cochrane’s analysis emphasizes that testing the joint system of return and dividend forecasts can be more informative than an isolated single regression, conditional on the maintained linearization and sampling assumptions.</p>
+<h2 id="4-why-long-horizons-invite-misleading-significance">4. Why long horizons invite misleading significance</h2>
+<p>Valuation ratios are highly persistent: a stylized <span class="math-inline">\(x_{t+1}=\mu+\phi(x_t-\mu)+v_{t+1}\)</span> can have <span class="math-inline">\(\phi\)</span> close to one. When <span class="math-inline">\(v_{t+1}\)</span> covaries with the return innovation <span class="math-inline">\(\varepsilon_{t+1}\)</span>, OLS coefficient estimates may be biased in finite samples. This problem can persist even when HAC standard errors address overlap. A five-year forecasting regression estimated on forty years of annual data has at most eight nonoverlapping five-year blocks, so a hundred overlapping observations should never be described as a hundred independent five-year experiments. The exact effective sample size depends on the error process and conditioning information.</p>
+<p>Horizon comparisons also create data-mining opportunities: selecting the highest <span class="math-inline">\(R^2\)</span> among many sample starts, valuation ratios, and horizons overstates evidence unless this search is incorporated in inference. Out-of-sample evaluation must define an expanding or rolling training window, prevent publication-date leakage and survivorship bias, and compare forecast losses with an appropriate benchmark. A small positive in-sample coefficient is not an investable arbitrage. Investor turnover, taxes, short-sale limits and estimation uncertainty can dominate a modest signal.</p>
+<h2 id="5-interpretation-identification-and-empirical-research">5. Interpretation, identification and empirical research</h2>
+<p>The Campbell–Shiller 1988 papers examine restrictions from present-value models; they are not experiments that randomly manipulate valuations. A predictive relation is therefore compatible with risk-premium variation, behavioral expectations, changing dividends, and model approximation errors. Cochrane’s 2008 discussion clarifies the econometric tension between weak direct return forecasts and the absence of corresponding dividend-growth predictability. There is no universal test that identifies one economic channel from a single predictive coefficient.</p>
+<p>More recent replication should report the return definition (real versus nominal, excess versus total), valuation denominator, vintage availability, sample endpoints, corporate-action adjustments, sensitivity to crises and endpoint changes, and uncertainty that accounts for overlapping observations. Forecastability under a chosen information set is not equivalent to a violation of the <a href="/concepts/efficient-markets-hypothesis/">efficient-markets hypothesis</a>. The null always depends on a conditional model of expected returns; this is the <a href="/concepts/joint-hypothesis-problem/">joint-hypothesis problem</a>.</p>
+<h2 id="6-solved-exercises-and-research-checks">6. Solved exercises and research checks</h2>
+<p><strong>Exercise 1.</strong> A synthetic 3-year investment earns +8%, -3% and +6%. Calculate its total and geometric average returns. <strong>Solution:</strong> <span class="math-inline">\(1.08\times0.97\times1.06=1.110456\)</span>, a total return of 11.0456%. The annualized return is <span class="math-inline">\(1.110456^{1/3}-1\)</span>, approximately 3.56%, not the arithmetic average 3.67%.</p>
+<p><strong>Exercise 2.</strong> A model forecasts annual log returns <span class="math-inline">\(0.05\)</span> and <span class="math-inline">\(0.07\)</span> for the next two periods. Is the two-year expected simple return exactly 12%? <strong>Solution:</strong> The sum 0.12 is a forecast of two-year log return only if the stated conditional expectations are correctly aggregated; <span class="math-inline">\(e^{0.12}-1\simeq12.75\%\)</span> is the simple return corresponding to 0.12 realized log return. Moreover, <span class="math-inline">\(E[e^{r_1+r_2}]\ne e^{E[r_1+r_2]}\)</span> generally, so 12.75% is not automatically the expected two-year simple return.</p>
+<p><strong>Exercise 3.</strong> A study uses monthly start dates and 60-month cumulative outcomes. Why are conventional IID standard errors suspect? <strong>Solution:</strong> Consecutive outcomes share 59 underlying monthly returns. Under independent one-month surprises, the overlapping return component alone induces a moving-average dependence structure; realistic persistent expected returns complicate it further. Robust inference must acknowledge this dependence and the persistence of the forecasting regressor.</p>
+<h2 id="sources-boundaries-and-connections">Sources, boundaries, and connections</h2>
+<ul>
+<li>Campbell and Shiller (1988), <a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer"><em>Stock Prices, Earnings, and Expected Dividends</em></a>: empirical present-value testing and return predictability.</li>
+<li>Campbell and Shiller (1988), <a href="https://doi.org/10.1093/rfs/1.3.195" target="_blank" rel="noopener noreferrer"><em>The Dividend-Price Ratio and Expectations of Future Dividends and Discount Factors</em></a>: log-linear present-value decomposition.</li>
+<li>Cochrane (2008), <a href="https://www.nber.org/papers/w12026" target="_blank" rel="noopener noreferrer"><em>The Dog That Did Not Bark</em></a>: the importance of forecasting dividend growth jointly with returns.</li>
+</ul>
+<p>See <a href="/concepts/present-value-asset-pricing/">present-value asset pricing</a>, <a href="/concepts/excess-volatility/">excess volatility</a>, <a href="/concepts/stochastic-discount-factor/">stochastic discount factors</a>, <a href="/concepts/factor-pricing/">factor pricing</a> and the <a href="/years/2013/">2013 Nobel chapter</a>. All numerical returns above are <strong>synthetic teaching examples</strong>, not a re-estimation of the cited empirical results. Primary-paper model assumptions, modern replication data and small-sample coverage still require independent specialist verification.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/efficient-markets-hypothesis/"><span class="related-tag">RELATED CONCEPT</span><strong>Efficient markets</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/joint-hypothesis-problem/"><span class="related-tag">RELATED CONCEPT</span><strong>The joint-hypothesis problem in tests of market efficiency</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/present-value-asset-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Present-value asset pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/excess-volatility/"><span class="related-tag">RELATED CONCEPT</span><strong>Excess volatility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-set-up-a-correctly-timed-forecast" class="toc-level-2">1. Set up a correctly timed forecast</a><a href="#2-derive-the-economic-present-value-restriction" class="toc-level-2">2. Derive the economic present-value restriction</a><a href="#3-two-worked-calculations-and-the-distinction-between-them" class="toc-level-2">3. Two worked calculations, and the distinction between them</a><a href="#4-why-long-horizons-invite-misleading-significance" class="toc-level-2">4. Why long horizons invite misleading significance</a><a href="#5-interpretation-identification-and-empirical-research" class="toc-level-2">5. Interpretation, identification and empirical research</a><a href="#6-solved-exercises-and-research-checks" class="toc-level-2">6. Solved exercises and research checks</a><a href="#sources-boundaries-and-connections" class="toc-level-2">Sources, boundaries, and connections</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Congestion pricing is the use of charges that vary with the social costs created by travel, particularly delays imposed on other travelers. It follows the…">
+  <title>Congestion pricing | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/negative-externalities/">Negative externalities</a><a class="sidebar-related" href="/concepts/carbon-pricing/">Carbon pricing</a><a class="sidebar-related" href="/concepts/social-cost-of-carbon/">Social cost of carbon</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Congestion pricing</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Congestion pricing: external delay, Pigouvian tolls and peak-load travel</h1><p class="article-deck">Congestion pricing is the use of charges that vary with the social costs created by travel, particularly delays imposed on other travelers. It follows the…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#the-coordination-problem-on-crowded-roads">The coordination problem on crowded roads</a><a href="#deriving-the-static-marginal-social-cost">Deriving the static marginal social cost</a><a href="#worked-example-1-the-efficient-traffic-count">Worked example 1: the efficient traffic count</a><a href="#worked-example-2-route-substitution-and-second-best-boundaries">Worked example 2: route substitution and second-best boundaries</a><a href="#dynamic-pricing-queues-and-time-of-day">Dynamic pricing, queues and time of day</a><a href="#evidence-measurement-and-justice">Evidence, measurement and justice</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-worked-solutions">Exercises and worked solutions</a><a href="#editorial-status-and-provenance">Editorial status and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="the-coordination-problem-on-crowded-roads">The coordination problem on crowded roads</h2>
+<p><strong>Congestion pricing</strong> is the use of charges that vary with the social costs created by travel, particularly delays imposed on other travelers. It follows the general logic of correcting a negative externality: a driver considers fuel, personal travel time and tolls, but not necessarily the time added to everyone else’s journey. The result can be excessive trips, departures concentrated in a peak period, or inefficient route choices. William Vickrey’s transportation work clarified the importance of time-sensitive prices; subsequent bottleneck models developed explicit departure-time and queuing equilibria. See <a href="/concepts/negative-externalities/">externalities</a>, <a href="/concepts/carbon-pricing/">carbon pricing</a>, <a href="/concepts/social-cost-of-carbon/">social cost of carbon</a>, and the <a href="/years/1996/">1996 chapter</a>.</p>
+<p>The policy target is not traffic for its own sake. Travel provides benefits, and some congestion may be worth tolerating when reducing it further costs more than the saved delay. Optimal taxes under uncertainty, imperfect alternative transport and distributional objectives need not equal a single textbook toll everywhere. A charge may also be justified for local emissions or crash risks, but those components must be separately modeled to avoid counting the same harm twice.</p>
+<h2 id="deriving-the-static-marginal-social-cost">Deriving the static marginal social cost</h2>
+<p>Let $q$ be the number of trips per period and <span class="math-inline">\(c(q)\)</span> the average generalized resource cost per trip, measured in currency including monetized travel time. Suppose <span class="math-inline">\(c&#x27;(q)&gt;0\)</span>. The total cost incurred by travelers is <span class="math-inline">\(TC(q)=q c(q)\)</span>, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+MSC(q)=\frac{d\,TC(q)}{dq}=c(q)+qc&#x27;(q).
+\]</div>
+<p>The traveler perceives <span class="math-inline">\(c(q)\)</span>, while the extra <span class="math-inline">\(qc&#x27;(q)\)</span> is the delay cost imposed on others. Let inverse travel demand <span class="math-inline">\(B(q)\)</span> measure marginal willingness to pay for a trip. Without tolls, decentralized choice in the simple static model satisfies <span class="math-inline">\(B(q^u)=c(q^u)\)</span>. The resource-efficient allocation satisfies <span class="math-inline">\(B(q^*)=MSC(q^*)\)</span>. A Pigouvian toll <span class="math-inline">\(t^*=q^*c&#x27;(q^*)\)</span> added to private generalized cost aligns decisions at <span class="math-inline">\(q^*\)</span> when trips, costs and responses match the assumptions.</p>
+<p>This is a <strong>first-best local result</strong>. It assumes users face the same generalized cost and marginal benefits are properly represented, no other distortions require adjustment, and the charge can vary with the correct period and location. In a road network, one trip can affect links at different times, and toll setting becomes a network optimization problem. A dynamic bottleneck has queuing and schedule-delay externalities that are not fully represented by a smooth static <span class="math-inline">\(c(q)\)</span> curve.</p>
+<h2 id="worked-example-1-the-efficient-traffic-count">Worked example 1: the efficient traffic count</h2>
+<p>Invent a one-period inverse demand <span class="math-inline">\(B(q)=50-.2q\)</span> and private trip cost <span class="math-inline">\(c(q)=10+.1q\)</span>. Without tolls, <span class="math-inline">\(50-.2q=10+.1q\)</span>, giving <span class="math-inline">\(q^u=40/.3=133\tfrac13\)</span>. With external delay, <span class="math-inline">\(MSC(q)=10+.2q\)</span>, so <span class="math-inline">\(q^*=40/.4=100\)</span>. At the efficient volume the corrective toll is <span class="math-inline">\(t^*=100(.1)=10\)</span>. Private cost at this volume is 20, and the toll-inclusive cost is 30; marginal benefit <span class="math-inline">\(B(100)=30\)</span>, so the decision condition is satisfied.</p>
+<p>The total net benefit before the monetary toll transfer is <span class="math-inline">\(\int_0^q[B(z)-MSC(z)]dz=40q-.2q^2\)</span>. At the efficient allocation this equals <span class="math-inline">\(2000\)</span>; at the unpriced equilibrium it equals <span class="math-inline">\(1777\tfrac79\)</span> approximately. The constructed welfare gain is therefore <span class="math-inline">\(222\tfrac29\)</span>. Toll revenue equals <span class="math-inline">\(100\times10=1000\)</span>, but <strong>revenue is a transfer</strong>, not the welfare gain. A welfare analysis must specify which agents receive that revenue and account for implementation cost and distribution.</p>
+<h2 id="worked-example-2-route-substitution-and-second-best-boundaries">Worked example 2: route substitution and second-best boundaries</h2>
+<p>Suppose exactly ten travelers must choose one of two links. Link A’s generalized travel cost per traveler is <span class="math-inline">\(c_A(q_A)=10+q_A\)</span>; uncongested link B costs 20, and <span class="math-inline">\(q_B=10-q_A\)</span>. With no toll and all ten travelers on A, each pays time cost 20, exactly B’s cost. Total resource cost is 200. A planner minimizes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+TC(q_A)=q_A(10+q_A)+(10-q_A)20=200-10q_A+q_A^2.
+\]</div>
+<p>Differentiating gives <span class="math-inline">\(-10+2q_A=0\)</span>, so <span class="math-inline">\(q_A^*=5\)</span>, <span class="math-inline">\(q_B^*=5\)</span> and total cost 175. At <span class="math-inline">\(q_A=5\)</span>, the marginal congestion externality on A is <span class="math-inline">\(q_A c&#x27;_A=5\)</span>. A toll of 5 makes perceived cost on A equal <span class="math-inline">\(10+5+5=20\)</span>, matching B’s 20 and supporting the optimum. The resource saving is 25, equal numerically to toll revenue here only by coincidence of the parameters; these are different conceptual quantities.</p>
+<p>If link B has a bottleneck or the city can toll only A, the best feasible charge may differ from a naive application of the two-link result. If some travelers cannot switch time or routes and have low incomes, the burden can be regressive even where aggregate time savings are positive. Policy design needs explicit distributional analysis, not just a claim that congestion fell.</p>
+<h2 id="dynamic-pricing-queues-and-time-of-day">Dynamic pricing, queues and time of day</h2>
+<p>Vickrey’s bottleneck problem considers a constrained arrival rate at an employment destination. Travelers value not only time in a queue but also arriving too early or too late. Without a time-varying toll, departures cluster because people seek a preferred arrival time; equilibrium equalizes generalized cost across the departure times actually used. An appropriately scheduled toll can spread arrivals and replace queuing with monetary payments. A flat daily entry charge need not reproduce the time-varying optimum.</p>
+<p>Real systems add uncertain incidents, heterogeneous values of time, buses and freight, taxi services, and land-use feedback. If a city reduces peak demand, drivers might travel more at other hours, relocate, switch transit modes or make fewer trips. These effects are policy outcomes to estimate, not self-evident reasons for or against pricing. Congestion itself is partly endogenous to infrastructure investment; building additional capacity can induce new traffic and alter the optimal toll. Pricing and capacity planning should therefore be evaluated jointly.</p>
+<h2 id="evidence-measurement-and-justice">Evidence, measurement and justice</h2>
+<p>A credible evaluation specifies the treated cordon or corridor, untreated comparison routes, timing, seasonal controls, changes in public transport, and exposure of disadvantaged users. Before-and-after travel times alone can be distorted by fuel prices, weather, remote-work patterns or simultaneous road projects. Measure both speeds and quantities, diversion to adjacent neighborhoods, emissions, road safety and accessibility. Report heterogeneity: travelers with flexible schedules may benefit differently from essential workers with fixed shifts.</p>
+<p>Revenue recycling can finance transit and improve equity, but the distribution depends on actual expenditures, service reliability, and who bears the toll. Pricing is a tool, not proof that every city or every traveler benefits. The first-order efficiency result is a conditional benchmark for evaluating competing practical designs.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://www.jstor.org/stable/1823678" target="_blank" rel="noopener noreferrer">Vickrey (1969), <em>Congestion Theory and Transport Investment</em></a>: foundational bottleneck and pricing contributions; the simple static linear demand example here is not a numerical reproduction.</li>
+<li><a href="https://doi.org/10.1016/0094-1190(90)90028-L" target="_blank" rel="noopener noreferrer">Arnott, de Palma and Lindsey (1990), <em>Economics of a Bottleneck</em></a>: endogenous departure times, queues and congestion tolls.</li>
+<li><a href="https://ideas.repec.org/a/aea/aecrev/v83y1993i1p161-79.html" target="_blank" rel="noopener noreferrer">Arnott, de Palma and Lindsey (1993), <em>A Structural Model of Peak-Period Congestion</em></a>: elastic-demand bottleneck extension and structural interpretation.</li>
+</ul>
+<h2 id="exercises-and-worked-solutions">Exercises and worked solutions</h2>
+<p><strong>Exercise 1.</strong> If <span class="math-inline">\(c(q)=6+.02q\)</span> and efficient <span class="math-inline">\(q=200\)</span>, find the marginal delay externality. <strong>Solution:</strong> <span class="math-inline">\(qc&#x27;(q)=200(.02)=4\)</span> per trip; this assumes the static representation is appropriate.</p>
+<p><strong>Exercise 2.</strong> In example 1, how much toll revenue is collected at the efficient count? <strong>Solution:</strong> <span class="math-inline">\(100\times10=1000\)</span>; it does not measure the 222.22 resource welfare gain.</p>
+<p><strong>Exercise 3.</strong> Why can a uniform toll fail at a peak-time bottleneck? <strong>Solution:</strong> The time and schedule-delay externalities vary by departure time; a time-invariant charge cannot generally equal the marginal external cost for every departure.</p>
+<h2 id="editorial-status-and-provenance">Editorial status and provenance</h2>
+<p><strong>Version 5.3, unreviewed teaching manuscript (9 November 2026).</strong> Both numerical models are synthetic; neither estimates effects in an actual city. The externality derivation and historical citations were checked at an educational level; independent expert review, network simulation and empirical policy evaluation remain outstanding.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/negative-externalities/"><span class="related-tag">RELATED CONCEPT</span><strong>Negative externalities</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/carbon-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Carbon pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/social-cost-of-carbon/"><span class="related-tag">RELATED CONCEPT</span><strong>Social cost of carbon</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#the-coordination-problem-on-crowded-roads" class="toc-level-2">The coordination problem on crowded roads</a><a href="#deriving-the-static-marginal-social-cost" class="toc-level-2">Deriving the static marginal social cost</a><a href="#worked-example-1-the-efficient-traffic-count" class="toc-level-2">Worked example 1: the efficient traffic count</a><a href="#worked-example-2-route-substitution-and-second-best-boundaries" class="toc-level-2">Worked example 2: route substitution and second-best boundaries</a><a href="#dynamic-pricing-queues-and-time-of-day" class="toc-level-2">Dynamic pricing, queues and time of day</a><a href="#evidence-measurement-and-justice" class="toc-level-2">Evidence, measurement and justice</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-worked-solutions" class="toc-level-2">Exercises and worked solutions</a><a href="#editorial-status-and-provenance" class="toc-level-2">Editorial status and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

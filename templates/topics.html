@@ -1,0 +1,6 @@
+{% extends 'layout.html' %}
+{% from '_macros.html' import icon,topic_icon %}
+{% block main %}
+<section class="page-banner"><div class="container-wide"><div class="eyebrow">A MAP OF ECONOMICS</div><h1>Explore by research topic</h1><p>One idea often connects to many others. Start with an area of economics and follow the research wherever it leads.</p></div></section>
+<section class="container-wide section-space"><div class="topic-directory-grid">{% for t in topic_list %}<a class="topic-directory-card" href="{{t.url}}"><div class="topic-icon-large">{{topic_icon(t.id)}}</div><h2>{{t.name}}</h2><p>{{t.description}}</p><span>{{t.concepts|length}} concept articles · {{t.years|length}} Nobel chapters {{icon('arrow')}}</span></a>{% endfor %}</div><p class="taxonomy-note">Topics are a navigational guide; articles may appear in more than one category.</p></section>
+{% endblock %}

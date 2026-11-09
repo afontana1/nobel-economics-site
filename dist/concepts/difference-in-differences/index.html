@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Difference-in-differences (DiD) estimates a change induced by a policy by comparing changes in exposed and unexposed groups. It is not a procedure for proving…">
+  <title>Difference-in-differences | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a><a class="sidebar-related" href="/concepts/natural-experiment/">Natural experiments</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/concepts/cluster-randomization/">Cluster-randomized trials</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Difference-in-differences</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Difference-in-differences: counterfactual trends and dynamic policy effects</h1><p class="article-deck">Difference-in-differences (DiD) estimates a change induced by a policy by comparing changes in exposed and unexposed groups. It is not a procedure for proving…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-economic-question-estimand-and-historical-research">1. Economic question, estimand, and historical research</a><a href="#2-identification-from-potential-outcomes">2. Identification from potential outcomes</a><a href="#3-solved-synthetic-comparison-and-a-decisive-failure">3. Solved synthetic comparison and a decisive failure</a><a href="#4-multiple-periods-event-studies-and-staggered-adoption">4. Multiple periods, event studies, and staggered adoption</a><a href="#5-inference-credibility-and-empirical-protocol">5. Inference, credibility, and empirical protocol</a><a href="#6-worked-exercises-and-reading-map">6. Worked exercises and reading map</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-economic-question-estimand-and-historical-research">1. Economic question, estimand, and historical research</h2>
+<p><strong>Difference-in-differences (DiD)</strong> estimates a change induced by a policy by comparing changes in exposed and unexposed groups. It is not a procedure for proving that similar-looking groups would have followed similar trends. The critical counterfactual is the <em>change that the treated group would have experienced without the policy</em>. A baseline difference in levels is permitted; a baseline difference in the <strong>untreated change</strong> is not permitted in the elementary design. The distinction connects to <a href="/concepts/causal-inference/">potential outcomes and causal inference</a>, <a href="/concepts/natural-experiment/">natural experiments</a>, and the <a href="/years/2021/">2021 Nobel chapter</a>.</p>
+<p>A well-known application is Card and Krueger’s 1994 minimum-wage study, comparing employment changes at fast-food restaurants in New Jersey and Pennsylvania. The study’s actual data and interpretation have generated further analysis and debate; no numbers invented below should be confused with its empirical estimates. Later research by Abadie (2005) addresses conditional parallel trends. Goodman-Bacon (2021) analyzes staggered timing in two-way fixed effects; Callaway and Sant’Anna (2021) develop group-time treatment effects with alternative estimators.</p>
+<h2 id="2-identification-from-potential-outcomes">2. Identification from potential outcomes</h2>
+<p>Let <span class="math-inline">\(G_i\in\{0,1\}\)</span> indicate the group that receives treatment at <span class="math-inline">\(t=1\)</span>, with <span class="math-inline">\(D_{i0}=0\)</span> for both groups and <span class="math-inline">\(D_{i1}=G_i\)</span>. Write <span class="math-inline">\(Y_{it}(d)\)</span> for a potential outcome when the period-specific treatment is $d$. Define the treatment effect on the treated in the post period as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATT_1=E[Y_{i1}(1)-Y_{i1}(0)\mid G_i=1].
+\]</div>
+<p>No anticipation implies observed pre-period outcomes equal <span class="math-inline">\(Y_{i0}(0)\)</span>. <strong>Parallel trends in untreated potential outcomes</strong> is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y_{i1}(0)-Y_{i0}(0)\mid G=1]
+=E[Y_{i1}(0)-Y_{i0}(0)\mid G=0].
+\]</div>
+<p>Add and subtract the treated group’s unobserved <span class="math-inline">\(E[Y_{i1}(0)\mid G=1]\)</span> and apply this restriction. The observed change among treated units equals <span class="math-inline">\(ATT_1\)</span> plus the counterfactual untreated change. The comparison group’s observed change identifies that second part, giving</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATT_1=\{E[Y_1-Y_0\mid G=1]\}-\{E[Y_1-Y_0\mid G=0]\}.
+\]</div>
+<p>This identity additionally needs consistent measurement of treatment and outcomes, stable group definitions, no differential spillovers that change comparison outcomes, and the relevant no-anticipation condition. It does <strong>not</strong> require equal starting levels or a constant individual effect. If group composition changes because of migration or firm exits, one must specify whether the estimand refers to a fixed panel or successive populations.</p>
+<h2 id="3-solved-synthetic-comparison-and-a-decisive-failure">3. Solved synthetic comparison and a decisive failure</h2>
+<p>Imagine 100 treated shops average 40 worker-hours before a rule and 50 afterward, while 100 comparison shops average 30 and 36. The treated change is <span class="math-inline">\(10\)</span>, the comparison change is $6$, so the DiD is <span class="math-inline">\(10-6=4\)</span> worker-hours per shop. An additive model <span class="math-inline">\(Y_{it}=\alpha_i+\lambda_t+\tau G_i1[t=1]+u_{it}\)</span> yields <span class="math-inline">\(\tau=4\)</span> in these constructed cell means. The common time effect absorbs an economy-wide rise; fixed group effects absorb permanent baseline gaps.</p>
+<p><strong>Counterexample:</strong> suppose treated shops’ untreated outcomes would instead have increased by 9 because a regional employer was expanding, while the comparison area’s untreated increase was 6. If actual treatment adds only 1 hour, the observed treated change is 10 and DiD again returns 4. The true ATT is <strong>1</strong>, and the bias is <span class="math-inline">\(9-6=3\)</span>. Repeating the arithmetic exposes the core weakness: a precise DiD estimate can be causally wrong even with a large sample. A pre-trend graph can reveal some violations but cannot prove post-period parallel trends; an unobserved shock exactly at policy implementation may escape pre-tests.</p>
+<p>A second constructed scenario has changes of <span class="math-inline">\(+6\)</span> in both groups, producing a DiD of zero. That does not establish no impact if controls themselves gain <span class="math-inline">\(+2\)</span> from spillovers; treated units might have gained <span class="math-inline">\(+2\)</span> as well. Define the <em>exposure mapping</em> before estimating the effect.</p>
+<h2 id="4-multiple-periods-event-studies-and-staggered-adoption">4. Multiple periods, event studies, and staggered adoption</h2>
+<p>With repeated observations, dynamic effects can be reported relative to an omitted pre-period. Define cohort $g$ by its first treatment date and <span class="math-inline">\(ATT(g,t)=E[Y_t(1)-Y_t(0)\mid G=g]\)</span> for <span class="math-inline">\(t\ge g\)</span>, under a policy-specific definition of treatment history. Use never-treated or <strong>not-yet-treated</strong> controls when justified; already-treated groups can be invalid controls for later cohorts when effects evolve. The familiar two-way fixed-effects regression may average heterogeneous cohort and calendar-time effects with problematic implicit weights. It is not automatically the desired average of <span class="math-inline">\(ATT(g,t)\)</span>.</p>
+<p>An event-study display of coefficients at event times <span class="math-inline">\(-3,-2,-1,0,+1,+2\)</span> should state the omitted reference period. Consider deliberately invented relative effects <span class="math-inline">\((0,0,\mathrm{reference},2,4,5)\)</span>. This pattern illustrates dynamic adoption but is not evidence of a real treatment’s impact. Pre-event estimates close to zero do not establish the counterfactual restriction without power and substantive reasoning. Simultaneous uncertainty bands are more informative than a sequence of unadjusted individual significance tests.</p>
+<p>Conditional DiD instead assumes parallel untreated trends conditional on pre-treatment $X$. Such designs require overlap and justified covariate selection; conditioning on variables affected by policy can induce bias. Inverse-probability weighting can reweight controls toward treated pre-treatment characteristics, but large weights expose poor overlap. Doubly robust approaches combine outcome models with treatment models under their specific identifying conditions; neither method compensates for an absent control group exposed to the same shock.</p>
+<h2 id="5-inference-credibility-and-empirical-protocol">5. Inference, credibility, and empirical protocol</h2>
+<p>Choose an outcome unit and treatment-assignment unit separately. A policy enacted by state is not independently assigned to thousands of firms: standard errors should account for state-level correlated shocks, with methods suitable for the number of clusters. Serially correlated outcomes make naive unit-period standard errors particularly untrustworthy. Report the number of independently treated policy units, not merely the number of rows.</p>
+<p>Pre-specify treatment dates, primary outcomes, meaningful effect sizes, composition restrictions and attrition rules. Plot outcomes in <em>levels and changes</em> and estimate plausible placebo dates, while stating why placebo comparisons could or could not detect the relevant violation. Test sensitivity to region-specific trends only if such trends are substantively credible: adding flexible trends after viewing the answer can erase genuine policy effects. For staggered treatment, provide group-time estimates and explicit aggregation weights. Substantive mechanisms and complementary data can support or contradict the parallel-trends story but should not be mistaken for its proof.</p>
+<p>The design usually estimates a local effect for particular jurisdictions and dates. Converting it into a nationwide equilibrium prediction requires reasoning about general-equilibrium displacement, prices, enforcement, and policy scale. A policy can change workers’ hours, turnover and business entry differently; selecting only surviving establishments can change the population being measured.</p>
+<h2 id="6-worked-exercises-and-reading-map">6. Worked exercises and reading map</h2>
+<p><strong>Exercise A.</strong> Treated outcome is <span class="math-inline">\(14\to20\)</span>; comparison outcome is <span class="math-inline">\(12\to16\)</span>. <strong>Solution:</strong> <span class="math-inline">\(\widehat{ATT}=(20-14)-(16-12)=2\)</span>. If the untreated treated-group trend were 5 rather than 4, the true effect would be 1, and DiD bias would be 1.</p>
+<p><strong>Exercise B.</strong> Two cohorts start treatment in 2010 and 2012. Can the 2010 cohort automatically act as an untreated comparison in 2013? <strong>Solution:</strong> no. It may have evolving treatment effects; the relevant untreated counterfactual for 2012 adopters is not the observed treated 2010 cohort.</p>
+<p><strong>Exercise C.</strong> A state-level reform is applied to 10 states with 10,000 workers observed per state. Is there effectively a sample of 100,000 independently assigned reforms? <strong>Solution:</strong> no. Policy variation is at state level, and dependence and small-cluster inference must be considered.</p>
+<p><strong>Source-to-claim map:</strong> The two-period comparison has the identification logic of classical DiD; Card and Krueger (1994) is a real policy application, not the source of the invented examples (<a href="https://www.nber.org/papers/w4509" target="_blank" rel="noopener noreferrer">NBER record</a>). Abadie (2005) discusses conditional trends (<a href="https://economics.mit.edu/sites/default/files/publications/Semiparametric.pdf" target="_blank" rel="noopener noreferrer">published paper</a>). Goodman-Bacon (2021) establishes the timing-comparison decomposition (<a href="https://doi.org/10.1016/j.jeconom.2021.03.014" target="_blank" rel="noopener noreferrer">journal record</a>); Callaway and Sant’Anna (2021) develop group-time estimands (<a href="https://doi.org/10.1016/j.jeconom.2020.12.001" target="_blank" rel="noopener noreferrer">journal record</a>). These links support attribution and substantive scope; full proof verification, study replication, and original-data auditing remain outstanding.</p>
+<p><strong>Connected:</strong> <a href="/concepts/causal-inference/">Causal inference</a> · <a href="/concepts/external-validity/">External validity</a> · <a href="/concepts/natural-experiment/">Natural experiment</a> · <a href="/concepts/cluster-randomization/">Cluster randomization</a> · <a href="/years/2021/">2021 laureates</a>.</p>
+<p><em>Provenance: independent educational reconstruction, Version 3.4; all arithmetic examples synthetic; not peer reviewed.</em></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/causal-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Causal inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-experiment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural experiments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/external-validity/"><span class="related-tag">RELATED CONCEPT</span><strong>External validity, transportability, and scaling economic evidence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cluster-randomization/"><span class="related-tag">RELATED CONCEPT</span><strong>Cluster-randomized trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-economic-question-estimand-and-historical-research" class="toc-level-2">1. Economic question, estimand, and historical research</a><a href="#2-identification-from-potential-outcomes" class="toc-level-2">2. Identification from potential outcomes</a><a href="#3-solved-synthetic-comparison-and-a-decisive-failure" class="toc-level-2">3. Solved synthetic comparison and a decisive failure</a><a href="#4-multiple-periods-event-studies-and-staggered-adoption" class="toc-level-2">4. Multiple periods, event studies, and staggered adoption</a><a href="#5-inference-credibility-and-empirical-protocol" class="toc-level-2">5. Inference, credibility, and empirical protocol</a><a href="#6-worked-exercises-and-reading-map" class="toc-level-2">6. Worked exercises and reading map</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. An implied-volatility surface organizes option-model inverse prices by moneyness and expiry, normally denoted \sigma{imp}(K,T) or by forward…">
+  <title>Implied-volatility surfaces | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/implied-volatility/">Implied volatility</a><a class="sidebar-related" href="/concepts/option-greeks/">Option Greeks</a><a class="sidebar-related" href="/concepts/risk-neutral-pricing/">Risk-neutral valuation</a><a class="sidebar-related" href="/concepts/contingent-claims/">Contingent claims</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Implied-volatility surfaces</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Implied-volatility surfaces: strike, maturity and static arbitrage</h1><p class="article-deck">Definition. An implied-volatility surface organizes option-model inverse prices by moneyness and expiry, normally denoted \sigma{imp}(K,T) or by forward…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-from-observed-options-to-a-mathematical-surface">1. From observed options to a mathematical surface</a><a href="#2-derive-static-arbitrage-restrictions-from-payoffs">2. Derive static-arbitrage restrictions from payoffs</a><a href="#3-worked-non-arbitrage-checks">3. Worked non-arbitrage checks</a><a href="#4-a-model-for-the-smile-not-a-proof-of-admissibility">4. A model for the smile, not a proof of admissibility</a><a href="#5-why-the-surface-matters-for-economics">5. Why the surface matters for economics</a><a href="#6-solved-problems">6. Solved problems</a><a href="#sources-and-connections">Sources and connections</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> An implied-volatility surface organizes option-model inverse prices by moneyness and expiry, normally denoted <span class="math-inline">\(\sigma_{imp}(K,T)\)</span> or by forward log-moneyness <span class="math-inline">\(k=\log(K/F_T)\)</span> and <em>total implied variance</em> <span class="math-inline">\(w(k,T)=T\sigma_{imp}^2(k,T)\)</span>. It is a way of summarizing a cross-section of market prices under a chosen benchmark, not a claim that the underlying genuinely follows one diffusion with a different volatility for every strike. Reliable surfaces must reproduce feasible option prices and respect no-static-arbitrage constraints before being used for hedging or risk analysis.</p>
+<h2 id="1-from-observed-options-to-a-mathematical-surface">1. From observed options to a mathematical surface</h2>
+<p>First infer a forward price <span class="math-inline">\(F_T\)</span> and discount factor <span class="math-inline">\(D_T\)</span> using consistent interest, dividend, and financing conventions. For a European call, with zero dividends and constant rates in a simple benchmark,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+C(K,T)=S_0\Phi(d_1)-Ke^{-rT}\Phi(d_2),\quad
+ d_1=\frac{\log(S_0/K)+(r+\sigma^2/2)T}{\sigma\sqrt T}.
+\]</div>
+<p>Invert each liquid strike-maturity quote to obtain its model-implied <span class="math-inline">\(\sigma\)</span>. Since strikes and expiries are discrete, the observed quotes alone are not a continuous surface; fitting or interpolation chooses values at unquoted contracts. This choice is economically consequential because hedging requires derivatives with respect to strike, maturity, and the underlying. A polynomial that fits observed quote points can still create negative state-price probabilities between them.</p>
+<p>Practitioners often use <span class="math-inline">\(k=\log(K/F_T)\)</span> because it separates strike location from the moving forward. Beware that comparing fixed strikes across maturities is not identical to comparing fixed forward log-moneyness when <span class="math-inline">\(F_T\)</span> changes with maturity. An empirical surface should specify whether its quotes are midpoints, bids, asks, trades or filtered marks.</p>
+<h2 id="2-derive-static-arbitrage-restrictions-from-payoffs">2. Derive static-arbitrage restrictions from payoffs</h2>
+<p>For a fixed maturity and the same settlement convention, a European call payoff is <span class="math-inline">\((S_T-K)^+\)</span>. Increasing $K$ cannot increase this payoff, so <span class="math-inline">\(C(K,T)\)</span> is nonincreasing in strike. More strongly, the call price is convex in strike:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial C}{\partial K}\le0,\qquad
+\frac{\partial^2 C}{\partial K^2}\ge0.
+\]</div>
+<p>Under sufficient smoothness and a risk-neutral state-price density <span class="math-inline">\(f_Q\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial^2 C(K,T)}{\partial K^2}=D_T f_Q(K)\ge0.
+\]</div>
+<p>The second derivative is the Breeden–Litzenberger-style density result. It depends on a consistent set of prices and differentiability; noisy quotes, jump atoms and settlement complexity can require generalized derivatives instead. A negative second finite difference of neighboring call prices can imply a butterfly-arbitrage opportunity when a properly costed spread has nonnegative payoff.</p>
+<p>Under the simplifying assumptions <span class="math-inline">\(r=0\)</span>, no dividends and the same underlying, a longer-dated European call with the same strike cannot be cheaper than a shorter-dated one: its discounted price increases with maturity in the convex-order martingale benchmark. Outside this setting, nonzero rates, dividend payments and forward shifts make raw same-strike maturity inequalities more subtle. Always enforce calendar conditions with the <em>appropriate</em> forward and discount normalization, rather than asserting unconditional monotonicity of raw prices.</p>
+<h2 id="3-worked-non-arbitrage-checks">3. Worked non-arbitrage checks</h2>
+<p><strong>Synthetic example A — a strike grid.</strong> At one expiry, suppose discounted rates and dividends are zero and calls with strikes <span class="math-inline">\(90,100,110\)</span> cost <span class="math-inline">\(15,9,5\)</span>. Prices decrease with strike. With equal strike gaps, the butterfly cost is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+C(90)-2C(100)+C(110)=15-18+5=2\ge0.
+\]</div>
+<p>The butterfly pays $0$, or a positive amount, at expiry in every state, so a nonnegative cost is necessary. The grid passes these <em>particular</em> checks, not every possible check between strikes or across maturities. If the <span class="math-inline">\(K=100\)</span> call cost were <span class="math-inline">\(11\)</span>, the cost would become <span class="math-inline">\(15-22+5=-2\)</span>. Buying the nonnegative-payoff butterfly would then provide $2$ at inception under the idealized frictionless prices, illustrating an arbitrage violation.</p>
+<p><strong>Synthetic example B — calendars.</strong> Take two maturities for the same non-dividend-paying asset with <span class="math-inline">\(r=0\)</span> and a <span class="math-inline">\(K=100\)</span> call costing 9 at six months and 11 at one year. This passes the simple no-calendar-arbitrage ordering. If the one-year price were 8, the ordering would fail under those explicit assumptions. A positive dividend yield changes the structure of the maturity comparison and cannot be suppressed in a real-market test.</p>
+<p><strong>Synthetic example C — total variance.</strong> If the implied volatility at 6 months is 20% and at 1 year is 22%, the total implied variances are <span class="math-inline">\(0.5(0.20)^2=0.0200\)</span> and <span class="math-inline">\(1(0.22)^2=0.0484\)</span>. Comparing 20% and 22% directly understates the horizon distinction: it is the total variance $w$ that naturally enters a Black–Scholes total-time parameterization. These values do <strong>not</strong> by themselves prove a calendar-arbitrage-free surface, because strike and forward normalization still matter.</p>
+<h2 id="4-a-model-for-the-smile-not-a-proof-of-admissibility">4. A model for the smile, not a proof of admissibility</h2>
+<p>One common parameterization is the raw stochastic-volatility-inspired (SVI) family</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w(k)=a+b\bigl\{\rho(k-m)+\sqrt{(k-m)^2+s^2}\bigr\},
+\]</div>
+<p>with <span class="math-inline">\(b\ge0\)</span>, <span class="math-inline">\(|\rho|&lt;1\)</span> and <span class="math-inline">\(s&gt;0\)</span> in a standard interior setup. A calibrated five-parameter curve is often flexible enough to fit a smile. But positivity of $w$ and seemingly sensible parameters do <strong>not</strong> by themselves guarantee absence of every butterfly arbitrage, much less cross-maturity calendar arbitrage. Gatheral and Jacquier develop additional restrictions and constructions for arbitrage-free SVI surfaces; importing their result requires its precise conditions, not merely invoking the SVI formula.</p>
+<p>An alternative is to project observed option prices onto a discretized convex call-price grid, then interpolate in a shape-constrained way. Such procedures must respect market bid–ask intervals where possible. Smoothest-fit is not synonymous with economically valid or stable hedging sensitivities; extraneous curvature creates artificial butterflies and unstable delta/vega estimates.</p>
+<h2 id="5-why-the-surface-matters-for-economics">5. Why the surface matters for economics</h2>
+<p>The risk-neutral tail shape implicit in option prices contains information about prices of bad states, not merely historical probabilities of events. In the presence of risk aversion, even a well-estimated risk-neutral density need not equal a real-world forecast distribution. One can connect surfaces to stochastic volatility, jumps, leverage, crash insurance, funding constraints, and stochastic discount factors, but identifying the individual mechanism from an option cross-section alone is generally impossible. Trade-level microstructure noise and maturity conventions complicate comparisons across days.</p>
+<p>A credible research design uses synchronized quotes, excludes crossed/zero-bid anomalies where appropriate, models dividend and interest cash flows, reports interpolation and extrapolation rules, and checks the effect of wide bid–ask ranges. It also distinguishes <em>static arbitrage</em> (inconsistent prices of claims at a date) from <em>dynamic arbitrage</em> (a strategy involving continuous trading assumptions). Historical hedging performance requires a separate time-series test.</p>
+<h2 id="6-solved-problems">6. Solved problems</h2>
+<p><strong>Problem 1.</strong> For calls <span class="math-inline">\(C(90)=14\)</span>, <span class="math-inline">\(C(100)=10\)</span> and <span class="math-inline">\(C(110)=4\)</span>, all at the same expiry, calculate the butterfly price. <strong>Solution:</strong> <span class="math-inline">\(14-2(10)+4=-2\)</span>. Under frictionless European settlement, buying one <span class="math-inline">\(K=90\)</span> call, shorting two <span class="math-inline">\(K=100\)</span> calls and buying one <span class="math-inline">\(K=110\)</span> call produces a nonnegative terminal payoff with an initial credit of 2. These quotes are inconsistent.</p>
+<p><strong>Problem 2.</strong> Compare 30% implied volatility at 3 months with 18% at one year. Which total variance is larger? <strong>Solution:</strong> <span class="math-inline">\(0.25(0.30)^2=0.0225\)</span> versus <span class="math-inline">\(1(0.18)^2=0.0324\)</span>. The one-year point has more total variance even though its <em>annualized</em> volatility quote is lower. Calendar arbitrage still requires the full comparable option structure.</p>
+<p><strong>Problem 3.</strong> Why can a well-fitted curve violate static no-arbitrage? <strong>Solution:</strong> Matching finite observations minimizes pricing error but does not guarantee monotonic or convex interpolated call prices. A violation between quotes can produce negative inferred state-price density. Shape constraints or a theoretically admissible parameterization are needed.</p>
+<h2 id="sources-and-connections">Sources and connections</h2>
+<ul>
+<li>Gatheral and Jacquier (2014), <a href="https://doi.org/10.1080/14697688.2013.819986" target="_blank" rel="noopener noreferrer"><em>Arbitrage-free SVI volatility surfaces</em></a>: the main mathematical source for constrained SVI surfaces.</li>
+<li>Black and Scholes (1973), <a href="https://doi.org/10.1086/260062" target="_blank" rel="noopener noreferrer"><em>The Pricing of Options and Corporate Liabilities</em></a>: the benchmark inversion formula, not an empirical claim of a flat smile.</li>
+<li>Merton (1973), <a href="https://doi.org/10.2307/3003143" target="_blank" rel="noopener noreferrer"><em>Theory of Rational Option Pricing</em></a>: contingent-claim valuation foundations.</li>
+</ul>
+<p>See <a href="/concepts/implied-volatility/">implied volatility</a>, <a href="/concepts/option-greeks/">option Greeks</a>, <a href="/concepts/risk-neutral-pricing/">risk-neutral pricing</a>, <a href="/concepts/contingent-claims/">contingent claims</a> and the <a href="/years/1997/">1997 Nobel chapter</a>. Prices, butterflies and calendar examples are <strong>synthetic</strong>; a production surface would require transactional data, reliable contract identifiers and independent arbitrage checks.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/implied-volatility/"><span class="related-tag">RELATED CONCEPT</span><strong>Implied volatility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/option-greeks/"><span class="related-tag">RELATED CONCEPT</span><strong>Option Greeks</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/risk-neutral-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Risk-neutral valuation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/contingent-claims/"><span class="related-tag">RELATED CONCEPT</span><strong>Contingent claims</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-from-observed-options-to-a-mathematical-surface" class="toc-level-2">1. From observed options to a mathematical surface</a><a href="#2-derive-static-arbitrage-restrictions-from-payoffs" class="toc-level-2">2. Derive static-arbitrage restrictions from payoffs</a><a href="#3-worked-non-arbitrage-checks" class="toc-level-2">3. Worked non-arbitrage checks</a><a href="#4-a-model-for-the-smile-not-a-proof-of-admissibility" class="toc-level-2">4. A model for the smile, not a proof of admissibility</a><a href="#5-why-the-surface-matters-for-economics" class="toc-level-2">5. Why the surface matters for economics</a><a href="#6-solved-problems" class="toc-level-2">6. Solved problems</a><a href="#sources-and-connections" class="toc-level-2">Sources and connections</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

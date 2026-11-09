@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Systemic risk is the risk that disruptions impair the functioning of a financial system, rather than merely lowering the value of a particular bank. Common…">
+  <title>Systemic risk | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/financial-contagion/">Financial contagion</a><a class="sidebar-related" href="/concepts/interbank-network-clearing/">Interbank network clearing</a><a class="sidebar-related" href="/concepts/bank-run/">Bank runs</a><a class="sidebar-related" href="/concepts/capital-adequacy-requirements/">Bank capital requirements</a><a class="sidebar-related" href="/concepts/financial-accelerator/">Financial accelerator</a><a class="sidebar-related" href="/years/2022/">2022 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Systemic risk</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Systemic risk: correlated failures, externalities and prudential policy</h1><p class="article-deck">Systemic risk is the risk that disruptions impair the functioning of a financial system, rather than merely lowering the value of a particular bank. Common…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-concept-genealogy-and-the-relevant-counterfactual">1. Concept, genealogy and the relevant counterfactual</a><a href="#2-correlation-joint-tail-probability-and-individual-incentives">2. Correlation, joint-tail probability and individual incentives</a><a href="#3-systemwide-buffers-and-the-measurement-problem">3. Systemwide buffers and the measurement problem</a><a href="#4-solved-numerical-cases-and-interpretation">4. Solved numerical cases and interpretation</a><a href="#5-failure-cases-and-policy-boundaries">5. Failure cases and policy boundaries</a><a href="#6-evidence-identification-and-validation-design">6. Evidence, identification and validation design</a><a href="#7-assessment-problems-and-worked-solutions">7. Assessment problems and worked solutions</a><a href="#8-sources-reproducibility-and-connected-learning">8. Sources, reproducibility and connected learning</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-concept-genealogy-and-the-relevant-counterfactual">1. Concept, genealogy and the relevant counterfactual</h2>
+<p>Systemic risk is the risk that disruptions impair <strong>the functioning of a financial system</strong>, rather than merely lowering the value of a particular bank. Common exposure can make many institutions fail together even with few direct interbank loans; contractual networks can propagate an initially local shock; panic sales and funding withdrawal can create additional endogenous losses. A large bank loss is not by itself evidence of a systemic crisis. The relevant counterfactual asks whether one institution’s action changes expected losses imposed on others that its own shareholders and creditors do not fully bear.</p>
+<p>The key research lineage includes Diamond–Dybvig’s liquidity-run logic, Allen and Gale’s interregional contagion, Eisenberg and Noe’s clearing networks, and Acharya’s model of <strong>endogenous correlated risk choice</strong>. These are different mechanisms. A network default model cannot automatically identify fire-sale spillovers; a correlation measure does not establish who caused the correlation. Proper regulation must distinguish solvency, liquidity, network position, and incentives to shift risk onto creditors or public insurance.</p>
+<h2 id="2-correlation-joint-tail-probability-and-individual-incentives">2. Correlation, joint-tail probability and individual incentives</h2>
+<p>Let <span class="math-inline">\(D_i\)</span> indicate default of bank $i$. An individual supervisor might watch <span class="math-inline">\(P(D_i=1)\)</span>, while the planner cares about a joint-tail event such as <span class="math-inline">\(P(\sum_i D_i\geq k)\)</span>. For three otherwise symmetric banks, suppose each has default probability $q$ and defaults are independent. The probability that at least two fail is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P\left(\sum_{i=1}^3D_i\geq2\right)=3q^2(1-q)+q^3.
+\]</div>
+<p>If instead every bank loads on exactly the same binary shock, with the same marginal $q$, the probability of at least two failures is $q$. Marginal default tests can therefore report identical risk while systemwide crash probabilities differ sharply. The distinction matters even if an individual loan portfolio is diversified internally: all banks can diversify into the <em>same</em> securities, creating aggregate concentration.</p>
+<p>To formalize an externality, bank $i$ chooses risk <span class="math-inline">\(a_i\)</span> and earns private expected net value <span class="math-inline">\(V_i(a_i)\)</span>, but its action imposes expected damage <span class="math-inline">\(H_i(a_i,a_{-i})\)</span> on counterparties, deposit guarantors or credit users. Private optimization uses <span class="math-inline">\(V&#x27;_i(a_i)=0\)</span>; the planner instead needs <span class="math-inline">\(V&#x27;_i(a_i)-\partial H_i/\partial a_i=0\)</span>. The policy question is whether the damage derivative is sufficiently well measured for a corrective requirement to improve welfare rather than invite model arbitrage.</p>
+<h2 id="3-systemwide-buffers-and-the-measurement-problem">3. Systemwide buffers and the measurement problem</h2>
+<p>Possible safeguards include thicker loss-absorbing equity, better liquidity insurance, limits on connected exposures, consistent recovery planning and systemic surcharges. But a capital ratio calculated at a single bank can miss similarity in assets across banks. Network centrality can also be misleading: a central institution may net positions or absorb shocks rather than transmit them. A systemwide stress test should report a scenario, loss transmission rules, liquidity access, private incentives, and which margin of behavior would change if requirements rose.</p>
+<p>CoVaR-type conditional tail measures, stress-loss estimates and expected capital shortfall are <strong>measurement devices</strong>, not interchangeable causal estimands. Each depends on time horizon, market data, liability seniority and model assumptions. They can rank institutions differently, especially when one bank is large but relatively unconnected and another has a small balance sheet with large derivatives exposures. A regulator should disclose the denominator and scenario rather than publish an unexplained single-number ranking.</p>
+<h2 id="4-solved-numerical-cases-and-interpretation">4. Solved numerical cases and interpretation</h2>
+<p><strong>Case A — unchanged marginal risk, different joint risk.</strong> Take <span class="math-inline">\(q=0.10\)</span>. Independent defaults yield <span class="math-inline">\(3(0.1)^2(0.9)+(0.1)^3=0.028\)</span> for at least two failures; perfectly common defaults yield <span class="math-inline">\(0.10\)</span>. Both systems have expected total defaults of <span class="math-inline">\(3q=0.30\)</span>. The example proves a statement about joint probability under its specified dependence structure, <strong>not</strong> a quantified estimate of an actual banking system.</p>
+<p><strong>Case B — evaluating a corrective fee.</strong> Suppose a bank can choose a high-risk strategy yielding extra private expected profit 4 units, but it imposes additional expected losses of 7 units on others. Without a charge it prefers the high-risk strategy. A charge of 5 units changes its private differential to <span class="math-inline">\(4-5=-1\)</span> and deters the action. If the causal external cost were only 2, the same rule could destroy net value instead. This is why accurate attribution of systemic costs matters more than merely declaring any risk change socially harmful.</p>
+<h2 id="5-failure-cases-and-policy-boundaries">5. Failure cases and policy boundaries</h2>
+<p>Useful research designs combine supervisory balance-sheet exposures with instrument-level common holdings, contractual maturities and borrower-level credit outcomes. Compare banks with similarly exposed portfolios but different contractual network positions after a plausibly exogenous localized shock. Use geographic or legal borders cautiously: they can affect both borrowers’ demand and banks’ asset values. A credible shock design should track collateral sales, liquidity draws, counterparty payments, asset valuations and credit supply at multiple dates.</p>
+<p>Stress testing is not random assignment. An exercise specifying losses of 20% on a particular asset class can reveal conditional vulnerabilities, but it does not identify the unconditional probability of that scenario. Test multiple shock concentrations, allow endogenous reactions, quantify uncertainty around recoveries, and explain how guarantees or resolution policies alter incentives. External validity is particularly difficult because crisis behavior changes precisely when old statistical relationships stop being stable.</p>
+<h2 id="6-evidence-identification-and-validation-design">6. Evidence, identification and validation design</h2>
+<p><strong>Exercise 1.</strong> Three banks each fail with independent probability 0.2. Find the chance of at least two defaults. <strong>Solution:</strong> <span class="math-inline">\(3(0.2)^2(0.8)+(0.2)^3=0.104\)</span>.</p>
+<p><strong>Exercise 2.</strong> All three default under one common event of probability 0.2. What is the expected default count and the tail probability? <strong>Solution:</strong> expected count <span class="math-inline">\(3(0.2)=0.6\)</span>; at least two default with probability <span class="math-inline">\(0.2\)</span>.</p>
+<p><strong>Exercise 3.</strong> The extra private return from correlated risk is 6 while the estimated marginal external loss is 9. Would a 7-unit risk-sensitive fee deter it? <strong>Solution:</strong> yes, since <span class="math-inline">\(6-7=-1\)</span>; the social differential is <span class="math-inline">\(6-9=-3\)</span> under the assumptions. A real implementation must establish the external loss and identify the base on which the fee is levied.</p>
+<h2 id="7-assessment-problems-and-worked-solutions">7. Assessment problems and worked solutions</h2>
+<p>A portfolio shared by all banks is not automatically inefficient. Common assets can be highly liquid and improve individual resilience. Nor does a correlation spike establish that banks colluded: correlated fundamentals or a simultaneous policy announcement can move prices together. An apparent contagion episode could reflect unobserved exposure to the same borrowers. Identification therefore requires a comparison capable of separating an idiosyncratic shock from a common shock, as well as understanding when counterparties’ claims mature.</p>
+<p>A macroprudential charge may create migration to nonbank lenders, offshore branches or legally distinct affiliates. A test based only on insured banks can miss that substitution. When equity requirements rise, the model must permit banks to change funding mixes, prices, lending standards and asset risk; calculating effects on an unchanged portfolio is only a first approximation. Any systemic-welfare statement also needs a measure of household or firm credit disruptions, not just a count of defaults.</p>
+<h2 id="8-sources-reproducibility-and-connected-learning">8. Sources, reproducibility and connected learning</h2>
+<ul>
+<li><strong>Primary research or institutional reference:</strong> <a href="https://doi.org/10.1016/j.jfs.2009.02.001" target="_blank" rel="noopener noreferrer">Acharya (2009), A Theory of Systemic Risk and Design of Prudential Bank Regulation</a>. Research lineage or institutional standard checked against an accessible publication record; the worked numerical cases above are newly constructed teaching illustrations, not estimates reported in the original work.</li>
+<li><strong>Source-scope note:</strong> Acharya supplies the theoretical rationale for prudential regulation that considers joint as well as bank-specific risk; the examples use deliberately simplified Bernoulli variables and are not calibrated from that paper.</li>
+<li><strong>Nobel manuscript:</strong> <a href="/years/2022/">Related Nobel research chapter</a>.</li>
+<li><strong>Related articles:</strong> <a href="/concepts/financial-contagion/">financial contagion</a>; <a href="/concepts/interbank-network-clearing/">interbank network clearing</a>; <a href="/concepts/bank-run/">bank run</a>; <a href="/concepts/capital-adequacy-requirements/">capital adequacy requirements</a>; <a href="/concepts/financial-accelerator/">financial accelerator</a>. These pages use complementary assumptions and should not be mistaken for interchangeable theories.</li>
+</ul>
+<p><strong>Editorial status (v4.7):</strong> This article is a substantive first-pass teaching manuscript and is <strong>not peer-reviewed</strong>. The cited publication record and selected constructed arithmetic have been checked; full original-paper proof replication, causal-effect verification, external validity, legal implementation details, and independently audited data remain open. No hypothetical balance sheet, probability or parameter reported above is intended as an observation of a specific bank.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/financial-contagion/"><span class="related-tag">RELATED CONCEPT</span><strong>Financial contagion</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/interbank-network-clearing/"><span class="related-tag">RELATED CONCEPT</span><strong>Interbank network clearing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bank-run/"><span class="related-tag">RELATED CONCEPT</span><strong>Bank runs</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/capital-adequacy-requirements/"><span class="related-tag">RELATED CONCEPT</span><strong>Bank capital requirements</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2022/"><span class="related-tag">NOBEL YEAR · 2022</span><strong>Banks and financial crises</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-concept-genealogy-and-the-relevant-counterfactual" class="toc-level-2">1. Concept, genealogy and the relevant counterfactual</a><a href="#2-correlation-joint-tail-probability-and-individual-incentives" class="toc-level-2">2. Correlation, joint-tail probability and individual incentives</a><a href="#3-systemwide-buffers-and-the-measurement-problem" class="toc-level-2">3. Systemwide buffers and the measurement problem</a><a href="#4-solved-numerical-cases-and-interpretation" class="toc-level-2">4. Solved numerical cases and interpretation</a><a href="#5-failure-cases-and-policy-boundaries" class="toc-level-2">5. Failure cases and policy boundaries</a><a href="#6-evidence-identification-and-validation-design" class="toc-level-2">6. Evidence, identification and validation design</a><a href="#7-assessment-problems-and-worked-solutions" class="toc-level-2">7. Assessment problems and worked solutions</a><a href="#8-sources-reproducibility-and-connected-learning" class="toc-level-2">8. Sources, reproducibility and connected learning</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

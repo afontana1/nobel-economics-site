@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. The inverse Mills ratio is the normal density divided by a tail probability. It appears in parametric models of outcomes observed only for a…">
+  <title>Inverse Mills ratio | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/survey-attrition/">Survey attrition</a><a class="sidebar-related" href="/concepts/inverse-probability-weighting/">Inverse-probability weighting</a><a class="sidebar-related" href="/concepts/earnings-gap/">Earnings gaps</a><a class="sidebar-related" href="/concepts/adverse-selection/">Adverse selection</a><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a><a class="sidebar-related" href="/years/2000/">2000 Nobel chapter</a><a class="sidebar-related" href="/years/2015/">2015 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Inverse Mills ratio</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Inverse Mills ratio: why observed wages can be selected</h1><p class="article-deck">Definition. The inverse Mills ratio is the normal density divided by a tail probability. It appears in parametric models of outcomes observed only for a…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-outcome-and-selection-equations">1. Outcome and selection equations</a><a href="#2-two-step-estimation-and-identification">2. Two-step estimation and identification</a><a href="#3-numerical-example">3. Numerical example</a><a href="#4-separating-selection-from-causal-treatment">4. Separating selection from causal treatment</a><a href="#5-diagnostics-uncertainty-and-application">5. Diagnostics, uncertainty and application</a><a href="#further-sensitivity-exclusion-and-distribution-shape">Further sensitivity: exclusion and distribution shape</a><a href="#source-to-claim-map">Source-to-claim map</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> The inverse Mills ratio is the normal density divided by a tail probability. It appears in parametric models of outcomes observed only for a selected subset—such as wages among employed people, loan performance among approved applicants, or medical outcomes among those retained for follow-up. In the classic Heckman selection model it converts a distributional assumption about correlated normal errors into an observable correction term. It is <strong>not</strong> a generic test of missing-at-random and not a substitute for credible exclusion restrictions or substantive understanding of selection.</p>
+<h2 id="1-outcome-and-selection-equations">1. Outcome and selection equations</h2>
+<p>Let the latent outcome be <span class="math-inline">\(Y_i^*=X_i&#x27;\beta+\varepsilon_i\)</span>. It is observed only when a selection indicator <span class="math-inline">\(R_i=1\{Z_i&#x27;\gamma+u_i&gt;0\}\)</span> equals 1. Suppose <span class="math-inline">\((\varepsilon_i,u_i)\)</span> is bivariate normal, <span class="math-inline">\(E[\varepsilon_i]=E[u_i]=0\)</span>, <span class="math-inline">\(Var(u_i)=1\)</span>, <span class="math-inline">\(Var(\varepsilon_i)=\sigma_\varepsilon^2\)</span>, and <span class="math-inline">\(Corr(\varepsilon_i,u_i)=\rho\)</span>. Write <span class="math-inline">\(a_i=Z_i&#x27;\gamma\)</span>. Conditional on selection, <span class="math-inline">\(u_i&gt;-a_i\)</span>. For a standard normal variable:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[u\mid u&gt;-a]=\frac{\phi(a)}{\Phi(a)}\equiv\lambda(a),
+\]</div>
+<p>where <span class="math-inline">\(\phi\)</span> and <span class="math-inline">\(\Phi\)</span> are the standard normal density and CDF. Joint normality implies <span class="math-inline">\(E[\varepsilon\mid u]=\rho\sigma_\varepsilon u\)</span>, so:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y_i^*\mid X_i,Z_i,R_i=1]=X_i&#x27;\beta+\rho\sigma_\varepsilon\lambda(Z_i&#x27;\gamma).
+\]</div>
+<p>Omitting <span class="math-inline">\(\lambda\)</span> from a regression among selected individuals may cause omitted-variable bias if it is correlated with $X$ and <span class="math-inline">\(\rho\ne0\)</span>. The correction is a <strong>control-function</strong> term induced by specific normality assumptions. When <span class="math-inline">\(\rho=0\)</span>, selection can be strongly related to observed $X$ but need not bias conditional mean estimation of <span class="math-inline">\(\beta\)</span> in this specification.</p>
+<h2 id="2-two-step-estimation-and-identification">2. Two-step estimation and identification</h2>
+<p>The familiar two-step procedure first estimates a probit for selection using the whole sample (selection observed for everyone), obtains <span class="math-inline">\(\widehat a_i=Z_i&#x27;\widehat\gamma\)</span> and computes <span class="math-inline">\(\widehat\lambda_i=\phi(\widehat a_i)/\Phi(\widehat a_i)\)</span> for selected units. The second stage regresses observed <span class="math-inline">\(Y_i\)</span> on <span class="math-inline">\(X_i\)</span> and <span class="math-inline">\(\widehat\lambda_i\)</span>. Its coefficient estimates <span class="math-inline">\(\rho\sigma_\varepsilon\)</span> under the model. Because <span class="math-inline">\(\widehat\lambda_i\)</span> is generated from a first-stage estimate and errors are heteroskedastic conditional on selection, ordinary second-stage least-squares standard errors are not automatically valid; use appropriate asymptotic variance formulas or jointly modeled likelihood.</p>
+<p>A credible exclusion restriction uses a variable in $Z$ affecting selection but not the outcome equation conditional on $X$. Examples require care: local childcare availability might affect mothers’ labor-force participation but can also change hours, job type or productivity, threatening exclusion. Even with no excluded variable, a parametric model may obtain numerical identification through nonlinear distributional assumptions; this is fragile and should be described as <strong>functional-form identification</strong>, not compelling experimental variation.</p>
+<h2 id="3-numerical-example">3. Numerical example</h2>
+<p>Suppose <span class="math-inline">\(a=0\)</span> so <span class="math-inline">\(\Phi(0)=.5\)</span> and <span class="math-inline">\(\phi(0)=1/\sqrt{2\pi}\approx.39894\)</span>. Then <span class="math-inline">\(\lambda(0)=.7978846\)</span>. If <span class="math-inline">\(X&#x27;\beta=30\)</span>, <span class="math-inline">\(\rho=.5\)</span>, and <span class="math-inline">\(\sigma_\varepsilon=10\)</span>, expected selected wage is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid R=1,X,Z]=30+(.5)(10)(.7978846)\approx33.9894.
+\]</div>
+<p>The observed-worker mean is almost four units above the latent conditional mean in this synthetic model. That four-unit difference is <strong>not</strong> a treatment effect and does not establish discrimination, bargaining power or the causal effect of employment. If <span class="math-inline">\(\rho=-.5\)</span>, the same selection threshold would predict approximately <span class="math-inline">\(26.0106\)</span> instead. Selection can push observed means up or down depending on correlation between outcome and selection disturbances.</p>
+<h2 id="4-separating-selection-from-causal-treatment">4. Separating selection from causal treatment</h2>
+<p>A Heckman outcome-selection model addresses missing outcomes under particular joint-error assumptions. It does not by itself identify the causal return to receiving treatment when treatment choice also depends on potential outcomes. Using the method to study treatment effects generally requires additional treatment-selection structure, instruments or design-based assumptions. A selection-corrected wage regression for workers is likewise different from the average wage that a policy would induce among people who are not currently employed. Potential wages for nonworkers may be ill-defined without specifying occupation, hours and hiring conditions.</p>
+<p>For panel attrition, selection on observed baseline covariates can sometimes be handled with inverse-probability response weights under MAR. This does not require the same joint-normal model as Heckman’s correction. Conversely, where missingness depends on unobserved outcome shocks, MAR fails and simple weighting may be biased. Choosing between these approaches is about scientific assumptions, not which estimator produces smaller standard errors.</p>
+<p><strong>Counterexample.</strong> A study predicts hiring decisions using interview scores and uses the fitted inverse Mills ratio in a wage regression, but interview scores directly predict wages through task competence and are absent from $X$. The exclusion restriction fails; the correction term can absorb part of a direct productivity relationship. If the joint error distribution has very heavy tails, a normal-based <span class="math-inline">\(\lambda\)</span> may be a poor functional form. An elegant two-step regression cannot rescue invalid model primitives.</p>
+<h2 id="5-diagnostics-uncertainty-and-application">5. Diagnostics, uncertainty and application</h2>
+<p>Report selection rates, first-stage model fit, excluded-variable justification, evidence for normality or sensitivity to alternative errors, and how outcomes differ among those observed. Extreme selection probabilities can make <span class="math-inline">\(\lambda\)</span> unstable. Bootstrap methods need to respect first-stage estimation and sampling clusters. Compare selection-correction results with design-based bounds when feasible. Especially for wage gaps and labor-force transitions, distinguish selection of workers into the sample from differential returns among employed workers.</p>
+<p><strong>Solved exercises.</strong> (1) At <span class="math-inline">\(a=0\)</span>, <span class="math-inline">\(\lambda=\sqrt{2/\pi}\approx.79788\)</span>. (2) With <span class="math-inline">\(\rho=0\)</span> what is the selection term? Zero, conditional on the rest of the model. (3) With <span class="math-inline">\(\rho=-.3\)</span> and <span class="math-inline">\(\sigma_\varepsilon=5\)</span>, at <span class="math-inline">\(a=0\)</span> the selected mean deviates by about <span class="math-inline">\(-1.1968\)</span>. (4) Does a significant estimated coefficient on <span class="math-inline">\(\lambda\)</span> prove the excluded instrument is valid? No; it is not a test of exclusion and can reflect misspecification. (5) Is it correct to compute <span class="math-inline">\(\phi(a)/(1-\Phi(a))\)</span> when selection is <span class="math-inline">\(u&gt;-a\)</span>? No; the relevant tail has probability <span class="math-inline">\(\Phi(a)\)</span>.</p>
+<h2 id="further-sensitivity-exclusion-and-distribution-shape">Further sensitivity: exclusion and distribution shape</h2>
+<p>Joint normality is a strong assumption. Heavy-tailed earnings disturbances, heteroskedastic selection shocks, or mixture populations may cause the inverse Mills term to have the wrong shape. Interacting the estimated selection correction with covariates or estimating alternative semiparametric specifications can illuminate sensitivity but is not an automatic fix. If the selection equation contains only variables in the outcome equation, identification relies heavily on the normal CDF’s nonlinearity, which may yield fragile extrapolation even with large samples.</p>
+<p>When reporting a correction, show the uncorrected and corrected coefficients, their uncertainty, and the magnitude of selection across relevant subgroups. A significant inverse Mills coefficient is neither a direct estimate of a causal program effect nor a proof of sample discrimination. For workers who never seek employment, the model may implicitly extrapolate a latent wage beyond observed market support. A scientific account should say what “potential wage” means and when such an extrapolation could be economically meaningful.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<p>Heckman (1979), <a href="https://ideas.repec.org/a/ecm/emetrp/v47y1979i1p153-61.html" target="_blank" rel="noopener noreferrer"><em>Sample Selection Bias as a Specification Error</em></a>, establishes the classic parametric correction. Rosenbaum and Rubin (1983), <a href="https://doi.org/10.1093/biomet/70.1.41" target="_blank" rel="noopener noreferrer">propensity-score paper</a>, represents a separate observed-covariate adjustment lineage and should not be confused with Heckman selection. All numeric inputs are synthetic; they do not reproduce either paper’s empirical estimates. The joint-normal derivation and simple calculations have been checked in a teaching context, not accepted through external scholarly peer review.</p>
+<p><strong>Connections:</strong> <a href="/concepts/survey-attrition/">Survey attrition</a> · <a href="/concepts/inverse-probability-weighting/">Inverse-probability weighting</a> · <a href="/concepts/earnings-gap/">Earnings gaps</a> · <a href="/concepts/adverse-selection/">Adverse selection</a> · <a href="/concepts/causal-inference/">Causal inference</a> · <a href="/years/2000/">2000 Nobel chapter</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/survey-attrition/"><span class="related-tag">RELATED CONCEPT</span><strong>Survey attrition</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/inverse-probability-weighting/"><span class="related-tag">RELATED CONCEPT</span><strong>Inverse-probability weighting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/earnings-gap/"><span class="related-tag">RELATED CONCEPT</span><strong>Earnings gaps</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/adverse-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Adverse selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2000/"><span class="related-tag">NOBEL YEAR · 2000</span><strong>Microeconometrics: selection and discrete choice</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2015/"><span class="related-tag">NOBEL YEAR · 2015</span><strong>Consumption, poverty and welfare</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-outcome-and-selection-equations" class="toc-level-2">1. Outcome and selection equations</a><a href="#2-two-step-estimation-and-identification" class="toc-level-2">2. Two-step estimation and identification</a><a href="#3-numerical-example" class="toc-level-2">3. Numerical example</a><a href="#4-separating-selection-from-causal-treatment" class="toc-level-2">4. Separating selection from causal treatment</a><a href="#5-diagnostics-uncertainty-and-application" class="toc-level-2">5. Diagnostics, uncertainty and application</a><a href="#further-sensitivity-exclusion-and-distribution-shape" class="toc-level-2">Further sensitivity: exclusion and distribution shape</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

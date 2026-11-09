@@ -1,0 +1,147 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Platform price structure is the allocation of charges, discounts or subsidies across user groups, as distinct from the aggregate level of charges. The central…">
+  <title>Platform price structure | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/two-sided-markets/">Two-sided markets</a><a class="sidebar-related" href="/concepts/market-power/">Market power</a><a class="sidebar-related" href="/concepts/vertical-foreclosure/">Vertical foreclosure</a><a class="sidebar-related" href="/years/2014/">2014 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Platform price structure</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Platform price structure: cross-side elasticities, fees and incidence</h1><p class="article-deck">Platform price structure is the allocation of charges, discounts or subsidies across user groups, as distinct from the aggregate level of charges. The central…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#the-specific-pricing-question">The specific pricing question</a><a href="#holding-the-total-fee-fixed">Holding the total fee fixed</a><a href="#solved-example-1-skewed-and-balanced-platform-fees">Solved example 1: skewed and balanced platform fees</a><a href="#solved-example-2-unequal-cross-side-benefit">Solved example 2: unequal cross-side benefit</a><a href="#price-incidence-and-pass-through">Price incidence and pass-through</a><a href="#counterexamples-why-price-structure-can-be-irrelevant">Counterexamples: why price structure can be irrelevant</a><a href="#fee-design-as-a-constrained-choice">Fee design as a constrained choice</a><a href="#testing-governance-and-welfare">Testing, governance and welfare</a><a href="#sources-and-research-boundary">Sources and research boundary</a><a href="#exercises-and-complete-answers">Exercises and complete answers</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="the-specific-pricing-question">The specific pricing question</h2>
+<p>Platform price <em>structure</em> is the allocation of charges, discounts or subsidies across user groups, as distinct from the aggregate level of charges. The central question is whether shifting a unit of fee from one side to the other changes the volume or value of transactions when the total charge is held fixed. In a two-sided environment, that may happen because participation generates nonpriced spillovers to the other group and bilateral side payments cannot perfectly undo the platform’s decisions. The issue is closely linked to, but narrower than, the broader definition of <a href="/concepts/two-sided-markets/">two-sided markets</a>.</p>
+<p>Rochet and Tirole’s 2003 and 2006 work provides a framework for distinguishing a platform’s overall business model from the division of prices. Armstrong (2006) shows why homing patterns, including competitive bottlenecks, change which side bears more of the fee burden. A platform may choose a negative effective price on one side if subsidies attract users valuable to the other, but this is a conditional equilibrium, not a defining requirement of platform activity.</p>
+<h2 id="holding-the-total-fee-fixed">Holding the total fee fixed</h2>
+<p>Use a deliberately solvable simultaneous membership example. Side A membership is <span class="math-inline">\(n_A=10-p_A+0.2n_B\)</span>, and side B is <span class="math-inline">\(n_B=10-p_B+0.2n_A\)</span>. Restrict nonnegative user prices to <span class="math-inline">\(p_A+p_B=6\)</span> and write <span class="math-inline">\(p_A=3+d\)</span>, <span class="math-inline">\(p_B=3-d\)</span>, <span class="math-inline">\(-3\leq d\leq3\)</span>. Solving the linear system yields</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+n_A=8.75-\frac{5}{6}d,\quad n_B=8.75+\frac{5}{6}d.
+\]</div>
+<p>With no additional per-member costs or revenue, fee receipts are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R(d)=(3+d)n_A+(3-d)n_B=52.5-\frac{5}{3}d^2.
+\]</div>
+<p>This is a calculation within a stylized model, not a general theorem of optimal price symmetry. It shows why splitting the same total price differently changes membership and aggregate revenue. The precise quadratic coefficient depends on demand sensitivity and cross-side feedback. In particular, the revenue comparison does not establish that equal prices maximize social welfare or remain optimal when one side produces advertising value.</p>
+<h2 id="solved-example-1-skewed-and-balanced-platform-fees">Solved example 1: skewed and balanced platform fees</h2>
+<p>At <span class="math-inline">\(d=3\)</span>, the price vector is <span class="math-inline">\((p_A,p_B)=(6,0)\)</span> and memberships are <span class="math-inline">\((6.25,11.25)\)</span>. Revenue is <span class="math-inline">\(6(6.25)=37.5\)</span>. At <span class="math-inline">\(d=0\)</span>, fees are <span class="math-inline">\((3,3)\)</span>, membership is <span class="math-inline">\((8.75,8.75)\)</span> and revenue is <span class="math-inline">\(52.5\)</span>. The total fee is six in both configurations, and the change of <span class="math-inline">\(15\)</span> in revenue comes from participation responses, not a change in the sum of fees. These synthetic numbers reproduce the conceptual comparison in the companion <a href="/concepts/two-sided-markets/">two-sided-markets</a> page without asserting that real platform memberships follow linear demand.</p>
+<h2 id="solved-example-2-unequal-cross-side-benefit">Solved example 2: unequal cross-side benefit</h2>
+<p>Suppose instead that <span class="math-inline">\(n_A=10-p_A+0.4n_B\)</span> and <span class="math-inline">\(n_B=10-p_B+0.1n_A\)</span>. A unit of additional B membership raises A’s desired participation by 0.4, whereas a unit of A membership raises B’s by 0.1. With fees <span class="math-inline">\((p_A,p_B)=(3,3)\)</span>, solving gives <span class="math-inline">\(n_A=(7+0.4\cdot7)/(1-0.04)=9.8/0.96\approx10.2083\)</span> and <span class="math-inline">\(n_B=(7+0.1\cdot7)/0.96=7.7/0.96\approx8.0208\)</span>. Under <span class="math-inline">\((2,4)\)</span>, <span class="math-inline">\(n_A=(8+0.4\cdot6)/0.96=10.8333\)</span>, while <span class="math-inline">\(n_B=(6+0.1\cdot8)/0.96\approx7.0833\)</span>. This comparison makes clear that stronger external effects on A do not mechanically imply which fee should be lower: direct demand sensitivities, costs, advertiser payments and the value of each transaction also matter.</p>
+<h2 id="price-incidence-and-pass-through">Price incidence and pass-through</h2>
+<p>Platform fees may be collected from merchants and then incorporated into retail prices paid by consumers. A higher merchant fee is therefore not necessarily borne only by merchants; pass-through depends on demand and competition. Some users pay both a membership fee and a per-transaction charge. Others pay with attention or personal data that generate monetization on a separate side. In assessing fee incidence, one must define who remits the charge, who ultimately bears its economic cost, and whether lower prices on one side change participation enough to offset the other side’s burden.</p>
+<p>For a payment intermediary, a transaction fee can change both card usage and merchant acceptance, unlike a membership fee that mainly affects who joins. A platform can use membership fees to screen for low-value participants or to recover fixed costs; transaction fees then influence marginal usage. Combining the two requires assumptions about the frequency and value of interactions. Counting members alone may miss that the platform makes money when members actually transact.</p>
+<h2 id="counterexamples-why-price-structure-can-be-irrelevant">Counterexamples: why price structure can be irrelevant</h2>
+<p>Imagine two firms that trade at a freely negotiable total price, can transfer money without restrictions and can both fully observe platform fees. If the platform raises the buyer’s charge and lowers the seller’s by the same amount, the parties might simply adjust their bilateral transfer so that final behavior does not change. This illustrates a neutrality boundary, not a universal Coase theorem for actual platforms. Search frictions, tax rules, liquidity constraints, private information, participation decisions, network expectations and prohibitions on surcharge can all prevent offsetting transfers.</p>
+<p>The total-fee comparison also loses meaning when the platform charges proportional fees to sellers and flat fees to buyers. One dollar per participant and one dollar per transaction are different objects; they must be converted into comparable expected marginal payments before announcing that the total price has been held constant.</p>
+<h2 id="fee-design-as-a-constrained-choice">Fee design as a constrained choice</h2>
+<p>A platform commonly faces additional constraints: a minimum service quality, consumer protection obligations, a risk budget, and possible restrictions on surcharges or tying. Solving an unconstrained revenue maximum and then calling it a practical recommendation omits these constraints. A merchant may also respond to higher platform fees by encouraging buyers to use a competing payment channel. Such steering changes not just platform revenue but the entire pattern of transactions. Price incidence must therefore follow money transfers and consumer behavior along the full sequence, from platform pricing through merchant decisions to buyer payment and ultimately to the allocation of fixed costs.</p>
+<h2 id="testing-governance-and-welfare">Testing, governance and welfare</h2>
+<p>A valid empirical model should track prices and nonprice burdens on both sides, cross-group responses, switching, multihoming and the underlying number of matches. Platform experiments that randomly change one group’s fee can inform the participation effect but may create equilibrium spillovers to the untreated group. Testing requires specifying the experimental unit and whether users interact across treated and control markets. Observed merchant fee pass-through also depends on margins, shopping frequency, contract terms and market structure. The economic effect can vary greatly across small and large participants.</p>
+<p>Fee regulation can protect one group while reducing participation on the other; this is not a reason to avoid regulation, but a reason to model the two-sided counterfactual. Access and interoperability rules may alter the externality itself rather than simply the fee split. See <a href="/concepts/market-power/">market power</a>, <a href="/concepts/vertical-foreclosure/">vertical foreclosure</a>, and the <a href="/years/2014/">2014 chapter</a> for wider context.</p>
+<h2 id="sources-and-research-boundary">Sources and research boundary</h2>
+<ul>
+<li><a href="https://doi.org/10.1162/154247603322493212" target="_blank" rel="noopener noreferrer">Rochet and Tirole (2003)</a>: equilibrium platform fee structure.</li>
+<li><a href="https://doi.org/10.1111/j.1756-2171.2006.tb00036.x" target="_blank" rel="noopener noreferrer">Rochet and Tirole (2006)</a>: usage, membership and the structure-versus-level definition.</li>
+<li><a href="https://doi.org/10.1111/j.1756-2171.2006.tb00037.x" target="_blank" rel="noopener noreferrer">Armstrong (2006)</a>: competing platforms and homing assumptions.</li>
+</ul>
+<h2 id="exercises-and-complete-answers">Exercises and complete answers</h2>
+<p><strong>Exercise 1.</strong> For the first model at <span class="math-inline">\(d=1.5\)</span>, compute revenue. <strong>Solution:</strong> <span class="math-inline">\(R=52.5-(5/3)(1.5)^2=48.75\)</span>.</p>
+<p><strong>Exercise 2.</strong> For <span class="math-inline">\(d=-3\)</span>, find both prices and memberships. <strong>Solution:</strong> <span class="math-inline">\((p_A,p_B)=(0,6)\)</span> and <span class="math-inline">\((n_A,n_B)=(11.25,6.25)\)</span>, so revenue is <span class="math-inline">\(37.5\)</span>.</p>
+<p><strong>Exercise 3.</strong> Does the fee-paying side always bear a higher economic burden? <strong>Solution:</strong> no. Fee pass-through and participation responses can shift the incidence; nonprice burdens, merchant price adjustments and cross-subsidies must be accounted for.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p>This is a <strong>not peer-reviewed</strong> mathematical teaching article. Its reduced-form membership equations are not estimated demand curves, and neither the optimal policy nor the original authors’ proof has been independently replicated. Source records establish attribution and research scope, not complete empirical verification.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/two-sided-markets/"><span class="related-tag">RELATED CONCEPT</span><strong>Two-sided markets</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/market-power/"><span class="related-tag">RELATED CONCEPT</span><strong>Market power</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/vertical-foreclosure/"><span class="related-tag">RELATED CONCEPT</span><strong>Vertical foreclosure</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2014/"><span class="related-tag">NOBEL YEAR · 2014</span><strong>Market power and regulation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#the-specific-pricing-question" class="toc-level-2">The specific pricing question</a><a href="#holding-the-total-fee-fixed" class="toc-level-2">Holding the total fee fixed</a><a href="#solved-example-1-skewed-and-balanced-platform-fees" class="toc-level-2">Solved example 1: skewed and balanced platform fees</a><a href="#solved-example-2-unequal-cross-side-benefit" class="toc-level-2">Solved example 2: unequal cross-side benefit</a><a href="#price-incidence-and-pass-through" class="toc-level-2">Price incidence and pass-through</a><a href="#counterexamples-why-price-structure-can-be-irrelevant" class="toc-level-2">Counterexamples: why price structure can be irrelevant</a><a href="#fee-design-as-a-constrained-choice" class="toc-level-2">Fee design as a constrained choice</a><a href="#testing-governance-and-welfare" class="toc-level-2">Testing, governance and welfare</a><a href="#sources-and-research-boundary" class="toc-level-2">Sources and research boundary</a><a href="#exercises-and-complete-answers" class="toc-level-2">Exercises and complete answers</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

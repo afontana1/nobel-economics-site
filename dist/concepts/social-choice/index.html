@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Social choice theory studies how individual preferences are aggregated into collective decisions or rankings and what properties decision rules can…">
+  <title>Social choice | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/independence-of-irrelevant-alternatives/">Independence of irrelevant alternatives</a><a class="sidebar-related" href="/concepts/median-voter-theorem/">Median-voter theorem</a><a class="sidebar-related" href="/concepts/social-welfare-function/">Social welfare functions</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Social choice</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Social choice: majority cycles, Arrow&#39;s theorem and institutional design</h1><p class="article-deck">Definition. Social choice theory studies how individual preferences are aggregated into collective decisions or rankings and what properties decision rules can…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-individual-preferences-and-social-aggregation">1. Individual preferences and social aggregation</a><a href="#2-a-condorcet-cycle-from-three-coherent-voters">2. A Condorcet cycle from three coherent voters</a><a href="#3-arrows-impossibility-result-and-its-assumptions">3. Arrow&#39;s impossibility result and its assumptions</a><a href="#4-ranked-scores-and-apparent-fairness">4. Ranked scores and apparent fairness</a><a href="#5-median-voter-special-cases">5. Median-voter special cases</a><a href="#6-strategy-and-agenda-manipulation">6. Strategy and agenda manipulation</a><a href="#7-social-preferences-versus-social-welfare">7. Social preferences versus social welfare</a><a href="#8-worked-questions">8. Worked questions</a><a href="#9-foundational-sources-and-limits">9. Foundational sources and limits</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> <strong>Social choice theory</strong> studies how individual preferences are aggregated into collective decisions or rankings and what properties decision rules can achieve. Its central question is not whether voting is good or bad, but which guarantees can coexist when people disagree. Majority rule, rankings, constitutions, deliberation, agenda setting, side payments and strategic ballots have distinct mathematical properties. Start with <a href="/concepts/independence-of-irrelevant-alternatives/">independence of irrelevant alternatives</a>, <a href="/concepts/median-voter-theorem/">median-voter theorem</a>, <a href="/concepts/social-welfare-function/">social welfare functions</a>, and the <a href="/years/2007/">2007 mechanism-design chapter</a>.</p>
+<h2 id="1-individual-preferences-and-social-aggregation">1. Individual preferences and social aggregation</h2>
+<p>Let there be voters <span class="math-inline">\(i=1,\ldots,n\)</span> and at least three collective alternatives <span class="math-inline">\(X=\{A,B,C\}\)</span>. Each voter has a complete, transitive ranking <span class="math-inline">\(\succ_i\)</span>. A <strong>social welfare function</strong> in Arrow’s ordinal sense maps the profile <span class="math-inline">\((\succ_1,\ldots,\succ_n)\)</span> into a collective ordering <span class="math-inline">\(\succsim^S\)</span>. A <strong>social choice function</strong> instead selects an outcome or set of outcomes from feasible alternatives. The difference matters: a voting procedure can choose a winner without constructing a complete, transitive social ranking among all alternatives.</p>
+<p>Different rules use different information. Pairwise majority uses only the number preferring one alternative over another; Borda uses ranking positions; approval voting uses binary approvals; some mechanisms elicit cardinal values and allow monetary transfers. More information can help choose outcomes but creates verification, comparability or manipulation problems. No neutrality claim follows simply from describing a rule as an algorithm.</p>
+<h2 id="2-a-condorcet-cycle-from-three-coherent-voters">2. A Condorcet cycle from three coherent voters</h2>
+<p>Consider three voters with strict rankings:</p>
+<ul>
+<li>Voter 1: <span class="math-inline">\(A\succ B\succ C\)</span>.</li>
+<li>Voter 2: <span class="math-inline">\(B\succ C\succ A\)</span>.</li>
+<li>Voter 3: <span class="math-inline">\(C\succ A\succ B\)</span>.</li>
+</ul>
+<p>In pairwise voting, $A$ defeats $B$ by voters 1 and 3; $B$ defeats $C$ by voters 1 and 2; and $C$ defeats $A$ by voters 2 and 3. Thus majority preference forms a cycle: <span class="math-inline">\(A\succ^S B\succ^S C\succ^S A\)</span>. Each individual ranking is perfectly transitive, but the majority relation is not. There is no Condorcet winner, meaning no option beats every other option in pairwise majority contests. In symbols the majority preference cycle is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+A\succ_M B,\qquad B\succ_M C,\qquad C\succ_M A.
+\]</div>
+<p>The cycle does <strong>not</strong> prove voters are irrational, and it does not mean every electorate exhibits cycles. It shows that transitivity of individual rankings alone does not ensure transitivity of majority decisions. A chair who controls which pair is voted on first can influence which alternative survives, creating a role for agenda rules, amendment procedures and committee authority. Political institutions partly determine how preference conflicts are resolved.</p>
+<h2 id="3-arrows-impossibility-result-and-its-assumptions">3. Arrow’s impossibility result and its assumptions</h2>
+<p>Arrow considers ordinal rankings over at least three alternatives and imposes several requirements on a rule that produces a coherent social ordering. In a standard presentation, these include universal domain (all admissible individual rankings), Pareto respect (if everybody strictly prefers $A$ to $B$, society also does), independence of irrelevant alternatives (the social comparison of $A$ and $B$ depends only on people’s comparisons of those two), and non-dictatorship. With collective ordering required to be complete and transitive, no rule satisfies all the conditions on the unrestricted domain.</p>
+<p>The theorem is a logical result <strong>conditional on its axioms</strong>, not a proof that democracy is impossible. A rule can avoid the contradiction by limiting preference domains, using additional cardinal information, abandoning the independence condition, allowing incomplete collective comparisons, or otherwise changing the framework. Each escape has a cost and needs justification. See the separate <a href="/concepts/independence-of-irrelevant-alternatives/">IIA article</a> for the formal pairwise condition and a worked Borda counterexample.</p>
+<h2 id="4-ranked-scores-and-apparent-fairness">4. Ranked scores and apparent fairness</h2>
+<p>Borda scoring with three alternatives assigns 2 points to a first-ranked option, 1 to second, and 0 to third. Under the three-voter cycle above, each alternative scores exactly 3 points: $A$ receives <span class="math-inline">\(2+0+1\)</span>, $B$ receives <span class="math-inline">\(1+2+0\)</span>, and $C$ receives <span class="math-inline">\(0+1+2\)</span>. There is no unique winner even though the rule itself is well defined. More importantly, adding or repositioning an alternative can change the score comparison of two candidates while each voter preserves their direct preference between those candidates.</p>
+<p>The scoring rule does use rankings beyond the chosen pair, deliberately trading the Arrow pairwise independence condition for a different aggregation principle. That does not automatically make it undesirable; it is a design choice. But legislators should understand the trade-off rather than claim that rank points constitute an objective measure of public welfare. Even a unique score winner may be strongly opposed by a sizable minority.</p>
+<h2 id="5-median-voter-special-cases">5. Median-voter special cases</h2>
+<p>The <a href="/concepts/median-voter-theorem/">median-voter theorem</a> identifies a domain on which majority rule behaves more predictably. Suppose alternatives lie on one policy line and every voter has single-peaked preferences, meaning policies become less preferred as they move away from that person’s ideal point. Under standard majority and participation assumptions, the median ideal point can defeat every other policy in a pairwise contest. If ideal points are <span class="math-inline">\(0,2,5,9,10\)</span>, the median is 5.</p>
+<p>This result restricts the preference domain and therefore does not contradict Arrow’s unrestricted-domain impossibility. Multiple dimensions, non-single-peaked preferences, voter abstention, uncertain information and party competition can destroy the simple conclusion. Real policies often bundle taxes, spending and institutional change, so a single one-dimensional axis may be an inadequate description.</p>
+<h2 id="6-strategy-and-agenda-manipulation">6. Strategy and agenda manipulation</h2>
+<p>Voting rules convert reported preferences into outcomes; agents may have incentives to report something other than their true ranking. <a href="https://doi.org/10.2307/1914083" target="_blank" rel="noopener noreferrer">Gibbard (1973)</a> and <a href="https://doi.org/10.1016/0022-0531(75)90050-2" target="_blank" rel="noopener noreferrer">Satterthwaite (1975)</a> derive powerful limitations on dominant-strategy truthful voting in unrestricted deterministic environments with at least three outcomes. Such results must be stated with their assumptions and not converted into the false claim that every voter can always manipulate every election.</p>
+<p>Agenda power is another distinct issue: sequential binary votes can be path dependent under majority cycles, even when voters cast sincere ballots. Strategic nominations, coalition formation, thresholds and quorum rules can affect outcomes. Complex ballot design may lower participation or favor informed groups. Evaluating a procedure therefore involves sincere and strategic behavior, legitimacy, minority rights, transparency, administrative cost and robustness to changes in candidate sets.</p>
+<h2 id="7-social-preferences-versus-social-welfare">7. Social preferences versus social welfare</h2>
+<p>Arrow’s aggregation maps <em>ordinal preference rankings</em> to a social ranking. A Bergson–Samuelson <strong>normative social welfare function</strong> instead evaluates distributions using explicit welfare comparisons, which may involve cardinal measures and social weights. The latter can rank some collective choices even when Arrow’s ordinal requirements conflict, but only by bringing in normative and informational inputs outside Arrow’s framework.</p>
+<p>A government choosing between a clinic and a highway might compare estimated benefits, distribution, rights and financial constraints. That calculation is not equivalent to simply counting ballots or maximizing Borda scores. Neither method alone establishes a neutral social optimum. Researchers should be precise about the role of revealed preferences, monetary valuations, public deliberation and ethical weights in moving from individual well-being to a policy choice.</p>
+<h2 id="8-worked-questions">8. Worked questions</h2>
+<p><strong>A. Majority cycle.</strong> For the three rankings in Section 2, which alternatives beat which? <strong>Solution:</strong> $A$ beats $B$, $B$ beats $C$, and $C$ beats $A$, all by 2–1 margins. No candidate is a pairwise winner against both rivals.</p>
+<p><strong>B. Borda totals.</strong> Give 2,1,0 points and compute the ranking from the same three votes. <strong>Solution:</strong> <span class="math-inline">\(A=B=C=3\)</span>; the rule yields a three-way tie unless a tie breaker is specified.</p>
+<p><strong>C. Special domain.</strong> Why does the median-voter theorem not disprove Arrow’s theorem? <strong>Solution:</strong> it restricts preferences to a single-peaked domain and focuses on a majority winner, rather than requiring a transitive complete social ranking for every possible preference profile.</p>
+<h2 id="9-foundational-sources-and-limits">9. Foundational sources and limits</h2>
+<p><a href="https://www.nobelprize.org/uploads/2018/06/arrow-lecture.pdf" target="_blank" rel="noopener noreferrer">Arrow’s Nobel lecture</a> discusses the axioms and impossibility logic; <a href="https://doi.org/10.1086/256633" target="_blank" rel="noopener noreferrer">Duncan Black (1948)</a> develops majority decision-making and the single-peaked domain; <a href="https://doi.org/10.2307/1914083" target="_blank" rel="noopener noreferrer">Gibbard (1973)</a> treats manipulation. The Stanford Encyclopedia’s <a href="https://plato.stanford.edu/entries/social-choice/" target="_blank" rel="noopener noreferrer">social choice</a> overview is a useful secondary reference for formal variants. This article’s three-person example is synthetic, not a historical election. It demonstrates a logical counterexample, not a statement about the frequency of real-world cycles; empirical voting behavior requires separate evidence and an explicit institutional setting.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/independence-of-irrelevant-alternatives/"><span class="related-tag">RELATED CONCEPT</span><strong>Independence of irrelevant alternatives</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/median-voter-theorem/"><span class="related-tag">RELATED CONCEPT</span><strong>Median-voter theorem</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/social-welfare-function/"><span class="related-tag">RELATED CONCEPT</span><strong>Social welfare functions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-individual-preferences-and-social-aggregation" class="toc-level-2">1. Individual preferences and social aggregation</a><a href="#2-a-condorcet-cycle-from-three-coherent-voters" class="toc-level-2">2. A Condorcet cycle from three coherent voters</a><a href="#3-arrows-impossibility-result-and-its-assumptions" class="toc-level-2">3. Arrow&#39;s impossibility result and its assumptions</a><a href="#4-ranked-scores-and-apparent-fairness" class="toc-level-2">4. Ranked scores and apparent fairness</a><a href="#5-median-voter-special-cases" class="toc-level-2">5. Median-voter special cases</a><a href="#6-strategy-and-agenda-manipulation" class="toc-level-2">6. Strategy and agenda manipulation</a><a href="#7-social-preferences-versus-social-welfare" class="toc-level-2">7. Social preferences versus social welfare</a><a href="#8-worked-questions" class="toc-level-2">8. Worked questions</a><a href="#9-foundational-sources-and-limits" class="toc-level-2">9. Foundational sources and limits</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

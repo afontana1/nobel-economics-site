@@ -1,0 +1,159 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A quantitative macro model predicts time series, not just a single slope. Business-cycle moments summarize the fluctuations and co-movements of output…">
+  <title>Business-cycle moments | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/real-business-cycles/">Real business-cycle models</a><a class="sidebar-related" href="/concepts/calibrated-dsge/">Calibrated DSGE</a><a class="sidebar-related" href="/concepts/forecast-error-variance-decomposition/">Forecast-error variance decomposition</a><a class="sidebar-related" href="/concepts/structural-vars/">Structural vector autoregressions</a><a class="sidebar-related" href="/years/2004/">2004 Nobel chapter</a><a class="sidebar-related" href="/years/2011/">2011 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Business-cycle moments</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Business-cycle moments: volatility, co-movement and model comparison</h1><p class="article-deck">A quantitative macro model predicts time series, not just a single slope. Business-cycle moments summarize the fluctuations and co-movements of output…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-measure-business-cycles-with-moments">1. Why measure business cycles with moments?</a><a href="#2-basic-statistical-definitions">2. Basic statistical definitions</a><a href="#3-worked-volatility-and-correlation-dataset">3. Worked volatility and correlation dataset</a><a href="#4-serial-persistence-and-dynamic-structure">4. Serial persistence and dynamic structure</a><a href="#5-a-moment-matching-criterion">5. A moment-matching criterion</a><a href="#6-identification-and-uncertainty">6. Identification and uncertainty</a><a href="#7-exercises-with-solutions">7. Exercises with solutions</a><a href="#8-leadlag-correlations-and-uncertainty">8. Lead–lag correlations and uncertainty</a><a href="#9-sources-reproducibility-and-cross-links">9. Sources, reproducibility and cross-links</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-why-measure-business-cycles-with-moments">1. Why measure business cycles with moments?</h2>
+<p>A quantitative macro model predicts time series, not just a single slope. <strong>Business-cycle moments</strong> summarize the fluctuations and co-movements of output, consumption, investment, employment, prices and interest rates at business-cycle horizons. Common statistics include volatility (standard deviation), relative volatility, contemporaneous correlation, serial autocorrelation and lead–lag cross-correlation. A model that matches a mean growth rate may still badly miss how investment and employment move through recessions and recoveries.</p>
+<p>Kydland and Prescott’s quantitative equilibrium approach and Prescott’s 1986 methodological discussion made comparison with selected cyclical moments influential. Sims’s structural time-series work offered other ways to describe and identify dynamic responses. Matching moments is a disciplined diagnostic, not a unique causal identification result: unrelated structural models can generate similar variances and correlations.</p>
+<h2 id="2-basic-statistical-definitions">2. Basic statistical definitions</h2>
+<p>For an observed detrended series <span class="math-inline">\(x_1,\ldots,x_T\)</span>, the sample mean and unbiased sample variance are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\bar x=T^{-1}\sum_{t=1}^T x_t,\qquad
+s_x^2=\frac{1}{T-1}\sum_{t=1}^T(x_t-\bar x)^2.
+\]</div>
+<p>The sample standard deviation <span class="math-inline">\(s_x\)</span> is expressed in the units of the underlying cyclical series. For log deviations multiplied by 100, it has approximate percentage-point units; for untransformed levels of GDP, it has currency units and cannot be compared across countries or scaling conventions without adjustment. A relative volatility statistic is <span class="math-inline">\(s_c/s_y\)</span> for consumption relative to output, or <span class="math-inline">\(s_i/s_y\)</span> for investment.</p>
+<p>Given matched observations <span class="math-inline">\(x_t,y_t\)</span>, sample correlation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+r_{xy}=\frac{\sum_t(x_t-\bar x)(y_t-\bar y)}{\sqrt{\sum_t(x_t-\bar x)^2\sum_t(y_t-\bar y)^2}}.
+\]</div>
+<p>Correlation describes linear co-movement; it is invariant to positive rescaling but not to arbitrary filtering, lead–lag shifts or conditioning on regimes. A correlation near 1 does not prove that one variable causes the other.</p>
+<h2 id="3-worked-volatility-and-correlation-dataset">3. Worked volatility and correlation dataset</h2>
+<p>Take the constructed output gap series <span class="math-inline">\(y=(-2,-1,0,1,2,0)\)</span>. Its mean is zero; squared deviations sum to <span class="math-inline">\(4+1+0+1+4+0=10\)</span>. With <span class="math-inline">\(T=6\)</span>, sample variance is <span class="math-inline">\(10/5=2\)</span> and sample standard deviation is <span class="math-inline">\(\sqrt2\approx1.414\)</span>. Let investment deviations be <span class="math-inline">\(i=2y\)</span>. Then <span class="math-inline">\(s_i=2\sqrt2\approx2.828\)</span>, relative investment volatility <span class="math-inline">\(s_i/s_y=2\)</span>, and correlation <span class="math-inline">\(r_{iy}=1\)</span>. These are identities induced by the invented data, not stylized empirical facts about a particular economy.</p>
+<p>Suppose a model instead generates <span class="math-inline">\(i=y/2\)</span> on the same output path. It has investment relative volatility .5, yet still has correlation 1. The model matches perfect positive co-movement but misses the amplitude by a factor of four relative to the original investment series. Conversely, a model can fit volatility while producing the wrong contemporaneous sign of correlation. Fit should therefore be assessed across a declared vector of moments rather than a single impressive statistic.</p>
+<h2 id="4-serial-persistence-and-dynamic-structure">4. Serial persistence and dynamic structure</h2>
+<p>For a stationary AR(1) process <span class="math-inline">\(x_t=\rho x_{t-1}+\varepsilon_t\)</span> with white-noise variance <span class="math-inline">\(\sigma_\varepsilon^2\)</span> and <span class="math-inline">\(|\rho|&lt;1\)</span>, taking unconditional variance gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Var}(x_t)=\rho^2\operatorname{Var}(x_{t-1})+\sigma_\varepsilon^2
+\ \Longrightarrow\ \operatorname{Var}(x)=\frac{\sigma_\varepsilon^2}{1-\rho^2}.
+\]</div>
+<p>The theoretical lag-$h$ autocorrelation is <span class="math-inline">\(\rho^h\)</span>. If <span class="math-inline">\(\rho=.8\)</span> and innovation standard deviation is .6, stationary variance is <span class="math-inline">\(.36/(1-.64)=1\)</span>; lag-two correlation is <span class="math-inline">\(.8^2=.64\)</span>. A different model with the same unconditional variance but <span class="math-inline">\(\rho=.2\)</span> is much less persistent. Variance matching alone would fail to distinguish them.</p>
+<p>Sampling and filtering matter. The common sample lag-one autocorrelation estimator, <span class="math-inline">\(\sum_{t=2}^T(x_t-\bar x)(x_{t-1}-\bar x)/\sum_{t=1}^T(x_t-\bar x)^2\)</span>, can be biased in small samples. Overlapping growth rates induce mechanical serial correlation. Seasonal adjustment, trend removal and real-time revisions can produce visible changes in estimated moments even before any economic theory is invoked.</p>
+<h2 id="5-a-moment-matching-criterion">5. A moment-matching criterion</h2>
+<p>Let <span class="math-inline">\(m_{data}\)</span> be a vector of target moments, such as <span class="math-inline">\(s_y\)</span>, <span class="math-inline">\(s_i/s_y\)</span>, <span class="math-inline">\(\operatorname{Corr}(c,y)\)</span> and first-order output autocorrelation; let <span class="math-inline">\(m_{model}(\theta)\)</span> denote the corresponding simulated or analytic model moments. A simple diagnostic is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Q(\theta)=[m_{model}(\theta)-m_{data}]&#x27;W[m_{model}(\theta)-m_{data}],
+\]</div>
+<p>with positive-definite weighting matrix $W$. Choosing <span class="math-inline">\(W=I\)</span> treats the moments’ numerical units as directly comparable, which may be inappropriate. A statistically motivated weight uses inverse estimated sampling covariance, but estimation error, weak identification and simulation noise still need attention. A low $Q$ is not proof that the structural parameter vector is unique or the causal mechanism is correct.</p>
+<p><strong>Toy fit.</strong> Target moments are <span class="math-inline">\((1,2)\)</span>, model moments <span class="math-inline">\((1.2,1.5)\)</span> and <span class="math-inline">\(W=I\)</span>. Then <span class="math-inline">\(Q=(.2)^2+(-.5)^2=.29\)</span>. If the second moment is judged four times as important using <span class="math-inline">\(W=\operatorname{diag}(1,4)\)</span>, <span class="math-inline">\(Q=.04+4(.25)=1.04\)</span>. A comparison must report the weighting choice and whether the model was calibrated to the same moments being used to judge it.</p>
+<h2 id="6-identification-and-uncertainty">6. Identification and uncertainty</h2>
+<p>Sample moments have sampling uncertainty, especially with persistent macro series and short histories of policy regimes. Simulation-based standard errors are distinct from data sampling errors. Analysts should use consistent filters, simulate a large enough sample or report Monte Carlo uncertainty, and reserve some moments for out-of-sample evaluation. When an RBC calibration matches investment volatility but not hours, the miss is evidence about restrictions imposed jointly by preferences, shock variance and measurement—not a verdict on the truth of one primitive in isolation.</p>
+<p>Data transformations should be stated precisely: quarterly real output per person versus levels, log-difference growth versus HP-filtered log levels, employment rates versus hours per worker, and annualized versus nonannualized inflation. These choices affect interpretation and reproducibility. Policy-regime changes can invalidate estimates of moments assumed stationary over the full sample. Structural breaks and cross-country comparability deserve explicit checks.</p>
+<h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
+<p><strong>A. Sample variance.</strong> For <span class="math-inline">\(x=(-1,0,1)\)</span>, find the unbiased variance. <strong>Solution:</strong> mean 0, squared deviations sum 2; divide by <span class="math-inline">\(3-1\)</span> to get 1.</p>
+<p><strong>B. Scaling.</strong> If all simulated output deviations are doubled, how do variance and standard deviation change? <strong>Solution:</strong> variance multiplies by four; standard deviation doubles.</p>
+<p><strong>C. AR persistence.</strong> With <span class="math-inline">\(\rho=.6\)</span> and shock variance <span class="math-inline">\(.64\)</span>, find stationary variance and lag-two autocorrelation. <strong>Solution:</strong> variance <span class="math-inline">\(.64/(1-.36)=1\)</span>, lag-two autocorrelation <span class="math-inline">\(.36\)</span>.</p>
+<p><strong>D. Weighting.</strong> Target <span class="math-inline">\((1,2)\)</span> and model <span class="math-inline">\((1.2,1.5)\)</span>: with <span class="math-inline">\(W=I\)</span>, find $Q$. <strong>Solution:</strong> <span class="math-inline">\(.04+.25=.29\)</span>.</p>
+<h2 id="8-leadlag-correlations-and-uncertainty">8. Lead–lag correlations and uncertainty</h2>
+<p>A lagged cross-correlation between output <span class="math-inline">\(y_t\)</span> and investment <span class="math-inline">\(i_{t+h}\)</span> can help characterize timing. By convention, define <span class="math-inline">\(\rho_{yi}(h)=\operatorname{Corr}(y_t,i_{t+h})\)</span>: positive $h$ asks whether current output co-moves with <em>future</em> investment. Studies must state this sign convention explicitly, because some software packages label the same correlation with the opposite lag. A positive correlation at <span class="math-inline">\(h=1\)</span> is still not evidence that output causes investment; both series may respond to a persistent third shock.</p>
+<p>For a stationary process, moment estimates become more precise only as the effective sample of sufficiently independent cyclical events grows. Quarterly data from one decade can include many observations but few independent recessions. Naively applying independent-observation standard errors can dramatically exaggerate precision in persistent series. Block bootstrap procedures or properly specified asymptotic long-run covariance estimates may improve inference, provided stationarity and sample length are adequate.</p>
+<p>A clear model comparison should publish the original transformation code, the sample dates, any revision vintage, simulation seed, simulation length and confidence intervals. When a moment target was used to choose parameters, it should not be counted as a completely independent out-of-sample validation of the model.</p>
+<h2 id="9-sources-reproducibility-and-cross-links">9. Sources, reproducibility and cross-links</h2>
+<ul>
+<li><a href="https://doi.org/10.2307/1913386" target="_blank" rel="noopener noreferrer">Kydland and Prescott (1982)</a>: influential simulated-model comparisons with cycle variances and covariances.</li>
+<li><a href="https://www.minneapolisfed.org/research/staff-reports/theory-ahead-of-business-cycle-measurement" target="_blank" rel="noopener noreferrer">Prescott (1986)</a>: model-data matching methodology and its claims.</li>
+<li><a href="https://doi.org/10.2307/1912017" target="_blank" rel="noopener noreferrer">Sims (1980), <em>Macroeconomics and Reality</em></a>: dynamic macro data analysis and structural interpretation.</li>
+</ul>
+<p>Continue to <a href="/concepts/real-business-cycles/">real business cycles</a>, <a href="/concepts/calibrated-dsge/">calibrated DSGE</a>, <a href="/concepts/forecast-error-variance-decomposition/">forecast error variance decomposition</a>, <a href="/concepts/structural-vars/">structural VARs</a> and the <a href="/years/2004/">2004 Nobel chapter</a>. All sample data here are fabricated. Detrending sensitivity, sample uncertainty and original replication have not been independently established. <strong>Status: substantive teaching revision, unreviewed.</strong></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/real-business-cycles/"><span class="related-tag">RELATED CONCEPT</span><strong>Real business-cycle models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/calibrated-dsge/"><span class="related-tag">RELATED CONCEPT</span><strong>Calibrated DSGE</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/forecast-error-variance-decomposition/"><span class="related-tag">RELATED CONCEPT</span><strong>Forecast-error variance decomposition</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/structural-vars/"><span class="related-tag">RELATED CONCEPT</span><strong>Structural vector autoregressions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2004/"><span class="related-tag">NOBEL YEAR · 2004</span><strong>Dynamic macroeconomics, consistency and business cycles</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2011/"><span class="related-tag">NOBEL YEAR · 2011</span><strong>Empirical research on cause and effect in macroeconomics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-why-measure-business-cycles-with-moments" class="toc-level-2">1. Why measure business cycles with moments?</a><a href="#2-basic-statistical-definitions" class="toc-level-2">2. Basic statistical definitions</a><a href="#3-worked-volatility-and-correlation-dataset" class="toc-level-2">3. Worked volatility and correlation dataset</a><a href="#4-serial-persistence-and-dynamic-structure" class="toc-level-2">4. Serial persistence and dynamic structure</a><a href="#5-a-moment-matching-criterion" class="toc-level-2">5. A moment-matching criterion</a><a href="#6-identification-and-uncertainty" class="toc-level-2">6. Identification and uncertainty</a><a href="#7-exercises-with-solutions" class="toc-level-2">7. Exercises with solutions</a><a href="#8-leadlag-correlations-and-uncertainty" class="toc-level-2">8. Lead–lag correlations and uncertainty</a><a href="#9-sources-reproducibility-and-cross-links" class="toc-level-2">9. Sources, reproducibility and cross-links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

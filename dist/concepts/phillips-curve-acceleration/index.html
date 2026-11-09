@@ -1,0 +1,166 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Phillips-curve acceleration refers to a conditional prediction: in certain expectations-augmented inflation models, keeping labor-market pressure persistently…">
+  <title>Phillips-curve acceleration and adaptive expectations | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/expectations-augmented-phillips/">Expectations-augmented Phillips curve</a><a class="sidebar-related" href="/concepts/natural-rate-unemployment/">Natural-rate unemployment, matching frictions and inflation</a><a class="sidebar-related" href="/concepts/rational-expectations/">Rational expectations</a><a class="sidebar-related" href="/concepts/inflation-bias/">Inflation bias, discretion and credible commitment</a><a class="sidebar-related" href="/years/2006/">2006 Nobel chapter</a><a class="sidebar-related" href="/years/1995/">1995 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Phillips-curve acceleration and adaptive expectations</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Phillips-curve acceleration and adaptive expectations</h1><p class="article-deck">Phillips-curve acceleration refers to a conditional prediction: in certain expectations-augmented inflation models, keeping labor-market pressure persistently…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-distinction-between-levels-and-changes">1. The distinction between levels and changes</a><a href="#2-derivation-with-adaptive-updating">2. Derivation with adaptive updating</a><a href="#3-why-rational-expectations-change-the-conclusion">3. Why rational expectations change the conclusion</a><a href="#4-learning-dynamics-and-the-coefficient-on-lagged-inflation">4. Learning dynamics and the coefficient on lagged inflation</a><a href="#5-a-change-in-the-unemployment-gap">5. A change in the unemployment gap</a><a href="#6-evidence-and-interpretation">6. Evidence and interpretation</a><a href="#7-solved-problems-and-conceptual-checks">7. Solved problems and conceptual checks</a><a href="#8-anchoring-as-an-alternative-forecasting-mechanism">8. Anchoring as an alternative forecasting mechanism</a><a href="#9-source-mapping-and-connections">9. Source mapping and connections</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-distinction-between-levels-and-changes">1. The distinction between levels and changes</h2>
+<p><strong>Phillips-curve acceleration</strong> refers to a conditional prediction: in certain expectations-augmented inflation models, keeping labor-market pressure persistently stronger than its sustainable benchmark can cause the <em>rate of inflation</em> to keep rising, rather than simply staying high. A positive inflation rate is a continuing increase in prices; accelerating inflation means that the inflation rate itself increases from one period to the next. A movement from 2% to 3% inflation is an acceleration; a constant 3% inflation rate is not.</p>
+<p>This reasoning was essential to Phelps’s and Friedman’s challenges to the notion of a permanent unemployment–inflation trade-off. It is not an unrestricted law linking any low unemployment observation to runaway inflation. The result depends on how forecasts adjust, how labor-market slack affects pricing and how supply disturbances evolve.</p>
+<h2 id="2-derivation-with-adaptive-updating">2. Derivation with adaptive updating</h2>
+<p>Consider the expectations-augmented relation</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_t=\pi_t^e+\alpha d_t+s_t,\quad d_t=u_t^n-u_t,
+\]</div>
+<p>where <span class="math-inline">\(d_t&gt;0\)</span> represents unemployment below the benchmark. Assume adaptive expectations:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_{t+1}^e=\pi_t^e+\lambda(\pi_t-\pi_t^e),\quad 0&lt;\lambda\le1.
+\]</div>
+<p>If <span class="math-inline">\(d_t=d\)</span> and <span class="math-inline">\(s_t=s\)</span> at every date, the surprise relative to the adaptive forecast equals <span class="math-inline">\(q=\alpha d+s\)</span>. Therefore</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_{t+1}^e-\pi_t^e=\lambda q,
+\qquad \pi_{t+1}-\pi_t=\lambda q.
+\]</div>
+<p>For <span class="math-inline">\(\lambda=1\)</span> the rule collapses to lagged realized inflation and the relation becomes <span class="math-inline">\(\pi_t-\pi_{t-1}=\alpha d_t+s_t\)</span> (when index timing is consistent). With slower adaptation, the acceleration under a sustained constant unemployment gap is scaled by <span class="math-inline">\(\lambda\)</span>. A more general model would include anchored long-run expectations, state-dependent updating or learning from policy announcements.</p>
+<p><strong>Numerical path.</strong> Let <span class="math-inline">\(\pi_0^e=2\)</span>, <span class="math-inline">\(d=2\)</span>, <span class="math-inline">\(\alpha=.5\)</span>, <span class="math-inline">\(s=0\)</span> and <span class="math-inline">\(\lambda=.6\)</span>. Then <span class="math-inline">\(q=1\)</span>: realized inflation is <span class="math-inline">\(\pi_0=3\)</span>; expectations for period 1 become 2.6 and realized inflation is 3.6; for period 2 expectations are 3.2 and inflation is 4.2. Inflation accelerates by 0.6 percentage points per period. Price levels rise ever faster, but none of these numbers is a measured historical episode.</p>
+<h2 id="3-why-rational-expectations-change-the-conclusion">3. Why rational expectations change the conclusion</h2>
+<p>A policy that keeps <span class="math-inline">\(d&gt;0\)</span> permanently under a <em>known</em> equilibrium rule cannot systematically surprise rational agents by the same amount each period. If households and firms learn the rule, their forecasts incorporate its inflation implications. Under the simplified model, consistency of <span class="math-inline">\(\pi=\pi^e\)</span> with <span class="math-inline">\(s=0\)</span> requires <span class="math-inline">\(d=0\)</span>. A repeated inflation surprise therefore indicates either that the adaptive specification is being imposed, that the process is genuinely changing or that some expectations/information assumption has failed.</p>
+<p>It is a mistake to infer that rational expectations guarantee inflation stability. RE restricts forecasts conditional on a model and information set, not the monetary authority’s behavior or the equilibrium inflation rate. Determinacy, monetary and fiscal rules, shocks and price-setting frictions matter. In an economy with persistent cost shocks, observed acceleration can occur even with weak demand; in an anchored-expectations economy, a temporary tight labor market need not cause a sustained upward trend.</p>
+<h2 id="4-learning-dynamics-and-the-coefficient-on-lagged-inflation">4. Learning dynamics and the coefficient on lagged inflation</h2>
+<p>Write a hybrid empirical representation <span class="math-inline">\(\pi_t=\gamma\pi_{t-1}+(1-\gamma)E_t\pi_{t+1}+\kappa x_t+s_t\)</span>. Here the coefficient <span class="math-inline">\(\gamma\)</span> captures part of inflation persistence, but it should not automatically be interpreted as the literal share of agents who are adaptive forecasters. Wage indexation, price duration, inventory adjustment and omitted shocks can generate lag dependence. The coefficient can vary across historical policy regimes.</p>
+<p>An elementary adaptive equation can also be expressed as a distributed lag:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_t^e=\lambda\pi_{t-1}+(1-\lambda)\pi_{t-1}^e.
+\]</div>
+<p>Iterating backward (and imposing a bounded initial-condition term) yields <span class="math-inline">\(\pi_t^e=\lambda\sum_{j=1}^{\infty}(1-\lambda)^{j-1}\pi_{t-j}\)</span>. Recent inflation receives the most weight, and weights sum to one. This representation is useful for understanding slow disinflation in a mechanical learning model, but it is not proof that survey expectations use these exact weights.</p>
+<h2 id="5-a-change-in-the-unemployment-gap">5. A change in the unemployment gap</h2>
+<p>The formula <span class="math-inline">\(\Delta\pi=\lambda(\alpha d+s)\)</span> assumed $d$ and $s$ constant. When they change,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_{t+1}-\pi_t=
+\lambda(\alpha d_t+s_t)+\alpha(d_{t+1}-d_t)+(s_{t+1}-s_t).
+\]</div>
+<p>The first term is the inherited forecast revision; the others reflect new slack and supply conditions. This identity explains why period-by-period acceleration cannot be read directly from the unemployment gap without considering changes in shocks and expectations. For example, a sudden improvement in supply can lower inflation even if unemployment stays below the estimated benchmark.</p>
+<p>Policy can also alter the benchmark <span class="math-inline">\(u_t^n\)</span> through hysteresis, matching frictions and demographics. A fixed measured unemployment rate may correspond to varying underlying labor-market tightness. The threshold for acceleration is therefore uncertain and subject to historical change.</p>
+<h2 id="6-evidence-and-interpretation">6. Evidence and interpretation</h2>
+<p>Empirical testing requires a long, consistently defined inflation series, an expectations measure, a credible slack measure and controls for external prices and markup shocks. Regressions of inflation changes on unemployment gaps may be unstable in samples with anchored expectations or atypical shocks. Central-bank credibility, globalization, energy prices and changing wage contracts can all matter. A trend break in observed inflation is not by itself evidence that adaptive updating or a particular natural rate is correct.</p>
+<p>The 1970s inflation experience motivated the analysis, but isolating a causal unemployment–inflation mechanism requires stronger identification than chronological coincidence. Comparative disinflation episodes should distinguish anticipated policy, unexpected contractions, exchange-rate movements and fiscal changes. The acceleration hypothesis is a restricted prediction, not a complete theory of stagflation or inflation targeting.</p>
+<h2 id="7-solved-problems-and-conceptual-checks">7. Solved problems and conceptual checks</h2>
+<p><strong>A. Inflation path.</strong> Given <span class="math-inline">\(\lambda=.5\)</span>, <span class="math-inline">\(\alpha=.4\)</span>, <span class="math-inline">\(d=2\)</span>, <span class="math-inline">\(s=0\)</span> and <span class="math-inline">\(\pi_0^e=2\)</span>, find <span class="math-inline">\(\pi_0\)</span> and <span class="math-inline">\(\pi_1\)</span>. <strong>Solution:</strong> <span class="math-inline">\(q=.8\)</span>, <span class="math-inline">\(\pi_0=2.8\)</span>, next expected rate <span class="math-inline">\(2+.5(.8)=2.4\)</span>, hence <span class="math-inline">\(\pi_1=3.2\)</span>.</p>
+<p><strong>B. Supply shock reversal.</strong> If <span class="math-inline">\(d=1\)</span>, <span class="math-inline">\(\alpha=.5\)</span>, and persistent <span class="math-inline">\(s=-.7\)</span>, what is the steady period-to-period change under <span class="math-inline">\(\lambda=.6\)</span>? <strong>Solution:</strong> <span class="math-inline">\(q=.5-.7=-.2\)</span>, so inflation declines by <span class="math-inline">\(.6(.2)=.12\)</span> points per period.</p>
+<p><strong>C. Difference identity.</strong> Suppose <span class="math-inline">\(\alpha=.4\)</span>, <span class="math-inline">\(d_t=2\)</span>, <span class="math-inline">\(d_{t+1}=1\)</span>, <span class="math-inline">\(s_t=s_{t+1}=0\)</span>, and <span class="math-inline">\(\lambda=.5\)</span>. Calculate <span class="math-inline">\(\pi_{t+1}-\pi_t\)</span>. <strong>Solution:</strong> <span class="math-inline">\(.5(.4)(2)+.4(1-2)=.4-.4=0\)</span>.</p>
+<p><strong>D. Theoretical boundary.</strong> Can a fully anticipated permanent unemployment gap continuously create rational forecast errors in a correctly specified stationary model? <strong>Solution:</strong> Not under the stated rational-expectations consistency restriction; the adaptive-forecast interpretation and the RE equilibrium restriction differ.</p>
+<h2 id="8-anchoring-as-an-alternative-forecasting-mechanism">8. Anchoring as an alternative forecasting mechanism</h2>
+<p>Adaptive extrapolation is not the only possible expectation law. Suppose agents partly anchor on a credible long-run target <span class="math-inline">\(\pi^*\)</span>, with <span class="math-inline">\(\pi_t^e=(1-\omega)\pi^*+\omega\pi_{t-1}\)</span> for <span class="math-inline">\(0\le\omega&lt;1\)</span>. With constant unemployment pressure <span class="math-inline">\(q=\alpha d+s\)</span>, the inflation equation becomes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_t=(1-\omega)\pi^*+\omega\pi_{t-1}+q.
+\]</div>
+<p>Its stationary inflation rate, if it converges, is <span class="math-inline">\(\pi^{ss}=\pi^*+q/(1-\omega)\)</span>. Inflation reaches a higher <em>level</em> rather than accelerating without bound. This is a mechanical forecasting model with target anchoring, not a fully worked rational-expectations equilibrium. With <span class="math-inline">\(\omega=.5\)</span>, <span class="math-inline">\(\pi^*=2\)</span> and <span class="math-inline">\(q=.5\)</span>, long-run inflation is 3%; starting at 2%, the sequence is 2.5, 2.75 and 2.875, approaching 3.</p>
+<p>The comparison shows why ‘low unemployment causes acceleration’ is too strong without stating the expectation law. Inflation persistence, long-term anchoring, target credibility and shocks can change the dynamic response. Empirical work that treats survey expectations as observed must still account for heterogeneous horizons and reporting error. A historical decline in measured inflation persistence can reflect changing monetary institutions or changing shock composition rather than a permanent technological change.</p>
+<h2 id="9-source-mapping-and-connections">9. Source mapping and connections</h2>
+<ul>
+<li><a href="https://doi.org/10.2307/2552025" target="_blank" rel="noopener noreferrer">Phelps (1967)</a>: early expectations-dependent inflation/unemployment analysis.</li>
+<li><a href="https://www.aeaweb.org/aer/top20/58.1.1-17.pdf" target="_blank" rel="noopener noreferrer">Friedman (1968)</a>: natural-rate and delayed-adjustment argument.</li>
+<li><a href="https://doi.org/10.1016/S0167-2231(76)80003-6" target="_blank" rel="noopener noreferrer">Lucas (1976)</a>: empirical curve stability under changed policy is not automatic.</li>
+</ul>
+<p>Continue with <a href="/concepts/expectations-augmented-phillips/">expectations-augmented Phillips curve</a>, <a href="/concepts/natural-rate-unemployment/">natural-rate unemployment</a>, <a href="/concepts/rational-expectations/">rational expectations</a>, <a href="/concepts/inflation-bias/">inflation bias</a> and the <a href="/years/2006/">2006 prize chapter</a>. The derived updating paths are teaching constructions, not estimates from a central-bank model. <strong>Status: substantive teaching revision, unreviewed.</strong></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/expectations-augmented-phillips/"><span class="related-tag">RELATED CONCEPT</span><strong>Expectations-augmented Phillips curve</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-rate-unemployment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural-rate unemployment, matching frictions and inflation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/rational-expectations/"><span class="related-tag">RELATED CONCEPT</span><strong>Rational expectations</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/inflation-bias/"><span class="related-tag">RELATED CONCEPT</span><strong>Inflation bias, discretion and credible commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2006/"><span class="related-tag">NOBEL YEAR · 2006</span><strong>Intertemporal tradeoffs in macroeconomic policy</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1995/"><span class="related-tag">NOBEL YEAR · 1995</span><strong>Rational expectations and macroeconomic policy</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-distinction-between-levels-and-changes" class="toc-level-2">1. The distinction between levels and changes</a><a href="#2-derivation-with-adaptive-updating" class="toc-level-2">2. Derivation with adaptive updating</a><a href="#3-why-rational-expectations-change-the-conclusion" class="toc-level-2">3. Why rational expectations change the conclusion</a><a href="#4-learning-dynamics-and-the-coefficient-on-lagged-inflation" class="toc-level-2">4. Learning dynamics and the coefficient on lagged inflation</a><a href="#5-a-change-in-the-unemployment-gap" class="toc-level-2">5. A change in the unemployment gap</a><a href="#6-evidence-and-interpretation" class="toc-level-2">6. Evidence and interpretation</a><a href="#7-solved-problems-and-conceptual-checks" class="toc-level-2">7. Solved problems and conceptual checks</a><a href="#8-anchoring-as-an-alternative-forecasting-mechanism" class="toc-level-2">8. Anchoring as an alternative forecasting mechanism</a><a href="#9-source-mapping-and-connections" class="toc-level-2">9. Source mapping and connections</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

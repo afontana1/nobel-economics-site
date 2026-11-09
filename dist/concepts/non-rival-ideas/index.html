@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="An idea is non-rival when one agent&#39;s use does not ordinarily reduce the informational content available for simultaneous use by another. Once a design has…">
+  <title>Non-rival ideas, access rights and increasing returns | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/expanding-variety-technology/">Expanding-variety technology and the productivity of designs</a><a class="sidebar-related" href="/concepts/research-appropriability/">Research appropriability</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a><a class="sidebar-related" href="/years/2025/">2025 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Non-rival ideas, access rights and increasing returns</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Non-rival ideas, access rights and increasing returns</h1><p class="article-deck">An idea is non-rival when one agent&#39;s use does not ordinarily reduce the informational content available for simultaneous use by another. Once a design has…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#what-non-rivalry-does-and-does-not-mean">What non-rivalry does and does not mean</a><a href="#origin-and-research-lineage">Origin and research lineage</a><a href="#a-simple-research-cost-and-access-model">A simple research-cost and access model</a><a href="#solved-example-1-sharing-an-idea">Solved example 1: sharing an idea</a><a href="#solved-example-2-access-pricing-and-lost-uses">Solved example 2: access pricing and lost uses</a><a href="#counterexample-the-software-is-non-rival-the-server-is-not">Counterexample: the software is non-rival, the server is not</a><a href="#empirical-research-and-policy-assessment">Empirical research and policy assessment</a><a href="#sources-and-claim-boundaries">Sources and claim boundaries</a><a href="#assessment-with-solutions">Assessment with solutions</a><a href="#editorial-provenance">Editorial provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="what-non-rivalry-does-and-does-not-mean">What non-rivalry does and does not mean</h2>
+<p>An <strong>idea is non-rival</strong> when one agent’s use does not ordinarily reduce the informational content available for simultaneous use by another. Once a design has been discovered, several workshops can apply the same underlying instruction without consuming that instruction. This is distinct from the <strong>excludability</strong> of an idea: a patent, contract, secret, or digital access control can prevent some people from making use of otherwise non-rival information. And it is distinct from costless <em>implementation</em>: each user may need a skilled worker, a licensed component, or expensive equipment.</p>
+<p>Non-rivalry helps explain why discovering an idea once can create benefits at large scale. It also makes standard perfectly competitive pricing problematic when producing the first copy requires a substantial fixed cost but an additional user’s informational access costs little. Knowledge is not uniformly non-rival in practice: face-to-face expertise, specialist attention, and tacit organizational capabilities can be congested or difficult to replicate. The claim applies to the informational blueprint, not every complement needed to act on it.</p>
+<h2 id="origin-and-research-lineage">Origin and research lineage</h2>
+<p>Romer (1990) places non-rival, partially excludable designs within an endogenous-growth model featuring imperfect competition and research incentives. Earlier public-goods reasoning distinguishes non-rival consumption from non-excludable access; modern growth theory uses that distinction to analyze innovation funding. The <a href="/years/2018/">2018 Nobel research chapter</a> develops the growth connection. For the variety mechanism, see <a href="/concepts/expanding-variety-technology/">expanding-variety technology</a>; for benefits that innovators retain, see <a href="/concepts/research-appropriability/">research appropriability</a>.</p>
+<p>The popular statement that ‘ideas are free’ is misleading. The marginal reproduction cost may be low while discovering, validating, translating, distributing, and applying an idea require substantial resources. Some knowledge is rival through exclusive access to scarce lab facilities, data, or expert time even if its abstract content is not.</p>
+<h2 id="a-simple-research-cost-and-access-model">A simple research-cost and access model</h2>
+<p>Suppose one design costs <span class="math-inline">\(F&gt;0\)</span> to discover, each of $N$ prospective users values access at <span class="math-inline">\(v_i\)</span>, and each incurs a real application cost <span class="math-inline">\(c_i\)</span>. Ignore congestion and assume using the information by one person does not affect other users. If the design exists, total net user benefit is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ B(N)=\sum_{i=1}^{N}\max\{v_i-c_i,0\}.
+\]</div>
+<p>Under a planner benchmark with no distributional weights or external damages, creating the design is worthwhile if <span class="math-inline">\(B(N)\geq F\)</span>. Following creation, an additional user’s efficient adoption condition is <span class="math-inline">\(v_i\geq c_i\)</span>, rather than <span class="math-inline">\(v_i\geq c_i+p\)</span> for a royalty $p$. The royalty is a transfer between licensee and rights-holder but can deter an otherwise valuable use. Conversely, requiring free distribution ex post may leave insufficient expected revenue to cover $F$ ex ante.</p>
+<p>With identical users and <span class="math-inline">\(c_i=c\)</span>, the average real cost of research plus implementation per adopter is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ AC(N)=\frac{F+Nc}{N}=\frac{F}{N}+c.
+\]</div>
+<p>For a fixed design, that average declines as more users adopt. This is an economy of scale from spreading a <strong>non-rival fixed input</strong>; it does not show that every industry has increasing returns or that output is costless to expand. Scarce labor, machines, networks, and regulatory compliance remain rival.</p>
+<h2 id="solved-example-1-sharing-an-idea">Solved example 1: sharing an idea</h2>
+<p>A design costs <span class="math-inline">\(F=120\)</span> to discover, and each adopter’s implementation costs 3. With four adopters, average real cost is <span class="math-inline">\(120/4+3=33\)</span> per adopter. With twenty adopters it is <span class="math-inline">\(120/20+3=9\)</span>. Nothing about the blueprint has been used up; the initial fixed expense is shared across a larger set of deployments. If each user obtains value 15, four adoptions yield <span class="math-inline">\(4(15-3)-120=-72\)</span> in aggregate net surplus, whereas twenty yield <span class="math-inline">\(20(15-3)-120=120\)</span>. The extra adoptions change whether producing the idea is collectively worthwhile.</p>
+<h2 id="solved-example-2-access-pricing-and-lost-uses">Solved example 2: access pricing and lost uses</h2>
+<p>Assume a design already exists and has two possible adopters. One values it at 14, the other at 7; each requires real implementation cost 2. Efficient ex-post adoption yields <span class="math-inline">\((14-2)+(7-2)=17\)</span> in combined surplus. A uniform royalty of 8 permits only the high-value adopter, giving real combined surplus 12. The omitted low-value user’s <span class="math-inline">\(7-2=5\)</span> is lost, even though the royalty itself is mainly a transfer. A rights-holder may nevertheless need royalties to recover the earlier fixed research cost. This is the central <em>dynamic</em> policy tradeoff, not a proof that patents should always be abolished.</p>
+<h2 id="counterexample-the-software-is-non-rival-the-server-is-not">Counterexample: the software is non-rival, the server is not</h2>
+<p>Many users can read the same algorithm without reducing one another’s access to its mathematical instructions. But if the algorithm requires scarce computing capacity, the service can suffer congestion as simultaneous use increases. Real marginal cost may rise sharply. A free-access rule designed for a costless blueprint does not imply that cloud computation should be priced at zero. Likewise, medical knowledge can be non-rival while doses of a manufactured treatment are rival goods. Conflating the two leads to false policy conclusions.</p>
+<p>A second limit concerns institutional openness. Suppose the design is kept as a trade secret and cannot be reverse-engineered. Legal excludability may be low, yet effective exclusion remains strong. The diffusion of knowledge depends on access, codification, worker skills, language, and trust, not only the legal patent term.</p>
+<h2 id="empirical-research-and-policy-assessment">Empirical research and policy assessment</h2>
+<p>Empirical work can compare innovation and adoption around changes in licensing conditions or intellectual-property protection. But firms that license freely may differ in product quality and business model; a simple comparison is not causal. Randomized access to a limited educational or software resource may identify adoption effects in a narrow setting, while researcher productivity and spillovers require longer follow-up. Useful outcomes include diffusion speed, new entrants, incremental improvements, consumer welfare, follow-on research, and funding of new designs.</p>
+<p>Patent protection, open-source cooperation, public research grants, advance market commitments, prizes, and procurement can each address some portion of the fixed-cost problem. None is universally optimal. Strong exclusion may increase research investment but delay use and cumulative innovation; weak exclusion may accelerate dissemination yet undermine incentives to develop expensive designs. The relevant institutional question is how to finance discovery while preserving socially useful diffusion, with attention to who pays and who gains.</p>
+<h2 id="sources-and-claim-boundaries">Sources and claim boundaries</h2>
+<ul>
+<li><a href="https://www.nber.org/papers/w3210" target="_blank" rel="noopener noreferrer">Romer (1990), <em>Endogenous Technological Change</em></a>: non-rival, partially excludable technology and the resulting imperfect-competition growth framework.</li>
+<li><a href="https://doi.org/10.1086/262002" target="_blank" rel="noopener noreferrer">Jones (1995), <em>R&amp;D-Based Models of Economic Growth</em></a>: long-run idea production and a limitation of first-generation growth-model scale predictions.</li>
+<li><a href="https://www.nber.org/papers/w10433" target="_blank" rel="noopener noreferrer">Nordhaus (2004), <em>Schumpeterian Profits in the American Economy</em></a>: measurement of private innovation rents relative to wider benefits; not an estimate of the preceding toy examples.</li>
+</ul>
+<h2 id="assessment-with-solutions">Assessment with solutions</h2>
+<p><strong>Exercise 1.</strong> Let <span class="math-inline">\(F=90\)</span> and <span class="math-inline">\(c=1\)</span>. Find average real cost with 10 and 30 adopters. <strong>Solution:</strong> <span class="math-inline">\(90/10+1=10\)</span> and <span class="math-inline">\(90/30+1=4\)</span>, respectively.</p>
+<p><strong>Exercise 2.</strong> Five identical users value an idea at 20 each and pay implementation cost 4. Can creating it at a real cost of 70 raise aggregate surplus? <strong>Solution:</strong> <span class="math-inline">\(5(20-4)-70=10&gt;0\)</span>, so yes in the stated no-externality benchmark.</p>
+<p><strong>Exercise 3.</strong> Does non-rivalry imply non-excludability? <strong>Solution:</strong> no. Patent enforcement, secrecy, contracts, and technical access controls can limit access to an idea that many users could apply concurrently.</p>
+<h2 id="editorial-provenance">Editorial provenance</h2>
+<p>This is an <strong>unreviewed teaching article</strong> with original synthetic calculations. The stylized welfare model assumes independently valued uses and no distributional weights; it is not a jurisdiction-specific recommendation about intellectual-property law.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/expanding-variety-technology/"><span class="related-tag">RELATED CONCEPT</span><strong>Expanding-variety technology and the productivity of designs</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/research-appropriability/"><span class="related-tag">RELATED CONCEPT</span><strong>Research appropriability</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2025/"><span class="related-tag">NOBEL YEAR · 2025</span><strong>Innovation-driven economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#what-non-rivalry-does-and-does-not-mean" class="toc-level-2">What non-rivalry does and does not mean</a><a href="#origin-and-research-lineage" class="toc-level-2">Origin and research lineage</a><a href="#a-simple-research-cost-and-access-model" class="toc-level-2">A simple research-cost and access model</a><a href="#solved-example-1-sharing-an-idea" class="toc-level-2">Solved example 1: sharing an idea</a><a href="#solved-example-2-access-pricing-and-lost-uses" class="toc-level-2">Solved example 2: access pricing and lost uses</a><a href="#counterexample-the-software-is-non-rival-the-server-is-not" class="toc-level-2">Counterexample: the software is non-rival, the server is not</a><a href="#empirical-research-and-policy-assessment" class="toc-level-2">Empirical research and policy assessment</a><a href="#sources-and-claim-boundaries" class="toc-level-2">Sources and claim boundaries</a><a href="#assessment-with-solutions" class="toc-level-2">Assessment with solutions</a><a href="#editorial-provenance" class="toc-level-2">Editorial provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

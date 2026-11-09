@@ -1,0 +1,620 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="How prices incorporate information, how to test pricing restrictions, and why long-run returns may be predictable">
+  <title>2013 Nobel Economics | Empirical analysis of asset prices</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/concepts/excess-volatility/">Excess volatility</a><a class="sidebar-related" href="/concepts/anderson-rubin-inference/">Anderson–Rubin inference</a><a class="sidebar-related" href="/concepts/arch-lm-test/">ARCH-LM tests</a><a class="sidebar-related" href="/concepts/arch-model/">ARCH models</a><a class="sidebar-related" href="/concepts/bootstrap-inference/">Bootstrap inference</a><a class="sidebar-related" href="/concepts/capital-asset-pricing-model/">Capital asset pricing model</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>2013</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 2013</div><h1>Empirical analysis of asset prices</h1><p class="article-deck">How prices incorporate information, how to test pricing restrictions, and why long-run returns may be predictable</p><p class="article-authors">Eugene F. Fama · Lars Peter Hansen · Robert J. Shiller</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 38 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-three-contributions-one-shared-empirical-question">1. Three contributions, one shared empirical question</a><a href="#2-efficiency-information-versus-an-opportunity-to-earn-abnormal-returns">2. Efficiency: information versus an opportunity to earn abnormal returns</a><a href="#3-hansen-the-stochastic-discount-factor-connects-prices-and-future-states">3. Hansen: the stochastic discount factor connects prices and future states</a><a href="#4-shiller-prices-dividends-and-variation-in-discount-rates">4. Shiller: prices, dividends, and variation in discount rates</a><a href="#5-how-short-run-unpredictability-and-long-run-predictability-can-coexist">5. How short-run unpredictability and long-run predictability can coexist</a><a href="#6-what-the-research-enabled-and-what-it-challenged">6. What the research enabled and what it challenged</a><a href="#7-limits-and-difficult-empirical-questions">7. Limits and difficult empirical questions</a><a href="#8-original-research-and-research-pathways">8. Original research and research pathways</a><a href="#9-exercises-and-answers">9. Exercises and answers</a><a href="#part-ii-extended-textbook-treatment-information-risk-and-valuation">Part II — Extended textbook treatment: information, risk and valuation</a><a href="#10-three-economists-three-research-programs-the-common-scientific-question">10. Three economists, three research programs: the common scientific question</a><a href="#11-historical-benchmark-random-returns-market-information-and-predictability">11. Historical benchmark: random returns, market information and predictability</a><a href="#12-fama-event-studies-as-a-way-to-make-information-speed-measurable">12. Fama: event studies as a way to make information speed measurable</a><a href="#13-fundamental-asset-pricing-derive-the-stochastic-discount-factor">13. Fundamental asset pricing: derive the stochastic discount factor</a><a href="#14-a-bridge-from-the-pricing-kernel-to-expected-excess-returns">14. A bridge from the pricing kernel to expected excess returns</a><a href="#15-hansens-gmm-from-theory-to-an-estimator">15. Hansen&#39;s GMM: from theory to an estimator</a><a href="#16-worked-gmm-system-pricing-two-assets-with-one-parameter">16. Worked GMM system: pricing two assets with one parameter</a><a href="#17-hansenjagannathan-what-market-data-imply-about-plausible-discount-factors">17. Hansen–Jagannathan: what market data imply about plausible discount factors</a><a href="#18-shiller-fundamental-price-as-a-discounted-dividend-expectation">18. Shiller: fundamental price as a discounted-dividend expectation</a><a href="#19-the-campbellshiller-decomposition-why-valuation-ratios-predict-something">19. The Campbell–Shiller decomposition: why valuation ratios predict something</a><a href="#20-predictive-regressions-and-the-false-confidence-of-overlapping-observations">20. Predictive regressions and the false confidence of overlapping observations</a><a href="#21-how-an-empirical-study-can-distinguish-the-competing-narratives">21. How an empirical study can distinguish the competing narratives</a><a href="#22-economic-applications-without-exaggerated-conclusions">22. Economic applications without exaggerated conclusions</a><a href="#23-solved-problem-set">23. Solved problem set</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Prize motivation:</strong> “for their empirical analysis of asset prices.” <a href="https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/" target="_blank" rel="noopener noreferrer">Royal Swedish Academy press release</a>.</p>
+<blockquote>
+<p><strong>Big idea:</strong> Financial prices respond quickly to information, yet their longer-run behavior contains patterns. Explaining those patterns requires models of risk compensation and investor expectations—and methods for testing whether the models actually fit the data.</p>
+</blockquote>
+<p><strong>Reading map:</strong> §§1–2 foundations; §§3–5 short-run efficiency, discount factors and long-horizon valuation; §§6–9 what the research changed, evidence disputes, and sources. All calculations are pedagogical examples rather than real-world market forecasts.</p>
+<h2 id="1-three-contributions-one-shared-empirical-question">1. Three contributions, one shared empirical question</h2>
+<p><strong>Eugene Fama</strong> helped establish the <a href="/concepts/efficient-markets-hypothesis/">efficient-markets</a> research program. If a share price already incorporates publicly available information, exploiting an obvious publicly known pattern for reliable excess returns is difficult after accounting for risk and costs. His work systematized empirical tests of price reactions and return behavior, including the problem that an efficiency test always requires an assumption about appropriate expected returns.</p>
+<p><strong>Lars Peter Hansen</strong> created the generalized method of moments (<a href="/concepts/generalized-method-of-moments/">GMM</a>) framework used widely to estimate and test models expressed as moment conditions. In finance these include <a href="/concepts/consumption-euler-equation/">Euler equations</a> and asset-pricing restrictions, allowing empirical tests without fully specifying an entire probability distribution.</p>
+<p><strong>Robert Shiller</strong> investigated why stock prices fluctuate so much relative to subsequent fundamentals under simple constant-discount benchmarks. His work and later research with John Campbell helped develop empirical tests of present-value models and long-horizon return predictability. The prize is not a proclamation that one of these economists definitively “won” a debate over market efficiency. <a href="https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/" target="_blank" rel="noopener noreferrer">Academy announcement</a>.</p>
+<p>This chapter connects <a href="/years/1997/">1997 option valuation</a>, <a href="/years/2003/">2003 time-series statistics</a>, and <a href="/years/2017/">2017 behavioral economics</a>.</p>
+<h2 id="2-efficiency-information-versus-an-opportunity-to-earn-abnormal-returns">2. Efficiency: information versus an opportunity to earn abnormal returns</h2>
+<p>A simplified fair-game idea is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[R_{t+1}-R^{\mathrm{benchmark}}_{t+1}\mid\mathcal I_t]=0,
+\]</div>
+<p>where <span class="math-inline">\(\mathcal I_t\)</span> is the information currently available and the benchmark appropriately accounts for risk. This equation is <strong>not</strong> the definition of all forms of market efficiency; it is a useful stylized restriction. An observed return predictable from information may reflect time-varying risk premiums rather than an exploitable mistake.</p>
+<p>Fama’s influential 1970 review distinguished weak-form efficiency (historical prices), semi-strong efficiency (public information), and strong-form efficiency (all information, including private). This taxonomy must not be confused with three independently established empirical laws.</p>
+<p>Imagine an earnings announcement that raises expected future profits. If market prices incorporate that news immediately, buying the stock <em>after</em> the public announcement need not provide an unusual risk-adjusted gain. But a price that responds quickly to this news may still be wrong relative to the unknown future; <strong>rapid incorporation and fundamental accuracy are different claims</strong>.</p>
+<p>The <a href="/concepts/joint-hypothesis-problem/">joint-hypothesis problem</a> is central. A test of “abnormal returns” requires a model for normal returns. Rejecting one combination does not isolate whether the market is inefficient or the benchmark risk model is misspecified. Trading frictions, short-sale limits and investor heterogeneity complicate the inference further.</p>
+<h2 id="3-hansen-the-stochastic-discount-factor-connects-prices-and-future-states">3. Hansen: the stochastic discount factor connects prices and future states</h2>
+<p>Let an asset pay <span class="math-inline">\(X_{t+1}\)</span> in the next period. In a broad class of no-arbitrage models its price can be written</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\boxed{P_t=E_t[m_{t+1}X_{t+1}]},
+\]</div>
+<p>where <span class="math-inline">\(m_{t+1}\)</span> is a positive <a href="/concepts/stochastic-discount-factor/">stochastic discount factor</a> or pricing kernel. It places greater value on cash delivered in states where funds are especially valuable. For the gross return <span class="math-inline">\(R_{t+1}=X_{t+1}/P_t\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\boxed{E_t[m_{t+1}R_{t+1}]=1}.
+\]</div>
+<p>One common consumption-based model specifies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+m_{t+1}=\beta\left(\frac{C_{t+1}}{C_t}\right)^{-\gamma},
+\]</div>
+<p>where <span class="math-inline">\(\beta\)</span> discounts future utility and <span class="math-inline">\(\gamma\)</span> indexes risk aversion under isoelastic preferences. That expression is a <strong>model-implied specification</strong>, not a universally observed law.</p>
+<h3 id="worked-two-state-pricing-exercise">Worked two-state pricing exercise</h3>
+<p>Suppose two equally likely future states. The discount factor is <span class="math-inline">\(m_u=0.9\)</span> in the good state and <span class="math-inline">\(m_d=1.1\)</span> in the bad state. An asset pays <span class="math-inline">\(X_u=120\)</span> or <span class="math-inline">\(X_d=80\)</span>. The no-arbitrage pricing equation gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P=\frac12(0.9)(120)+\frac12(1.1)(80)=\boxed{98}.
+\]</div>
+<p>A safe asset paying 100 in either state has price</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_f=\frac12(0.9)(100)+\frac12(1.1)(100)=\boxed{100}.
+\]</div>
+<p>Expected risky payoff is 100, so the risky asset’s expected <strong>gross return</strong> is <span class="math-inline">\(100/98\approx1.020408\)</span>, whereas the safe asset’s gross return is 1. In this example the implied expected excess simple return is about <strong>2.04 percentage points</strong>. This is not because risk-neutral probabilities differ randomly; it results from the asset paying most in the <em>low-marginal-value</em> state.</p>
+<p>Check the moment equation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[mR]=\tfrac12\left(0.9\frac{120}{98}+1.1\frac{80}{98}\right)=1.
+\]</div>
+<h3 id="from-theory-to-generalized-method-of-moments">From theory to generalized method of moments</h3>
+<p>Suppose a model with parameters <span class="math-inline">\(\theta\)</span> predicts <span class="math-inline">\(E[g(Z_t,\theta)]=0\)</span>, where <span class="math-inline">\(Z_t\)</span> is observed data and $g$ represents an array of model restrictions. Hansen’s GMM estimator chooses parameters to make sample moments small:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\hat\theta=\arg\min_{\theta}\;\bar g_T(\theta)&#x27;W_T\bar g_T(\theta),
+\qquad
+\bar g_T(\theta)=\frac1T\sum_{t=1}^{T}g(Z_t,\theta).
+\]</div>
+<p>The weighting matrix <span class="math-inline">\(W_T\)</span> handles the relative precision and correlation of the moment restrictions. In an overidentified system, a test can ask whether all the imposed conditions are jointly plausible. A rejection means that at least one maintained part of the model fails—preferences, measurement assumptions, asset market completeness, or another restriction—not necessarily that people are irrational. This framework has applications well beyond finance.</p>
+<h2 id="4-shiller-prices-dividends-and-variation-in-discount-rates">4. Shiller: prices, dividends, and variation in discount rates</h2>
+<p>For a stock, a generic present-value equation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=E_t\left[\sum_{j=1}^{\infty}M_{t,t+j}D_{t+j}\right],
+\]</div>
+<p>where $D$ denotes future distributions and $M$ the applicable discount factor through each horizon. Under the <em>much stronger</em> Gordon-growth assumptions of constant discount rate $r$, constant growth <span class="math-inline">\(g&lt;r\)</span>, and next-period dividend <span class="math-inline">\(D_1\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\boxed{P_0=\frac{D_1}{r-g}}.
+\]</div>
+<p><strong>Worked example:</strong> With <span class="math-inline">\(D_1=5\)</span>, <span class="math-inline">\(r=0.08\)</span>, and <span class="math-inline">\(g=0.03\)</span>, price is <span class="math-inline">\(5/(0.08-0.03)=100\)</span>. If the required discount rate falls to <span class="math-inline">\(r=0.07\)</span> while expected dividends are unchanged, price becomes <span class="math-inline">\(5/(0.07-0.03)=125\)</span>. Prices rise <strong>25%</strong> without any change in the dividend forecast. Thus apparent “excess volatility” relative to a fixed-discount benchmark can partly arise from variable discount rates. This does <em>not</em> imply that all observed market volatility is justified.</p>
+<p>Shiller’s classic contribution was to ask whether asset-price swings were too large relative to later realizations of dividend fundamentals under simple efficient present-value benchmarks. Later Campbell–Shiller work examined return predictability, earnings and dividend information, and discount-rate variation. The debate connects economic fundamentals, investor beliefs, and behavioral hypotheses; it is not resolved by drawing a smooth trend line through stock prices.</p>
+<p>See <a href="/concepts/present-value-asset-pricing/">present-value models</a>, <a href="/concepts/excess-volatility/">excess volatility</a>, and <a href="/concepts/long-horizon-return-predictability/">return predictability</a>.</p>
+<h2 id="5-how-short-run-unpredictability-and-long-run-predictability-can-coexist">5. How short-run unpredictability and long-run predictability can coexist</h2>
+<p>Short-horizon returns may be hard to forecast using public information, while price–dividend ratios or earnings-based valuation measures have information about expected returns over years. Some of that correlation might reflect <strong>time-varying rational risk compensation</strong>; some may reflect <strong>changing expectations, sentiment or mispricing</strong>; statistical artifacts and small samples may matter too. These explanations are not interchangeable.</p>
+<p>An investor who observes a high valuation ratio cannot infer that the market will fall next month. A predictive regression for five-year returns is not a reliable timer for specific short-run market movements, and data-mined forecasting relationships can weaken out of sample. The Nobel prize recognized a collection of empirical advances and testing tools, including evidence that different forecast horizons behave differently.</p>
+<h2 id="6-what-the-research-enabled-and-what-it-challenged">6. What the research enabled and what it challenged</h2>
+<ul>
+<li><strong>Market-efficiency testing:</strong> event studies, price-response tests and the study of trading frictions; also broad interest in index investing, although modern passive investing has many causes beyond a single prize paper.</li>
+<li><strong>Econometric asset pricing:</strong> GMM estimation and testing of Euler equations, consumption models, risk factors, and overidentifying restrictions.</li>
+<li><strong>Long-run valuation research:</strong> links between price ratios, future returns, cash flows, and discount rates; better-informed debates over sentiment and bubbles.</li>
+<li><strong>Behavioral and institutional follow-ons:</strong> investor attention, limits to arbitrage, market microstructure and heterogeneous beliefs (<a href="/years/2017/">2017</a>).</li>
+</ul>
+<p>These programs did not “replace finance with irrationality” or prove that markets always work. They created <strong>more specific, testable disagreements</strong> about information, risk and expectations.</p>
+<h2 id="7-limits-and-difficult-empirical-questions">7. Limits and difficult empirical questions</h2>
+<ol>
+<li><strong>Joint-hypothesis problem:</strong> tests of abnormal returns need a benchmark expected-return model.</li>
+<li><strong>Risk premiums move:</strong> valuation swings can be rational responses to discount-rate changes, not just news about future cash flow.</li>
+<li><strong>Sample and regime dependence:</strong> long-horizon forecasting regressions have overlapping returns, small effective samples and changing economic regimes.</li>
+<li><strong>Trading feasibility:</strong> exploitable returns must be evaluated net of transaction costs, short-sale constraints, leverage, taxes, and survivorship bias.</li>
+<li><strong>Empirical asset pricing is not investment advice:</strong> no simple formula forecasts a specific stock price with certainty.</li>
+</ol>
+<h2 id="8-original-research-and-research-pathways">8. Original research and research pathways</h2>
+<ol>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/" target="_blank" rel="noopener noreferrer">2013 Nobel Prize announcement</a> — laureates and official research scope.</li>
+<li>Eugene F. Fama (1970), <a href="https://doi.org/10.1111/j.1540-6261.1970.tb00518.x" target="_blank" rel="noopener noreferrer">“Efficient Capital Markets: A Review of Theory and Empirical Work”</a>, <em>Journal of Finance</em>.</li>
+<li>Lars Peter Hansen (1982), <a href="https://larspeterhansen.org/lph_research/large-sample-properties-of-generalized-method-of-moments-estimators/" target="_blank" rel="noopener noreferrer">“Large Sample Properties of Generalized Method of Moments Estimators”</a>, <em>Econometrica</em> — author publication record with PDF access.</li>
+<li>Robert J. Shiller (1981), <a href="https://www.nber.org/papers/w0456" target="_blank" rel="noopener noreferrer">“Do Stock Prices Move Too Much to Be Justified by Subsequent Changes in Dividends?”</a> — NBER working-paper and final-publication metadata.</li>
+<li>John Y. Campbell and Robert J. Shiller (1988), <a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer">“Stock Prices, Earnings and Expected Dividends”</a> — NBER working paper and later journal version.</li>
+<li><a href="https://scholar.google.com/scholar?q=Eugene+Fama+1970+Efficient+Capital+Markets" target="_blank" rel="noopener noreferrer">Google Scholar: Fama efficiency</a> · <a href="https://scholar.google.com/scholar?q=Lars+Peter+Hansen+1982+GMM" target="_blank" rel="noopener noreferrer">Hansen GMM</a> · <a href="https://scholar.google.com/scholar?q=Robert+Shiller+1981+Stock+Prices+Move+Too+Much" target="_blank" rel="noopener noreferrer">Shiller excess volatility</a>.</li>
+</ol>
+<p><strong>Download policy:</strong> Linked author, institutional and NBER records may offer lawful copies; the ZIP does not redistribute publisher-controlled PDFs.</p>
+<h2 id="9-exercises-and-answers">9. Exercises and answers</h2>
+<p><strong>Q1.</strong> If the risky asset in the two-state example trades for <span class="math-inline">\(102\)</span> instead of <span class="math-inline">\(98\)</span> with all state prices unchanged, does its price satisfy the stated SDF model? <strong>Answer:</strong> No: <span class="math-inline">\(E[mX]=98\)</span>, not <span class="math-inline">\(102\)</span>, so at least one maintained modeling assumption or the observed price is inconsistent.</p>
+<p><strong>Q2.</strong> If the next dividend is $4$, <span class="math-inline">\(r=0.09\)</span> and <span class="math-inline">\(g=0.05\)</span>, calculate the Gordon price. <strong>Answer:</strong> <span class="math-inline">\(4/(0.09-0.05)=100\)</span>. The formula is sensitive to the assumed gap <span class="math-inline">\(r-g\)</span>.</p>
+<p><strong>Q3.</strong> Does finding return predictability reject all definitions of market efficiency? <strong>Answer:</strong> No. The interpretation depends on the risk benchmark, information set, forecast horizon and trading feasibility.</p>
+<hr>
+<h2 id="part-ii-extended-textbook-treatment-information-risk-and-valuation">Part II — Extended textbook treatment: information, risk and valuation</h2>
+<p><em>This is a substantial second-pass treatment extending the introductory §§1–9. All numerical examples use invented teaching data. Academic papers are cited as the authors’ contributions, while later extensions and competing views receive separate attribution. Nothing in this chapter constitutes investment advice.</em></p>
+<h2 id="10-three-economists-three-research-programs-the-common-scientific-question">10. Three economists, three research programs: the common scientific question</h2>
+<p>The 2013 Academy awarded Eugene F. Fama, Lars Peter Hansen and Robert J. Shiller for their <strong>empirical analysis of asset prices</strong>. The citation is deliberately broad: these economists did not jointly propose one model, and the prize did not settle the efficient-markets debate. Fama developed information-efficiency tests and interpreted return behavior within equilibrium models; Hansen created the generalized method of moments (GMM), which makes restrictions from asset-pricing theories estimable and testable; Shiller investigated the relationship between stock prices, dividends, expectations and long-horizon return predictability. <a href="https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/" target="_blank" rel="noopener noreferrer">Academy press release</a>.</p>
+<p>To understand the research, it helps to separate four objects that are frequently conflated: <strong>cash flows</strong> (what an asset pays), <strong>information</strong> (what the investor knows), <strong>discounting</strong> (how much future payments are worth in different states), and <strong>markets</strong> (the processes by which trades move price). They are connected but not identical. A stock can incorporate a news announcement quickly and nevertheless be priced using an uncertain or incorrect forecast of earnings; an asset can have predictably high expected return because it pays poorly in bad times, not because other investors missed information; a portfolio strategy that works historically can disappear when risks, costs and competition are accounted for.</p>
+<p>A minimum conceptual chain is:</p>
+<ol>
+<li>State a price and payoff relation under no arbitrage and an economic model of risk.</li>
+<li>Specify whose information is available, at what date, and how it enters observed prices.</li>
+<li>Write testable conditional moment restrictions or return-prediction hypotheses.</li>
+<li>Design an empirical test that separates sampling error from economic uncertainty.</li>
+<li>Interpret a rejection as a rejection of a <em>bundle</em> of assumptions, not as a unique diagnosis of irrationality.</li>
+</ol>
+<p>The distinction between empirical finding and interpretation is what makes this research durable. Fama and Shiller could disagree on interpretation while expanding the same evidence base; Hansen supplied quantitative methods with which models could be forced to confront that evidence.</p>
+<h2 id="11-historical-benchmark-random-returns-market-information-and-predictability">11. Historical benchmark: random returns, market information and predictability</h2>
+<p>In frictionless competitive models, a public information event that unambiguously raises the value of expected future distributions should be reflected in price without leaving an obvious free lunch. The early empirical literature measured serial correlation, abnormal returns around announcements and the performance of trading rules. Fama’s 1970 review systematized weak-form, semi-strong-form and strong-form information sets. Those are <strong>definitions of test scope</strong>, not three claims that markets satisfy all three forms.</p>
+<p>An investor’s payoff is uncertain <em>after</em> today’s price is set. Unexpected dividends, interest rates, inflation, regulatory changes and risk preferences can all move next week’s price. An unpredictable return does not mean its level is constant, nor does it imply stock returns are independent and identically distributed. It means the relevant <strong>forecast error</strong>, conditional on a stated information set and expected-return model, has zero conditional mean:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R_{i,t+1}=\mu_{i,t}+\varepsilon_{i,t+1},\qquad
+E[\varepsilon_{i,t+1}\mid\mathcal I_t]=0.
+\]</div>
+<p>Here <span class="math-inline">\(\mu_{i,t}\)</span> need not be constant. If risk exposure increases or discount rates change, conditional expected returns can change without creating a costless arbitrage. Consequently, the naive identity “efficient = random walk = no predictable returns” is wrong. The actual empirical question is whether the forecast <span class="math-inline">\(\mu_{i,t}\)</span> is the appropriate one and whether additional information yields an <em>economically realizable abnormal return</em>.</p>
+<h3 id="the-joint-hypothesis-problem-in-detail">The joint-hypothesis problem in detail</h3>
+<p>Suppose a test finds that small-company stocks outperform a single-factor CAPM benchmark. At least three explanations are possible: prices were inefficient, the benchmark omitted compensated risks, or the sample produced an unrepresentative pattern; combinations are possible as well. Formally, if efficiency and a pricing model jointly imply</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[R_{i,t+1}-R^{\text{model}}_{i,t+1}\mid\mathcal I_t]=0,
+\]</div>
+<p>then rejection of this conditional expectation implies failure of at least one maintained condition, not which condition failed. Event-study windows with dramatic announcements sometimes make the expected-return benchmark relatively unimportant over a few days; long-horizon tests are much more sensitive to the model. Fama emphasized this ambiguity in his <a href="https://doi.org/10.1111/j.1540-6261.1991.tb04636.x" target="_blank" rel="noopener noreferrer">1991 review</a>.</p>
+<h2 id="12-fama-event-studies-as-a-way-to-make-information-speed-measurable">12. Fama: event studies as a way to make information speed measurable</h2>
+<p>Consider an announced merger that unexpectedly affects a target firm’s expected cash flows. Researchers need a clock (the first date when information becomes public), a set of return observations, and a counterfactual normal return. A common introductory market model is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R_{it}=a_i+b_iR_{mt}+u_{it},
+\]</div>
+<p>where <span class="math-inline">\(R_{mt}\)</span> is the market return. Estimate <span class="math-inline">\(a_i\)</span> and <span class="math-inline">\(b_i\)</span> on a period before the news event. During the event window, compute</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+AR_{it}=R_{it}-\left(\hat a_i+\hat b_iR_{mt}\right),
+\qquad CAR_i(t_1,t_2)=\sum_{t=t_1}^{t_2}AR_{it}.
+\]</div>
+<p><span class="math-inline">\(AR\)</span> is an <em>abnormal return relative to the fitted market model</em>. A cumulative abnormal return (CAR) is the sum across days; it is not a proof of causal market inefficiency. Unexpected overlapping news, rumors before the official announcement, simultaneous market events, nonsynchronous trading and benchmark misfit can distort inference.</p>
+<p><strong>Worked example:</strong> In a three-day window a stock’s daily simple returns are 1%, 8%, and -1%. The normal return predicted by a pre-event model is 0.4% each day. Daily abnormal returns are 0.6%, 7.6%, and -1.4%, giving</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+CAR=0.6+7.6-1.4=6.8\text{ percentage points}.
+\]</div>
+<p>A 6.8-point event-window abnormal return is economically large relative to the small assumed daily benchmark. To infer how quickly information was incorporated, however, we must determine whether the announcement occurred before trading, during trading, or after the market closed, whether leaks preceded the announcement, and whether a delayed continuation or reversal followed. With large multi-firm samples, event clustering and correlated residuals also matter for standard errors. The original Fama–Fisher–Jensen–Roll (1969) paper studied adjustment to stock splits and associated information, not this fabricated merger example. <a href="https://doi.org/10.2307/2525569" target="_blank" rel="noopener noreferrer">Original publication metadata</a>.</p>
+<h3 id="why-weak-form-tests-do-not-equal-an-easy-trading-strategy">Why weak-form tests do not equal an easy trading strategy</h3>
+<p>Suppose a researcher regresses monthly returns on their own previous-month returns. Even if the lag coefficient is statistically nonzero, a trader needs the magnitude and stability of the signal, timely tradeable prices, appropriate risk exposure and net-of-cost profits. A statistically significant forecast with a tiny expected benefit may disappear after spreads and fees. Conversely, the absence of a profitable retail strategy is not proof that prices embed all available information exactly; limits to arbitrage can allow mispricing to persist.</p>
+<h3 id="long-run-factor-models">Long-run factor models</h3>
+<p>Fama’s work with Kenneth French developed empirical common-factor models, including size and book-to-market factors in their influential 1993 study. A stylized three-factor regression is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R_{it}-R_{ft}=\alpha_i+\beta_{M,i}(R_{Mt}-R_{ft})+s_i SMB_t+h_i HML_t+\epsilon_{it}.
+\]</div>
+<p><span class="math-inline">\(SMB\)</span> represents a small-minus-big stock-return factor; <span class="math-inline">\(HML\)</span> represents high-minus-low book-to-market. An <span class="math-inline">\(\alpha\)</span> estimate is abnormal <strong>relative to this chosen factor model</strong>, not an unconditional measure of managerial skill. Debate persists over whether empirical factors represent risk, persistent mispricing or statistical proxies for deeper state variables. The model is <em>later work with Fama and French</em>, not a theorem independently proven by the 1970 efficiency review. <a href="https://doi.org/10.1016/0304-405X(93)90023-5" target="_blank" rel="noopener noreferrer">Fama &amp; French (1993)</a>.</p>
+<h2 id="13-fundamental-asset-pricing-derive-the-stochastic-discount-factor">13. Fundamental asset pricing: derive the stochastic discount factor</h2>
+<p>Hansen’s methods are most transparent when we first establish a model-implied pricing equation. Consider a representative household maximizing expected discounted utility over consumption:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_{\{C_t\}}E_0\sum_{t=0}^{\infty}\beta^t u(C_t),\qquad0&lt;\beta&lt;1.
+\]</div>
+<p>Assume an interior optimum, differentiability, a valid budget constraint and appropriate transversality. Buying one extra unit of an asset today costs <span class="math-inline">\(P_t\)</span> units of consumption today and yields <span class="math-inline">\(X_{t+1}\)</span> units next period. The first-order condition balancing marginal utility cost and expected benefit is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u&#x27;(C_t)P_t=\beta E_t[u&#x27;(C_{t+1})X_{t+1}].
+\]</div>
+<p>Divide by <span class="math-inline">\(u&#x27;(C_t)&gt;0\)</span> to get</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=E_t[m_{t+1}X_{t+1}],\qquad
+m_{t+1}=\beta\frac{u&#x27;(C_{t+1})}{u&#x27;(C_t)}.
+\]</div>
+<p>If <span class="math-inline">\(u(C)=C^{1-\gamma}/(1-\gamma)\)</span> with <span class="math-inline">\(\gamma&gt;0\)</span>, <span class="math-inline">\(\gamma\neq1\)</span>, then <span class="math-inline">\(u&#x27;(C)=C^{-\gamma}\)</span> and</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+m_{t+1}=\beta\left(\frac{C_{t+1}}{C_t}\right)^{-\gamma}.
+\]</div>
+<p>For <span class="math-inline">\(\gamma=1\)</span>, log utility gives the analogous consumption-growth term with exponent -1. The SDF $m$ is high when marginal utility of future consumption is high—typically low-consumption states. A security paying in such states is especially valuable, all else equal. This is a <strong>representative-agent consumption model</strong>; an arbitrary no-arbitrage SDF need not literally be any one observed person’s marginal utility.</p>
+<p>For an asset with gross return <span class="math-inline">\(R_{i,t+1}=X_{i,t+1}/P_{i,t}\)</span>, divide the pricing equation by <span class="math-inline">\(P_{i,t}\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[m_{t+1}R_{i,t+1}]=1.
+\]</div>
+<p>This Euler equation is a moment restriction suitable for estimation. With instruments <span class="math-inline">\(z_t\)</span> known at time $t$, the conditional restriction implies unconditional restrictions</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[z_t(m_{t+1}(\theta)R_{i,t+1}-1)]=0.
+\]</div>
+<p>Choosing several assets and instruments yields a vector of testable conditions. The instruments encode the <em>information set</em> assumed available at the pricing date. They must not include future outcomes as if they had been known in advance.</p>
+<h2 id="14-a-bridge-from-the-pricing-kernel-to-expected-excess-returns">14. A bridge from the pricing kernel to expected excess returns</h2>
+<p>For a risk-free gross return <span class="math-inline">\(R_f\)</span> known at date $t$, <span class="math-inline">\(1=R_f E_t[m]\)</span>, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R_f=\frac{1}{E_t[m]}.
+\]</div>
+<p>For a risky gross return <span class="math-inline">\(R_i\)</span>, write the moment equation using a covariance:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+1=E_t[m]E_t[R_i]+\operatorname{Cov}_t(m,R_i).
+\]</div>
+<p>Substituting <span class="math-inline">\(E_t[m]=1/R_f\)</span> and rearranging gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[R_i]-R_f=-R_f\operatorname{Cov}_t(m,R_i).
+\]</div>
+<p>The formula explains risk premia in <strong>state-contingent</strong> terms. A stock whose payoff is high when consumption is high tends to have low returns when marginal utility is especially valuable, creating negative covariance with $m$ and a positive expected excess return. An asset that pays off particularly well in recessions can command a high price and therefore a low expected return. Volatility by itself does not determine a risk premium: only risk correlated with the relevant pricing kernel matters in this representation.</p>
+<p>This covariance logic connects to <a href="/years/1997/">1997 option pricing</a>, <a href="/years/2022/">2022 banking and risk</a> and <a href="/years/2018/">2018 long-run growth and climate discounting</a>. It also clarifies why empirical finance cannot just compare average returns without specifying a benchmark and a common unit for risk.</p>
+<h2 id="15-hansens-gmm-from-theory-to-an-estimator">15. Hansen’s GMM: from theory to an estimator</h2>
+<p>A population moment condition is a restriction of the form</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[g(Z_t,\theta_0)]=0,
+\]</div>
+<p>where <span class="math-inline">\(Z_t\)</span> collects returns, consumption or instruments, and <span class="math-inline">\(\theta_0\)</span> is the parameter vector of interest. If we have $q$ moment conditions and $k$ parameters, with <span class="math-inline">\(q\geq k\)</span>, sample moments are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\bar g_T(\theta)=\frac{1}{T}\sum_{t=1}^Tg(Z_t,\theta).
+\]</div>
+<p>GMM estimates <span class="math-inline">\(\theta\)</span> by minimizing a weighted quadratic distance:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\hat\theta=\arg\min_{\theta}\,T\bar g_T(\theta)&#x27;W_T\bar g_T(\theta).
+\]</div>
+<p>The constant $T$ does not change the minimizer but is convenient for defining the test statistic. <span class="math-inline">\(W_T\)</span> should be symmetric positive definite. Different moment conditions can have very different variances and correlations; simply treating them equally need not be statistically efficient.</p>
+<h3 id="derivation-in-a-just-identified-linear-example">Derivation in a just-identified linear example</h3>
+<p>Suppose an asset has a single gross return <span class="math-inline">\(R_t\)</span> and we posit a constant unknown discount factor <span class="math-inline">\(m=\theta\)</span>. The Euler equation becomes <span class="math-inline">\(E[\theta R_t-1]=0\)</span>. The just-identified estimate solves the sample moment exactly:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\hat\theta\bar R-1=0
+\quad\Longrightarrow\quad
+\hat\theta=\frac{1}{\bar R}.
+\]</div>
+<p>If returns are <span class="math-inline">\(1.00\)</span>, <span class="math-inline">\(1.10\)</span>, <span class="math-inline">\(0.90\)</span>, <span class="math-inline">\(1.20\)</span>, the arithmetic average is <span class="math-inline">\(1.05\)</span> and <span class="math-inline">\(\hat\theta=1/1.05\approx0.952381\)</span>. This is an <strong>illustrative estimator under a restrictive model</strong>. The sample could be too small, observations correlated, and a constant SDF economically implausible across many assets; none of these numerical values come from Hansen’s empirical work.</p>
+<h3 id="efficient-weighting-and-uncertainty">Efficient weighting and uncertainty</h3>
+<p>Let $S$ denote the long-run covariance matrix of <span class="math-inline">\(\sqrt{T}\bar g_T(\theta_0)\)</span>, accounting for autocorrelation where relevant. Under regularity conditions, choosing <span class="math-inline">\(W=S^{-1}\)</span> gives the asymptotically efficient GMM weighting within the specified moment family. The sensitivity matrix is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+D=E\left[\frac{\partial g(Z_t,\theta_0)}{\partial\theta&#x27;}\right].
+\]</div>
+<p>The general asymptotic covariance (under appropriate differentiability, identification, stationarity/weak-dependence and moment assumptions) is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Avar}(\sqrt T(\hat\theta-\theta_0))=
+(D&#x27;WD)^{-1}D&#x27;WSWD(D&#x27;WD)^{-1}.
+\]</div>
+<p>For <span class="math-inline">\(W=S^{-1}\)</span> this simplifies to</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+(D&#x27;S^{-1}D)^{-1}.
+\]</div>
+<p>This is <strong>asymptotic</strong> theory. The result does not automatically hold in tiny samples, under weak identification, with a singular covariance matrix, or when a model is misspecified. The original Hansen (1982) article proves large-sample properties under conditions such as stationarity and ergodicity; many robust inference extensions came afterward. <a href="https://larspeterhansen.org/lph_research/large-sample-properties-of-generalized-method-of-moments-estimators/" target="_blank" rel="noopener noreferrer">Hansen publication record and author-hosted download</a>.</p>
+<h3 id="overidentification-and-the-j-test">Overidentification and the J test</h3>
+<p>When <span class="math-inline">\(q&gt;k\)</span>, the estimator generally cannot satisfy every sample moment exactly. Under the null that the $q$ restrictions are jointly valid, and with appropriate efficient weighting and regularity conditions, the statistic</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+J=T\bar g_T(\hat\theta)&#x27;\hat S^{-1}\bar g_T(\hat\theta)
+\overset{a}{\sim}\chi^2_{q-k}.
+\]</div>
+<p>A large $J$ casts doubt on the restrictions taken together. It does not by itself identify <em>which</em> preference assumption, measurement convention, instrument validity condition or equilibrium relationship failed. An instrument correlated with a future economic shock in ways that violate the model can invalidate the moment even if the pricing relation is conceptually sensible.</p>
+<h2 id="16-worked-gmm-system-pricing-two-assets-with-one-parameter">16. Worked GMM system: pricing two assets with one parameter</h2>
+<p><strong>Invented two-period data.</strong> Suppose our simplified model says <span class="math-inline">\(E[m R_i]=1\)</span> with a constant <span class="math-inline">\(m=\theta\)</span> for each of two assets. Estimated mean gross returns are <span class="math-inline">\(\bar R_1=1.05\)</span> and <span class="math-inline">\(\bar R_2=1.10\)</span>. These give two moments</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\bar g(\theta)=\begin{pmatrix}1.05\theta-1\\1.10\theta-1\end{pmatrix}.
+\]</div>
+<p>There are <span class="math-inline">\(q=2\)</span> moments and <span class="math-inline">\(k=1\)</span> parameter, so the model is overidentified. For demonstration, take identity weighting, <span class="math-inline">\(W=I\)</span>, and minimize</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Q(\theta)=(1.05\theta-1)^2+(1.10\theta-1)^2.
+\]</div>
+<p>First-order condition:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+2(1.05)(1.05\theta-1)+2(1.10)(1.10\theta-1)=0.
+\]</div>
+<p>Hence</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\hat\theta=\frac{1.05+1.10}{1.05^2+1.10^2}=
+\frac{2.15}{2.3125}\approx0.929730.
+\]</div>
+<p>The fitted moments are approximately <span class="math-inline">\(-0.0237838\)</span> and <span class="math-inline">\(0.0227027\)</span>. They cannot both be zero because the two mean returns differ. This <strong>does not produce a valid J-test p-value</strong>: the identity-weighted objective and sample means alone do not supply the long-run moment covariance or a defensible effective sample size. The example teaches overidentification as a conceptual restriction, not statistically valid rejection.</p>
+<h2 id="17-hansenjagannathan-what-market-data-imply-about-plausible-discount-factors">17. Hansen–Jagannathan: what market data imply about plausible discount factors</h2>
+<p>Another important line of work by Hansen and Ravi Jagannathan derives bounds on discount factors from asset-return means, variances and pricing restrictions. Begin with the excess return <span class="math-inline">\(R_i^e=R_i-R_f\)</span>. Since a valid SDF prices excess returns at zero,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[mR_i^e]=0.
+\]</div>
+<p>Expanding and applying Cauchy–Schwarz,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[m]E[R_i^e]+\operatorname{Cov}(m,R_i^e)=0
+\quad\Longrightarrow\quad
+|E[m]E[R_i^e]|\leq\sigma_m\sigma_{R_i^e}.
+\]</div>
+<p>Divide by <span class="math-inline">\(E[m]\sigma_{R_i^e}\)</span>, assuming <span class="math-inline">\(E[m]&gt;0\)</span> and nonzero return volatility:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\sigma_m}{E[m]}\geq\left|\frac{E[R_i^e]}{\sigma_{R_i^e}}\right|.
+\]</div>
+<p>The right side is the absolute excess-return Sharpe ratio. Thus a pricing kernel supporting a large market Sharpe ratio must have sufficient relative variability; simple consumption-based models sometimes struggle because they predict insufficient variation in marginal utility. This is a <strong>one-asset necessary inequality</strong> from Cauchy–Schwarz, not the full tight multi-asset Hansen–Jagannathan frontier or every positivity constraint in the original work.</p>
+<p><strong>Worked example:</strong> If the mean excess return is 6% and its standard deviation 20%, the Sharpe ratio is <span class="math-inline">\(0.06/0.20=0.30\)</span>. Any SDF pricing it must satisfy <span class="math-inline">\(\sigma_m/E[m]\geq0.30\)</span>. A proposed SDF with coefficient of variation <span class="math-inline">\(0.10\)</span> fails this necessary condition. Real applications need excess returns measured consistently and account for estimation uncertainty. <a href="https://doi.org/10.1086/261749" target="_blank" rel="noopener noreferrer">Hansen &amp; Jagannathan (1991)</a>.</p>
+<h2 id="18-shiller-fundamental-price-as-a-discounted-dividend-expectation">18. Shiller: fundamental price as a discounted-dividend expectation</h2>
+<p>Shiller’s famous 1981 analysis begins from the hypothesis that stock prices equal the optimally forecast discounted value of future dividends, under a simple and relatively stable discounting scheme. Write</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=E_t\left[\sum_{j=1}^{\infty}\frac{D_{t+j}}{(1+r)^j}\right],
+\]</div>
+<p>where $r$ is a constant real discount rate for this benchmark. Let <span class="math-inline">\(P_t^*\)</span> denote the discounted sum of <strong>realized subsequent</strong> dividends in an idealized ex-post construction:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t^*=\sum_{j=1}^{\infty}\frac{D_{t+j}}{(1+r)^j}.
+\]</div>
+<p>Then <span class="math-inline">\(P_t=E_t[P_t^*]\)</span> under the exact model. Define forecast error <span class="math-inline">\(e_t=P_t^*-P_t\)</span>. By properties of conditional expectation,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[e_t]=0,\qquad \operatorname{Cov}(P_t,e_t)=0,
+\]</div>
+<p>under suitable square-integrability assumptions. Consequently,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Var}(P_t^*)=\operatorname{Var}(P_t)+\operatorname{Var}(e_t)
+\quad\Longrightarrow\quad
+\operatorname{Var}(P_t)\leq\operatorname{Var}(P_t^*).
+\]</div>
+<p>This is the intuition behind a variance-bounds test: if prices are optimal forecasts of an ex-post present value under the maintained discounting model, price variance should not exceed the variance of that ex-post benchmark. Shiller’s reported historical calculations challenged simple models. The <strong>restriction is conditional</strong> on how the ex-post dividend stream is constructed, the discount rate, trend transformations, terminal values and stationarity assumptions. It is not a general theorem that “stocks should fluctuate less than future dividends” in every realistic model.</p>
+<h3 id="why-varying-the-discount-rate-changes-the-result">Why varying the discount rate changes the result</h3>
+<p>Suppose next year’s dividend is fixed at $5$ and thereafter grows at a known 3% indefinitely, with a constant discount rate within a valuation scenario. Under Gordon growth,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_0=\frac{5}{r-0.03},\qquad r&gt;0.03.
+\]</div>
+<p>At <span class="math-inline">\(r=0.08\)</span>, <span class="math-inline">\(P_0=100\)</span>. At <span class="math-inline">\(r=0.07\)</span>, <span class="math-inline">\(P_0=125\)</span>. At <span class="math-inline">\(r=0.10\)</span>, <span class="math-inline">\(P_0\approx71.43\)</span>. There is substantial price variation with <em>identical dividend expectations</em>. The original variance-bound benchmark would need alteration if discount rates change systematically through time. The presence of this alternative does not establish that all price swings are rational: a complete model must account for why risk premia and discount factors move, how much, and in ways consistent with other asset-market evidence.</p>
+<h2 id="19-the-campbellshiller-decomposition-why-valuation-ratios-predict-something">19. The Campbell–Shiller decomposition: why valuation ratios predict something</h2>
+<p>Start with the exact gross-return identity for an ex-dividend price:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+1+R_{t+1}=\frac{P_{t+1}+D_{t+1}}{P_t}.
+\]</div>
+<p>Let lowercase <span class="math-inline">\(p_t=\log P_t\)</span>, <span class="math-inline">\(d_t=\log D_t\)</span>, and <span class="math-inline">\(r_{t+1}=\log(1+R_{t+1})\)</span>. By a first-order log-linear approximation around a typical dividend-price ratio, one obtains</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+r_{t+1}\approx k+\rho p_{t+1}+(1-\rho)d_{t+1}-p_t,
+\]</div>
+<p>where <span class="math-inline">\(0&lt;\rho&lt;1\)</span> and $k$ depend on the linearization point. Rearranging in terms of the log dividend-price ratio <span class="math-inline">\(dp_t=d_t-p_t\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+dp_t\approx-k+r_{t+1}-\Delta d_{t+1}+\rho dp_{t+1}.
+\]</div>
+<p>Iterate the relation forward, impose an appropriate transversality or terminal condition, and take conditional expectations to get the approximate present-value identity</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+dp_t\approx-\frac{k}{1-\rho}
++E_t\sum_{j=1}^{\infty}\rho^{j-1}\left(r_{t+j}-\Delta d_{t+j}\right).
+\]</div>
+<p>The takeaway is precise: a high dividend-price ratio must correspond, in the maintained approximate identity, to some combination of <strong>higher expected future returns</strong>, <strong>lower expected dividend growth</strong>, or terminal/approximation terms if the infinite-horizon assumption fails. The identity does <strong>not</strong> decide which economic mechanism is responsible. Estimating the forecast components is the empirical problem.</p>
+<p>Campbell and Shiller’s 1988 paper analyzed long historical averages of earnings, forecasts of future dividends and returns, supplying an important empirical bridge between apparent excess volatility and long-run return predictability. <a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer">NBER working paper</a>. This is coauthored research rather than a solo result by Shiller.</p>
+<h2 id="20-predictive-regressions-and-the-false-confidence-of-overlapping-observations">20. Predictive regressions and the false confidence of overlapping observations</h2>
+<p>A typical empirical regression might relate a future $h$-year cumulative log return to today’s log dividend yield:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+r_{t,t+h}=a_h+b_h(dp_t)+u_{t,t+h}.
+\]</div>
+<p>Even if individual annual returns are independent under a simplified null, <strong>overlapping</strong> five-year returns share four of five years of information when computed every year. Therefore nearby errors in the regression are mechanically correlated. Conventional independent-error standard errors are invalid. Further concerns include highly persistent predictors, small-sample bias, changing payout conventions, sample selection, valuation-regime shifts and hindsight-driven predictor choice.</p>
+<p>A useful research protocol specifies the predictor and horizon in advance, uses appropriate long-horizon inference, compares in-sample with truly out-of-sample performance, includes transaction costs and realistic investability, and reports sensitivity across markets and periods. Shiller’s evidence of predictability at multi-year horizons is influential, but <strong>predictability is not a free trading strategy</strong>. Forecast uncertainty and timing risk remain substantial, especially in short samples.</p>
+<h2 id="21-how-an-empirical-study-can-distinguish-the-competing-narratives">21. How an empirical study can distinguish the competing narratives</h2>
+<p>Imagine a valuation ratio predicts subsequent five-year excess returns. Here are four mechanisms that could generate that observation:</p>
+<ol>
+<li><strong>Rational time-varying risk premiums:</strong> investors demand high returns in states when bearing risk is especially costly, lowering current prices and raising subsequent expected returns.</li>
+<li><strong>Time-varying cash-flow expectations:</strong> forecastable changes in dividend growth drive relative valuations, and a misspecified regression confounds the channels.</li>
+<li><strong>Investor expectation errors or sentiment:</strong> price deviations later correct as beliefs converge toward cash-flow fundamentals.</li>
+<li><strong>Statistical artifacts or changing measurement:</strong> the apparent relation is influenced by overlapping horizons, payout policy, selection or sample periods.</li>
+</ol>
+<p>The strongest research tests multiple predictions. For example, a rational-premium explanation should be related to observed consumption or risk conditions, and an expectations-error explanation should make predictions about forecast revisions, trading and price corrections. Neither side wins merely by showing that a slope coefficient differs from zero.</p>
+<p>The literature includes important counterarguments to a simple “too volatile for dividends” conclusion. A later Federal Reserve Bank of Minneapolis working paper, <em>There Is No Excess Volatility Puzzle</em>, develops valuation models in which long-run dividend-related news and low discount rates can rationalize much of observed price-dividend variation, arguing that the answer to Shiller’s original question is not necessarily yes. This is a <strong>later competing model</strong>, not a consensus refutation or a published replication of all historical tests. <a href="https://www.minneapolisfed.org/research/staff-reports/there-is-no-excess-volatility-puzzle" target="_blank" rel="noopener noreferrer">Federal Reserve Bank research record</a>. The debate remains model- and evidence-dependent.</p>
+<h2 id="22-economic-applications-without-exaggerated-conclusions">22. Economic applications without exaggerated conclusions</h2>
+<p><strong>Event-study evaluation.</strong> Corporate finance researchers study responses to merger announcements, earnings news, policy changes and capital structure decisions. The institutional use is to estimate changes in market expectations, but a price change is not automatically a causal estimate of social welfare. A merger that raises target shareholders’ wealth can still reduce consumer surplus.</p>
+<p><strong>Asset-pricing model validation.</strong> Researchers use GMM to estimate consumption-based Euler equations, test intertemporal models and compare moment restrictions. Model rejection can spur better measurement, richer preferences or improved market descriptions, but does not uniquely say which correction is needed.</p>
+<p><strong>Risk and investment management.</strong> Factor models are used for performance evaluation and portfolio risk decomposition. A successful statistical factor is not proof of a causal risk source and cannot guarantee future excess returns. Real-world investors need to consider investment horizon, fees, liquidity, taxes and leverage risks.</p>
+<p><strong>Long-horizon valuation research.</strong> Dividend-price and earnings-price ratios inform questions about expected returns, discounting and financial stability. A valuation indicator should be reported with its historical distribution, uncertainty and known regime dependence—not as a deterministic crash timer.</p>
+<p><strong>Regulation and macro-finance.</strong> Regulators and academics examine how changes in risk appetite, funding constraints and information affect asset prices. The 2013 Nobel contributions offer empirical tools and competing hypotheses, not a universally optimal trading or regulatory rule.</p>
+<h2 id="23-solved-problem-set">23. Solved problem set</h2>
+<h3 id="problem-1-event-study-arithmetic">Problem 1. Event-study arithmetic</h3>
+<p>A share earns 4%, -1%, and 2% on three days. Normal returns are 0.5% each day. What is the cumulative abnormal return? <strong>Solution:</strong> abnormal returns are 3.5, -1.5 and 1.5 percentage points; their sum is <strong>3.5 percentage points</strong>. This is an <em>additive</em> CAR approximation; an exact compounded buy-and-hold abnormal-return construction would use products of gross returns.</p>
+<h3 id="problem-2-no-arbitrage-state-pricing">Problem 2. No-arbitrage state pricing</h3>
+<p>Two equally likely states have discount factors <span class="math-inline">\(0.8\)</span> and <span class="math-inline">\(1.2\)</span>. An asset pays <span class="math-inline">\(150\)</span> in the first and <span class="math-inline">\(50\)</span> in the second. <strong>Solution:</strong></p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P=\tfrac12(0.8)(150)+\tfrac12(1.2)(50)=60+30=90.
+\]</div>
+<p>A safe unit payoff has price <span class="math-inline">\(E[m]=1\)</span>, so the gross risk-free return is 1 under these numbers. The expected risky payoff is 100 and expected gross return is <span class="math-inline">\(100/90=1.1111\)</span>, a positive premium because the asset pays more in the low-$m$ state.</p>
+<h3 id="problem-3-pricing-kernel-risk-premium">Problem 3. Pricing-kernel risk premium</h3>
+<p>Suppose <span class="math-inline">\(E[m]=0.95\)</span>, and an asset has covariance <span class="math-inline">\(\operatorname{Cov}(m,R)=-0.04\)</span>. What is the expected return? <strong>Solution:</strong> <span class="math-inline">\(1=0.95E[R]-0.04\)</span>, thus <span class="math-inline">\(E[R]=1.04/0.95\approx1.0947368\)</span>. The risk-free gross return is <span class="math-inline">\(1/0.95\approx1.0526316\)</span>, so the expected excess gross return difference is approximately <span class="math-inline">\(0.0421053\)</span> or 4.21 percentage points. This uses a stipulated covariance that must itself be feasible given a complete joint distribution.</p>
+<h3 id="problem-4-just-identified-gmm">Problem 4. Just-identified GMM</h3>
+<p>Observed gross returns are 1.02, 1.06, 1.04 and 1.08. Estimate a constant <span class="math-inline">\(m=\theta\)</span> from <span class="math-inline">\(E[\theta R-1]=0\)</span>. <strong>Solution:</strong> <span class="math-inline">\(\bar R=1.05\)</span> so <span class="math-inline">\(\hat\theta=1/1.05=0.952381\)</span>. No J-test is available because one moment estimates one parameter.</p>
+<h3 id="problem-5-overidentification">Problem 5. Overidentification</h3>
+<p>In section 16 there are two moment restrictions and one parameter. Find degrees of freedom for a correctly constructed J test. <strong>Solution:</strong> <span class="math-inline">\(q-k=2-1=1\)</span>. The numerical value of $J$ requires sample size and the long-run covariance estimate; it cannot be obtained from mean returns alone.</p>
+<h3 id="problem-6-a-necessary-hansenjagannathan-bound">Problem 6. A necessary Hansen–Jagannathan bound</h3>
+<p>An asset has expected excess return 8% and standard deviation of excess returns 25%. Can a proposed discount factor with coefficient of variation 0.20 price it? <strong>Solution:</strong> the Sharpe ratio is <span class="math-inline">\(0.08/0.25=0.32\)</span>. The necessary bound demands <span class="math-inline">\(\sigma_m/E[m]\geq0.32\)</span>. A candidate with 0.20 fails this condition.</p>
+<h3 id="problem-7-simple-dividend-pricing-and-rate-sensitivity">Problem 7. Simple dividend pricing and rate sensitivity</h3>
+<p>A firm is expected to pay $3$ next year, with perpetual 2% dividend growth. Calculate a Gordon price at discount rates of 8% and 7%. <strong>Solution:</strong> <span class="math-inline">\(3/(0.08-0.02)=50\)</span> and <span class="math-inline">\(3/(0.07-0.02)=60\)</span>. The price rises 20% although the expected cash-flow growth remains the same. The model is not credible when <span class="math-inline">\(r\leq g\)</span>, or where growth, dividends or risk are not constant.</p>
+<h3 id="problem-8-variance-bounds-interpretation">Problem 8. Variance-bounds interpretation</h3>
+<p>Suppose observed real stock prices vary substantially more than a researcher-computed ex-post discounted-dividend series. What is established? <strong>Solution:</strong> the data challenge the <strong>particular model</strong> used to construct that series, if its sample and statistical assumptions are appropriate. They do not prove a unique cause such as investor sentiment, nor do they rule out alternative models of expected cash flows, discount rates or terminal payouts.</p>
+<h3 id="problem-9-predicted-return-is-not-a-guaranteed-return">Problem 9. Predicted return is not a guaranteed return</h3>
+<p>A regression gives a conditional expected five-year cumulative return of 35% for today’s valuation ratio, with an illustrative forecast standard deviation of 40 percentage points. Explain why this does not guarantee a gain. <strong>Solution:</strong> expected return is a conditional average under the model; realized returns can differ dramatically. Statistical uncertainty about coefficients, structural instability and tail risk make the conditional forecast even less certain. A forecast should be accompanied by its predictive distribution and evidence about out-of-sample calibration.</p>
+<h3 id="problem-10-which-test-answers-which-question">Problem 10. Which test answers which question?</h3>
+<p>A firm announces a major product recall and its price falls 12% within minutes. Another study finds that high dividend yields forecast five-year returns. <strong>Solution:</strong> the first is evidence about <strong>information incorporation speed</strong> around a dated event, conditional on a benchmark and event identification. The second is evidence of <strong>time-varying expected returns or related valuation patterns</strong>, conditional on model assumptions. Neither alone determines whether all prices always equal intrinsic value.</p>
+<h2 id="24-annotated-primary-paper-and-evidence-map">24. Annotated primary-paper and evidence map</h2>
+<table>
+<thead>
+<tr>
+<th>Research</th>
+<th>Core publication</th>
+<th>What the source establishes or studies</th>
+<th>Access route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fama, Fisher, Jensen &amp; Roll (1969)</td>
+<td><em>Adjustment of Stock Prices to New Information</em>, <em>International Economic Review</em></td>
+<td>Event-study analysis of price reactions around stock-split-related information</td>
+<td><a href="https://doi.org/10.2307/2525569" target="_blank" rel="noopener noreferrer">Publisher DOI</a></td>
+</tr>
+<tr>
+<td>Fama (1970)</td>
+<td><em>Efficient Capital Markets</em>, <em>Journal of Finance</em></td>
+<td>Systematic efficiency definitions and evidence review</td>
+<td><a href="https://doi.org/10.1111/j.1540-6261.1970.tb00518.x" target="_blank" rel="noopener noreferrer">Publisher DOI</a></td>
+</tr>
+<tr>
+<td>Fama (1991)</td>
+<td><em>Efficient Capital Markets: II</em>, <em>Journal of Finance</em></td>
+<td>Joint-hypothesis problem, revised evidence synthesis and event studies</td>
+<td><a href="https://doi.org/10.1111/j.1540-6261.1991.tb04636.x" target="_blank" rel="noopener noreferrer">Publisher article</a></td>
+</tr>
+<tr>
+<td>Fama &amp; French (1993)</td>
+<td><em>Common Risk Factors in Returns on Stocks and Bonds</em>, <em>JFE</em></td>
+<td>Empirical stock and bond factor structure</td>
+<td><a href="https://doi.org/10.1016/0304-405X(93)90023-5" target="_blank" rel="noopener noreferrer">Publisher DOI</a></td>
+</tr>
+<tr>
+<td>Hansen (1982)</td>
+<td><em>Large Sample Properties of GMM Estimators</em>, <em>Econometrica</em></td>
+<td>Consistency and asymptotic theory for moment estimators</td>
+<td><a href="https://larspeterhansen.org/lph_research/large-sample-properties-of-generalized-method-of-moments-estimators/" target="_blank" rel="noopener noreferrer">Author-hosted paper record</a></td>
+</tr>
+<tr>
+<td>Hansen &amp; Jagannathan (1991)</td>
+<td><em>Implications of Security Market Data</em>, <em>JPE</em></td>
+<td>Restricts admissible stochastic discount factors using security-return data</td>
+<td><a href="https://doi.org/10.1086/261749" target="_blank" rel="noopener noreferrer">Publisher DOI</a></td>
+</tr>
+<tr>
+<td>Shiller (1981)</td>
+<td><em>Do Stock Prices Move Too Much…?</em>, <em>AER</em></td>
+<td>Variance tests of constant-discount present-value benchmark</td>
+<td><a href="https://www.nber.org/papers/w0456" target="_blank" rel="noopener noreferrer">NBER working-paper record</a></td>
+</tr>
+<tr>
+<td>Campbell &amp; Shiller (1988)</td>
+<td><em>Stock Prices, Earnings and Expected Dividends</em>, <em>Journal of Finance</em></td>
+<td>Earnings, discounted cash-flow forecasts and long-run return predictability</td>
+<td><a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer">NBER working-paper record</a></td>
+</tr>
+<tr>
+<td>Cochrane (2011)</td>
+<td><em>Presidential Address: Discount Rates</em>, <em>Journal of Finance</em></td>
+<td>Later survey of discount-rate variation and asset-pricing consequences</td>
+<td><a href="https://doi.org/10.1111/j.1540-6261.2011.01671.x" target="_blank" rel="noopener noreferrer">Journal article</a></td>
+</tr>
+<tr>
+<td>Federal Reserve Bank of Minneapolis (later)</td>
+<td><em>There Is No Excess Volatility Puzzle</em></td>
+<td>Competing model illustrating the sensitivity of the puzzle to expected-dividend assumptions</td>
+<td><a href="https://www.minneapolisfed.org/research/staff-reports/there-is-no-excess-volatility-puzzle" target="_blank" rel="noopener noreferrer">Research record</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Attribution and legality:</strong> Prize dates are not publication dates. The original works were published across decades. GMM was developed by Hansen, the SDF bound paper jointly with Jagannathan, and the famous return-forecasting analysis jointly by Campbell and Shiller. Publisher DOI links may require payment. Author, central-bank and NBER pages provide legitimate reading options; no copyrighted papers are copied into this ZIP.</p>
+<h2 id="25-remaining-work-for-scholarly-review">25. Remaining work for scholarly review</h2>
+<p>The chapter now contains substantial derivations and exercises, but publication still requires close reading of the full texts (rather than only verified abstracts/records for some studies), independent checks of the log-linear approximation’s sign and constant conventions, review of GMM asymptotic and finite-sample assumptions, formal replication of selected historical tests with accessible market datasets, discussion of modern factor-proliferation and machine-learning concerns, and verification of the exact version/date and publication status of competing recent working papers. No code here has reproduced the original Shiller, Hansen or Fama datasets. Status: <strong>deep revision, unreviewed</strong>.</p>
+<h2 id="26-further-formal-analysis-portfolio-covariance-and-the-role-of-information">26. Further formal analysis: portfolio covariance and the role of information</h2>
+<p>The basic pricing-kernel equation immediately gives a way to value any portfolio <span class="math-inline">\(R_p=\sum_i w_i R_i\)</span> with weights summing to one. By linearity,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[mR_p]=\sum_i w_iE[mR_i]=\sum_i w_i=1.
+\]</div>
+<p>This result is an accounting consistency condition for a valid SDF that prices the underlying assets. It does not mean the expected return of every portfolio is one or every portfolio carries the same risk. In fact,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[R_p]-R_f=-R_f\operatorname{Cov}(m,R_p),
+\]</div>
+<p>so a portfolio whose payout covaries strongly and negatively with marginal utility may need substantial compensation. The SDF framework generalizes familiar factor beta models: if a tractable approximation expresses $m$ as an affine function of factors, the covariance with the factors helps determine expected excess returns. But a statistically convenient factor is not automatically a primitive shock to investor utility.</p>
+<h3 id="a-simple-two-asset-portfolio-calculation">A simple two-asset portfolio calculation</h3>
+<p>Let two assets have expected gross returns <span class="math-inline">\(1.10\)</span> and <span class="math-inline">\(1.04\)</span>, and assume the same risk-free gross return <span class="math-inline">\(1.02\)</span>. Under a compatible SDF, the implied covariance restrictions are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Cov}(m,R_1)=-\frac{1.10-1.02}{1.02}\approx-0.07843,
+\quad
+\operatorname{Cov}(m,R_2)=-\frac{1.04-1.02}{1.02}\approx-0.01961.
+\]</div>
+<p>For an equally weighted portfolio with no trading cost, expected gross return is <span class="math-inline">\(1.07\)</span> and covariance with $m$ is the average of the two covariances, approximately <span class="math-inline">\(-0.04902\)</span>. These equalities require an SDF and joint return distributions consistent with the assumed moments; they are <strong>not market estimates</strong>.</p>
+<h3 id="conditional-information-matters">Conditional information matters</h3>
+<p>The unconditional restriction <span class="math-inline">\(E[mR]=1\)</span> follows from <span class="math-inline">\(E_t[mR]=1\)</span> through iterated expectations, but the converse is generally false. A model may fit unconditional moments while failing in subsets of the data. If investors at date $t$ observe an instrument <span class="math-inline">\(z_t\)</span> (for instance, a publicly available business-cycle indicator), the stronger set of moment restrictions contains <span class="math-inline">\(E[z_t(mR-1)]=0\)</span>. Choosing instruments expands the model’s testable implications. However, using too many noisy instruments in finite samples can undermine precision and stability. The instrument information set must be dated correctly, and researchers should explain why a variable is available <em>before</em> future returns are realized.</p>
+<h2 id="27-a-structural-interpretation-of-valuation-ratios">27. A structural interpretation of valuation ratios</h2>
+<p>A ratio such as price divided by current earnings is not a complete valuation model. Earnings are not cash payouts, accounting standards evolve, and firms finance investment through retained earnings and share repurchases. A simplified constant-growth dividend model can illustrate the mathematics, but it must not be presented as a realistic description of all firms. Starting with</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_0=\frac{D_1}{r-g},
+\]</div>
+<p>we can compute the sensitivity to a small change in the discount rate:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial P_0}{\partial r}=-\frac{D_1}{(r-g)^2},
+\qquad
+\frac{\partial\log P_0}{\partial r}=-\frac{1}{r-g}.
+\]</div>
+<p>At <span class="math-inline">\(r=0.08\)</span> and <span class="math-inline">\(g=0.03\)</span>, the log-price sensitivity is <span class="math-inline">\(-20\)</span> per unit change in $r$, or an approximately 20% decline for a one-percentage-point increase in the discount rate, as a <strong>local derivative approximation</strong>. The exact change from <span class="math-inline">\(r=0.08\)</span> to <span class="math-inline">\(0.09\)</span> is from <span class="math-inline">\(D_1/0.05\)</span> to <span class="math-inline">\(D_1/0.06\)</span>, a fall of <span class="math-inline">\(16.67\%\)</span>. This difference illustrates why derivatives give local sensitivity rather than exact large discrete changes.</p>
+<p>In a real market, dividend growth, interest rates and required risk compensation are jointly determined and can move together. An earnings-price ratio may change because the market expects profits to rebound, because firms change payouts, because discount rates move, or because prices reflect beliefs that prove mistaken. Identifying a <em>causal</em> change in expected returns requires additional evidence beyond a valuation chart.</p>
+<h2 id="28-from-in-sample-fit-to-honest-forecasting">28. From in-sample fit to honest forecasting</h2>
+<p>Suppose a researcher tries 100 predictors for five-year future returns and reports the predictor with the smallest p-value. Even when the true coefficients are all zero, searching many models increases the chance of finding a seemingly successful regression by luck. The researcher has mined the sample. Simply adding more historical variables or more model complexity can create extremely good in-sample fit while damaging forecasts. Research designs should reserve out-of-sample evaluation periods, specify a fixed training procedure, compare with transparent benchmarks and report multiple-testing adjustment or model-selection uncertainty as appropriate.</p>
+<p>Long-horizon return predictions are especially delicate because there may be only a small number of <em>independent</em> multiyear episodes in the available history. Annual rolling five-year observations create many rows but overlapping cash-flow and return information. A reader should not interpret “100 years of annual five-year forecasts” as 100 independent five-year market histories. Changes in financial institutions, monetary regimes, international capital flows and corporate payout policies further complicate stationarity assumptions.</p>
+<p>A fair forecast comparison evaluates realized predictive loss using information genuinely available at each forecast date. For mean-squared forecast error,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+MSFE=\frac{1}{N}\sum_{t=1}^N(\hat r_{t,t+h\mid t}-r_{t,t+h})^2.
+\]</div>
+<p>A predictor that beats a historical-mean benchmark in one training period may fail in another. Even well-calibrated expected-return forecasts can have wide distributions; broad valuation predictability does not translate into guaranteed market timing.</p>
+<h2 id="29-behavioral-alternatives-and-the-limits-of-arbitrage">29. Behavioral alternatives and the limits of arbitrage</h2>
+<p>Shiller’s work made behavioral explanations of asset prices more prominent, but psychological evidence alone does not show that a specific traded asset is mispriced. A credible account requires a mechanism: how beliefs arise, how they affect demand, why arbitrageurs do not immediately eliminate the price distortion, and what evidence distinguishes the story from rational discount-rate variation. Potential frictions include short-sale costs, collateral requirements, leverage constraints, career risk for fund managers and uncertainty about when a distortion will disappear. These are hypotheses to measure, not labels to attach retrospectively to every price decline.</p>
+<p>A trader who correctly believes an asset is overpriced can still lose money by short-selling if prices climb farther or financing disappears before the correction. Equilibrium prices may therefore reflect the wealth, constraints and beliefs of marginal traders, not a frictionless aggregation of perfect information. But the existence of limits to arbitrage does not imply that every observed price deviation is irrational; defining the correct fundamental benchmark remains the central challenge.</p>
+<p>The connections to <a href="/years/2002/">2002 Kahneman and Smith</a>, <a href="/years/2017/">2017 Thaler</a> and <a href="/years/2020/">2020 Milgrom and Wilson</a> provide useful complementary perspectives on decision psychology, laboratory market institutions, and the strategic use of information.</p>
+<h2 id="30-extended-worked-exercises-and-model-criticism">30. Extended worked exercises and model criticism</h2>
+<p><strong>Exercise A: sensitivity to factor definition.</strong> Two asset-pricing models give different risk-adjusted expected gross returns for a fund: 1.08 and 1.11. Its realized gross return is 1.12. Under the first model, the abnormal return is four percentage points; under the second it is one point. Without selecting and defending a model of expected returns, the same realized return supports different inferences. This is the practical joint-hypothesis problem.</p>
+<p><strong>Exercise B: unconditional versus conditional Euler restrictions.</strong> Suppose <span class="math-inline">\(E[mR-1]=0\)</span> over the whole sample, but the error has conditional mean <span class="math-inline">\(0.05\)</span> in recessions and <span class="math-inline">\(-0.05\)</span> in expansions, each of probability one half. The unconditional mean is zero. Let <span class="math-inline">\(z=1\)</span> in recessions and zero otherwise. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[z(mR-1)]=0.5(0.05)=0.025\neq0.
+\]</div>
+<p>The unconditional moment passes while a valid recession indicator reveals failure of the stronger conditional model. This is a constructed demonstration, not a historical finding.</p>
+<p><strong>Exercise C: discount-rate shock versus cash-flow shock.</strong> A forecast revision raises next year’s permanent dividend from $4$ to <span class="math-inline">\(4.20\)</span> while <span class="math-inline">\(r-g=0.04\)</span> stays fixed. Gordon price rises from <span class="math-inline">\(100\)</span> to <span class="math-inline">\(105\)</span>, or 5%. If instead the dividend stays $4$ but <span class="math-inline">\(r-g\)</span> falls from 0.04 to 0.035, price rises to roughly <span class="math-inline">\(114.29\)</span>, or 14.29%. Two different mechanisms generate similar directional stock-price movements, but their implications for future cash flows and discounting differ markedly.</p>
+<p><strong>Exercise D: Sharpe bound and units.</strong> An analyst computes a monthly excess-return Sharpe ratio of 0.10 and compares it with the yearly coefficient of variation of a modeled SDF. The comparison is invalid without consistent period definitions and an SDF corresponding to the same return horizon. Annualization of a Sharpe ratio generally needs dependence assumptions; multiplying by a square root of time mechanically can fail under serial correlation.</p>
+<p><strong>Exercise E: claim-to-paper fidelity.</strong> A draft says “Fama proved stock markets are always efficient, Hansen proved the representative consumer, and Shiller proved every bubble is irrational.” Each clause is misleading. Fama developed and reviewed empirical approaches to informational efficiency; Hansen provided a general estimation framework and tests of model-implied moments; Shiller challenged simple constant-discount valuation models and investigated return predictability. None of these contributions proves the corresponding universal slogan.</p>
+<h2 id="31-final-synthesis-why-the-three-contributions-belong-together">31. Final synthesis: why the three contributions belong together</h2>
+<p>Fama showed how market prices can respond swiftly to new information and why tests must specify risk-adjusted benchmarks. Hansen supplied general techniques that take restrictions from financial and macroeconomic theory to observed data without fully specifying every aspect of the statistical distribution. Shiller insisted that the <strong>level and movement of the price itself</strong>, relative to future cash flows and expected returns, must be tested rather than taken for granted. Together, they made asset pricing empirically accountable over different horizons.</p>
+<p>The modern research agenda remains open: how much of variation in valuation ratios arises from risk premia, growth expectations, learning, heterogeneous beliefs, market structure or sentiment? Which empirical restrictions hold across regimes? Which apparent trading patterns survive transaction costs, replication and out-of-sample tests? The best understanding retains all three laureates’ contributions without collapsing complex research into an argument for or against passive investing.</p>
+<h2 id="32-a-practical-research-replication-plan-for-students">32. A practical research replication plan for students</h2>
+<p>An instructive mini-replication can use public broad-market index returns, dividends and a short-rate series obtained with appropriate licensing and a stable download date. Begin by selecting a frequency (monthly or annual) and computing real total returns consistently: reinvested dividends must not be silently omitted from a price-index series. Document whether dividends are distributed during the period and whether a total-return index already incorporates them. Then construct a predetermined predictor such as the log dividend yield at the end of period $t$ and the subsequent annual log total return over <span class="math-inline">\(t+1\)</span>. The predictor must not use data released after the forecast date.</p>
+<p>Create a baseline model with only the historical mean, and a second model with the lagged valuation predictor. For each training sample ending at date $t$, re-estimate using <strong>only</strong> observations available at $t$, make the forecast for <span class="math-inline">\(t+1\)</span>, and score both models after the outcome is known. Report mean squared forecast error, the sample years, transformations and missing-data policy. Carry out a sensitivity test across subperiods, and do not select the final model after looking at all test-period outcomes.</p>
+<p>A second exercise can estimate an event study around an announcement with a known public release timestamp. Define the estimation window and event window before inspecting the stock chart, and justify the expected-return benchmark. The event’s abnormal return is an estimate <strong>conditional on the benchmark</strong>; it does not automatically establish a causal effect on social welfare, and it should not be mistaken for the profitability of a trading strategy available after the information was public.</p>
+<p>For a GMM extension, construct Euler equation errors from observed returns and a hypothesized discount factor, then calculate sample moments. Use the same sample and instrument set to estimate <span class="math-inline">\(\theta\)</span>, and retain a separate specification test. If the model fails, identify which instruments and assets contribute to the departure, but avoid choosing a winning model solely by sequentially discarding inconvenient conditions. Report numerical optimization settings, covariance estimation and finite-sample limitations.</p>
+<p>Finally, a reproducible research memo should include: <strong>data provenance</strong>, calendar conventions, corporate-action adjustments, the exact model and equations, assumptions needed for asymptotic theory, preplanned checks, robustness across specifications, and a limitations section. This is a clearer route to understanding Fama, Hansen and Shiller than memorizing a slogan about market efficiency.</p>
+<h3 id="editorial-checkpoint-conclusions-that-should-survive-further-review">Editorial checkpoint: conclusions that should survive further review</h3>
+<p>Three distinct statements can be simultaneously true: public information is often rapidly incorporated into market prices; expected returns and valuation ratios can vary over longer horizons; and existing empirical methods cannot perfectly separate rational risk compensation from changing beliefs, model error or market frictions. These are compatible because they concern different objects and assumptions. The tests in this chapter require readers to state the information set, return horizon, pricing model, data transformations and inference method before drawing conclusions. The manuscript remains a deep, unreviewed teaching revision rather than an independently replicated empirical research project. Its calculations are illustrative and must not be used for personal portfolio advice.</p>
+<h2 id="editorial-status-and-open-checks">Editorial status and open checks</h2>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/stochastic-discount-factor/"><span class="related-tag">RELATED CONCEPT</span><strong>Stochastic discount factors</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/excess-volatility/"><span class="related-tag">RELATED CONCEPT</span><strong>Excess volatility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/anderson-rubin-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Anderson–Rubin inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/arch-lm-test/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH-LM tests</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/arch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bootstrap-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Bootstrap inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-three-contributions-one-shared-empirical-question" class="toc-level-2">1. Three contributions, one shared empirical question</a><a href="#2-efficiency-information-versus-an-opportunity-to-earn-abnormal-returns" class="toc-level-2">2. Efficiency: information versus an opportunity to earn abnormal returns</a><a href="#3-hansen-the-stochastic-discount-factor-connects-prices-and-future-states" class="toc-level-2">3. Hansen: the stochastic discount factor connects prices and future states</a><a href="#worked-two-state-pricing-exercise" class="toc-level-3">Worked two-state pricing exercise</a><a href="#from-theory-to-generalized-method-of-moments" class="toc-level-3">From theory to generalized method of moments</a><a href="#4-shiller-prices-dividends-and-variation-in-discount-rates" class="toc-level-2">4. Shiller: prices, dividends, and variation in discount rates</a><a href="#5-how-short-run-unpredictability-and-long-run-predictability-can-coexist" class="toc-level-2">5. How short-run unpredictability and long-run predictability can coexist</a><a href="#6-what-the-research-enabled-and-what-it-challenged" class="toc-level-2">6. What the research enabled and what it challenged</a><a href="#7-limits-and-difficult-empirical-questions" class="toc-level-2">7. Limits and difficult empirical questions</a><a href="#8-original-research-and-research-pathways" class="toc-level-2">8. Original research and research pathways</a><a href="#9-exercises-and-answers" class="toc-level-2">9. Exercises and answers</a><a href="#part-ii-extended-textbook-treatment-information-risk-and-valuation" class="toc-level-2">Part II — Extended textbook treatment: information, risk and valuation</a><a href="#10-three-economists-three-research-programs-the-common-scientific-question" class="toc-level-2">10. Three economists, three research programs: the common scientific question</a><a href="#11-historical-benchmark-random-returns-market-information-and-predictability" class="toc-level-2">11. Historical benchmark: random returns, market information and predictability</a><a href="#the-joint-hypothesis-problem-in-detail" class="toc-level-3">The joint-hypothesis problem in detail</a><a href="#12-fama-event-studies-as-a-way-to-make-information-speed-measurable" class="toc-level-2">12. Fama: event studies as a way to make information speed measurable</a><a href="#why-weak-form-tests-do-not-equal-an-easy-trading-strategy" class="toc-level-3">Why weak-form tests do not equal an easy trading strategy</a><a href="#long-run-factor-models" class="toc-level-3">Long-run factor models</a><a href="#13-fundamental-asset-pricing-derive-the-stochastic-discount-factor" class="toc-level-2">13. Fundamental asset pricing: derive the stochastic discount factor</a><a href="#14-a-bridge-from-the-pricing-kernel-to-expected-excess-returns" class="toc-level-2">14. A bridge from the pricing kernel to expected excess returns</a><a href="#15-hansens-gmm-from-theory-to-an-estimator" class="toc-level-2">15. Hansen&#39;s GMM: from theory to an estimator</a><a href="#derivation-in-a-just-identified-linear-example" class="toc-level-3">Derivation in a just-identified linear example</a><a href="#efficient-weighting-and-uncertainty" class="toc-level-3">Efficient weighting and uncertainty</a><a href="#overidentification-and-the-j-test" class="toc-level-3">Overidentification and the J test</a><a href="#16-worked-gmm-system-pricing-two-assets-with-one-parameter" class="toc-level-2">16. Worked GMM system: pricing two assets with one parameter</a><a href="#17-hansenjagannathan-what-market-data-imply-about-plausible-discount-factors" class="toc-level-2">17. Hansen–Jagannathan: what market data imply about plausible discount factors</a><a href="#18-shiller-fundamental-price-as-a-discounted-dividend-expectation" class="toc-level-2">18. Shiller: fundamental price as a discounted-dividend expectation</a><a href="#why-varying-the-discount-rate-changes-the-result" class="toc-level-3">Why varying the discount rate changes the result</a><a href="#19-the-campbellshiller-decomposition-why-valuation-ratios-predict-something" class="toc-level-2">19. The Campbell–Shiller decomposition: why valuation ratios predict something</a><a href="#20-predictive-regressions-and-the-false-confidence-of-overlapping-observations" class="toc-level-2">20. Predictive regressions and the false confidence of overlapping observations</a><a href="#21-how-an-empirical-study-can-distinguish-the-competing-narratives" class="toc-level-2">21. How an empirical study can distinguish the competing narratives</a><a href="#22-economic-applications-without-exaggerated-conclusions" class="toc-level-2">22. Economic applications without exaggerated conclusions</a><a href="#23-solved-problem-set" class="toc-level-2">23. Solved problem set</a><a href="#problem-1-event-study-arithmetic" class="toc-level-3">Problem 1. Event-study arithmetic</a><a href="#problem-2-no-arbitrage-state-pricing" class="toc-level-3">Problem 2. No-arbitrage state pricing</a><a href="#problem-3-pricing-kernel-risk-premium" class="toc-level-3">Problem 3. Pricing-kernel risk premium</a><a href="#problem-4-just-identified-gmm" class="toc-level-3">Problem 4. Just-identified GMM</a><a href="#problem-5-overidentification" class="toc-level-3">Problem 5. Overidentification</a><a href="#problem-6-a-necessary-hansenjagannathan-bound" class="toc-level-3">Problem 6. A necessary Hansen–Jagannathan bound</a><a href="#problem-7-simple-dividend-pricing-and-rate-sensitivity" class="toc-level-3">Problem 7. Simple dividend pricing and rate sensitivity</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

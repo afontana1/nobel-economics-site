@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="The liquidity coverage ratio (LCR) is designed to promote a bank&#39;s short-term resilience to a standardized funding-stress scenario. At a conceptual level it…">
+  <title>Liquidity coverage ratio | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/liquidity-transformation/">Liquidity transformation</a><a class="sidebar-related" href="/concepts/bank-run/">Bank runs</a><a class="sidebar-related" href="/concepts/capital-adequacy-requirements/">Bank capital requirements</a><a class="sidebar-related" href="/concepts/lender-of-last-resort/">Lender of last resort</a><a class="sidebar-related" href="/concepts/deposit-insurance/">Deposit insurance</a><a class="sidebar-related" href="/years/2022/">2022 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Liquidity coverage ratio</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Liquidity coverage ratio: stress funding, liquid assets and timing</h1><p class="article-deck">The liquidity coverage ratio (LCR) is designed to promote a bank&#39;s short-term resilience to a standardized funding-stress scenario. At a conceptual level it…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-purpose-and-the-difference-from-solvency">1. Purpose and the difference from solvency</a><a href="#2-a-tractable-30-day-stress-flow-calculation">2. A tractable 30-day stress-flow calculation</a><a href="#3-interactions-with-central-bank-liquidity-and-self-insurance">3. Interactions with central-bank liquidity and self-insurance</a><a href="#4-solved-numerical-cases-and-interpretation">4. Solved numerical cases and interpretation</a><a href="#5-failure-cases-and-policy-boundaries">5. Failure cases and policy boundaries</a><a href="#6-evidence-identification-and-validation-design">6. Evidence, identification and validation design</a><a href="#7-assessment-problems-and-worked-solutions">7. Assessment problems and worked solutions</a><a href="#8-sources-reproducibility-and-connected-learning">8. Sources, reproducibility and connected learning</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-purpose-and-the-difference-from-solvency">1. Purpose and the difference from solvency</h2>
+<p>The liquidity coverage ratio (LCR) is designed to promote a bank’s short-term resilience to a standardized funding-stress scenario. At a conceptual level it compares eligible high-quality liquid assets with projected net cash outflows over a 30-day horizon. The Basel Committee’s framework specifies eligible asset classes, valuation haircuts, cash flow assumptions, inflow caps and reporting rules. This article builds intuition for the metric; <strong>actual compliance demands applying the current jurisdiction-specific rule</strong>, not a simplified household-style cash budget.</p>
+<p>Liquidity risk differs from credit risk and solvency. A solvent intermediary with valuable long-term loans may fail to meet today’s withdrawals; conversely a bank could have ample cash but be unable to repay its full long-run liabilities. A liquidity buffer can mitigate a run, but hoarding buffers may reduce credit or shift funding risk elsewhere. The useful question is whether liquid resources remain available <strong>when they are needed</strong> under a plausible stress, rather than whether a balance sheet reports a large cash account on a normal date.</p>
+<h2 id="2-a-tractable-30-day-stress-flow-calculation">2. A tractable 30-day stress-flow calculation</h2>
+<p>Let $H$ denote eligible high-quality liquid assets after the rule’s relevant haircuts, $O$ expected modeled cash outflows and $I$ expected cash inflows over 30 days. In a simplified case applying the common cap that recognized inflows are at most 75% of outflows, the net cash outflow denominator is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+N=O-\min\{I,0.75O\},\qquad LCR=\frac{H}{N}.
+\]</div>
+<p>The cap prevents a bank from assuming that projected loan receipts and other inflows fully offset withdrawals. It also means that a high nominal inflow forecast may not lower the denominator beyond the cap. This formula captures the broad logic of a part of the Basel measure; detailed treatment of operational deposits, secured funding, derivatives, currencies and HQLA composition is more complicated.</p>
+<p>Suppose two banks have identical stock of assets but different funding structures. Bank A relies on sticky insured retail deposits, whereas bank B uses runnable short-term wholesale funding. Model outflow assumptions are then different even with identical earnings. Conversely a bank can pass the aggregate ratio while facing a currency-specific or intraday payment gap. Timing and denomination matter; dollars due tomorrow cannot automatically be met with assets saleable only in another currency or settlement window.</p>
+<h2 id="3-interactions-with-central-bank-liquidity-and-self-insurance">3. Interactions with central-bank liquidity and self-insurance</h2>
+<p>The LCR is not an estimate of the unconditional probability of bank failure. It is a standard scenario constraint; actual stress can be worse, faster or of a different type. Central-bank standing facilities, collateral eligibility and deposit guarantees can modify run dynamics but cannot make weak assets valuable through mere accounting. A buffer also has option value: assets not yet committed to payments can be mobilized when funding disappears.</p>
+<p>An important behavioral issue is whether supervisors and banks treat the buffer as <em>usable</em> during stress. If managers fear that falling below a target will generate penalties or stigma, they may hoard liquid securities and cut credit rather than draw down the cushion at precisely the moment it is intended to be useful. A dynamic welfare analysis therefore compares buffer usage, credit provision, fire sales and recovery probabilities over a crisis, not simply the ratio at the end of a quarter.</p>
+<h2 id="4-solved-numerical-cases-and-interpretation">4. Solved numerical cases and interpretation</h2>
+<p><strong>Case A — the 30-day denominator.</strong> A bank has eligible HQLA of 24, modeled outflows 40 and inflows 18. Recognized inflows are <span class="math-inline">\(\min(18,0.75(40))=18\)</span>. Thus net cash outflows are <span class="math-inline">\(40-18=22\)</span> and LCR is <span class="math-inline">\(24/22\approx109.09\%\)</span>. Passing a stylized 100% benchmark under these assumptions does not ensure the bank can meet every intraday withdrawal.</p>
+<p><strong>Case B — capped inflows.</strong> Keep <span class="math-inline">\(H=24\)</span> and <span class="math-inline">\(O=40\)</span> but raise estimated inflows to 38. Recognized inflows are capped at 30 and the denominator is 10, giving <span class="math-inline">\(LCR=240\%\)</span>. The apparent improvement arises partly from the assumed availability of future cash receipts. If those receipts themselves depend on stressed counterparties, an analyst should not treat the forecast as certain.</p>
+<h2 id="5-failure-cases-and-policy-boundaries">5. Failure cases and policy boundaries</h2>
+<p>Test LCR reliability using high-frequency deposit and repo withdrawals, settlement data and sale prices of eligible securities during disturbances. Distinguish unusually high deposit inflows from institution-specific reputation changes. Compare institutions with similar assets but differing deposit concentration and maturity structures, allowing for regional borrower demand and supervisory selection.</p>
+<p>Evaluate multiple horizons—intraday, seven-day, 30-day and longer-term stable funding. Stress losses may be nonlinear when everyone tries to liquidate the same government bonds simultaneously. Documentation should provide HQLA eligibility, assumed haircuts, maturity ladders, currencies, guaranteed versus unguaranteed liabilities, and the contingency arrangements for central-bank operations. These details determine whether a reassuring numerical ratio reflects genuinely available resources.</p>
+<h2 id="6-evidence-identification-and-validation-design">6. Evidence, identification and validation design</h2>
+<p><strong>Exercise 1.</strong> With <span class="math-inline">\(H=30\)</span>, <span class="math-inline">\(O=50\)</span>, and <span class="math-inline">\(I=10\)</span>, compute the simplified LCR. <strong>Solution:</strong> net outflow is 40 and ratio is <span class="math-inline">\(30/40=75\%\)</span>.</p>
+<p><strong>Exercise 2.</strong> Keep HQLA 30 and outflows 50 but set inflows 60. Apply the 75% cap. <strong>Solution:</strong> recognized inflows 37.5, net outflows 12.5, LCR <span class="math-inline">\(30/12.5=240\%\)</span>.</p>
+<p><strong>Exercise 3.</strong> Explain why a bank with a 120% modeled LCR might nevertheless fail. <strong>Solution:</strong> the scenario may miss an early concentrated payment, a collateral valuation collapse, or underlying insolvency; the LCR is a contingent liquidity buffer metric, not a solvency theorem.</p>
+<h2 id="7-assessment-problems-and-worked-solutions">7. Assessment problems and worked solutions</h2>
+<p>A high LCR does not compensate for negative equity, stale asset valuations, concentrated depositors or unrecognized collateral encumbrance. A bank can meet a 30-day stock measure while failing a two-hour payment shock. Also, applying the same run-off assumption to all creditors ignores incentives and legal coverage differences; important investors may move money before retail depositors can react.</p>
+<p>A mandatory buffer may cause nonbank financial firms to take more runnable risk, if funding migration follows regulation. A complete policy assessment tracks those substitutions and the effect of the rule on the liquidity <em>of the market itself</em>, not merely each bank’s own inventory. Asset-quality criteria can change as market conditions shift, so stress tests should explore losses that coincide with an inability to sell otherwise high-grade instruments.</p>
+<h2 id="8-sources-reproducibility-and-connected-learning">8. Sources, reproducibility and connected learning</h2>
+<ul>
+<li><strong>Primary research or institutional reference:</strong> <a href="https://www.bis.org/committees/bcbs/basel-framework" target="_blank" rel="noopener noreferrer">Basel Committee, Basel Framework: Liquidity Coverage Ratio</a>. Research lineage or institutional standard checked against an accessible publication record; the worked numerical cases above are newly constructed teaching illustrations, not estimates reported in the original work.</li>
+<li><strong>Source-scope note:</strong> The Basel Committee framework is the authoritative source for the regulatory definition and revisions. Synthetic numerical calculations in this article are simplified illustrations, not official LCR reporting templates or statements about any actual bank.</li>
+<li><strong>Nobel manuscript:</strong> <a href="/years/2022/">Related Nobel research chapter</a>.</li>
+<li><strong>Related articles:</strong> <a href="/concepts/liquidity-transformation/">liquidity transformation</a>; <a href="/concepts/bank-run/">bank run</a>; <a href="/concepts/capital-adequacy-requirements/">capital adequacy requirements</a>; <a href="/concepts/lender-of-last-resort/">lender of last resort</a>; <a href="/concepts/deposit-insurance/">deposit insurance</a>. These pages use complementary assumptions and should not be mistaken for interchangeable theories.</li>
+</ul>
+<p><strong>Editorial status (v4.7):</strong> This article is a substantive first-pass teaching manuscript and is <strong>not peer-reviewed</strong>. The cited publication record and selected constructed arithmetic have been checked; full original-paper proof replication, causal-effect verification, external validity, legal implementation details, and independently audited data remain open. No hypothetical balance sheet, probability or parameter reported above is intended as an observation of a specific bank.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/liquidity-transformation/"><span class="related-tag">RELATED CONCEPT</span><strong>Liquidity transformation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bank-run/"><span class="related-tag">RELATED CONCEPT</span><strong>Bank runs</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/capital-adequacy-requirements/"><span class="related-tag">RELATED CONCEPT</span><strong>Bank capital requirements</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/lender-of-last-resort/"><span class="related-tag">RELATED CONCEPT</span><strong>Lender of last resort</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2022/"><span class="related-tag">NOBEL YEAR · 2022</span><strong>Banks and financial crises</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-purpose-and-the-difference-from-solvency" class="toc-level-2">1. Purpose and the difference from solvency</a><a href="#2-a-tractable-30-day-stress-flow-calculation" class="toc-level-2">2. A tractable 30-day stress-flow calculation</a><a href="#3-interactions-with-central-bank-liquidity-and-self-insurance" class="toc-level-2">3. Interactions with central-bank liquidity and self-insurance</a><a href="#4-solved-numerical-cases-and-interpretation" class="toc-level-2">4. Solved numerical cases and interpretation</a><a href="#5-failure-cases-and-policy-boundaries" class="toc-level-2">5. Failure cases and policy boundaries</a><a href="#6-evidence-identification-and-validation-design" class="toc-level-2">6. Evidence, identification and validation design</a><a href="#7-assessment-problems-and-worked-solutions" class="toc-level-2">7. Assessment problems and worked solutions</a><a href="#8-sources-reproducibility-and-connected-learning" class="toc-level-2">8. Sources, reproducibility and connected learning</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,151 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Economists often say that an unexpected change in a policy rate, tax measure or output series is a shock. The phrase can conceal three different objects: (1) a…">
+  <title>Structural-shock identification | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/structural-vars/">Structural vector autoregressions</a><a class="sidebar-related" href="/concepts/policy-invariance/">Policy invariance and structural counterfactuals</a><a class="sidebar-related" href="/concepts/proxy-svar/">Proxy SVAR</a><a class="sidebar-related" href="/concepts/impulse-response/">Impulse-response functions</a><a class="sidebar-related" href="/years/2011/">2011 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Structural-shock identification</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Structural-shock identification: what a macroeconomic “shock” means</h1><p class="article-deck">Economists often say that an unexpected change in a policy rate, tax measure or output series is a shock. The phrase can conceal three different objects: (1) a…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-an-innovation-is-not-yet-an-intervention">1. An innovation is not yet an intervention</a><a href="#2-four-families-of-restrictions">2. Four families of restrictions</a><a href="#3-a-worked-identification-comparison">3. A worked identification comparison</a><a href="#4-conditions-and-measurement">4. Conditions and measurement</a><a href="#5-application-and-failures">5. Application and failures</a><a href="#6-assessment-with-answers">6. Assessment with answers</a><a href="#7-research-lineage-and-links">7. Research lineage and links</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-an-innovation-is-not-yet-an-intervention">1. An innovation is not yet an intervention</h2>
+<p>Economists often say that an unexpected change in a policy rate, tax measure or output series is a <em>shock</em>. The phrase can conceal three different objects: (1) a <strong>forecast error</strong> relative to a specified information set, (2) a <strong>structural disturbance</strong> that drives a model with an economic interpretation, and (3) an <strong>intervention</strong> changing an institution’s decision rule. Only under justified restrictions do these coincide. Structural-shock identification is the task of distinguishing mechanisms that produce observationally similar time-series correlations. Sims’s VAR approach, Blanchard–Quah long-run restrictions, and the later external-instrument literature offer alternative identifying assumptions.</p>
+<p>A reduced-form innovation <span class="math-inline">\(u_t\)</span> is orthogonal to the chosen lagged regressors, but its components can be correlated. Write</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u_t=B\varepsilon_t,\qquad E[\varepsilon_t\varepsilon_t&#x27;]=I,\qquad \Sigma_u=BB&#x27;.
+\]</div>
+<p>The covariance matrix contains <span class="math-inline">\(n(n+1)/2\)</span> independent statistics; $B$ contains <span class="math-inline">\(n^2\)</span> entries. For <span class="math-inline">\(n=2\)</span>, the covariance imposes three restrictions on four impact coefficients, leaving one rotation unresolved. For <span class="math-inline">\(n=3\)</span>, it leaves three. Choosing an orthogonal basis for shocks is therefore <strong>an identifying decision</strong>, even when software produces a numerical answer automatically.</p>
+<h2 id="2-four-families-of-restrictions">2. Four families of restrictions</h2>
+<p><strong>Short-run zero restrictions.</strong> Assume that, conditional on the model, output cannot respond within the period to a policy surprise but the rate can respond contemporaneously to output. A triangular $B$ supplies one zero for a two-variable model. Reverse ordering changes the assumption. When measurement intervals span months or quarters, instantaneous adjustment may invalidate a proposed zero even if it seems intuitively plausible at the scale of minutes.</p>
+<p><strong>Long-run restrictions.</strong> For a stationary VAR with <span class="math-inline">\(\Psi(1)=\sum_{h\ge0}\Psi_h\)</span>, demand disturbances might be constrained to have zero long-run effect on real activity:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+e_{\text{activity}}&#x27;\Psi(1) B e_{\text{demand}}=0.
+\]</div>
+<p>This is an economic hypothesis about permanent effects, not a property implied by stationarity alone. Blanchard and Quah (1989) used long-run restrictions to distinguish disturbances interpreted as demand and supply in output–unemployment dynamics; their labels rest on the maintained model. Small misspecifications in low-frequency dynamics can materially change the inferred permanent effects.</p>
+<p><strong>Sign and inequality restrictions.</strong> A monetary tightening might be required to raise a rate and lower output for selected horizons. These inequalities may admit many orthogonal rotations; report a set or a justified selection rule. Sign labels often require shock normalization, and the same sign pattern may arise from different mechanisms.</p>
+<p><strong>External instruments.</strong> Let <span class="math-inline">\(z_t\)</span> be a proxy for <span class="math-inline">\(\varepsilon_{1t}\)</span>. The ideal conditions are <span class="math-inline">\(E[z_t\varepsilon_{1t}]\ne0\)</span> and <span class="math-inline">\(E[z_t\varepsilon_{jt}]=0\)</span> for <span class="math-inline">\(j\ne1\)</span>. Because <span class="math-inline">\(u_t=B\varepsilon_t\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Cov}(u_t,z_t)=B e_1\operatorname{Cov}(\varepsilon_{1t},z_t).
+\]</div>
+<p>Thus the covariance vector identifies the first column of $B$ <strong>up to scale and sign</strong>, if the exclusion restrictions hold. Extra normalization is needed for a one-standard-deviation or one-percentage-point shock. The news content of monetary announcements is a serious potential exclusion violation.</p>
+<h2 id="3-a-worked-identification-comparison">3. A worked identification comparison</h2>
+<p>Use the toy covariance from <a href="/concepts/structural-vars/">structural VARs</a>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Sigma_u=\begin{bmatrix}1&amp;0.3\\0.3&amp;1.09\end{bmatrix},\quad
+B=\begin{bmatrix}1&amp;0\\0.3&amp;1\end{bmatrix}.
+\]</div>
+<p>Suppose <span class="math-inline">\(\operatorname{Cov}(z_t,\varepsilon_{1t})=0.5\)</span> and <span class="math-inline">\(\operatorname{Cov}(z_t,\varepsilon_{2t})=0\)</span>. Then <span class="math-inline">\(\operatorname{Cov}(u_t,z_t)=(0.5,0.15)&#x27;\)</span>, and the ratio of impact effects on variable 2 to variable 1 is <span class="math-inline">\(0.15/0.5=0.3\)</span>. This instrument identifies a <strong>direction</strong>, not the absolute amplitude. If the proxy also correlates <span class="math-inline">\(0.2\)</span> with shock 2, the covariance becomes <span class="math-inline">\((0.5,0.35)&#x27;\)</span> and the ratio rises spuriously to <span class="math-inline">\(0.7\)</span>. A seemingly harmless informational component can more than double the inferred second-variable response.</p>
+<p>Alternatively rotate $B$ by $Q$, a right-angle orthogonal matrix. The reduced covariance remains unchanged, but the purported “policy” column and its impulse response can change completely. Either the proxy or the recursive restriction must supply information that the covariance lacks.</p>
+<h2 id="4-conditions-and-measurement">4. Conditions and measurement</h2>
+<p>Identification requires clarity on the information filtration, shock normalization, and what policymakers knew when acting. The data analyst may observe a surprise relative to market forecasts, while the central bank privately sees a new forecast. In a forecast-revision model, market interest-rate surprises can bundle a pure policy surprise with an endogenous response to central-bank information. Event-time isolation helps but does not settle the exclusion restriction by itself.</p>
+<p><strong>Invertibility/fundamentalness</strong> is another boundary: if economic actors forecast an investment shock from private signals absent from the VAR, past and current observables need not recover that shock. Weak proxies yield unstable covariance ratios, and a strong first-stage diagnostic depends on estimation design. Mixed-frequency aggregation and revised historical data can distort timing. Researchers should show instrument–innovation relevance, sensitivity to windows, alternative information controls, overidentification where available, and identification-robust uncertainty sets.</p>
+<h2 id="5-application-and-failures">5. Application and failures</h2>
+<p>Identification is useful for studying monetary shocks, fiscal surprises, commodity supply events, technology disturbances and external financing shocks. It does <strong>not</strong> by itself establish how a permanent policy rule affects welfare. The model’s impulse response holds other identified disturbances and the environment fixed, whereas a new policy framework changes expectations, risk premia and possibly parameters. Extrapolating it invokes <a href="/concepts/policy-invariance/">policy invariance</a>, a separately contestable assumption. Structural and reduced-form labels should remain separate in figures and tables.</p>
+<p>A historical example can be illuminating without proving causality: an increase in interest rates after unexpectedly strong activity is not prima facie exogenous tightening. The response may be endogenous stabilization, and incorrectly naming the innovation “policy tightening” reverses the relevant experiment. Similarly, a narrative tax series can combine expected future legislated tax changes with actual collections.</p>
+<h3 id="a-research-design-decision-tree">A research-design decision tree</h3>
+<p>Identification should start with the <strong>economic mechanism</strong> rather than the estimator. If a plausible information delay is genuinely supported by market microstructure, a recursive zero may be defensible. If a credible long-run neutrality restriction is central to the theory, check whether the relevant series are stationary or cointegrated and how sensitive the long-run multipliers are to persistence estimates. If the theory implies only a direction, sign restrictions may honestly deliver a set rather than a point. If an institutional event provides an outside measurement, test the proxy’s relevance and scrutinize all possible contemporaneous news.</p>
+<p>One practical report can have a “maintained restriction → implied identifying equation → falsifying evidence → remaining uncertainty” table. For example, the maintained external-instrument restriction <span class="math-inline">\(E[z\varepsilon_2]=0\)</span> implies that the observed proxy covariance vector is proportional to the target shock column. It can be challenged by separately measuring the other announcement’s informational content. Because the target shock itself is latent, many exclusion restrictions cannot be conclusively tested using the same data that identify them. Negative controls, alternative windows and institutional narratives help evaluate plausibility rather than prove it.</p>
+<p>There are two statistical uncertainties: <strong>estimation uncertainty</strong> conditional on an identification scheme and <strong>identification uncertainty</strong> over plausible schemes. A narrow confidence band under Cholesky does not summarize the second. Reporting a sensitivity region over reasonable rotations, orders or proxy contamination amounts is often more informative. In a policy debate, explicit ambiguity is preferable to spuriously precise estimated “causal” responses.</p>
+<h2 id="6-assessment-with-answers">6. Assessment with answers</h2>
+<p><strong>Question A.</strong> For a four-variable VAR, how many generic restrictions on the impact matrix beyond covariance matching are required for local point identification? <strong>Answer:</strong> <span class="math-inline">\(4(4-1)/2=6\)</span> independent restrictions, under the usual normalization and rank assumptions.</p>
+<p><strong>Question B.</strong> A proxy has <span class="math-inline">\(\operatorname{Cov}(u,z)=(0.4,-0.2)&#x27;\)</span>. Under the exclusion assumptions, which response is identified without an additional shock scale? <strong>Answer:</strong> the impact ratio <span class="math-inline">\(-0.2/0.4=-0.5\)</span>, not the level of either response or a fully identified $B$.</p>
+<p><strong>Question C.</strong> A central bank releases unfavorable GDP news at the same instant as a surprise rate rise. Can the high-frequency change be automatically interpreted as a contractionary exogenous rate shock? <strong>Answer:</strong> no. The proxy may reflect the simultaneous GDP-news component, violating exclusion; control or redesign the event study.</p>
+<h2 id="7-research-lineage-and-links">7. Research lineage and links</h2>
+<p><strong>Primary foundations:</strong> <a href="https://doi.org/10.2307/1912017" target="_blank" rel="noopener noreferrer">Sims (1980)</a>; <a href="https://www.nber.org/papers/w2737" target="_blank" rel="noopener noreferrer">Blanchard and Quah (1989), working-paper record and published reference</a>; <a href="https://doi.org/10.1257/aer.103.4.1212" target="_blank" rel="noopener noreferrer">Mertens and Ravn (2013), narrative external proxy</a>; <a href="https://doi.org/10.1257/mac.20130329" target="_blank" rel="noopener noreferrer">Gertler and Karadi (2015), event-study instrument</a>. <strong>Survey:</strong> <a href="https://www.nber.org/papers/w21978" target="_blank" rel="noopener noreferrer">Ramey (2016)</a>. <strong>Cross-links:</strong> <a href="/concepts/proxy-svar/">proxy SVAR</a>, <a href="/concepts/structural-vars/">structural VAR</a>, <a href="/concepts/impulse-response/">impulse responses</a>, <a href="/years/2011/">2011 chapter</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/structural-vars/"><span class="related-tag">RELATED CONCEPT</span><strong>Structural vector autoregressions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/policy-invariance/"><span class="related-tag">RELATED CONCEPT</span><strong>Policy invariance and structural counterfactuals</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/proxy-svar/"><span class="related-tag">RELATED CONCEPT</span><strong>Proxy SVAR</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/impulse-response/"><span class="related-tag">RELATED CONCEPT</span><strong>Impulse-response functions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2011/"><span class="related-tag">NOBEL YEAR · 2011</span><strong>Empirical research on cause and effect in macroeconomics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-an-innovation-is-not-yet-an-intervention" class="toc-level-2">1. An innovation is not yet an intervention</a><a href="#2-four-families-of-restrictions" class="toc-level-2">2. Four families of restrictions</a><a href="#3-a-worked-identification-comparison" class="toc-level-2">3. A worked identification comparison</a><a href="#4-conditions-and-measurement" class="toc-level-2">4. Conditions and measurement</a><a href="#5-application-and-failures" class="toc-level-2">5. Application and failures</a><a href="#a-research-design-decision-tree" class="toc-level-3">A research-design decision tree</a><a href="#6-assessment-with-answers" class="toc-level-2">6. Assessment with answers</a><a href="#7-research-lineage-and-links" class="toc-level-2">7. Research lineage and links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

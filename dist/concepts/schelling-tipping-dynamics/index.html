@@ -1,0 +1,143 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Schelling tipping dynamics describe situations where individual location or affiliation choices, each responding to a surrounding composition, produce…">
+  <title>Schelling tipping dynamics | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/focal-points/">Focal points</a><a class="sidebar-related" href="/concepts/multiple-equilibria/">Multiple equilibria</a><a class="sidebar-related" href="/years/2005/">2005 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Schelling tipping dynamics</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Schelling tipping dynamics: individual choices and collective patterns</h1><p class="article-deck">Schelling tipping dynamics describe situations where individual location or affiliation choices, each responding to a surrounding composition, produce…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#individual-thresholds-and-social-segregation">Individual thresholds and social segregation</a><a href="#a-stylized-dynamic-adjustment-equation">A stylized dynamic adjustment equation</a><a href="#worked-example-1-two-close-starting-compositions">Worked example 1: two close starting compositions</a><a href="#a-microfoundation-heterogeneous-tolerance">A microfoundation: heterogeneous tolerance</a><a href="#worked-example-2-heterogeneity-prevents-a-sharp-threshold">Worked example 2: heterogeneity prevents a sharp threshold</a><a href="#stability-policy-and-empirical-evaluation">Stability, policy and empirical evaluation</a><a href="#limits-and-responsible-interpretation">Limits and responsible interpretation</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-worked-solutions">Exercises and worked solutions</a><a href="#editorial-status-and-provenance">Editorial status and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="individual-thresholds-and-social-segregation">Individual thresholds and social segregation</h2>
+<p><strong>Schelling tipping dynamics</strong> describe situations where individual location or affiliation choices, each responding to a surrounding composition, produce aggregate transitions and often sharper spatial separation than those individuals explicitly desired. Thomas Schelling’s 1971 article <em>Dynamic Models of Segregation</em> developed spatial simulations and analytic treatments of neighborhood tipping. The central insight is that an aggregate distribution cannot be read directly as a measure of each person’s discriminatory preference. The work contributes to a wider study of coordination, feedback and unintended outcomes. See <a href="/concepts/focal-points/">focal points</a>, <a href="/concepts/multiple-equilibria/">multiple equilibria</a> and the <a href="/years/2005/">2005 chapter</a>.</p>
+<p>A model of one population’s response to the local share of a group is an abstraction: real residential patterns reflect income, housing discrimination, finance, policing, zoning, transport and histories of forced movement. Schelling-type dynamics can demonstrate a possible mechanism, but cannot by themselves establish which mechanism dominates any real city. The distinction between a causal demonstration and an empirical explanation is especially important in a socially consequential topic.</p>
+<h2 id="a-stylized-dynamic-adjustment-equation">A stylized dynamic adjustment equation</h2>
+<p>Let <span class="math-inline">\(x_t\in[0,1]\)</span> denote the share of one type in a neighborhood at time $t$. Suppose the expected change in that share follows the teaching equation</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_{t+1}=x_t+\eta x_t(1-x_t)(x_t-\theta),\qquad 0&lt;\theta&lt;1.
+\]</div>
+<p>Here <span class="math-inline">\(\theta\)</span> is a tipping threshold and <span class="math-inline">\(\eta&gt;0\)</span> controls adjustment speed. This cubic difference equation is <em>not</em> claimed as Schelling’s original simulation rule. For a sufficiently small <span class="math-inline">\(\eta\)</span> to keep shares inside <span class="math-inline">\([0,1]\)</span>, $0$, <span class="math-inline">\(\theta\)</span> and $1$ are stationary points. If <span class="math-inline">\(x_t\)</span> lies below <span class="math-inline">\(\theta\)</span>, the change is negative; if above, it is positive. Thus a small perturbation from the interior threshold moves toward opposite boundaries rather than automatically returning to the same mix. The endpoints’ attraction and the interior point’s instability follow from the direction of motion, not from an assumption that residents prefer complete separation.</p>
+<h2 id="worked-example-1-two-close-starting-compositions">Worked example 1: two close starting compositions</h2>
+<p>Set <span class="math-inline">\(\theta=0.5\)</span> and <span class="math-inline">\(\eta=1\)</span>. With initial share <span class="math-inline">\(x_0=0.4\)</span>, next share is <span class="math-inline">\(0.4+(0.4)(0.6)(-0.1)=0.376\)</span>. With <span class="math-inline">\(x_0=0.6\)</span>, next share is <span class="math-inline">\(0.6+(0.6)(0.4)(0.1)=0.624\)</span>. The two neighborhoods begin only 0.2 apart and separate further after one update. For sufficiently many steps with this rule, the first trends toward 0 and the second toward 1. Exact deterministic extremes are a property of this deliberately stylized dynamic; in real cities births, moves, new housing and policy interventions can sustain mixed neighborhoods.</p>
+<p>A second observation is that convergence can be slow near the threshold. With <span class="math-inline">\(x_0=0.51\)</span>, the first change is <span class="math-inline">\(0.51(0.49)(0.01)\approx0.002499\)</span>, much smaller than at a more distant starting point. Small measurement errors around the threshold can reverse a predicted long-run direction, so empirical threshold estimation deserves uncertainty intervals rather than a single decimal cut-off.</p>
+<h2 id="a-microfoundation-heterogeneous-tolerance">A microfoundation: heterogeneous tolerance</h2>
+<p>Imagine residents evaluate whether a neighborhood has at least a personally acceptable share of households they are comfortable living among. These thresholds can differ widely; a person satisfied with a 40% share need not want a 100% share. Yet if some households move when composition slips below their thresholds, others may anticipate further departures, reducing the location’s appeal and setting off a feedback loop. Housing availability, individual incomes and moving costs can dampen this response. The mechanism is based on interaction and expectation rather than everyone holding an extreme preference.</p>
+<p>When people have heterogeneous budgets and switching costs, a location choice does not reveal preferences cleanly. Some households stay in unwanted neighborhoods because they cannot afford to move; others may depart for employment opportunities unrelated to social composition. Researchers should therefore not infer discriminatory intentions from an aggregate map, even when an abstract segregation model reproduces a similar pattern.</p>
+<h2 id="worked-example-2-heterogeneity-prevents-a-sharp-threshold">Worked example 2: heterogeneity prevents a sharp threshold</h2>
+<p>Suppose 100 hypothetical households have tolerance thresholds: 30 require at least 30% comfortable neighbors, 40 require 50%, and 30 require 70%. At a current comfortable share of 60%, the first two groups—70 households—are satisfied, while the last 30 are not. At 40%, only the first 30 are satisfied. The fraction of dissatisfied residents rises from 30% to 70% when local composition falls from 60% to 40%, even though no household changed its own tolerance. This step-like response can amplify small local changes. It is not a full residential equilibrium because the composition changes when people actually move and the destination neighborhoods must be modeled too.</p>
+<p>If movement is costly, a resident may remain despite dissatisfaction, so a predicted outflow cannot simply equal the dissatisfied headcount. A careful extension includes job locations, rents, capacities and sequential availability. This is why calibrated urban models often require more than threshold rules.</p>
+<h2 id="stability-policy-and-empirical-evaluation">Stability, policy and empirical evaluation</h2>
+<p>To establish tipping empirically, researchers might study local changes in neighborhood composition over time, resident flows and boundaries, and exogenous shocks to school access or housing supply. Migration changes the denominator of population shares, potentially generating mechanical patterns. Administrative borders can change, and neighborhood trends may reflect common metropolitan shocks. A regression showing faster decline in a group after an estimated threshold does not alone identify the structural preferences or establish that a particular government action would reverse the dynamics.</p>
+<p>Policy instruments can influence feedback mechanisms through fair-housing enforcement, housing supply, access to finance, schooling, transport and information about neighborhood amenities. But policy effectiveness depends on whether the mechanism is affordability, exclusion, discrimination or composition-based expectations. The same apparent tipping curve can arise from very different causes, calling for different remedies. Interventions may create unanticipated land-price or displacement effects and should be assessed with resident outcomes, not simply composition targets.</p>
+<h2 id="limits-and-responsible-interpretation">Limits and responsible interpretation</h2>
+<p>The original Schelling research used simplified groups and locations to isolate a general social-interaction problem; it should not be treated as a complete causal account of racial segregation or as a justification for it. The composition of a place is neither a direct measure of residents’ welfare nor a sufficient description of residents’ experiences. Race, class, tenure and legal history can interact in ways a two-type model suppresses.</p>
+<p>Failure cases include assuming everyone is free to move, estimating a tipping threshold from one cross-sectional snapshot, and treating simulated extreme separation as proof that all individuals hold extreme preferences. The correct conclusion is conditional: certain modest local preferences and update rules can amplify differences, and empirical work must test whether those rules actually describe the setting under study.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1080/0022250X.1971.9989794" target="_blank" rel="noopener noreferrer">Schelling (1971), <em>Dynamic Models of Segregation</em></a>: original analytical and simulation study.</li>
+<li><a href="https://books.google.com/books?id=fkxixT_A7_UC" target="_blank" rel="noopener noreferrer">Schelling, <em>The Strategy of Conflict</em> (1960)</a>: broader coordination themes, not the original tipping-article source.</li>
+<li><a href="https://doi.org/10.1111/j.1541-0072.2010.00394.x" target="_blank" rel="noopener noreferrer">Ostrom (2011), IAD framework</a>: contextual tool for examining rules and participant constraints, not evidence for a specific segregation threshold.</li>
+</ul>
+<h2 id="exercises-and-worked-solutions">Exercises and worked solutions</h2>
+<p><strong>Exercise 1.</strong> For <span class="math-inline">\(\theta=0.5\)</span>, <span class="math-inline">\(\eta=1\)</span>, find the next share when <span class="math-inline">\(x_0=0.2\)</span>. <strong>Solution:</strong> <span class="math-inline">\(0.2+0.2(0.8)(-0.3)=0.152\)</span>.</p>
+<p><strong>Exercise 2.</strong> If thresholds are 30%, 50% and 70% with respective household counts 30, 40 and 30, how many are satisfied at 80%? <strong>Solution:</strong> All 100, since 80% exceeds every threshold.</p>
+<p><strong>Exercise 3.</strong> Why is visible spatial separation not proof that every household wants complete separation? <strong>Solution:</strong> Interaction, affordability, constrained moves, past discrimination and endogenous local responses can generate aggregate outcomes unlike individual ideal compositions.</p>
+<h2 id="editorial-status-and-provenance">Editorial status and provenance</h2>
+<p><strong>Version 5.2, unreviewed teaching manuscript (9 November 2026).</strong> All numerical examples are hypothetical teaching constructions, not measured historical observations or results replicated from the cited publications. References support the research question and attribution; checking publisher records is not a full paper audit. Independent scholarly, historical-data and mathematical review is required before treating this article as authoritative.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/focal-points/"><span class="related-tag">RELATED CONCEPT</span><strong>Focal points</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/multiple-equilibria/"><span class="related-tag">RELATED CONCEPT</span><strong>Multiple equilibria</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2005/"><span class="related-tag">NOBEL YEAR · 2005</span><strong>Conflict and cooperation through game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#individual-thresholds-and-social-segregation" class="toc-level-2">Individual thresholds and social segregation</a><a href="#a-stylized-dynamic-adjustment-equation" class="toc-level-2">A stylized dynamic adjustment equation</a><a href="#worked-example-1-two-close-starting-compositions" class="toc-level-2">Worked example 1: two close starting compositions</a><a href="#a-microfoundation-heterogeneous-tolerance" class="toc-level-2">A microfoundation: heterogeneous tolerance</a><a href="#worked-example-2-heterogeneity-prevents-a-sharp-threshold" class="toc-level-2">Worked example 2: heterogeneity prevents a sharp threshold</a><a href="#stability-policy-and-empirical-evaluation" class="toc-level-2">Stability, policy and empirical evaluation</a><a href="#limits-and-responsible-interpretation" class="toc-level-2">Limits and responsible interpretation</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-worked-solutions" class="toc-level-2">Exercises and worked solutions</a><a href="#editorial-status-and-provenance" class="toc-level-2">Editorial status and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

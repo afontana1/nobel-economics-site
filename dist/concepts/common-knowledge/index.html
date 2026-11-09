@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="An event is common knowledge when every participant knows it, everyone knows that everyone knows it, and this succession holds at every finite depth. Mutual…">
+  <title>Common knowledge | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/correlated-equilibrium/">Correlated equilibrium</a><a class="sidebar-related" href="/concepts/focal-points/">Focal points</a><a class="sidebar-related" href="/years/2005/">2005 Nobel chapter</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Common knowledge</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Common knowledge: information partitions and agreement</h1><p class="article-deck">An event is common knowledge when every participant knows it, everyone knows that everyone knows it, and this succession holds at every finite depth. Mutual…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#what-common-knowledge-means">What common knowledge means</a><a href="#the-partition-model">The partition model</a><a href="#solved-example-1-everybody-knows-but-not-commonly">Solved example 1: everybody knows, but not commonly</a><a href="#deriving-the-agreement-result">Deriving the agreement result</a><a href="#solved-example-2-information-can-differ-yet-the-agreement-condition-binds">Solved example 2: information can differ yet the agreement condition binds</a><a href="#failure-cases-and-empirical-interpretation">Failure cases and empirical interpretation</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="what-common-knowledge-means">What common knowledge means</h2>
+<p>An event is <strong>common knowledge</strong> when every participant knows it, everyone knows that everyone knows it, and this succession holds at every finite depth. Mutual knowledge (each person knows the event) is weaker. A public announcement observed by all can generate common knowledge only if the announcement and its delivery circumstances are themselves mutually understood. In a remote, unreliable communication network, acknowledgment messages may fail to produce the infinite hierarchy. This difference is important in auctions, bargaining, coordination and financial markets because behavior depends on beliefs about <em>other people’s beliefs</em>, not only on facts.</p>
+<p>Robert Aumann formalized this issue using information partitions, and his 1976 agreement theorem clarified an implication of a common prior. The notion is related to, but distinct from, the concept of equilibrium: common knowledge does not tell participants which actions they should take, and coordination may fail despite everyone sharing the same public observation. The <a href="/years/2005/">2005 chapter</a> relates Aumann’s contribution to game theory; <a href="/concepts/correlated-equilibrium/">correlated equilibrium</a> and <a href="/concepts/focal-points/">focal points</a> examine other informational routes to coordination.</p>
+<h2 id="the-partition-model">The partition model</h2>
+<p>Let the finite state space be <span class="math-inline">\(\Omega\)</span> and let <span class="math-inline">\(\Pi_i\)</span> partition it into information cells for person $i$. At state <span class="math-inline">\(\omega\)</span>, person $i$ knows precisely that the true state lies in the cell <span class="math-inline">\(\Pi_i(\omega)\)</span>. Person $i$ knows event $E$ when that entire cell lies inside $E$. Define the knowledge operator and mutual-knowledge operator by</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+K_i(E)=\{\omega:\Pi_i(\omega)\subseteq E\},\qquad K(E)=\bigcap_i K_i(E).
+\]</div>
+<p>Common knowledge at <span class="math-inline">\(\omega\)</span> requires <span class="math-inline">\(\omega\)</span> to belong to $E$, <span class="math-inline">\(K(E)\)</span>, <span class="math-inline">\(K(K(E))\)</span>, and every higher iteration. In a finite partition model it can equivalently be checked using the <strong>common-knowledge component</strong>: draw an edge between any two states placed in the same information cell by at least one player, then take the states reachable by paths. If every state in this connected component belongs to $E$, then $E$ is common knowledge at <span class="math-inline">\(\omega\)</span>. This is the transitive closure of the union of indistinguishability relations, not merely an intersection of what individuals observe.</p>
+<h2 id="solved-example-1-everybody-knows-but-not-commonly">Solved example 1: everybody knows, but not commonly</h2>
+<p>Consider <span class="math-inline">\(\Omega=\{1,2,3,4\}\)</span>. Alice’s information cells are <span class="math-inline">\(\{1,2\}\)</span> and <span class="math-inline">\(\{3,4\}\)</span>; Ben’s are <span class="math-inline">\(\{1\}\)</span>, <span class="math-inline">\(\{2,3\}\)</span> and <span class="math-inline">\(\{4\}\)</span>. Let <span class="math-inline">\(E=\{1,2\}\)</span> and suppose the true state is 1. Alice sees <span class="math-inline">\(\{1,2\}\)</span>, wholly inside $E$; Ben sees <span class="math-inline">\(\{1\}\)</span>, also inside $E$. Thus both know $E$. But at state 2 Ben cannot know $E$, because his cell contains 3. Alice at state 1 cannot exclude 2, so she cannot know that Ben knows $E$. The connected component of 1 links 1 to 2 (through Alice), 2 to 3 (through Ben), and 3 to 4 (through Alice): it includes the entire space. Therefore $E$ is <strong>not</strong> common knowledge at state 1. This illustrates the gap without appealing to vague social intuition.</p>
+<h2 id="deriving-the-agreement-result">Deriving the agreement result</h2>
+<p>Give states a strictly positive common prior <span class="math-inline">\(p(\omega)\)</span>; define posteriors <span class="math-inline">\(p_i(A\mid\omega)\)</span> by conditioning the common prior on each player’s information cell. For an event $C$ that is a common-knowledge component, let player $i$'s posterior for $A$ take a constant value <span class="math-inline">\(a_i\)</span> on every information cell meeting $C$. The law of total probability, weighting those cells by their common prior probabilities, implies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(A\mid C)=\sum_{D\subseteq C,\ D\in\Pi_i}P(A\mid D)P(D\mid C)=a_i.
+\]</div>
+<p>If each person’s numerical posterior is common knowledge, then each is constant throughout $C$ and hence all <span class="math-inline">\(a_i\)</span> equal the same <span class="math-inline">\(P(A\mid C)\)</span>. Aumann’s <strong>agreeing to disagree</strong> theorem says that, under the stated common-prior and common-knowledge conditions, two people cannot have different commonly known posteriors for the same event. It does <em>not</em> say that arbitrary people, who may have different priors, different probability models, or no common understanding of others’ announcements, must converge. Nor does it establish that truth can be inferred from market consensus.</p>
+<h2 id="solved-example-2-information-can-differ-yet-the-agreement-condition-binds">Solved example 2: information can differ yet the agreement condition binds</h2>
+<p>Take four equally likely states. Alice observes whether the state belongs to <span class="math-inline">\(\{1,2\}\)</span> or <span class="math-inline">\(\{3,4\}\)</span>. Ben distinguishes <span class="math-inline">\(\{1,3\}\)</span> from <span class="math-inline">\(\{2,4\}\)</span>. For <span class="math-inline">\(A=\{1,2\}\)</span>, Alice’s posterior is 1 at state 1, while Ben’s is <span class="math-inline">\(1/2\)</span>. Both calculations are individually rational. Their posterior values are <strong>not</strong> common knowledge: the shared reachability component contains all four states, across which Alice’s posterior switches between 1 and 0. At the prior level both instead assign <span class="math-inline">\(P(A)=1/2\)</span>. Confusing knowledge of one’s own posterior with common knowledge of both numbers would manufacture a false contradiction with Aumann’s theorem.</p>
+<h2 id="failure-cases-and-empirical-interpretation">Failure cases and empirical interpretation</h2>
+<p>Theorem assumptions are demanding. Common priors are often a modelling simplification; people may disagree about fundamental likelihoods. Private devices, asymmetric language, ambiguous public messages and untrusted institutions can all destroy the common-knowledge structure. Experiments in higher-order belief reasoning must separately elicit what a participant knows and what they think another participant knows. Repeated surveys showing the same forecast do not prove infinitely nested common knowledge. Similarly, observing persistent disagreement does not alone refute Bayesian updating: the relevant posteriors may never have become commonly known.</p>
+<p>Digital platforms sometimes publish simultaneous disclosures or public dashboards to create a visible reference point. Their efficacy depends on reach, access, credible timestamps and attention; a nominally public disclosure can be privately ignored. In trading, inference can be confounded by heterogeneous objectives, liquidity constraints and strategic reporting. A good empirical investigation would record the communication protocol and test how decisions change under public versus private signals, while checking that payoff incentives and signal precision stay constant.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1214/aos/1176343654" target="_blank" rel="noopener noreferrer">Aumann (1976), <em>Agreeing to Disagree</em></a>: theorem about commonly known posteriors under a common prior.</li>
+<li><a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i1p1-18.html" target="_blank" rel="noopener noreferrer">Aumann (1987), <em>Correlated Equilibrium as an Expression of Bayesian Rationality</em></a>: information and Bayesian-rationality connection; not the proof source for the numeric examples.</li>
+<li><a href="https://books.google.com/books?id=fkxixT_A7_UC" target="_blank" rel="noopener noreferrer">Schelling (1960), <em>The Strategy of Conflict</em></a>: coordination context, rather than an information-partition theorem.</li>
+</ul>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> If both players have the singleton partition, is every true event common knowledge? <strong>Solution:</strong> Yes. Every connected component is a singleton, so if the realized state lies in $E$, all levels of knowledge hold.</p>
+<p><strong>Exercise 2.</strong> In the first example, what changes if <span class="math-inline">\(E=\Omega\)</span>? <strong>Solution:</strong> Every information cell is contained in $E$, all higher iterations are $E$, and the event is common knowledge at every state.</p>
+<p><strong>Exercise 3.</strong> Two analysts report probabilities <span class="math-inline">\(0.7\)</span> and <span class="math-inline">\(0.4\)</span> for a recession. Why does this not automatically violate Aumann (1976)? <strong>Solution:</strong> They may lack a shared prior, or their posterior values may not be common knowledge, or the model’s conditional probabilities may not be well defined on a positive-probability common-knowledge component.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Unreviewed teaching manuscript, revision v5.1.</strong> The partition calculations are synthetic; theorem prerequisites and the distinction between mutual and common knowledge should be verified independently before publication as accepted scholarship.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/correlated-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Correlated equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/focal-points/"><span class="related-tag">RELATED CONCEPT</span><strong>Focal points</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2005/"><span class="related-tag">NOBEL YEAR · 2005</span><strong>Conflict and cooperation through game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#what-common-knowledge-means" class="toc-level-2">What common knowledge means</a><a href="#the-partition-model" class="toc-level-2">The partition model</a><a href="#solved-example-1-everybody-knows-but-not-commonly" class="toc-level-2">Solved example 1: everybody knows, but not commonly</a><a href="#deriving-the-agreement-result" class="toc-level-2">Deriving the agreement result</a><a href="#solved-example-2-information-can-differ-yet-the-agreement-condition-binds" class="toc-level-2">Solved example 2: information can differ yet the agreement condition binds</a><a href="#failure-cases-and-empirical-interpretation" class="toc-level-2">Failure cases and empirical interpretation</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

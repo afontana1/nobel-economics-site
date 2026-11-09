@@ -1,0 +1,139 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A natural experiment is a change in exposure created by an event, administrative rule, geographical boundary, institutional lottery, or other mechanism outside…">
+  <title>Natural experiments | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/difference-in-differences/">Difference-in-differences</a><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a><a class="sidebar-related" href="/concepts/local-average-treatment-effect/">Local average treatment effects</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Natural experiments</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Natural experiments: as-if random variation and credible counterfactuals</h1><p class="article-deck">A natural experiment is a change in exposure created by an event, administrative rule, geographical boundary, institutional lottery, or other mechanism outside…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-and-research-lineage">1. Definition and research lineage</a><a href="#2-formalizing-as-if-assignment">2. Formalizing as-if assignment</a><a href="#3-synthetic-lottery-and-threshold-examples">3. Synthetic lottery and threshold examples</a><a href="#4-classification-matters-experiment-versus-instrument">4. Classification matters: experiment versus instrument</a><a href="#5-inference-institutional-detail-and-interpretation">5. Inference, institutional detail, and interpretation</a><a href="#6-exercises-counterexample-and-sources">6. Exercises, counterexample, and sources</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-and-research-lineage">1. Definition and research lineage</h2>
+<p>A <strong>natural experiment</strong> is a change in exposure created by an event, administrative rule, geographical boundary, institutional lottery, or other mechanism outside the analyst’s deliberate assignment. The phrase is <strong>not a guarantee of randomization</strong>. A policy adopted because officials anticipate economic conditions may be endogenous even when the researcher did not choose its timing. The analyst must argue why the change approximates a usable experiment for a specified effect and population.</p>
+<p>The modern design tradition connects Campbell’s quasi-experiment work, <a href="/concepts/difference-in-differences/">difference-in-differences</a>, <a href="/concepts/instrumental-variables/">instrumental variables</a>, and regression discontinuity. Card’s empirical labor research and Angrist and Imbens’s treatment-effect interpretation were central to the <a href="/years/2021/">2021 Nobel chapter</a>. Each design answers a different question. An event that simply happens before an outcome is neither automatic identification nor a substitute for a control group.</p>
+<h2 id="2-formalizing-as-if-assignment">2. Formalizing as-if assignment</h2>
+<p>Let <span class="math-inline">\(Z_i\)</span> indicate exposure to an institutional shock and <span class="math-inline">\(Y_i(z)\)</span> the corresponding potential outcome. For a clean <em>assignment effect</em>, the condition is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\{Y_i(0),Y_i(1)\}\perp Z_i
+\]</div>
+<p>in the relevant population, or conditional independence given genuinely pre-shock attributes <span class="math-inline">\(X_i\)</span>. Under this assumption, positive probability of both assignments, consistency and no interference, a difference in conditional means identifies the average effect of $Z$. But the event may primarily alter <em>treatment take-up</em> <span class="math-inline">\(D_i\)</span>, and then $Z$ is an instrument rather than treatment itself. Exclusion additionally requires that $Z$ affect $Y$ only through the specified $D$, a much stronger statement than ‘the shock was outside researchers’ control.’</p>
+<p>Consider a threshold-based rule with running variable <span class="math-inline">\(R_i\)</span> and cutoff $c$. A sharp regression-discontinuity estimand is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\tau_{RD}=\lim_{r\downarrow c}E[Y\mid R=r]-
+\lim_{r\uparrow c}E[Y\mid R=r],
+\]</div>
+<p>where the first limit approaches the cutoff from the treated side. Causal interpretation needs continuity of potential-outcome expectations at the threshold absent treatment, no precise manipulation around the boundary, and correctly defined local treatment. The estimand applies <strong>near the threshold</strong>, not to every eligible household. In a fuzzy design the ratio of discontinuities in outcome and receipt has a local complier interpretation under additional assumptions.</p>
+<h2 id="3-synthetic-lottery-and-threshold-examples">3. Synthetic lottery and threshold examples</h2>
+<p>Suppose a city awards 100 scarce training slots through a fair lottery among 200 applicants. Average employment six months later is 62% among winners and 54% among losers. The assignment effect is <span class="math-inline">\(0.62-0.54=0.08\)</span>, or <strong>8 percentage points</strong>. The population is applicants, not all city residents. If only 80% of winners enroll while 20% of losers obtain similar training, the treatment first stage is <span class="math-inline">\(0.80-0.20=0.60\)</span>. Under strong IV assumptions, the local effect of actually receiving training is <span class="math-inline">\(0.08/0.60\approx0.1333\)</span>, or <strong>13.33 percentage points</strong> for compliers. Neither figure is inferred causally from these constructed means without the stated randomization and exclusion conditions.</p>
+<p>For a cutoff example, suppose students with scores just above 70 receive tutoring. Extrapolated conditional mean grades at the cutoff are 75 just above versus 71 just below; the discontinuity is 4 grade points. If students can manipulate the eligibility score or an additional scholarship also begins at 70, the jump is not clean evidence of tutoring’s isolated effect. The relevant diagnostics include bunching of scores, covariate discontinuities, alternative bandwidths and functional-form sensitivity. Never extrapolate a locally estimated jump to scores far from 70 without a structural or transport argument.</p>
+<h2 id="4-classification-matters-experiment-versus-instrument">4. Classification matters: experiment versus instrument</h2>
+<p>A weather shock may change agricultural incomes, migration, government aid and health simultaneously. If used as an instrument for income in a health regression, its direct health effects violate exclusion. A political boundary may simultaneously alter taxes, school funding, policing and local amenities, so comparing homes on either side estimates a <em>bundle</em> unless the identifying contrast isolates a single margin. Similarly, the timing of a policy reform may reflect lobbying by already-growing firms. A calendar date does not magically randomize policy adoption.</p>
+<p>A useful design table should specify: (i) who could have been exposed; (ii) how exposure was assigned; (iii) what exactly changed; (iv) whose potential outcomes are comparable; (v) which outcome horizons are credible; and (vi) what other channels accompany exposure. Placebo outcomes expected not to react can challenge the story, though a null placebo is not proof. Negative-control groups, density checks at thresholds and falsification dates are tests of implications, not tests of all unobserved assumptions.</p>
+<h2 id="5-inference-institutional-detail-and-interpretation">5. Inference, institutional detail, and interpretation</h2>
+<p>Measurement can invalidate an otherwise persuasive contrast. When a rule is based on a score rounded in administrative records, the actual assignment threshold may differ from the observed cutoff. Outcomes observed only among surviving firms produce selection problems. Area-level treatments create geographic correlation; school-level lotteries with siblings can create cross-unit dependence. Report assignment units, policy dates, data vintage and any discretion in applying the rule. A local comparison requires a sufficiently narrow neighborhood for comparability and sufficient observations for precision; both are empirical judgments.</p>
+<p>Unexpected shocks may have <em>anticipation effects</em>: agents can purchase assets or change school enrollment after an announcement but before implementation. A pre-policy outcome measured after the announcement is already partially treated. In repeated event studies, changing composition can create apparent effects when the units under observation differ after treatment. Institutional histories and archival evidence often determine whether an ‘exogenous shock’ narrative is plausible.</p>
+<p>The policy counterfactual must distinguish average effects under a narrow shock from the outcome of a deliberate permanent policy. A lottery’s effect on 100 participants may depend on slots being scarce; scaling to all eligible residents changes congestion and market prices. The measured estimate need not predict that equilibrium. <a href="/concepts/external-validity/">External validity</a> is an independent part of the research argument.</p>
+<h2 id="6-exercises-counterexample-and-sources">6. Exercises, counterexample, and sources</h2>
+<p><strong>Problem A.</strong> Lottery-winner outcome is 18, loser outcome 14, and program receipt rates are 0.6 and 0.1. <strong>Solution:</strong> assignment ITT <span class="math-inline">\(=4\)</span>, treatment first stage <span class="math-inline">\(=0.5\)</span>, complier Wald effect <span class="math-inline">\(=8\)</span> under independence, exclusion, monotonicity and relevance.</p>
+<p><strong>Problem B.</strong> A policy is introduced when unemployment spikes. Is comparing before and after an as-if randomized experiment? <strong>Solution:</strong> not without a defensible counterfactual. Adoption responds to the very outcome being studied; consider a suitable comparison group and design.</p>
+<p><strong>Problem C.</strong> A threshold affects both tutoring and school admission. Can a grade-score jump be called the isolated tutoring effect? <strong>Solution:</strong> generally no; joint interventions obstruct that attribution unless additional information or design separates them.</p>
+<p><strong>Original-research routes:</strong> Card and Krueger (1994) illustrate a nonrandomized policy comparison (<a href="https://www.nber.org/papers/w4509" target="_blank" rel="noopener noreferrer">NBER</a>); Angrist, Imbens and Rubin (1996) clarify instrumental assignment and noncompliance (<a href="https://dash.harvard.edu/entities/publication/73120378-82c1-6bd4-e053-0100007fdf3b" target="_blank" rel="noopener noreferrer">Harvard repository</a>); Lee and Lemieux (2010) present conditions and practical checks for regression discontinuity (<a href="https://pubs.aeaweb.org/doi/10.1257/jel.48.2.281" target="_blank" rel="noopener noreferrer">journal</a>). The lottery and threshold numbers above are newly constructed, not evidence from these papers. Research fidelity and original-study replication remain unverified.</p>
+<p><strong>Related:</strong> <a href="/concepts/causal-inference/">Causal inference</a> · <a href="/concepts/difference-in-differences/">DiD</a> · <a href="/concepts/local-average-treatment-effect/">LATE</a> · <a href="/concepts/counterfactual-identification/">Counterfactual identification</a> · <a href="/years/2021/">2021 Nobel chapter</a>.</p>
+<p><em>Provenance: educational reconstruction, Version 3.4; unreviewed.</em></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/difference-in-differences/"><span class="related-tag">RELATED CONCEPT</span><strong>Difference-in-differences</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/instrumental-variables/"><span class="related-tag">RELATED CONCEPT</span><strong>Instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/external-validity/"><span class="related-tag">RELATED CONCEPT</span><strong>External validity, transportability, and scaling economic evidence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/causal-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Causal inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-and-research-lineage" class="toc-level-2">1. Definition and research lineage</a><a href="#2-formalizing-as-if-assignment" class="toc-level-2">2. Formalizing as-if assignment</a><a href="#3-synthetic-lottery-and-threshold-examples" class="toc-level-2">3. Synthetic lottery and threshold examples</a><a href="#4-classification-matters-experiment-versus-instrument" class="toc-level-2">4. Classification matters: experiment versus instrument</a><a href="#5-inference-institutional-detail-and-interpretation" class="toc-level-2">5. Inference, institutional detail, and interpretation</a><a href="#6-exercises-counterexample-and-sources" class="toc-level-2">6. Exercises, counterexample, and sources</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

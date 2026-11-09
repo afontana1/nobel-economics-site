@@ -1,0 +1,172 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A principal delegates an activity to an agent whose action, information or risk preferences differ. Shareholders appoint a manager, an insurer underwrites…">
+  <title>Principal–agent contracts | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/screening/">Screening</a><a class="sidebar-related" href="/concepts/incentive-compatibility/">Incentive compatibility</a><a class="sidebar-related" href="/concepts/informativeness-principle/">Informativeness principle</a><a class="sidebar-related" href="/concepts/incomplete-contracts/">Incomplete contracts</a><a class="sidebar-related" href="/concepts/multitask-incentives/">Multitask incentives and performance-measure distortion</a><a class="sidebar-related" href="/years/2001/">2001 Nobel chapter</a><a class="sidebar-related" href="/years/2014/">2014 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Principal–agent contracts</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Principal–agent contracts: effort incentives, insurance, and information</h1><p class="article-deck">A principal delegates an activity to an agent whose action, information or risk preferences differ. Shareholders appoint a manager, an insurer underwrites…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-economic-conflict">1. The economic conflict</a><a href="#2-timing-objectives-and-constraints">2. Timing, objectives and constraints</a><a href="#3-a-tractable-caranormal-linear-contract-model">3. A tractable CARA–normal, linear-contract model</a><a href="#4-worked-example-a-solve-wages-effort-and-profit">4. Worked example A: solve wages, effort and profit</a><a href="#5-worked-example-b-a-noisier-performance-measure">5. Worked example B: a noisier performance measure</a><a href="#6-contract-restrictions-and-boundary-cases">6. Contract restrictions and boundary cases</a><a href="#7-empirical-strategy-and-policy-use">7. Empirical strategy and policy use</a><a href="#8-exercises-with-solutions">8. Exercises with solutions</a><a href="#9-primary-sources-and-boundaries">9. Primary sources and boundaries</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-economic-conflict">1. The economic conflict</h2>
+<p>A <strong>principal</strong> delegates an activity to an <strong>agent</strong> whose action, information or risk preferences differ. Shareholders appoint a manager, an insurer underwrites drivers, a regulator contracts with a utility, and an employer offers performance pay. The principal wants productive behavior but may be unable to observe or contract on the agent’s effort. When only noisy performance is verifiable, incentives that raise effort also expose a risk-averse agent to income risk. The problem is not simply that agents are dishonest; even well-intentioned people face opportunity costs and private actions.</p>
+<p>Separate <strong>hidden action</strong> (moral hazard) from <strong>hidden type</strong> (adverse selection) and from <strong>nonverifiable states</strong> (incomplete contracts). For hidden information before contracting, see <a href="/concepts/screening/">screening</a> and <a href="/concepts/incentive-compatibility/">incentive compatibility</a>; for signal-based compensation see <a href="/concepts/informativeness-principle/">informativeness principle</a>; for ownership see <a href="/concepts/incomplete-contracts/">incomplete contracts</a>. The <a href="/years/2016/">2016 Nobel chapter</a> treats Holmström and Hart, while <a href="/years/2014/">2014 Tirole</a> examines regulatory contracts.</p>
+<h2 id="2-timing-objectives-and-constraints">2. Timing, objectives and constraints</h2>
+<p>The principal offers a compensation rule <span class="math-inline">\(w(y)\)</span> contingent on an enforceable signal $y$. The agent accepts or rejects, then chooses unobservable effort $e$, and output $y$ is realized. Let agent utility be <span class="math-inline">\(E[u(w)]-c(e)\)</span> and outside option <span class="math-inline">\(\bar U\)</span>. Let the principal receive output net of wages. The principal maximizes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_{w(\cdot),e}\ \mathbb E[y-w(y)]
+\]</div>
+<p>subject to participation <span class="math-inline">\(E[u(w(y))]-c(e)\ge\bar U\)</span> and the <strong>global incentive constraint</strong></p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+e\in\arg\max_{\tilde e}\left\{E[u(w(y))\mid\tilde e]-c(\tilde e)\right\}.
+\]</div>
+<p>The constraint means that <strong>actual effort</strong> must be the agent’s best response, not merely an action the principal writes in the contract. Replacing it by a first-order condition can be invalid when the optimization is nonconcave or efforts discrete. A complete contract also needs an observability model, feasible transfers, limited liability, and whether the principal can credibly commit.</p>
+<h2 id="3-a-tractable-caranormal-linear-contract-model">3. A tractable CARA–normal, linear-contract model</h2>
+<p>Assume <span class="math-inline">\(y=e+\varepsilon\)</span>, where <span class="math-inline">\(\varepsilon\sim N(0,\sigma^2)\)</span> independently of effort, <span class="math-inline">\(e\ge0\)</span>, agent effort cost <span class="math-inline">\(ke^2/2\)</span>, and a linear wage <span class="math-inline">\(w=a+by\)</span>. The agent has constant absolute risk aversion <span class="math-inline">\(r&gt;0\)</span>, so with normal wages its certainty equivalent is exactly</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+CE=a+be-\frac{k e^2}{2}-\frac{r b^2\sigma^2}{2}.
+\]</div>
+<p>For fixed <span class="math-inline">\(a,b\)</span>, the effort best response is <span class="math-inline">\(e=b/k\)</span> if <span class="math-inline">\(b\ge0\)</span>, by differentiation <span class="math-inline">\(b-ke=0\)</span>. An accepted contract can set participation to equality <span class="math-inline">\(CE=\bar U\)</span>, giving</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+a=\bar U-be+\frac{k e^2}{2}+\frac{r b^2\sigma^2}{2}.
+\]</div>
+<p>Substitute <span class="math-inline">\(e=b/k\)</span> into principal expected net output. With <span class="math-inline">\(\bar U=0\)</span>, expected profit becomes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Pi(b)=\frac{b}{k}-\frac{b^2}{2k}-\frac{r\sigma^2 b^2}{2}.
+\]</div>
+<p>This is strictly concave for <span class="math-inline">\(k&gt;0\)</span>, <span class="math-inline">\(r\sigma^2\ge0\)</span>. The optimal slope is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+b^*=\frac{1}{1+kr\sigma^2},\quad e^*=\frac{b^*}{k}.
+\]</div>
+<p>Higher environmental noise or risk aversion weakens performance incentives; steeper effort costs weaken effort. Under risk neutrality (<span class="math-inline">\(r=0\)</span>), <span class="math-inline">\(b=1\)</span> gives the agent the full marginal monetary return, and an appropriate fixed payment adjusts surplus sharing. The result is an optimum <strong>within the stated linear-contract class</strong>. It must not be misrepresented as a general theorem that optimal contracts are linear for any distribution or action space; Holmström–Milgrom (1987) study a richer setting yielding a linearity result under specific dynamic conditions.</p>
+<h2 id="4-worked-example-a-solve-wages-effort-and-profit">4. Worked example A: solve wages, effort and profit</h2>
+<p>Let <span class="math-inline">\(k=1\)</span>, <span class="math-inline">\(r=.5\)</span>, <span class="math-inline">\(\sigma^2=4\)</span>, and <span class="math-inline">\(\bar U=0\)</span>. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+b^*=\frac{1}{1+(.5)(4)}=\frac13,\quad e^*=\frac13.
+\]</div>
+<p>With <span class="math-inline">\(e=b=1/3\)</span>, the agent’s certainty equivalent is <span class="math-inline">\(a+b e-e^2/2-rb^2\sigma^2/2=a+1/9-1/18-1/9=a-1/18\)</span>. Set <span class="math-inline">\(a=1/18\)</span> to meet participation. Expected wage equals <span class="math-inline">\(a+be=1/18+1/9=1/6\)</span>; the principal’s expected output is <span class="math-inline">\(1/3\)</span>, so its expected profit is <span class="math-inline">\(1/3-1/6=1/6\)</span>. The effort cost <span class="math-inline">\(e^2/2=1/18\)</span> and risk premium <span class="math-inline">\(r b^2\sigma^2/2=1/9\)</span> exactly absorb the expected wage net of the outside option.</p>
+<p>A common incorrect shortcut is to maximize <span class="math-inline">\(e-w\)</span> while holding $w$ fixed as if effort were contractible. Here $e$ is generated by the incentive slope. The fixed wage $a$ is chosen <em>after</em> accounting for the risk premium and participation, even though the agent receives it in advance.</p>
+<h2 id="5-worked-example-b-a-noisier-performance-measure">5. Worked example B: a noisier performance measure</h2>
+<p>Keep <span class="math-inline">\(k=1\)</span> and <span class="math-inline">\(r=.5\)</span>, but raise <span class="math-inline">\(\sigma^2\)</span> from 4 to 9. Then <span class="math-inline">\(b^*=1/(1+4.5)=2/11\approx.1818\)</span>, so effort falls from 1/3 to 2/11. The wage slope falls because a larger commission exposes the agent to more variability unrelated to effort. If a new signal could filter out some of that noise while preserving effort’s effect on the contractible outcome, better incentives might become possible: see <a href="/concepts/informativeness-principle/">informativeness principle</a>.</p>
+<p>Risk is not the only problem. For <strong>multitask work</strong>, an agent can substitute toward measured tasks and away from unmeasured quality. Strong test-score bonuses can distort teaching effort, and strong completion bonuses can reduce maintenance. That failure is conceptually different from poor effort response in the one-dimensional normal model. See <a href="/concepts/multitask-incentives/">multitask incentives</a>.</p>
+<h2 id="6-contract-restrictions-and-boundary-cases">6. Contract restrictions and boundary cases</h2>
+<p>The Gaussian linear contract permits negative wages in sufficiently bad output states. Real labor contracts may require <strong>limited liability</strong> or minimum wages; if negative payments cannot occur, the optimal feasible contract changes. Agents may privately learn demand, manipulate observed output, quit after effort, or face dynamic reputational incentives. If output is nonnormal, CARA preferences do not generically reduce to the simple mean-minus-variance certainty equivalent. If effort changes the variance or distribution shape, the derivative <span class="math-inline">\(e=b/k\)</span> may fail.</p>
+<p>An important distinction is <strong>first best versus second best</strong>. Were effort observable and enforceable, the principal would choose <span class="math-inline">\(e^{FB}=1/k\)</span> by maximizing <span class="math-inline">\(e-ke^2/2\)</span> and insure a risk-averse agent with fixed compensation. Under hidden action and noisy signals, a contract trades off efficient effort and efficient insurance. One should not conflate the principal’s maximum profit with social welfare or with the worker’s well-being.</p>
+<h3 id="a-second-derivation-comparing-hidden-action-to-enforceable-effort">A second derivation: comparing hidden action to enforceable effort</h3>
+<p>If effort is legally enforceable, the principal can choose effort to maximize total expected surplus <span class="math-inline">\(e-ke^2/2\)</span> and transfer money without exposing a risk-averse worker to output noise. Differentiating yields <span class="math-inline">\(e^{FB}=1/k\)</span>, and joint surplus before the worker’s outside utility is <span class="math-inline">\(1/(2k)\)</span>. Hidden action with linear performance pay yields <span class="math-inline">\(e=b^*/k\)</span>, and expected joint certainty-equivalent surplus is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+S(b)=\frac b{k}-\frac{b^2}{2k}-\frac{r\sigma^2b^2}{2}.
+\]</div>
+<p>The extra term is the risk premium needed to make noisy incentives acceptable. For <span class="math-inline">\(k=1,r=.5,\sigma^2=4\)</span>, first-best surplus is <span class="math-inline">\(.5\)</span> but the best linear hidden-action surplus is <span class="math-inline">\(1/6\)</span>. The difference <span class="math-inline">\(1/3\)</span> consists of lost effort value and the insurance cost. Note that the <strong>principal’s profit</strong> equals the joint certainty-equivalent surplus here only because outside certainty equivalent is zero and participation binds.</p>
+<p>Practical limited-liability limits are especially consequential: the mathematical optimum <span class="math-inline">\(a+by\)</span> can be arbitrarily negative when normal $y$ has a sufficiently negative tail. A contract cannot generally both preserve strict nonnegative compensation for every normal realization and retain a nonzero linear slope across the entire unbounded support. Realistic applications thus require a bounded signal, a floor, a bonus-only scheme or other constraints, and an updated solution rather than reusing the CARA–normal formula unchanged.</p>
+<h2 id="7-empirical-strategy-and-policy-use">7. Empirical strategy and policy use</h2>
+<p>To test incentive predictions, a researcher needs exogenous variation in wage slopes or verifiable performance signals, credible measures of effort or output, and attention to sorting: productive people may self-select into high-powered incentive contracts. Randomized team-pay or sales-bonus experiments can help, but spillovers and changes in worker composition matter. Without observing the contract menu and private options, a positive wage-output correlation may reflect selection rather than effort causation.</p>
+<p>Institutional contracts often combine pay, monitoring, peer review, ownership and promotion. An ethical policy evaluation should consider worker risk, fairness, mismeasurement, delayed outcomes, gaming, fraud and the distribution of informational rents—not only cost reductions in the principal’s accounts.</p>
+<h2 id="8-exercises-with-solutions">8. Exercises with solutions</h2>
+<p><strong>Exercise 1.</strong> Set <span class="math-inline">\(r=0\)</span> in the linear model. <strong>Solution:</strong> <span class="math-inline">\(b=1\)</span>, <span class="math-inline">\(e=1/k\)</span> and, with <span class="math-inline">\(\bar U=0\)</span>, <span class="math-inline">\(a=-1/(2k)\)</span>; the negative fixed payment can violate practical constraints, illustrating the role of transfers and wealth.</p>
+<p><strong>Exercise 2.</strong> With <span class="math-inline">\(k=2\)</span>, <span class="math-inline">\(r=.5\)</span>, <span class="math-inline">\(\sigma^2=3\)</span>, find the optimal slope and effort. <strong>Solution:</strong> <span class="math-inline">\(b=1/[1+2(.5)(3)]=1/4\)</span>, <span class="math-inline">\(e=b/k=1/8\)</span>.</p>
+<p><strong>Exercise 3.</strong> Does a first-order effort condition guarantee global IC in a discrete action model? <strong>Solution:</strong> no. There may be multiple local maxima or nonconcavity, so the principal must compare all feasible effort alternatives directly.</p>
+<h2 id="9-primary-sources-and-boundaries">9. Primary sources and boundaries</h2>
+<ul>
+<li><a href="https://ideas.repec.org/a/rje/bellje/v10y1979ispringp74-91.html" target="_blank" rel="noopener noreferrer">Holmström (1979), <em>Moral Hazard and Observability</em></a>: hidden action and information, bibliographic record inspected.</li>
+<li><a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i2p303-28.html" target="_blank" rel="noopener noreferrer">Holmström and Milgrom (1987), <em>Aggregation and Linearity in the Provision of Intertemporal Incentives</em></a>: conditions for linear dynamic incentives, archival records checked.</li>
+<li><a href="https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf" target="_blank" rel="noopener noreferrer">Holmström and Milgrom (1991), <em>Multitask Principal–Agent Analyses</em></a>: multidimensional tasks, author-hosted copy consulted.</li>
+</ul>
+<p>All parameters above are synthetic. No real worker data were fitted; this article does not claim to duplicate the full original proofs. Independent specialist review remains required.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/screening/"><span class="related-tag">RELATED CONCEPT</span><strong>Screening</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/incentive-compatibility/"><span class="related-tag">RELATED CONCEPT</span><strong>Incentive compatibility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/informativeness-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Informativeness principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/incomplete-contracts/"><span class="related-tag">RELATED CONCEPT</span><strong>Incomplete contracts</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2001/"><span class="related-tag">NOBEL YEAR · 2001</span><strong>Markets with asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2014/"><span class="related-tag">NOBEL YEAR · 2014</span><strong>Market power and regulation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-economic-conflict" class="toc-level-2">1. The economic conflict</a><a href="#2-timing-objectives-and-constraints" class="toc-level-2">2. Timing, objectives and constraints</a><a href="#3-a-tractable-caranormal-linear-contract-model" class="toc-level-2">3. A tractable CARA–normal, linear-contract model</a><a href="#4-worked-example-a-solve-wages-effort-and-profit" class="toc-level-2">4. Worked example A: solve wages, effort and profit</a><a href="#5-worked-example-b-a-noisier-performance-measure" class="toc-level-2">5. Worked example B: a noisier performance measure</a><a href="#6-contract-restrictions-and-boundary-cases" class="toc-level-2">6. Contract restrictions and boundary cases</a><a href="#a-second-derivation-comparing-hidden-action-to-enforceable-effort" class="toc-level-3">A second derivation: comparing hidden action to enforceable effort</a><a href="#7-empirical-strategy-and-policy-use" class="toc-level-2">7. Empirical strategy and policy use</a><a href="#8-exercises-with-solutions" class="toc-level-2">8. Exercises with solutions</a><a href="#9-primary-sources-and-boundaries" class="toc-level-2">9. Primary sources and boundaries</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

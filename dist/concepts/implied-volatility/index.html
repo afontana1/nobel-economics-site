@@ -1,0 +1,161 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Implied volatility is the value of a volatility parameter which, inserted into a specified option-pricing formula with a specified stock/forward…">
+  <title>Implied volatility | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/option-implied-volatility-surface/">Implied-volatility surfaces</a><a class="sidebar-related" href="/concepts/option-greeks/">Option Greeks</a><a class="sidebar-related" href="/concepts/risk-neutral-pricing/">Risk-neutral valuation</a><a class="sidebar-related" href="/concepts/arch-model/">ARCH models</a><a class="sidebar-related" href="/concepts/conditional-variance-forecasting/">Conditional variance forecasting</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Implied volatility</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Implied volatility: extracting a model parameter from option prices</h1><p class="article-deck">Definition. Implied volatility is the value of a volatility parameter which, inserted into a specified option-pricing formula with a specified stock/forward…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-invert-the-model-only-after-stating-its-assumptions">1. Invert the model only after stating its assumptions</a><a href="#2-existence-uniqueness-and-numerical-inversion">2. Existence, uniqueness, and numerical inversion</a><a href="#3-quantitative-worked-cases">3. Quantitative worked cases</a><a href="#4-why-different-options-produce-different-implied-volatilities">4. Why different options produce different implied volatilities</a><a href="#5-practical-calibration-protocol-and-failure-modes">5. Practical calibration protocol and failure modes</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#source-trail-and-related-concepts">Source trail and related concepts</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Implied volatility is the value of a volatility parameter which, inserted into a <em>specified</em> option-pricing formula with a specified stock/forward price, strike, time, interest rate and dividend treatment, reproduces a particular option premium. It is not a direct observation of future variance, a constant inherent property of a stock, or a guarantee about realized returns. Changing the formula, conventions or price snapshot can change the implied number.</p>
+<h2 id="1-invert-the-model-only-after-stating-its-assumptions">1. Invert the model only after stating its assumptions</h2>
+<p>In the European Black–Scholes benchmark with a non-dividend-paying stock, constant interest rate $r$, horizon $T$, lognormal diffusion volatility <span class="math-inline">\(\sigma\)</span> and frictionless dynamic hedging, the model call value is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+C_{BS}(S,K,r,T,\sigma)=S\Phi(d_1)-Ke^{-rT}\Phi(d_2),
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+d_1=\frac{\ln(S/K)+(r+\sigma^2/2)T}{\sigma\sqrt T},\qquad
+ d_2=d_1-\sigma\sqrt T.
+\]</div>
+<p>Here <span class="math-inline">\(\Phi\)</span> is the standard normal cumulative distribution. Market implied volatility <span class="math-inline">\(\widehat\sigma\)</span> solves <span class="math-inline">\(C_{BS}(\widehat\sigma)=C_{market}\)</span>, keeping all the other inputs fixed. For a dividend yield $q$, use the adjusted model <span class="math-inline">\(Se^{-qT}\Phi(d_1)-Ke^{-rT}\Phi(d_2)\)</span> and the corresponding forward-price term in <span class="math-inline">\(d_1\)</span>. A market premium is not automatically a pure model-implied diffusion variance when volatility jumps, dividends are uncertain, funding differs by participant or exercise is American.</p>
+<h2 id="2-existence-uniqueness-and-numerical-inversion">2. Existence, uniqueness, and numerical inversion</h2>
+<p>A necessary requirement is that the observed price lies within no-arbitrage bounds. For the zero-dividend European call with <span class="math-inline">\(r\ge0\)</span>, a practical bound is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max(0,S-Ke^{-rT})\le C\le S.
+\]</div>
+<p>For <span class="math-inline">\(T&gt;0\)</span>, <span class="math-inline">\(S&gt;0\)</span>, <span class="math-inline">\(K&gt;0\)</span> and positive volatility, Black–Scholes <em>vega</em> is strictly positive:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial C_{BS}}{\partial\sigma}
+=S\phi(d_1)\sqrt T&gt;0.
+\]</div>
+<p>Hence a premium <em>strictly inside the attainable Black–Scholes range</em> has a unique positive-volatility root. Boundary prices can correspond to zero or limiting infinite volatility, not a stable finite positive solution. A bid or ask outside model bounds can result from stale quotes, erroneous inputs, wide spreads or implementation mismatch. A numerical routine should report failure, not silently return an implausible volatility.</p>
+<p>The Newton update is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sigma_{n+1}=\sigma_n-
+\frac{C_{BS}(\sigma_n)-C_{market}}{\mathrm{Vega}(\sigma_n)}.
+\]</div>
+<p>Newton’s method may jump to a negative or absurd volatility if the initial value is poor or vega is tiny, particularly for deep out-of-the-money, near-expiry options. A bracketed bisection or Brent solver that first verifies the price interval is often safer. Quoted volatility may use calendar days or trading days for time; using a mismatched convention shifts the answer.</p>
+<h2 id="3-quantitative-worked-cases">3. Quantitative worked cases</h2>
+<p><strong>Worked example A — pricing and inversion.</strong> Let <span class="math-inline">\(S=K=100\)</span>, <span class="math-inline">\(r=0\)</span>, <span class="math-inline">\(T=1\)</span> year and <span class="math-inline">\(\sigma=0.20\)</span>. Then <span class="math-inline">\(d_1=0.10\)</span> and <span class="math-inline">\(d_2=-0.10\)</span>. The call price is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+C_{BS}=100[\Phi(0.10)-\Phi(-0.10)]\simeq7.96557.
+\]</div>
+<p>If a clean market premium is <span class="math-inline">\(7.96557\)</span> under exactly these conventions, its model-implied volatility is 20%. The price is not saying that the next one-year return will equal 20%; 20% is the standard deviation parameter in a risk-neutral model of continuous log returns.</p>
+<p><strong>Worked example B — local sensitivity.</strong> At the same parameters, <span class="math-inline">\(\mathrm{Vega}=100\phi(0.10)\simeq39.6953\)</span> currency units per unit of <em>decimal</em> volatility. An increase from 20% to 21% is <span class="math-inline">\(\Delta\sigma=.01\)</span> and produces a first-order premium change of <span class="math-inline">\(0.39695\)</span>, not 39.6953. The actual change is slightly different because the option has nonzero volatility convexity (vomma). When comparing quotes, distinguish 1 percentage point from a 1% relative increase.</p>
+<p><strong>Worked example C — inconsistent prices.</strong> Suppose <span class="math-inline">\(S=100\)</span>, <span class="math-inline">\(K=100\)</span>, <span class="math-inline">\(r=0\)</span>, and a purported premium is <span class="math-inline">\(102\)</span>. This exceeds the European call upper bound of <span class="math-inline">\(S=100\)</span>; the Black–Scholes inversion has no valid positive root. Reporting “implied volatility of 500%” instead would disguise a pricing-data or contract-definition error.</p>
+<h2 id="4-why-different-options-produce-different-implied-volatilities">4. Why different options produce different implied volatilities</h2>
+<p>With one common constant lognormal volatility, implied volatility should be identical at all strikes and maturities if the benchmark were literally true and quotes frictionless. In actual markets, strike-dependent <em>smiles</em> and <em>skews</em> and changing <em>term structure</em> are common. Risk-neutral distributions may feature asymmetric tail risk, jumps, stochastic volatility, leverage effects, and option-market supply and demand. One strike’s implied volatility is therefore a parameter used to reproduce <em>that strike’s price</em>, not the unique volatility of the underlying asset.</p>
+<p>At short maturities, small errors in time-to-expiry, forward valuation or bid/ask prices can cause huge shifts in implied volatility when vega is small. At longer maturities, implied variance incorporates expectations and prices of volatility risk, which need not coincide with a physical forecast of integrated variance. A reasonable empirical comparison uses realized variance, an observable risk forecast and an appropriate risk-premium decomposition; simple regression of realized volatility on implied volatility is not a structural proof of unbiasedness.</p>
+<p>Implied variance also does not equal an option-price-weighted model-free variance-swap rate without additional assumptions and a continuum of strike information. The <a href="/concepts/option-implied-volatility-surface/">volatility surface</a> explains how quote-by-quote inversions fit together and how non-arbitrage constraints restrict their interpolation.</p>
+<h2 id="5-practical-calibration-protocol-and-failure-modes">5. Practical calibration protocol and failure modes</h2>
+<p>Record the timestamp; use the right exercise style and contract multiplier; align the underlying spot and the option market snapshot; derive forwards and discount factors from consistent instruments; handle discrete dividends explicitly; remove obvious crossed markets; and invert both sides of the bid–ask interval. A single midquote implied volatility can be more precise-looking than the data permit. For long-dated options, minor differences in dividend and borrow assumptions often dominate quoted decimals. For illiquid options, midquote IV may not be executable.</p>
+<p>Avoid confusing the <em>risk-neutral</em> density inferred from a calibrated surface with the historical density of realized returns. Prices embed risk premia and hedging demand. Also avoid arguing that a smile is “an arbitrage” merely because it departs from constant-volatility Black–Scholes: the smile is evidence that a single-parameter benchmark does not fit all quoted claims, not that a riskless trading profit exists.</p>
+<h2 id="6-solved-exercises">6. Solved exercises</h2>
+<p><strong>Exercise 1.</strong> A quoted call premium is <span class="math-inline">\(7.97\)</span> in the worked one-year at-the-money example. Approximately which implied volatility matches it? <strong>Solution:</strong> Since <span class="math-inline">\(7.97\)</span> differs by roughly <span class="math-inline">\(0.00443\)</span> from the 20% benchmark, local linearization gives <span class="math-inline">\(0.20+0.00443/39.6953\simeq0.200112\)</span>. Exact inversion should be used for a final quote; the quick estimate demonstrates the scale.</p>
+<p><strong>Exercise 2.</strong> Two same-asset contracts have identical maturities but different strikes, with implied volatilities 18% and 25%. Is the market violating no-arbitrage? <strong>Solution:</strong> Not by that fact alone. Test the <em>prices</em>, adjusted for discounting and dividends, for monotonicity and convexity in strike. A smile can be completely arbitrage-consistent.</p>
+<p><strong>Exercise 3.</strong> Why might the implied volatility of a deep-out-of-the-money call be unstable? <strong>Solution:</strong> Its model vega can approach zero, so a small change in price translates into a large change in inverted volatility. Bid–ask noise and limited tick precision then dominate the root estimate.</p>
+<h2 id="source-trail-and-related-concepts">Source trail and related concepts</h2>
+<ul>
+<li>Black and Scholes (1973), <a href="https://doi.org/10.1086/260062" target="_blank" rel="noopener noreferrer"><em>The Pricing of Options and Corporate Liabilities</em></a>: the European option benchmark, not the claim that volatility is universally constant.</li>
+<li>Gatheral and Jacquier (2014), <a href="https://doi.org/10.1080/14697688.2013.819986" target="_blank" rel="noopener noreferrer"><em>Arbitrage-free SVI volatility surfaces</em></a>: robust treatment of static-arbitrage constraints when fitting complete surfaces.</li>
+<li>Andersen, Bollerslev, Diebold and Labys (2003), <a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/modeling-and-forecasting-realized-volatility/" target="_blank" rel="noopener noreferrer"><em>Modeling and Forecasting Realized Volatility</em></a>: realized-variance measurement and forecasting, which is a separate research task.</li>
+</ul>
+<p>Connect with <a href="/concepts/option-greeks/">option Greeks</a>, <a href="/concepts/risk-neutral-pricing/">risk-neutral pricing</a>, <a href="/concepts/arch-model/">ARCH models</a>, <a href="/concepts/conditional-variance-forecasting/">conditional variance forecasting</a>, and the <a href="/years/1997/">1997 Nobel chapter</a>. All prices and premiums in exercises are <strong>constructed examples</strong>; this article does not estimate a market surface or replicate historical volatility forecasts.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/option-implied-volatility-surface/"><span class="related-tag">RELATED CONCEPT</span><strong>Implied-volatility surfaces</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/option-greeks/"><span class="related-tag">RELATED CONCEPT</span><strong>Option Greeks</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/risk-neutral-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Risk-neutral valuation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/arch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-invert-the-model-only-after-stating-its-assumptions" class="toc-level-2">1. Invert the model only after stating its assumptions</a><a href="#2-existence-uniqueness-and-numerical-inversion" class="toc-level-2">2. Existence, uniqueness, and numerical inversion</a><a href="#3-quantitative-worked-cases" class="toc-level-2">3. Quantitative worked cases</a><a href="#4-why-different-options-produce-different-implied-volatilities" class="toc-level-2">4. Why different options produce different implied volatilities</a><a href="#5-practical-calibration-protocol-and-failure-modes" class="toc-level-2">5. Practical calibration protocol and failure modes</a><a href="#6-solved-exercises" class="toc-level-2">6. Solved exercises</a><a href="#source-trail-and-related-concepts" class="toc-level-2">Source trail and related concepts</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

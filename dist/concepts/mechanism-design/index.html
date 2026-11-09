@@ -1,0 +1,158 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Mechanism design studies which outcomes can be induced by rules of interaction when participants behave strategically, may have private information, and face…">
+  <title>Mechanism design | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/incentive-compatibility/">Incentive compatibility</a><a class="sidebar-related" href="/concepts/revelation-principle/">Revelation principle</a><a class="sidebar-related" href="/concepts/implementation-theory/">Implementation theory</a><a class="sidebar-related" href="/concepts/vcg-mechanism/">VCG mechanism</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Mechanism design</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Mechanism design: choosing rules when participants have private information</h1><p class="article-deck">Mechanism design studies which outcomes can be induced by rules of interaction when participants behave strategically, may have private information, and face…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 7 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#the-design-problem">The design problem</a><a href="#mechanism-types-and-equilibrium-concept">Mechanism, types and equilibrium concept</a><a href="#worked-example-1-second-price-auction-and-its-proof">Worked example 1: second-price auction and its proof</a><a href="#groves-transfers-and-the-pivot-formula">Groves transfers and the pivot formula</a><a href="#worked-example-2-project-provision-pivotal-agent-and-deficit">Worked example 2: project provision, pivotal agent and deficit</a><a href="#matching-markets-and-mechanisms-without-money">Matching markets and mechanisms without money</a><a href="#empirical-evaluation-fairness-and-institutional-commitment">Empirical evaluation, fairness and institutional commitment</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-worked-solutions">Exercises and worked solutions</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="the-design-problem">The design problem</h2>
+<p><strong>Mechanism design</strong> studies which outcomes can be induced by rules of interaction when participants behave strategically, may have private information, and face constraints. Rather than predicting what happens under an existing game, the designer specifies message spaces, an outcome rule and—where feasible—transfers, then analyzes equilibrium behavior. Different goals include efficiency, seller revenue, stable matching, participation, fairness, revenue adequacy and resistance to collusion. A rule need not satisfy them all.</p>
+<p>The research lineage includes work by Vickrey on auctions, Hurwicz on the design of institutions, Clarke and Groves on truthful public decisions, Myerson on revelation and optimal auctions, and Maskin on implementation. The <a href="/years/2007/">2007 Nobel chapter</a> discusses mechanism-design foundations; the <a href="/years/2020/">2020 chapter</a> concerns auctions and the <a href="/years/2012/">2012 chapter</a> covers matching without conventional monetary transfers. See <a href="/concepts/incentive-compatibility/">incentive compatibility</a>, <a href="/concepts/revelation-principle/">revelation principle</a>, <a href="/concepts/implementation-theory/">implementation theory</a>, and <a href="/concepts/vcg-mechanism/">VCG mechanism</a>.</p>
+<h2 id="mechanism-types-and-equilibrium-concept">Mechanism, types and equilibrium concept</h2>
+<p>Let participant $i$ have private type <span class="math-inline">\(\theta_i\in\Theta_i\)</span> and send a message <span class="math-inline">\(m_i\in M_i\)</span>. A mechanism is a map <span class="math-inline">\(g:M_1\times\cdots\times M_n\rightarrow X\)</span>, where $X$ includes feasible allocations and, where allowed, payments. Utility is <span class="math-inline">\(u_i(g(m),\theta_i)\)</span>. The same game form can have different predictions under dominant-strategy, Bayesian-Nash, ex-post or other equilibrium concepts. An <strong>implementation</strong> result must specify whether the desired outcome arises in <em>some</em> equilibrium, <em>every</em> relevant equilibrium, or through a unique equilibrium.</p>
+<p>A direct mechanism uses a reported type <span class="math-inline">\(r_i\)</span> as its message. Dominant-strategy truthful reporting requires that for every true type, every misreport and <strong>every</strong> report profile by other agents,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u_i\bigl(g(\theta_i,r_{-i}),\theta_i\bigr)
+\ge u_i\bigl(g(r_i,r_{-i}),\theta_i\bigr).
+\]</div>
+<p>Bayesian truthfulness instead uses expectations conditional on beliefs. Other feasibility conditions—individual rationality, budget balance, limited liability, legal restrictions, privacy and fairness—must be checked independently. The revelation principle permits a truthful direct representation of an implementable equilibrium outcome under appropriate conditions; it does not eliminate collusion, commitment or multiple-equilibrium concerns.</p>
+<h2 id="worked-example-1-second-price-auction-and-its-proof">Worked example 1: second-price auction and its proof</h2>
+<p>In a single-item private-value auction, each bidder $i$ has value <span class="math-inline">\(v_i\ge0\)</span> for winning and zero value for losing. The highest bid wins and pays the largest losing bid; ties use a prespecified rule. Suppose two bidders’ values are 100 and 70. If they bid truthfully, the first bidder wins, pays 70, and gains 30; the second gets zero. This allocation maximizes total value among the two bidders, subject to allocating at most one item.</p>
+<p>To establish weak dominance, <strong>hold all rival bids fixed</strong> and denote their maximum by <span class="math-inline">\(b_{-i}^{\max}\)</span>. If <span class="math-inline">\(v_i&gt;b_{-i}^{\max}\)</span>, winning at payment <span class="math-inline">\(b_{-i}^{\max}\)</span> is better than losing. If <span class="math-inline">\(v_i&lt;b_{-i}^{\max}\)</span>, losing is better than paying that amount. Reporting <span class="math-inline">\(v_i\)</span> generates the appropriate choice in both cases; at equality the bidder is indifferent. The bidder’s own report does not determine the price <em>conditional on winning</em>. This proves truthful bidding is weakly dominant for individual agents with quasilinear private values, no bidding constraints and no externalities.</p>
+<p>The result <strong>does not</strong> say that everyone necessarily bids truthfully in practice, that every equilibrium is efficient, or that the auction maximizes seller revenue. Budget constraints, common values, complementarities, bidder collusion and externalities change the underlying optimization problem. For example, two potential winners coordinating bids may lower the seller’s revenue even though unilateral truth-telling against fixed rival bids is weakly dominant under the basic model.</p>
+<h2 id="groves-transfers-and-the-pivot-formula">Groves transfers and the pivot formula</h2>
+<p>A Groves mechanism selects the allocation <span class="math-inline">\(x^*(r)\)</span> maximizing the sum of reported quasilinear values, including any specified nonstrategic social costs. A Clarke pivot payment can charge an agent for the net loss that their presence imposes on others. In a <strong>zero-cost allocation problem</strong>, with all nonagent costs absent, one conventional notation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_i=\max_{x\in X}\sum_{j\ne i}v_j(x)
+-\sum_{j\ne i}v_j\bigl(x^*\bigr).
+\]</div>
+<p>For a project with <strong>real resource cost</strong> <span class="math-inline">\(C(x)\)</span> paid by an outside public authority, use total welfare <span class="math-inline">\(\sum_jv_j(x)-C(x)\)</span> and the <strong>cost-aware</strong> pivot payment:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_i=\max_{x\in X}\left\{\sum_{j\ne i}v_j(x)-C(x)\right\}
+-\left\{\sum_{j\ne i}v_j(x^*)-C(x^*)\right\}.
+\]</div>
+<p>Including $C$ in the welfare calculation but omitting it from the pivot transfers can give an incorrect public-project payment example. The mechanism makes truthful reporting a weakly dominant strategy when valuations are private and quasilinear, the decision rule maximizes the specified social objective, and the outside cost is fixed and known. It does not automatically raise enough revenue to fund the project. A designer must separately address how the cost is financed, possibly using distortionary taxes not present in this toy model.</p>
+<h2 id="worked-example-2-project-provision-pivotal-agent-and-deficit">Worked example 2: project provision, pivotal agent and deficit</h2>
+<p>Three people respectively value a public project at <span class="math-inline">\(v_1=12\)</span>, <span class="math-inline">\(v_2=8\)</span>, and <span class="math-inline">\(v_3=3\)</span>. Building it costs the public authority 15; not building yields zero. With truthful reports, net reported social value of building is <span class="math-inline">\(12+8+3-15=8&gt;0\)</span>, so the efficient rule builds it.</p>
+<p>For agent 1, the others’ net welfare <em>if the project is built</em> is <span class="math-inline">\(8+3-15=-4\)</span>. Without agent 1’s reported value, the best decision for others is <strong>not</strong> to build and attain zero. Thus the pivot payment is <span class="math-inline">\(p_1=0-(-4)=4\)</span>. For agent 2, the others’ project net benefit is <span class="math-inline">\(12+3-15=0\)</span>, so <span class="math-inline">\(p_2=0\)</span>. For agent 3, the other two together value the project at <span class="math-inline">\(12+8=20\)</span>, exceeding its cost by 5; they would still build without agent 3’s report, so <span class="math-inline">\(p_3=5-5=0\)</span>.</p>
+<p>Total pivot payments collected are <strong>4</strong>, far short of the <strong>15</strong> resource cost. If the public authority must fund the project using only these payments, there is an <strong>11-unit shortfall</strong>. The positive social net value 8 and truthful reporting therefore do <strong>not</strong> establish budget balance. This is an explicit example of the tension between efficiency, incentives and revenue adequacy. Under truthful reports, the participants’ payoffs net of their pivot payments are 8, 8 and 3, respectively, assuming the authority pays the real project cost and individual utilities exclude other financing taxes. Those utilities add to 19, which does not itself equal social surplus 8 because fiscal resource cost remains outside their transfer accounts.</p>
+<p>This calculation is a <strong>synthetic, cost-aware public-project pivot mechanism</strong>, not a claim about VCG implementation of every public infrastructure project. If the government cannot subsidize the project or must assign fixed tax shares to each participant, the mechanism and its incentive analysis change. With restricted communication, legal limits on transfers, and uncertain project benefits, other design trade-offs arise.</p>
+<h2 id="matching-markets-and-mechanisms-without-money">Matching markets and mechanisms without money</h2>
+<p>In school assignment and medical matching, allocations may be based on ranked preferences and legal priority rules, with monetary transfers prohibited. Strategy-proofness can still matter, but the relevant objectives include stability and avoiding justified envy rather than maximizing dollar-valued surplus. A matching procedure for individual applicants need not be robust to couples’ joint preferences or strategic claims about priorities. Institutions must implement the rule, enforce constraints and provide appeals for mistakes; a mathematical equilibrium property is not a full deployment plan.</p>
+<p>In spectrum auctions, bidders may value packages of licenses more than the sum of separate licenses. A mechanism designed for single-item independent-private-value bidding cannot simply be applied item by item without considering exposure risk and package complementarities. Further information may be revealed during an ascending process; this changes strategic incentives and potentially the relevant equilibrium analysis.</p>
+<h2 id="empirical-evaluation-fairness-and-institutional-commitment">Empirical evaluation, fairness and institutional commitment</h2>
+<p>An implemented mechanism should be evaluated on allocation quality, participation, distributive outcomes, collusion incentives, error rates, running costs and bidder experience. Revenue in an auction can be high even if allocation is inefficient; a stable assignment can be administratively difficult; a theoretically truthful procedure can confuse participants. Differences between theoretical behavior and observed bidding may reflect beliefs, cognitive limitations or coordination, not proof that the underlying mechanism theorem is false.</p>
+<p>Mechanism design also requires credible institutions: payment enforcement, information confidentiality, identity checks, dispute resolution and rules for changing the allocation after bidding. If agents expect the designer to alter outcomes ex post, their incentives in the announced game may be irrelevant. Welfare analysis should name the stakeholder whose objective is optimized and who bears the costs or risk.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2007/advanced-information/" target="_blank" rel="noopener noreferrer">Nobel Prize 2007 scientific background</a>: contributions of Hurwicz, Maskin and Myerson to mechanism design and implementation.</li>
+<li><a href="https://doi.org/10.2307/1914085" target="_blank" rel="noopener noreferrer">Groves (1973), <em>Incentives in Teams</em></a>: foundational transferable-utility incentive arrangements; the exact cost-aware pivot calculations in this page are a synthetic textbook example.</li>
+<li><a href="https://doi.org/10.1287/moor.6.1.58" target="_blank" rel="noopener noreferrer">Myerson (1981), <em>Optimal Auction Design</em></a>: foundational incentive-compatible auction analysis; the private-value examples are teaching constructions.</li>
+<li><a href="/years/2007/">2007 research chapter</a>, <a href="/years/2020/">2020 auctions chapter</a> and <a href="/years/2012/">2012 matching chapter</a>: related strands, without asserting that the cost-aware public-project numbers are from an original Nobel paper.</li>
+</ul>
+<h2 id="exercises-and-worked-solutions">Exercises and worked solutions</h2>
+<p><strong>Exercise 1.</strong> A second-price auction has truthful values 80, 75 and 40. Who wins and at what price? <strong>Solution:</strong> The 80 bidder wins and pays 75, assuming standard no-reserve rules. Their surplus is 5.</p>
+<p><strong>Exercise 2.</strong> In the public-project example, what happens if agent 1’s value is 2 instead of 12? <strong>Solution:</strong> Total value is <span class="math-inline">\(2+8+3=13&lt;15\)</span>; efficient rule does not build. Without agent 1, others’ best net welfare is zero. With no project built, others’ net welfare is zero, so the pivot payment for agent 1 is zero.</p>
+<p><strong>Exercise 3.</strong> Why does truthfulness not ensure that a government can afford a project? <strong>Solution:</strong> Individual truthful behavior is an incentive property; the government’s budget constraint is separate. In the worked project, payments total 4 while cost is 15, leaving a shortfall of 11.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Version 5.4 — substantive editorial revision, not independent scholarly certification.</strong> The public-project payment formula, arithmetic and second-price proof have been checked in this teaching environment; foundational publication identities were checked. General implementation theorems, alternative financing rules and empirical effects remain for specialist review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/incentive-compatibility/"><span class="related-tag">RELATED CONCEPT</span><strong>Incentive compatibility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/revelation-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Revelation principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/implementation-theory/"><span class="related-tag">RELATED CONCEPT</span><strong>Implementation theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/vcg-mechanism/"><span class="related-tag">RELATED CONCEPT</span><strong>VCG mechanism</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#the-design-problem" class="toc-level-2">The design problem</a><a href="#mechanism-types-and-equilibrium-concept" class="toc-level-2">Mechanism, types and equilibrium concept</a><a href="#worked-example-1-second-price-auction-and-its-proof" class="toc-level-2">Worked example 1: second-price auction and its proof</a><a href="#groves-transfers-and-the-pivot-formula" class="toc-level-2">Groves transfers and the pivot formula</a><a href="#worked-example-2-project-provision-pivotal-agent-and-deficit" class="toc-level-2">Worked example 2: project provision, pivotal agent and deficit</a><a href="#matching-markets-and-mechanisms-without-money" class="toc-level-2">Matching markets and mechanisms without money</a><a href="#empirical-evaluation-fairness-and-institutional-commitment" class="toc-level-2">Empirical evaluation, fairness and institutional commitment</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-worked-solutions" class="toc-level-2">Exercises and worked solutions</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,156 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Suppose an employee&#39;s observed sales are affected by effort, regional demand and random luck. The employer can base compensation on sales alone or also observe…">
+  <title>Informativeness principle | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/principal-agent/">Principal–agent contracts</a><a class="sidebar-related" href="/concepts/moral-hazard/">Moral hazard</a><a class="sidebar-related" href="/concepts/multitask-incentives/">Multitask incentives and performance-measure distortion</a><a class="sidebar-related" href="/concepts/contract-theory/">Contract theory</a><a class="sidebar-related" href="/years/2016/">2016 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Informativeness principle</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Informativeness principle: when extra performance signals improve a contract</h1><p class="article-deck">Suppose an employee&#39;s observed sales are affected by effort, regional demand and random luck. The employer can base compensation on sales alone or also observe…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-principle-and-its-domain">1. The principle and its domain</a><a href="#2-why-conditioning-matters">2. Why conditioning matters</a><a href="#3-worked-example-a-peer-output-filters-a-common-shock">3. Worked example A: peer output filters a common shock</a><a href="#4-worked-example-b-quantify-the-change-in-incentives">4. Worked example B: quantify the change in incentives</a><a href="#5-example-c-adding-a-statistic-that-contributes-no-information">5. Example C: adding a statistic that contributes no information</a><a href="#6-the-risk-of-inappropriate-performance-adjustment">6. The risk of inappropriate performance adjustment</a><a href="#7-empirical-workflow">7. Empirical workflow</a><a href="#8-exercises-and-solutions">8. Exercises and solutions</a><a href="#9-sources-boundaries-and-cross-reading">9. Sources, boundaries and cross-reading</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-principle-and-its-domain">1. The principle and its domain</h2>
+<p>Suppose an employee’s observed sales are affected by effort, regional demand and random luck. The employer can base compensation on sales alone or also observe a peer’s performance, an input-price index or a regional shock. The <strong>informativeness principle</strong>, associated with Holmström (1979), asks whether an extra observable statistic can improve an incentive contract by revealing information about the agent’s hidden action <strong>conditional on the signals already in the contract</strong>. If a statistic adds useful information about effort under the relevant distribution, it can improve contracting. But an indicator’s unconditional correlation with effort is not sufficient, and not every easily measured variable should receive a bonus weight.</p>
+<p>A highly informative signal can filter luck rather than respond positively to effort. In particular, a <em>peer’s</em> output may be valuable because it reveals common market conditions. Compare <a href="/concepts/principal-agent/">principal–agent</a>, <a href="/concepts/moral-hazard/">moral hazard</a>, <a href="/concepts/multitask-incentives/">multitask incentives</a>, <a href="/concepts/contract-theory/">contract theory</a>, and the <a href="/years/2016/">2016 Nobel chapter</a>.</p>
+<h2 id="2-why-conditioning-matters">2. Why conditioning matters</h2>
+<p>Let hidden effort be $e$, observed output signal $Y$, and potentially additional public statistic $Z$. Under a family of likelihoods <span class="math-inline">\(f(y,z\mid e)\)</span>, the full likelihood score (where densities are smooth and supported appropriately) is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial}{\partial e}\log f(y,z\mid e).
+\]</div>
+<p>Informally, $Z$ offers no <em>additional</em> incentive information when its conditional distribution given $Y$ does not vary with effort. A useful sufficient condition for <strong>redundancy</strong> is <span class="math-inline">\(f(z\mid y,e)=f(z\mid y)\)</span> for all relevant <span class="math-inline">\(e,y,z\)</span>. In this case the full score decomposes into <span class="math-inline">\(\partial_e\log f(y\mid e)\)</span> plus zero from $Z$. In more general models, whether using $Z$ improves an optimal contract depends on participation, risk preferences, permitted transfers and the global incentive constraints, not just a local statistical score.</p>
+<p>This is a statement about the marginal value of an extra contractible signal. If a performance measure is observable by managers but not contractible in court, it may still inform discretionary rewards, reputation or promotion but cannot simply be inserted into the mathematical enforceable wage function.</p>
+<h2 id="3-worked-example-a-peer-output-filters-a-common-shock">3. Worked example A: peer output filters a common shock</h2>
+<p>Assume the worker’s output is <span class="math-inline">\(Y=e+C+\varepsilon\)</span> and a peer’s result is <span class="math-inline">\(Z=C+\eta\)</span>, where $C$, <span class="math-inline">\(\varepsilon\)</span>, <span class="math-inline">\(\eta\)</span> are independent mean-zero normal random variables with variances <span class="math-inline">\(4,1,1\)</span> respectively. The peer’s effort is exogenous and does not change with our worker’s $e$. Then <span class="math-inline">\(E[Y\mid e]=e\)</span>, <span class="math-inline">\(E[Z]=0\)</span>, and</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathrm{Var}(Y)=5,\quad \mathrm{Var}(Z)=5,
+\quad\mathrm{Cov}(Y,Z)=4.
+\]</div>
+<p>Consider a linear relative-performance statistic <span class="math-inline">\(T=Y-\beta Z\)</span>. Its mean is still $e$, and variance is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathrm{Var}(T)=5+5\beta^2-8\beta.
+\]</div>
+<p>Differentiating gives <span class="math-inline">\(10\beta-8=0\)</span>, so the minimum-variance projection coefficient is <span class="math-inline">\(\beta^*=4/5=.8\)</span>. The residual variance equals <span class="math-inline">\(5+5(.8)^2-8(.8)=1.8\)</span>. Thus the peer statistic removes <strong>3.2 units of unrelated variance</strong>, without reducing the direct response of <span class="math-inline">\(E[T]\)</span> to effort. This is a clean case where an additional performance measure improves the precision of the incentive-bearing component.</p>
+<p>This is not a theorem that peers should always be negatively weighted. If worker effort affects peer production, or peer signals contain strategic sabotage, the optimal weight and incentive consequences can differ.</p>
+<h2 id="4-worked-example-b-quantify-the-change-in-incentives">4. Worked example B: quantify the change in incentives</h2>
+<p>Retain the CARA–normal linear-contract model from <a href="/concepts/principal-agent/">principal–agent</a>. Let effort cost be <span class="math-inline">\(e^2/2\)</span> (so <span class="math-inline">\(k=1\)</span>), risk aversion <span class="math-inline">\(r=.5\)</span>, and zero outside certainty equivalent. Paying <span class="math-inline">\(w=a+bT\)</span> yields agent effort <span class="math-inline">\(e=b\)</span>, and optimal incentive slope</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+b^*=\frac{1}{1+r\mathrm{Var}(T)}.
+\]</div>
+<p>Without peer information (<span class="math-inline">\(T=Y\)</span>), <span class="math-inline">\(\mathrm{Var}(T)=5\)</span>, hence <span class="math-inline">\(b_0=1/(1+2.5)=2/7\approx .285714\)</span>. With the optimally filtered statistic, <span class="math-inline">\(\mathrm{Var}(T)=1.8\)</span>, hence <span class="math-inline">\(b_1=1/(1+.9)=10/19\approx .526316\)</span>. Expected effort rises in this particular simple model, while the agent’s exposure to irrelevant market fluctuations falls for any fixed slope.</p>
+<p>With the agent’s certainty equivalent held at zero, the principal’s expected payoff is <span class="math-inline">\(b-(1+r\sigma_T^2)b^2/2\)</span>. Substituting the optimal slope yields <span class="math-inline">\(\Pi^*=b^*/2\)</span>. That gives profit <span class="math-inline">\(1/7\approx.142857\)</span> without peer information and <span class="math-inline">\(5/19\approx.263158\)</span> with it. The profit improvement equals <span class="math-inline">\(5/19-1/7=16/133\approx.12030\)</span>. This <em>constructed</em> comparison shows the value of a better signal within a linear Gaussian contract; it is not a welfare estimate from an actual company.</p>
+<h2 id="5-example-c-adding-a-statistic-that-contributes-no-information">5. Example C: adding a statistic that contributes no information</h2>
+<p>Let a new statistic $Z$ be an independent coin toss unrelated to $e$ and to current output $Y$. Conditioning on $Z$ cannot sharpen the distribution of $Y$ with respect to effort. A wage bonus contingent on $Z$ alone can increase worker income risk without improving effort incentives, so a risk-averse worker demands compensation to bear it. In a simplified CARA–normal analog, appending an independent mean-zero random pay term <span class="math-inline">\(\gamma Z\)</span> increases variance but not <span class="math-inline">\(\partial E[w]/\partial e\)</span>; an employer free to choose <span class="math-inline">\(\gamma\)</span> optimally sets it to zero when the agent dislikes risk.</p>
+<p>This illustrates why more observed data are not always better data for contract <em>incentives</em>. A statistic can help predict future demand or worker well-being without helping identify the agent’s marginal effort; those are different decision problems. Conversely a variable need not be highly correlated with raw output to be informative conditional on other signals.</p>
+<h2 id="6-the-risk-of-inappropriate-performance-adjustment">6. The risk of inappropriate performance adjustment</h2>
+<p>Relative performance schemes may induce sabotage, knowledge hoarding or discouragement among workers if a peer’s success lowers one’s own pay. An industry-wide price index might be manipulable by large firms; a school-comparison metric may penalize teachers who accept disadvantaged students. If peer production is causally affected by the employee, subtracting peer output can blunt the incentive to cooperate. Measurement error and strategic data reporting create additional moral-hazard problems.</p>
+<p>The original theoretical logic concerns a correctly specified signal distribution and feasible incentive contract. A manager’s claim that “the model says reward everyone based on rankings” skips the crucial information and behavioral assumptions. Pay policies should also satisfy legal, ethical and privacy constraints, even if a signal offers statistical information.</p>
+<h2 id="7-empirical-workflow">7. Empirical workflow</h2>
+<p>An empirical study should distinguish correlation with measured output from incremental information about <strong>effort</strong>. That effort is usually latent, so researchers may need exogenous task assignments, randomized incentives, credible instrumented shocks, or observable effort proxies. One must check whether workers alter effort, cooperation, peer composition or manipulation once the new metric becomes salient. Regressing worker output on a new indicator before the policy changes does not identify the causal incentive response after adoption.</p>
+<p>A robust evaluation records the distribution of wages, effort, turnover, quality and peer effects; examines subgroup impacts; and tests whether the metric remains informative under adaptive behavior. The resulting evidence need not establish a universal contract form, but it can establish whether a specific metric performs better than an alternative in a documented institution.</p>
+<h2 id="8-exercises-and-solutions">8. Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> For <span class="math-inline">\(\operatorname{Var}(Y)=10\)</span>, <span class="math-inline">\(\operatorname{Var}(Z)=8\)</span>, <span class="math-inline">\(\operatorname{Cov}(Y,Z)=4\)</span>, find the minimum-variance weight in <span class="math-inline">\(Y-\beta Z\)</span>. <strong>Solution:</strong> differentiate <span class="math-inline">\(10+8\beta^2-8\beta\)</span> to obtain <span class="math-inline">\(\beta^*=4/8=.5\)</span>, and residual variance <span class="math-inline">\(10-4^2/8=8\)</span>.</p>
+<p><strong>Exercise 2.</strong> Why might a signal statistically predicting output provide no incremental effort information? <strong>Solution:</strong> it may explain luck already perfectly summarized by other contractible measures; conditional on those measures, its distribution need not depend on hidden effort.</p>
+<p><strong>Exercise 3.</strong> In example B, what happens if agent risk aversion is zero? <strong>Solution:</strong> <span class="math-inline">\(b^*=1\)</span> with and without peer signal, so variance reduction has no risk-sharing benefit in this narrow CARA-normal objective. Other features of the institution could still make information valuable.</p>
+<h2 id="9-sources-boundaries-and-cross-reading">9. Sources, boundaries and cross-reading</h2>
+<ul>
+<li><a href="https://ideas.repec.org/a/rje/bellje/v10y1979ispringp74-91.html" target="_blank" rel="noopener noreferrer">Holmström (1979), <em>Moral Hazard and Observability</em></a>: statistical information and feasible contracts; bibliographic record and abstract reviewed.</li>
+<li><a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i2p303-28.html" target="_blank" rel="noopener noreferrer">Holmström and Milgrom (1987)</a>: incentives, aggregation and linearity under a richer environment.</li>
+<li><a href="https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf" target="_blank" rel="noopener noreferrer">Holmström and Milgrom (1991), <em>Multitask Principal–Agent Analyses</em></a>: why performance measurement can distort tasks, author-hosted copy consulted.</li>
+</ul>
+<p>The normal-signal example is illustrative, not the exact theorem-proof environment in the 1979 paper. All calculations are synthetic and require checking; no original empirical data were reconstructed and no expert peer review has taken place.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/principal-agent/"><span class="related-tag">RELATED CONCEPT</span><strong>Principal–agent contracts</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/moral-hazard/"><span class="related-tag">RELATED CONCEPT</span><strong>Moral hazard</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/multitask-incentives/"><span class="related-tag">RELATED CONCEPT</span><strong>Multitask incentives and performance-measure distortion</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/contract-theory/"><span class="related-tag">RELATED CONCEPT</span><strong>Contract theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2016/"><span class="related-tag">NOBEL YEAR · 2016</span><strong>Contract theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-principle-and-its-domain" class="toc-level-2">1. The principle and its domain</a><a href="#2-why-conditioning-matters" class="toc-level-2">2. Why conditioning matters</a><a href="#3-worked-example-a-peer-output-filters-a-common-shock" class="toc-level-2">3. Worked example A: peer output filters a common shock</a><a href="#4-worked-example-b-quantify-the-change-in-incentives" class="toc-level-2">4. Worked example B: quantify the change in incentives</a><a href="#5-example-c-adding-a-statistic-that-contributes-no-information" class="toc-level-2">5. Example C: adding a statistic that contributes no information</a><a href="#6-the-risk-of-inappropriate-performance-adjustment" class="toc-level-2">6. The risk of inappropriate performance adjustment</a><a href="#7-empirical-workflow" class="toc-level-2">7. Empirical workflow</a><a href="#8-exercises-and-solutions" class="toc-level-2">8. Exercises and solutions</a><a href="#9-sources-boundaries-and-cross-reading" class="toc-level-2">9. Sources, boundaries and cross-reading</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

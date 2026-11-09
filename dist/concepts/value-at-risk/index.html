@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Value at Risk (VaR) at confidence level c is a loss quantile: a threshold expected to be exceeded with probability 1-c under a specified loss…">
+  <title>Value at Risk | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/garch-model/">GARCH</a><a class="sidebar-related" href="/concepts/conditional-variance-forecasting/">Conditional variance forecasting</a><a class="sidebar-related" href="/concepts/volatility-clustering/">Volatility clustering</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2011/">2011 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Value at Risk</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Value at Risk: loss quantiles, conditional forecasts and backtesting</h1><p class="article-deck">Definition. Value at Risk (VaR) at confidence level c is a loss quantile: a threshold expected to be exceeded with probability 1-c under a specified loss…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-define-the-sign-and-forecast-horizon-first">1. Define the sign and forecast horizon first</a><a href="#2-a-two-step-synthetic-calculation">2. A two-step synthetic calculation</a><a href="#3-exceedance-indicators-and-the-backtest-null">3. Exceedance indicators and the backtest null</a><a href="#4-quantile-loss-and-model-comparison">4. Quantile loss and model comparison</a><a href="#5-failure-cases-regulation-and-research-validity">5. Failure cases, regulation and research validity</a><a href="#6-problems-with-solutions">6. Problems with solutions</a><a href="#risk-model-extension-dependence-expected-shortfall-and-interpretive-limits">Risk-model extension: dependence, expected shortfall and interpretive limits</a><a href="#research-sources-and-encyclopedia-links">Research sources and encyclopedia links</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Value at Risk (VaR) at confidence level $c$ is a loss quantile: a threshold expected to be exceeded with probability <span class="math-inline">\(1-c\)</span> under a specified loss distribution, forecast horizon and information set. It is not the maximum possible loss, a probability of insolvency, or an average loss beyond the threshold. Models linking conditional volatility to VaR are useful only when the assumed tail law and actual exceedance behavior are examined.</p>
+<h2 id="1-define-the-sign-and-forecast-horizon-first">1. Define the sign and forecast horizon first</h2>
+<p>Let <span class="math-inline">\(L_{t+1}\)</span> denote a loss, so positive values are adverse outcomes. The one-period conditional VaR at level $c$ is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+VaR_{c,t}=\inf\{\ell:P(L_{t+1}\leq\ell\mid\mathcal F_t)\geq c\}.
+\]</div>
+<p>For a continuous conditional loss distribution, <span class="math-inline">\(P(L_{t+1}&gt;VaR_{c,t}\mid\mathcal F_t)=1-c\)</span>. If a return $r$ has conditional mean <span class="math-inline">\(\mu\)</span> and standard deviation <span class="math-inline">\(\sigma\)</span> and losses are <span class="math-inline">\(L=-r\)</span>, a normal-law approximation is <span class="math-inline">\(VaR_c=-\mu+z_c\sigma\)</span>, with <span class="math-inline">\(z_c\)</span> the standard normal $c$ quantile. This formula combines a variance forecast with a <em>distributional</em> assumption. A GARCH variance forecast alone does not determine a 99% quantile if standardized innovations are skewed or heavy tailed.</p>
+<h2 id="2-a-two-step-synthetic-calculation">2. A two-step synthetic calculation</h2>
+<p>Suppose a portfolio is worth $$10$ million, has forecast daily mean return zero, conditional daily return standard deviation 1.5%, and a normal standardized return. For a 99% one-day loss threshold <span class="math-inline">\(z_{0.99}\approx2.3263\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+VaR_{0.99}=10{,}000{,}000(2.3263)(0.015)\approx\$348{,}945.
+\]</div>
+<p>This says the model assigns 1% probability to a one-day loss exceeding about $$349$ thousand; it does <strong>not</strong> cap what the loss can be. If the standardized residual follows a heavy-tailed law, the same variance can imply a much larger quantile. If returns and liquidity conditions change during a crisis, the historical variance estimate can itself be unreliable.</p>
+<p>A second <strong>synthetic</strong> loss distribution illustrates why VaR ignores tail severity. Model A has loss 0 with probability 99% and loss 100 with probability 1%; Model B has loss 0 with probability 99% and loss 10,000 with probability 1%. Under the quantile definition above, the 99% VaR of both distributions is zero, although their loss severity in the worst 1% differs by a factor of one hundred. Expected shortfall focuses on average losses in the tail (with careful handling of mass points). VaR by itself is insensitive to changes beyond the quantile.</p>
+<h2 id="3-exceedance-indicators-and-the-backtest-null">3. Exceedance indicators and the backtest null</h2>
+<p>Once daily forecasts are frozen before the observation, define <span class="math-inline">\(I_{t+1}=\mathbf1\{L_{t+1}&gt;VaR_{c,t}\}\)</span>. Under correct continuous conditional quantiles, <span class="math-inline">\(E_t[I_{t+1}]=p=1-c\)</span>. A basic <em>unconditional coverage</em> check asks whether the observed exceedance frequency is close to $p$. For a Bernoulli benchmark with $N$ independent observations, the expected count is <span class="math-inline">\(Np\)</span> and count variance is <span class="math-inline">\(Np(1-p)\)</span>. At 99% confidence and <span class="math-inline">\(N=250\)</span> days, the expected number of breaches is 2.5, with standard deviation <span class="math-inline">\(\sqrt{250(0.01)(0.99)}\approx1.573\)</span>. Observing three exceptions is not, by itself, strong evidence of failure.</p>
+<p>Conditional coverage additionally asks whether exceptions cluster in a way inconsistent with the forecast information. A model with exactly 1% overall exceptions but all concentrated in crises can be poorly calibrated conditional on risk state. Christoffersen’s interval-forecast evaluation framework considers independence and coverage jointly. In small samples or when rolling VaR estimates share fitted parameters, simple asymptotic critical values can be inaccurate; use appropriately calibrated tests and acknowledge model-selection effects.</p>
+<h2 id="4-quantile-loss-and-model-comparison">4. Quantile loss and model comparison</h2>
+<p>A VaR forecast can be evaluated by a quantile or pinball loss. For probability level $c$ and forecast $q$, the loss function for realized loss $L$ can be defined as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\rho_c(L-q)=(L-q)\{c-\mathbf1(L&lt;q)\}.
+\]</div>
+<p>Its expected value is minimized by a conditional $c$ quantile under standard regularity conditions. This aligns the evaluation with the forecast object rather than treating squared variance error as sufficient. Two VaR models can have similar unconditional exception rates yet very different quantile scores or stress performance. Evaluation must define whether the loss uses mark-to-market prices, realized liquidation costs, or a hypothetical static portfolio held through the horizon.</p>
+<p>VaR is sensitive to the horizon. Under serially independent, normally distributed returns with constant variance, $H$-period volatility scales as <span class="math-inline">\(\sqrt H\)</span>. But changing GARCH variance, autocorrelated returns, jumps and portfolio nonlinearities invalidate that simple scaling. A 10-day option portfolio VaR cannot generally be obtained by multiplying a one-day price-change quantile by <span class="math-inline">\(\sqrt{10}\)</span>, because exposure itself changes with underlying prices, time to expiration and volatility.</p>
+<h2 id="5-failure-cases-regulation-and-research-validity">5. Failure cases, regulation and research validity</h2>
+<p>VaR forecasts can break when markets close, positions change intraday, marginal prices diverge from liquidation prices, and dependence across assets strengthens in crises. Historical simulation needs a defensible lookback window and treatment of changing portfolio composition. Parametric Gaussian quantiles can underestimate fat tails; flexible tails may have high estimation uncertainty. Backtesting only the realized final portfolio can suffer survivorship or hindsight if intraday exposures were unrecorded.</p>
+<p>Regulatory applications need to distinguish a forecast metric from a comprehensive capital rule. Model output cannot measure operational, legal and liquidity risks without separate specification. Exceedance counts should be reported with uncertainty and transparency about any re-estimation or threshold changes. A favorable in-sample fit is not an audit of actual risk management.</p>
+<h2 id="6-problems-with-solutions">6. Problems with solutions</h2>
+<p><strong>A.</strong> A loss model has daily mean zero and volatility 2%; at <span class="math-inline">\(c=0.95\)</span> with normal quantile 1.6449, what is percentage VaR? <strong>Solution:</strong> <span class="math-inline">\(1.6449(0.02)=0.032898\)</span>, or approximately 3.29% of portfolio value.</p>
+<p><strong>B.</strong> At 99% daily VaR for 500 independent days, what is expected breach count? <strong>Solution:</strong> <span class="math-inline">\(500(0.01)=5\)</span>. This is an expectation, not a hard compliance cutoff.</p>
+<p><strong>C.</strong> Does observing zero breaches in a short sample establish a good model? <strong>Solution:</strong> No. The sample may be too small, thresholds may be too conservative, or the relevant tail may not have been exercised. Evaluate calibration with uncertainty, tail losses, and economic forecast use.</p>
+<h2 id="risk-model-extension-dependence-expected-shortfall-and-interpretive-limits">Risk-model extension: dependence, expected shortfall and interpretive limits</h2>
+<p>Even a perfectly calibrated 99% VaR says little about how severe losses become in the worst 1% of cases. Expected shortfall addresses average tail severity under an appropriate definition, but it too requires sufficient data, model assumptions and proper backtesting. Quantile scores can be robust to certain tail-shape choices while still failing to characterize catastrophic losses. A model-approval process should therefore combine quantile calibration, stress scenarios, concentration risk, liquidity demands and independent controls over model changes.</p>
+<p><strong>Additional synthetic breach calculation.</strong> In 1,000 comparable one-day forecasts at 99% confidence, the benchmark expected exception count is 10 and the Bernoulli standard deviation is <span class="math-inline">\(\sqrt{1000(0.01)(0.99)}\approx3.146\)</span>. Twenty exceptions are far above expectation under the simplistic independent model, but formal inference should account for dependence, estimated VaR parameters and any selection of evaluation periods. A practitioner cannot infer a precise p-value from these moments alone.</p>
+<p>Do not transfer a daily VaR threshold mechanically to an illiquid instrument. For an asset traded once a week, daily marks may be stale; a sequence of zero marked losses followed by one large price update can yield misleading volatility and exception counts. Use realistic liquidation horizons, exposure definitions and documented mark-to-market procedures. Independent model governance should record each vintage of the risk model and never retroactively replace missed forecasts with refitted numbers before evaluating coverage.</p>
+<h2 id="research-sources-and-encyclopedia-links">Research sources and encyclopedia links</h2>
+<p><a href="https://www.jstor.org/stable/2527341" target="_blank" rel="noopener noreferrer">Christoffersen (1998)</a> develops conditional coverage ideas for interval forecasts; <a href="https://doi.org/10.1016/0304-4076(86)90063-1" target="_blank" rel="noopener noreferrer">Bollerslev (1986)</a> provides a conditional-variance forecasting tool. See <a href="/concepts/garch-model/">GARCH</a>, <a href="/concepts/conditional-variance-forecasting/">conditional variance forecasting</a>, <a href="/concepts/volatility-clustering/">volatility clustering</a>, and the <a href="/years/2003/">2003 chapter</a>. The portfolio values and exception counts here are synthetic. No regulatory capital model, original study or observed breach sequence has been replicated; tail modeling and operational implementation remain open for expert review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/garch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>GARCH</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/conditional-variance-forecasting/"><span class="related-tag">RELATED CONCEPT</span><strong>Conditional variance forecasting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/volatility-clustering/"><span class="related-tag">RELATED CONCEPT</span><strong>Volatility clustering</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2011/"><span class="related-tag">NOBEL YEAR · 2011</span><strong>Empirical research on cause and effect in macroeconomics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-define-the-sign-and-forecast-horizon-first" class="toc-level-2">1. Define the sign and forecast horizon first</a><a href="#2-a-two-step-synthetic-calculation" class="toc-level-2">2. A two-step synthetic calculation</a><a href="#3-exceedance-indicators-and-the-backtest-null" class="toc-level-2">3. Exceedance indicators and the backtest null</a><a href="#4-quantile-loss-and-model-comparison" class="toc-level-2">4. Quantile loss and model comparison</a><a href="#5-failure-cases-regulation-and-research-validity" class="toc-level-2">5. Failure cases, regulation and research validity</a><a href="#6-problems-with-solutions" class="toc-level-2">6. Problems with solutions</a><a href="#risk-model-extension-dependence-expected-shortfall-and-interpretive-limits" class="toc-level-2">Risk-model extension: dependence, expected shortfall and interpretive limits</a><a href="#research-sources-and-encyclopedia-links" class="toc-level-2">Research sources and encyclopedia links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

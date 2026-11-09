@@ -1,0 +1,154 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. The capital asset pricing model (CAPM) predicts a linear relationship between an asset&#39;s expected excess return and its exposure to the aggregate…">
+  <title>Capital asset pricing model | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/portfolio-choice/">Portfolio choice</a><a class="sidebar-related" href="/concepts/mean-variance-frontier/">Mean–variance frontiers</a><a class="sidebar-related" href="/concepts/factor-pricing/">Factor pricing</a><a class="sidebar-related" href="/concepts/joint-hypothesis-problem/">The joint-hypothesis problem in tests of market efficiency</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Capital asset pricing model</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Capital asset pricing model: market beta and the equilibrium price of risk</h1><p class="article-deck">Definition. The capital asset pricing model (CAPM) predicts a linear relationship between an asset&#39;s expected excess return and its exposure to the aggregate…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-state-the-assumptions-before-the-formula">1. State the assumptions before the formula</a><a href="#2-derive-the-security-market-line-from-portfolio-optimality">2. Derive the security market line from portfolio optimality</a><a href="#3-worked-beta-and-alpha-examples">3. Worked beta and alpha examples</a><a href="#4-an-empirical-test-is-jointly-a-test-of-the-market-proxy">4. An empirical test is jointly a test of the market proxy</a><a href="#5-extensions-and-boundaries">5. Extensions and boundaries</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#primary-literature-and-connected-research">Primary literature and connected research</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> The capital asset pricing model (CAPM) predicts a linear relationship between an asset’s expected excess return and its exposure to the aggregate market portfolio. In the classical Sharpe–Lintner benchmark, only covariance with the market’s return is <em>priced</em> at the margin; an asset’s idiosyncratic variance can be diversified away. CAPM is an equilibrium theory under restrictive assumptions, not a numerical law equating realized returns with fitted beta every year.</p>
+<h2 id="1-state-the-assumptions-before-the-formula">1. State the assumptions before the formula</h2>
+<p>A common textbook derivation assumes a single investment horizon, competitive price taking, investors who evaluate portfolios using mean and variance (supported by quadratic utility or suitable return distributions), common beliefs about expected returns and covariances, frictionless trading, and borrowing and lending at one risk-free rate. All investors can choose the same risky tangency portfolio; market clearing identifies that portfolio with the value-weighted aggregate risky wealth portfolio. Real-world indices omit private assets and human capital, so a broad equity index is a <em>proxy</em>, not the theoretical market portfolio.</p>
+<p>Under these assumptions the expected return of asset $i$ satisfies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[R_i]-R_f=\beta_i\{E[R_M]-R_f\},\qquad
+\beta_i=\frac{\operatorname{Cov}(R_i,R_M)}{\operatorname{Var}(R_M)}.
+\]</div>
+<p><span class="math-inline">\(R_f\)</span> is the risk-free simple gross or net return with consistent units; all variables must be in matching return conventions. The factor loading beta is not the probability that the asset will rise, the fraction of wealth invested, or a causal effect of market fluctuations. A beta of 1.5 means the asset’s covariance with the market is 1.5 times the market variance, not that it will rise 15% when the market rises 10% in every period.</p>
+<h2 id="2-derive-the-security-market-line-from-portfolio-optimality">2. Derive the security market line from portfolio optimality</h2>
+<p>Let $w$ be the vector of risky portfolio weights funded by excess return over a risk-free asset, <span class="math-inline">\(\mu-R_f\mathbf1\)</span> expected excess returns, and <span class="math-inline">\(\Sigma\)</span> the return covariance matrix. A mean–variance investor solves</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_w\; w^\top(\mu-R_f\mathbf1)-\frac{\gamma}{2}w^\top\Sigma w.
+\]</div>
+<p>With unconstrained trading and positive-definite <span class="math-inline">\(\Sigma\)</span>, the first-order condition is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mu-R_f\mathbf1=\gamma\Sigma w.
+\]</div>
+<p>If all investors’ risky demand is proportional to the same tangency portfolio, market clearing means aggregate risky demand is proportional to market weights <span class="math-inline">\(w_M\)</span>. Thus <span class="math-inline">\(\mu-R_f\mathbf1=\lambda\Sigma w_M\)</span>. The component for asset $i$ is <span class="math-inline">\(E[R_i]-R_f=\lambda\operatorname{Cov}(R_i,R_M)\)</span>. Apply the same relationship to the market portfolio: <span class="math-inline">\(E[R_M]-R_f=\lambda\operatorname{Var}(R_M)\)</span>. Dividing the asset equation by the market equation yields the CAPM beta formula, provided market variance is positive.</p>
+<p>This derivation shows why <em>covariance</em> and not individual standard deviation appears. In a fully diversified market portfolio, an extra security’s idiosyncratic shock can be nearly diversified away; a shock that reduces market wealth in bad states cannot. The derivation also reveals the assumptions behind the result: constrained holdings, heterogeneous beliefs, nontradable human capital and a different horizon may break two-fund separation.</p>
+<h2 id="3-worked-beta-and-alpha-examples">3. Worked beta and alpha examples</h2>
+<p><strong>Synthetic example A.</strong> Take risk-free annual expected return <span class="math-inline">\(R_f=3\%\)</span>, expected market return <span class="math-inline">\(E[R_M]=9\%\)</span>, and a stock beta of 1.2. CAPM predicts</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[R_i]=3\%+1.2(9\%-3\%)=10.2\%.
+\]</div>
+<p>If its actual sample mean is 13%, the sample mean exceeds the CAPM benchmark by 2.8 percentage points. That is <em>not</em> proof of free profit. Even with a perfectly specified CAPM, realized returns deviate from their expectations. A serious alpha test needs a standard error, a documented sample and controls for data mining.</p>
+<p><strong>Synthetic example B — covariance rather than volatility.</strong> Suppose market return variance is <span class="math-inline">\(0.04\)</span> and covariance between stock and market returns is <span class="math-inline">\(0.03\)</span>. Then beta is <span class="math-inline">\(0.03/0.04=0.75\)</span>. A stock can have high total volatility while beta is only 0.75 if much of its risk is idiosyncratic. By contrast, its expected CAPM premium is <span class="math-inline">\(0.75\)</span> times the market premium, even when its standard deviation is large.</p>
+<p><strong>Synthetic example C — zero-beta security.</strong> An asset with beta zero has expected return <span class="math-inline">\(R_f\)</span> in the classical model. This need not mean the asset has a certain payoff: it can have idiosyncratic risk but no market covariance. The zero-beta asset need not be risk-free in every individual outcome; CAPM prices only the market component of its exposure under the benchmark assumptions.</p>
+<h2 id="4-an-empirical-test-is-jointly-a-test-of-the-market-proxy">4. An empirical test is jointly a test of the market proxy</h2>
+<p>One standard test estimates individual-security market betas in time-series regressions, then asks whether average excess returns rise with beta in a cross-sectional design. Fama and MacBeth’s 1973 procedure introduced influential repeated cross-sectional regression methods. Estimated beta is noisy and often time-varying; errors-in-variables can bias slopes. The cross section may contain correlated residuals and changing firm characteristics. Fama and French’s later factor evidence documents patterns not well summarized by market beta alone, motivating alternative benchmarks.</p>
+<p>The <em>Roll critique</em> is instructive: a test using a stock index does not test the theoretical portfolio of all marketed wealth directly, because the true market portfolio may be unobservable. A favorable beta–return fit for a proxy supports that particular model and proxy, not a universal proof of the CAPM. Likewise a rejected relation may reflect market-proxy errors, changing investment opportunity sets or omitted sources of risk rather than a failure of rational investor behavior.</p>
+<p>In the classical CAPM, any well-diversified portfolio of risky securities can lie below the security market line if inefficient; the pricing equation is for individual securities’ <em>expected returns</em> in equilibrium, while the <em>capital market line</em> describes efficient portfolios’ expected return per unit of total portfolio standard deviation. Confusing beta-based pricing with total-risk portfolio efficiency produces mistaken comparisons.</p>
+<h2 id="5-extensions-and-boundaries">5. Extensions and boundaries</h2>
+<p>A zero-beta version of CAPM can be derived under restrictions on risk-free borrowing, but its intercept is no longer necessarily the observed Treasury rate. Intertemporal CAPM permits additional hedging factors when expected returns or investment opportunities vary; consumption CAPM prices exposure to consumption growth rather than a market-index proxy. Taxes, leverage limits and different investment horizons can produce deviations without allowing costless arbitrage.</p>
+<p>Asset managers sometimes estimate betas on monthly returns over a rolling window. Such estimates depend on frequency, corporate-action adjustment, nonsynchronous trading, leverage changes and sampling period. An index’s realized premium is not a structural constant. Relying on a single beta to forecast next month’s return is especially hazardous when the market premium itself is uncertain.</p>
+<h2 id="6-solved-exercises">6. Solved exercises</h2>
+<p><strong>Exercise 1.</strong> With <span class="math-inline">\(R_f=2\%\)</span>, market expected return 8% and beta 1.5, calculate the CAPM return. <strong>Solution:</strong> <span class="math-inline">\(2+1.5(8-2)=11\%\)</span>. This is a <em>conditional expected benchmark</em>, not an investment guarantee.</p>
+<p><strong>Exercise 2.</strong> An asset has covariance with the market of 0.012 and the market variance is 0.024. Compute beta. <strong>Solution:</strong> <span class="math-inline">\(\beta=0.5\)</span>. Even if the asset’s own variance is 0.1, its market beta remains 0.5 given the specified covariance.</p>
+<p><strong>Exercise 3.</strong> A diversified portfolio has beta 1, but realized return is -15% during a crisis. Is CAPM violated by that single outcome? <strong>Solution:</strong> No. The model constrains an expectation, not each realized draw; evaluating it requires repeated observations and a model of conditional moments.</p>
+<h2 id="primary-literature-and-connected-research">Primary literature and connected research</h2>
+<ul>
+<li>Sharpe (1964), <a href="https://doi.org/10.1111/j.1540-6261.1964.tb02865.x" target="_blank" rel="noopener noreferrer"><em>Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk</em></a>: equilibrium beta pricing.</li>
+<li>Markowitz (1952), <a href="https://doi.org/10.1111/j.1540-6261.1952.tb01525.x" target="_blank" rel="noopener noreferrer"><em>Portfolio Selection</em></a>: the mean–variance foundation.</li>
+<li>Fama and MacBeth (1973), <a href="https://doi.org/10.1086/260061" target="_blank" rel="noopener noreferrer"><em>Risk, Return, and Equilibrium: Empirical Tests</em></a>: cross-sectional methodology and the risk–return relationship.</li>
+<li>Fama and French (1993), <a href="https://doi.org/10.1016/0304-405X(93)90023-5" target="_blank" rel="noopener noreferrer"><em>Common Risk Factors in the Returns on Stocks and Bonds</em></a>: empirical limitations of a single market factor.</li>
+</ul>
+<p>See <a href="/concepts/portfolio-choice/">portfolio choice</a>, <a href="/concepts/mean-variance-frontier/">mean–variance frontier</a>, <a href="/concepts/factor-pricing/">factor pricing</a>, <a href="/concepts/joint-hypothesis-problem/">the joint-hypothesis problem</a>, and the <a href="/years/2013/">2013 Nobel chapter</a>. Calculations are <strong>constructed examples</strong>, not an original-data CAPM replication or a recommendation about any security.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/portfolio-choice/"><span class="related-tag">RELATED CONCEPT</span><strong>Portfolio choice</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mean-variance-frontier/"><span class="related-tag">RELATED CONCEPT</span><strong>Mean–variance frontiers</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/factor-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Factor pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/joint-hypothesis-problem/"><span class="related-tag">RELATED CONCEPT</span><strong>The joint-hypothesis problem in tests of market efficiency</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-state-the-assumptions-before-the-formula" class="toc-level-2">1. State the assumptions before the formula</a><a href="#2-derive-the-security-market-line-from-portfolio-optimality" class="toc-level-2">2. Derive the security market line from portfolio optimality</a><a href="#3-worked-beta-and-alpha-examples" class="toc-level-2">3. Worked beta and alpha examples</a><a href="#4-an-empirical-test-is-jointly-a-test-of-the-market-proxy" class="toc-level-2">4. An empirical test is jointly a test of the market proxy</a><a href="#5-extensions-and-boundaries" class="toc-level-2">5. Extensions and boundaries</a><a href="#6-solved-exercises" class="toc-level-2">6. Solved exercises</a><a href="#primary-literature-and-connected-research" class="toc-level-2">Primary literature and connected research</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

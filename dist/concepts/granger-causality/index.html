@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Granger causality is a predictive restriction: does the past of series x improve forecasts of y once the chosen information set already contains past y and…">
+  <title>Granger causality | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/structural-break/">Structural breaks</a><a class="sidebar-related" href="/concepts/structural-vars/">Structural vector autoregressions</a><a class="sidebar-related" href="/concepts/cointegration/">Cointegration</a><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Granger causality</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Granger causality: incremental forecast information, not structural causation</h1><p class="article-deck">Granger causality is a predictive restriction: does the past of series x improve forecasts of y once the chosen information set already contains past y and…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-and-lineage">1. Definition and lineage</a><a href="#2-nested-model-testing">2. Nested-model testing</a><a href="#3-fully-synthetic-regression-example">3. Fully synthetic regression example</a><a href="#4-classic-counterexample-common-driving-news">4. Classic counterexample: common driving news</a><a href="#5-economic-practice-and-reproducibility">5. Economic practice and reproducibility</a><a href="#6-assessment-with-worked-solutions">6. Assessment with worked solutions</a><a href="#7-source-trail-and-connections">7. Source trail and connections</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-and-lineage">1. Definition and lineage</h2>
+<p><strong>Granger causality</strong> is a predictive restriction: does the past of series $x$ improve forecasts of $y$ once the chosen information set already contains past $y$ and controls? Clive Granger’s 1969 research formalized testable notions of temporal predictive content. The expression “$x$ Granger-causes $y$” is technical shorthand; it must <strong>not</strong> be read as the assertion that externally intervening on $x$ would change $y$. The <a href="/years/2003/">2003 Nobel chapter</a> links this tradition to cointegration and economic forecasting.</p>
+<p>For jointly stationary series and a finite-information approximation, compare</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y_t=a+\sum_{\ell=1}^{p}\alpha_\ell y_{t-\ell}+e_t^{(r)}
+\]</div>
+<p>with</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y_t=a+\sum_{\ell=1}^{p}\alpha_\ell y_{t-\ell}+\sum_{\ell=1}^{p}\beta_\ell x_{t-\ell}+e_t^{(u)}.
+\]</div>
+<p>A standard null is <span class="math-inline">\(H_0:\beta_1=\cdots=\beta_p=0\)</span>. The restricted regression assumes $x$'s lags offer no additional linear forecasting content beyond the included histories. In a multivariate model, controls and their lags belong in <strong>both</strong> regressions. A violation of the null is informational, not a structural intervention effect. Using future values of $x$ to predict $y$ would be data leakage, not Granger causality.</p>
+<h2 id="2-nested-model-testing">2. Nested-model testing</h2>
+<p>With $T$ usable observations, unrestricted parameter count <span class="math-inline">\(k_u\)</span> and <span class="math-inline">\(q=p\)</span> lag exclusions, the familiar homoskedastic OLS statistic is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+F=\frac{(RSS_r-RSS_u)/q}{RSS_u/(T-k_u)}.
+\]</div>
+<p>Under suitable assumptions its reference distribution is <span class="math-inline">\(F_{q,T-k_u}\)</span> under the null. Robust Wald tests may be preferable with heteroskedasticity or within-model serial dependence treatments. If the VAR residuals still exhibit serial correlation, the lag specification is inadequate and the simple reference distribution can mislead. Reverse direction must be tested independently: $x$ may predict $y$, $y$ may predict $x$, both may predict each other, or neither may do so.</p>
+<p>Cointegrated nonstationary variables require care. Mechanical differencing can discard the error-correction signal, while levels regression without appropriate specification can produce spurious predictability. A VECM may test short-run lag exclusions separately from the long-run adjustment coefficient. Structural breaks, seasonality and common news can create apparent changes in forecast content. The time period and information set are part of the hypothesis.</p>
+<h2 id="3-fully-synthetic-regression-example">3. Fully synthetic regression example</h2>
+<p>Suppose <span class="math-inline">\(T=100\)</span>, one lag of $y$ and $x$, and an unrestricted model with intercept so <span class="math-inline">\(k_u=3\)</span>. The restricted residual sum of squares is <span class="math-inline">\(RSS_r=120\)</span> and unrestricted is <span class="math-inline">\(RSS_u=100\)</span>. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+F=\frac{(120-100)/1}{100/(100-3)}=19.4.
+\]</div>
+<p>This is large relative to standard reference critical values, so under the stated textbook OLS assumptions the lagged $x$ coefficient is statistically informative. It does not tell whether $x$ is a mediator, whether some omitted common driver predicts both variables, or whether the relationship will survive a policy intervention. A large-sample finding can be economically unimportant if the out-of-sample forecasting improvement is tiny relative to measurement error or decision costs.</p>
+<p>For an explicit forecast calculation, imagine</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+y_t=0.6y_{t-1}+0.4x_{t-1}+\epsilon_t.
+\]</div>
+<p>If <span class="math-inline">\(y_{t-1}=2\)</span> and <span class="math-inline">\(x_{t-1}=3\)</span>, the conditional forecast is <span class="math-inline">\(0.6(2)+0.4(3)=2.4\)</span>; holding <span class="math-inline">\(y_{t-1}\)</span> fixed but omitting a predictable $x$ movement can change the forecast materially. This equation need not imply that setting <span class="math-inline">\(x_{t-1}\)</span> by government order would raise <span class="math-inline">\(y_t\)</span> by <span class="math-inline">\(0.4\)</span> per unit. A common latent predictor can generate the same estimated conditional coefficient, and an intervention could alter the other equations.</p>
+<h2 id="4-classic-counterexample-common-driving-news">4. Classic counterexample: common driving news</h2>
+<p>Let <span class="math-inline">\(z_t\)</span> be independent news and suppose <span class="math-inline">\(x_t=z_t+v_t\)</span> while <span class="math-inline">\(y_{t+1}=z_t+w_{t+1}\)</span>, with independent mean-zero noises. Observing <span class="math-inline">\(x_t\)</span> helps predict <span class="math-inline">\(y_{t+1}\)</span> because it contains information about <span class="math-inline">\(z_t\)</span>. Yet if the researcher could intervene on the observed <span class="math-inline">\(x_t\)</span> while leaving <span class="math-inline">\(z_t\)</span> unaffected, <span class="math-inline">\(y_{t+1}\)</span> would not change. Thus $x$ Granger-causes $y$ relative to an information set lacking $z$ but does not physically cause it. Including <span class="math-inline">\(z_t\)</span> eliminates the extra predictive content in the idealized case.</p>
+<p>Another failure arises from contemporaneous aggregation. A daily policy announcement may influence stock prices immediately, while an official macro index is recorded monthly; an apparently lagged effect partly reflects publication schedules. Conversely, anticipation may lead <span class="math-inline">\(y_t\)</span> to respond <em>before</em> the recorded change in <span class="math-inline">\(x_t\)</span>.</p>
+<h2 id="5-economic-practice-and-reproducibility">5. Economic practice and reproducibility</h2>
+<p>Research reports should disclose dates, revision vintages, frequency, detrending and unit-root tests, lag-selection procedure, deterministic terms, residual diagnostics, multiple-testing correction if many relationships are examined, the explicit conditioning information set, and both in-sample and genuine out-of-sample forecast scores. Forecast accuracy should be compared with simple benchmarks, not just a null-test p-value. Data revisions matter when a real-time trader or policymaker could not have seen the final published values.</p>
+<p>Predictive direction can vary across eras. For example, policy rates may forecast inflation in one regime because policy responds to future inflation, but lose predictive content after expectations become better anchored. This does not mean the real economic transmission channel has vanished; it may reflect changes in how information is processed and decisions are made.</p>
+<h3 id="forecast-evaluation-outside-the-fitted-sample">Forecast evaluation outside the fitted sample</h3>
+<p>A hypothesis test may reject exclusion with very large $T$ even when a new variable barely improves practical forecasts. To evaluate decision usefulness, fix an initial training window, estimate both restricted and unrestricted models without access to future observations, and generate rolling one-step or multistep forecasts. Compare mean squared forecast error, mean absolute error or the relevant economic loss. If both models are re-estimated each month, the protocol should reproduce that real-time updating; choosing lag orders using the full sample leaks future information. Report uncertainty in relative forecast performance, accounting for temporal dependence in loss differences.</p>
+<p>Suppose the restricted model’s out-of-sample squared errors on four dates are <span class="math-inline">\((1,4,1,4)\)</span> and the unrestricted model’s are <span class="math-inline">\((1,3,1,3)\)</span>. Their mean squared errors are <span class="math-inline">\(2.5\)</span> and <span class="math-inline">\(2.0\)</span>, respectively, a relative reduction <span class="math-inline">\((2.5-2)/2.5=20\%\)</span>. These <strong>invented</strong> scores illustrate a practical improvement, not a significant statistical result with only four observations. A statistical test for equal forecast accuracy would require an appropriate design, and nested forecast comparisons demand additional care.</p>
+<p>If $x$ Granger-causes $y$ in a financial market, arbitrageurs may trade on the information until the relation weakens. The mechanism need not disappear: the information may be incorporated into current prices more rapidly. Good forecasting and structural economic interpretation are separate research achievements, and their success should be evaluated on different terms.</p>
+<h2 id="6-assessment-with-worked-solutions">6. Assessment with worked solutions</h2>
+<p><strong>Problem A.</strong> Given <span class="math-inline">\(T=82\)</span>, <span class="math-inline">\(q=2\)</span>, <span class="math-inline">\(k_u=6\)</span>, <span class="math-inline">\(RSS_r=84\)</span>, <span class="math-inline">\(RSS_u=76\)</span>, calculate the test statistic. <strong>Solution:</strong> <span class="math-inline">\(F=((84-76)/2)/(76/(82-6))=4\)</span>. Reference inference requires the maintained residual assumptions.</p>
+<p><strong>Problem B.</strong> If <span class="math-inline">\(x_t\)</span> is correlated with an omitted <span class="math-inline">\(z_t\)</span> that forecasts <span class="math-inline">\(y_{t+1}\)</span>, should a significant lag coefficient be called an intervention effect? <strong>Solution:</strong> no; the Granger result depends on the conditioning set. Test a richer information set and specify a causal design separately.</p>
+<p><strong>Problem C.</strong> If the variables are <span class="math-inline">\(I(1)\)</span> and cointegrated, what additional element may matter for testing information flow? <strong>Solution:</strong> the error-correction term can carry long-run predictive adjustment, and a correctly specified VECM is relevant.</p>
+<h2 id="7-source-trail-and-connections">7. Source trail and connections</h2>
+<p><a href="https://ideas.repec.org/a/ecm/emetrp/v37y1969i3p424-38.html" target="_blank" rel="noopener noreferrer">Granger (1969), <em>Investigating Causal Relations by Econometric Models and Cross-Spectral Methods</em></a> is the founding publication record. <a href="https://doi.org/10.1257/jep.15.4.101" target="_blank" rel="noopener noreferrer">Stock and Watson (2001)</a> places multivariate forecasting within modern VAR practice. Related concepts: <a href="/concepts/structural-break/">structural breaks</a>, <a href="/concepts/structural-vars/">structural VARs</a>, <a href="/concepts/cointegration/">cointegration</a>, <a href="/concepts/causal-inference/">causal inference</a>, <a href="/years/2003/">2003 prize chapter</a>.</p>
+<p><strong>Status:</strong> forecast-test illustrations are fabricated but checked, not empirical findings. Research articles and models cited here have not been independently replicated.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/structural-break/"><span class="related-tag">RELATED CONCEPT</span><strong>Structural breaks</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/structural-vars/"><span class="related-tag">RELATED CONCEPT</span><strong>Structural vector autoregressions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cointegration/"><span class="related-tag">RELATED CONCEPT</span><strong>Cointegration</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/causal-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Causal inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-and-lineage" class="toc-level-2">1. Definition and lineage</a><a href="#2-nested-model-testing" class="toc-level-2">2. Nested-model testing</a><a href="#3-fully-synthetic-regression-example" class="toc-level-2">3. Fully synthetic regression example</a><a href="#4-classic-counterexample-common-driving-news" class="toc-level-2">4. Classic counterexample: common driving news</a><a href="#5-economic-practice-and-reproducibility" class="toc-level-2">5. Economic practice and reproducibility</a><a href="#forecast-evaluation-outside-the-fitted-sample" class="toc-level-3">Forecast evaluation outside the fitted sample</a><a href="#6-assessment-with-worked-solutions" class="toc-level-2">6. Assessment with worked solutions</a><a href="#7-source-trail-and-connections" class="toc-level-2">7. Source trail and connections</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

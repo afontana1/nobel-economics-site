@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. The present-value approach values an asset as the discounted value of future cash flows to its owner. The simplest version uses a constant discount…">
+  <title>Present-value asset pricing | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/stochastic-discount-factor/">Stochastic discount factors</a><a class="sidebar-related" href="/concepts/efficient-markets-hypothesis/">Efficient markets</a><a class="sidebar-related" href="/concepts/excess-volatility/">Excess volatility</a><a class="sidebar-related" href="/concepts/long-horizon-return-predictability/">Long-horizon return predictability</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Present-value asset pricing</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Present-value asset pricing: cash-flow news, discount-rate news and bubbles</h1><p class="article-deck">Definition. The present-value approach values an asset as the discounted value of future cash flows to its owner. The simplest version uses a constant discount…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-from-the-one-period-return-identity-to-infinite-horizon">1. From the one-period return identity to infinite horizon</a><a href="#2-gordon-growth-model-and-a-checked-example">2. Gordon-growth model and a checked example</a><a href="#3-cash-flow-news-versus-discount-rate-news">3. Cash-flow news versus discount-rate news</a><a href="#4-bubble-and-terminal-value-counterexample">4. Bubble and terminal-value counterexample</a><a href="#5-empirical-tests-and-why-interpretation-is-difficult">5. Empirical tests and why interpretation is difficult</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#supplement-a-finite-horizon-valuation-with-resale-value">Supplement: a finite-horizon valuation with resale value</a><a href="#7-reading-routes-and-status">7. Reading routes and status</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> The present-value approach values an asset as the discounted value of future cash flows to its owner. The simplest version uses a constant discount rate; modern conditional models use a stochastic discount factor to value payoffs whose risk changes across states. A present-value equation is an equilibrium <em>pricing restriction</em>, not a promise that dividends are known or a complete empirical model of prices. It also needs an explicit condition on terminal resale value to rule out self-sustaining bubbles.</p>
+<h2 id="1-from-the-one-period-return-identity-to-infinite-horizon">1. From the one-period return identity to infinite horizon</h2>
+<p>Let <span class="math-inline">\(P_t\)</span> be an ex-dividend stock price and <span class="math-inline">\(D_{t+1}\)</span> the dividend paid during the next period. Gross stock return is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+R_{t+1}=\frac{P_{t+1}+D_{t+1}}{P_t}.
+\]</div>
+<p>With a constant required gross return <span class="math-inline">\(R=1+r\)</span>, a restrictive risk-adjusted pricing assumption gives <span class="math-inline">\(P_t=E_t[(P_{t+1}+D_{t+1})/R]\)</span>. Substitute the same expression forward one period, then repeatedly. After $T$ steps,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=\sum_{j=1}^T\frac{E_t[D_{t+j}]}{R^j}+\frac{E_t[P_{t+T}]}{R^T}.
+\]</div>
+<p>Only if the discounted terminal-value term converges to zero as <span class="math-inline">\(T\to\infty\)</span> may we replace the right-hand side with the discounted expected dividend stream alone. This is the transversality or no-bubble restriction in the simple setting. Without it, a positive bubble component obeying a homogeneous present-value recursion can be added to the dividend fundamental. Ruling out such components requires economic boundary conditions, not simply announcing that prices reflect fundamentals.</p>
+<p>Under general stochastic discount factors the appropriate multi-period formula uses a <em>product</em> of pricing kernels:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=E_t\!\left[\sum_{j=1}^T M_{t,t+j}D_{t+j}+M_{t,t+T}P_{t+T}\right],
+\]</div>
+<p>where <span class="math-inline">\(M_{t,t+j}\)</span> is the intertemporal marginal-price process from $t$ to <span class="math-inline">\(t+j\)</span>. Risk premia, correlations and time variation now enter valuation. Discounting every expected dividend by a single observed Treasury rate is generally incorrect for risky equity cash flows.</p>
+<h2 id="2-gordon-growth-model-and-a-checked-example">2. Gordon-growth model and a checked example</h2>
+<p>If the next dividend is <span class="math-inline">\(D_1\)</span> and expected dividends thereafter grow deterministically at rate $g$ while the required return is the constant <span class="math-inline">\(r&gt;g\)</span>, the geometric sum yields</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_0=\sum_{j=1}^{\infty}\frac{D_1(1+g)^{j-1}}{(1+r)^j}=\frac{D_1}{r-g}.
+\]</div>
+<p>This formula is extremely sensitive to <span class="math-inline">\(r-g\)</span>. With <span class="math-inline">\(D_1=4\)</span>, <span class="math-inline">\(r=0.06\)</span> and <span class="math-inline">\(g=0.02\)</span>, price is <span class="math-inline">\(4/0.04=100\)</span>. If $r$ increases to 0.07 while cash-flow forecasts remain unchanged, price falls to <span class="math-inline">\(4/0.05=80\)</span>. If $g$ approaches $r$, the calculated price diverges: that is a warning about an implausible perpetual-growth assumption rather than evidence that the asset has infinite real value.</p>
+<p>Differentiation illustrates discount-rate sensitivity:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial P_0}{\partial r}=-\frac{D_1}{(r-g)^2}.
+\]</div>
+<p>At the original parameters the derivative is <span class="math-inline">\(-4/(0.04)^2=-2500\)</span> dollars per unit change in $r$, so a one-percentage-point increase gives a <em>local</em> prediction of about minus 25. The exact change from 6% to 7% is minus 20 because the model is nonlinear. Report which calculation is a first-order approximation and which is exact.</p>
+<h2 id="3-cash-flow-news-versus-discount-rate-news">3. Cash-flow news versus discount-rate news</h2>
+<p>A price can move because investors revise forecasts of dividends, revise required returns, or both. In an idealized log-linear present-value decomposition, unexpected returns can be interpreted as revisions to expected future cash flows minus revisions to expected future returns. This is a decomposition conditional on the model and information set, not a machine that identifies psychological sentiment from prices alone. Expected-return changes are especially important when dividend growth is comparatively smooth and price–dividend ratios vary dramatically.</p>
+<p>Consider a company whose expected next-period payoff is 106 and whose required gross return is 1.06: its price is 100. If the expected payoff remains 106 but the required gross return changes to 1.08, price drops to <span class="math-inline">\(106/1.08\approx98.148\)</span>. A raw price decline of roughly 1.852 is fully consistent with unchanged cash-flow news in this one-period model. Conversely, if the discount factor stays at 1.06 and expected payoff rises to 108, price rises to about 101.887. The two mechanisms cannot be separated from prices alone without additional observable restrictions.</p>
+<h2 id="4-bubble-and-terminal-value-counterexample">4. Bubble and terminal-value counterexample</h2>
+<p>Consider an asset that pays no dividends. If its price is expected to grow at exactly the required gross return, <span class="math-inline">\(E_t[P_{t+1}]=RP_t\)</span>, it satisfies the one-period valuation equation for any positive <span class="math-inline">\(P_t\)</span>. Yet the discounted expected terminal value does not vanish. The infinite-horizon dividend-only formula would give zero, revealing the importance of the boundary condition. Whether such a price can persist in a real economy depends on finite horizons, market structure, rationality, arbitrage constraints and equilibrium assumptions. The elementary equation alone neither proves that real-world bubbles exist nor that they cannot.</p>
+<p>Firms may return value through repurchases, takeovers or liquidation rather than recorded dividends. A narrow test based solely on observed dividends may miss these payouts. Share issuance, dilution and changing firm composition also matter. Using adjusted total payouts can improve measurement but introduces valuation and data-handling choices that should be documented.</p>
+<h2 id="5-empirical-tests-and-why-interpretation-is-difficult">5. Empirical tests and why interpretation is difficult</h2>
+<p>Long-run dividend forecasts are noisy; discount rates are unobserved and can change with risk aversion and business-cycle conditions. The historical-price data used in dividend-volatility studies require choices about inflation adjustment, index construction, survivor composition and horizon. Shiller’s volatility tests challenge restrictive fixed-discount specifications; Campbell–Shiller decompositions connect variation in dividend-price ratios to expected future dividend growth and expected future returns. Rejecting a constant-discount model does not establish a unique behavioral cause, nor does fitting time-varying rates prove all market prices efficient.</p>
+<p>A research exercise should announce payout definitions, horizon, information set, return benchmark and terminal condition before fitting models. Use rolling or genuine out-of-sample forecasts, report confidence intervals, address persistent predictive regressors and distinguish the <em>present-value identity</em> from a structural explanation of cash flows and discounting.</p>
+<h2 id="6-solved-exercises">6. Solved exercises</h2>
+<p><strong>A.</strong> Next dividend <span class="math-inline">\(D_1=3\)</span>, required return 8%, permanent growth 3%. <strong>Solution:</strong> <span class="math-inline">\(P=3/(0.08-0.03)=60\)</span>. A sudden shift to 9% makes the same dividend path worth <span class="math-inline">\(3/0.06=50\)</span>.</p>
+<p><strong>B.</strong> An asset pays 20 next year and then ceases. Required gross return 1.10. <strong>Solution:</strong> <span class="math-inline">\(P_0=20/1.1\approx18.1818\)</span>. The infinite-dividend perpetuity formula is inapplicable because the stream ends.</p>
+<p><strong>Failure case.</strong> A researcher discounts expected equity dividends at the riskless rate without a risk adjustment and calls the difference “mispricing.” That conclusion already assumes away equity risk premia and changing discount factors. It is not an independently identified efficiency test.</p>
+<h2 id="supplement-a-finite-horizon-valuation-with-resale-value">Supplement: a finite-horizon valuation with resale value</h2>
+<p>Suppose an asset pays dividend 3 next year and dividend 4 two years from now, when it can also be sold for an expected 50. With required gross return 1.10 under the illustrative constant-discount assumption,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_0=\frac{3}{1.10}+\frac{4+50}{1.10^2}\approx2.727273+44.628099=47.355372.
+\]</div>
+<p>The terminal sale proceeds are not automatically a bubble: they represent what the next owner expects the asset to be worth, and can ultimately be justified by still later cash flows. A bubble issue arises only if repeated forward substitution leaves a nonzero discounted terminal component without appropriate economic restrictions. Truncating a model at two years and deleting resale value would badly undervalue an ordinary ongoing business. Conversely, inventing a high terminal multiple to justify a preferred purchase price is not an independent estimate of fundamentals.</p>
+<p>The same calculation illustrates duration. Most value in this finite example comes from the second-date payment and resale, making the price sensitive to long-horizon discounting. A researcher should report how much terminal-value uncertainty is doing the work and run sensitivity checks instead of presenting the point estimate as a precisely identified fundamental.</p>
+<h2 id="7-reading-routes-and-status">7. Reading routes and status</h2>
+<p>Shiller (1981) studies price-versus-dividend volatility under present-value restrictions; Campbell and Shiller (1988) develop the price–dividend and return-predictability link. Hansen and Jagannathan (1991) constrain stochastic discount factors using market-return data. Original records: <a href="https://www.nber.org/papers/w0456" target="_blank" rel="noopener noreferrer">Shiller working paper/published version</a>, <a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer">Campbell–Shiller (1988)</a>, <a href="https://doi.org/10.1086/261749" target="_blank" rel="noopener noreferrer">Hansen–Jagannathan (1991)</a>. See <a href="/years/2013/">2013 chapter</a>, <a href="/concepts/stochastic-discount-factor/">the SDF</a>, <a href="/concepts/efficient-markets-hypothesis/">efficient markets</a>, <a href="/concepts/excess-volatility/">excess volatility</a> and <a href="/concepts/long-horizon-return-predictability/">return predictability</a>.</p>
+<p>All examples are constructed. The research documents do not claim these particular dividend growth assumptions, and the package checks do not constitute an independent empirical replication or expert judgment.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/stochastic-discount-factor/"><span class="related-tag">RELATED CONCEPT</span><strong>Stochastic discount factors</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/efficient-markets-hypothesis/"><span class="related-tag">RELATED CONCEPT</span><strong>Efficient markets</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/excess-volatility/"><span class="related-tag">RELATED CONCEPT</span><strong>Excess volatility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/long-horizon-return-predictability/"><span class="related-tag">RELATED CONCEPT</span><strong>Long-horizon return predictability</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-from-the-one-period-return-identity-to-infinite-horizon" class="toc-level-2">1. From the one-period return identity to infinite horizon</a><a href="#2-gordon-growth-model-and-a-checked-example" class="toc-level-2">2. Gordon-growth model and a checked example</a><a href="#3-cash-flow-news-versus-discount-rate-news" class="toc-level-2">3. Cash-flow news versus discount-rate news</a><a href="#4-bubble-and-terminal-value-counterexample" class="toc-level-2">4. Bubble and terminal-value counterexample</a><a href="#5-empirical-tests-and-why-interpretation-is-difficult" class="toc-level-2">5. Empirical tests and why interpretation is difficult</a><a href="#6-solved-exercises" class="toc-level-2">6. Solved exercises</a><a href="#supplement-a-finite-horizon-valuation-with-resale-value" class="toc-level-2">Supplement: a finite-horizon valuation with resale value</a><a href="#7-reading-routes-and-status" class="toc-level-2">7. Reading routes and status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

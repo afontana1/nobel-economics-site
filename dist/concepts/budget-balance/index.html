@@ -1,0 +1,138 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A mechanism is ex post budget balanced if the transfers collected from its participants exactly cover the transfers or expenses it must pay for…">
+  <title>Budget balance in mechanisms | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/vcg-mechanism/">VCG mechanism</a><a class="sidebar-related" href="/concepts/public-goods-provision/">Public goods</a><a class="sidebar-related" href="/concepts/lindahl-pricing/">Lindahl pricing</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Budget balance in mechanisms</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Budget balance in mechanisms: transfers, public projects and incentive trade-offs</h1><p class="article-deck">Definition. A mechanism is ex post budget balanced if the transfers collected from its participants exactly cover the transfers or expenses it must pay for…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-exact-versus-weak-balance">1. Exact versus weak balance</a><a href="#2-a-transparent-public-project-example">2. A transparent public-project example</a><a href="#3-why-this-is-an-incentive-problem-not-just-an-accounting-error">3. Why this is an incentive problem, not just an accounting error</a><a href="#4-public-projects-versus-private-allocation">4. Public projects versus private allocation</a><a href="#5-lindahl-prices-and-why-they-do-not-settle-revelation">5. Lindahl prices and why they do not settle revelation</a><a href="#6-surpluses-subsidies-and-implementation">6. Surpluses, subsidies and implementation</a><a href="#7-empirical-and-strategic-limitations">7. Empirical and strategic limitations</a><a href="#8-exercises-and-solutions">8. Exercises and solutions</a><a href="#9-original-research-and-review-boundary">9. Original research and review boundary</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A mechanism is <strong>ex post budget balanced</strong> if the transfers collected from its participants exactly cover the transfers or expenses it must pay for every realized type profile, with the definition of eligible financing made explicit. <strong>Weak</strong> budget balance commonly means no deficit; depending on convention, a surplus may be retained or redistributed. Budget balance is a distinct requirement from allocative efficiency, individual rationality and incentive compatibility. The tension is central to <a href="/concepts/vcg-mechanism/">VCG mechanisms</a>, <a href="/concepts/public-goods-provision/">public-goods provision</a>, <a href="/concepts/lindahl-pricing/">Lindahl pricing</a>, and <a href="/years/2007/">2007 mechanism design</a>.</p>
+<h2 id="1-exact-versus-weak-balance">1. Exact versus weak balance</h2>
+<p>Let <span class="math-inline">\(t_i(v)\)</span> be the monetary transfer <em>paid by</em> agent $i$ when the vector of reported types is $v$, and let <span class="math-inline">\(K(q(v))\)</span> be the monetary production expense of the chosen allocation <span class="math-inline">\(q(v)\)</span>. With this sign convention, exact ex post budget balance requires <span class="math-inline">\(\sum_i t_i(v)=K(q(v))\)</span> for every admissible $v$. Weak no-deficit balance requires <span class="math-inline">\(\sum_i t_i(v)\ge K(q(v))\)</span>. Some auction settings set <span class="math-inline">\(K=0\)</span> and compare revenue with payouts; in public projects, omitting the real project cost from the identity would give a misleading appearance of balance.</p>
+<p>Ex ante budget balance is weaker: it requires equality of <em>expected</em> receipts and expenses under an assumed distribution of values. It may allow deficits for some realizations, so the institution needs financing or reserves. Interim balance conditions are defined conditional on a participant’s information. Which notion is appropriate depends on the law, credit access and whether government can use external taxation.</p>
+<h2 id="2-a-transparent-public-project-example">2. A transparent public-project example</h2>
+<p>Suppose a single project costs <span class="math-inline">\(K=9\)</span> and two citizens have private values <span class="math-inline">\(v_1=7\)</span> and <span class="math-inline">\(v_2=6\)</span>. Social surplus if built is <span class="math-inline">\(7+6-9=4&gt;0\)</span>, so efficiency says to build. A Clarke pivot mechanism may choose the efficient project and charge each person the external harm that their presence imposes on everyone else. In the public-project normalization, the pivotal tax on agent $i$ at a built outcome can be written</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+t_i=\max\{0,\sum_{j\ne i}v_j-K\}-\left(\sum_{j\ne i}v_j-K\right),
+\]</div>
+<p>provided that without agent $i$ the project would not be built and zero is the alternative. Here person 1’s payment is <span class="math-inline">\(0-(6-9)=3\)</span>; person 2’s is <span class="math-inline">\(0-(7-9)=2\)</span>. Both have incentives to reveal values truthfully under standard quasi-linear private-value assumptions, but <strong>total revenue is only 5 while cost is 9</strong>, a deficit of 4. This is not an arithmetic error: truthful pivotal payments are tied to externalities, not to cost recovery.</p>
+<h2 id="3-why-this-is-an-incentive-problem-not-just-an-accounting-error">3. Why this is an incentive problem, not just an accounting error</h2>
+<p>If the government tries to close the deficit by adding a flat 2-unit fee to each participant irrespective of their report, the marginal truthfulness incentives may remain unchanged <em>conditional on mandatory participation</em>. But it may cause an agent to refuse participation if opting out is allowed, and the allocation chosen without that participant can change. If the extra charge varies with the person’s own report, it can distort reporting incentives. Thus a balancing adjustment must be examined under the full mechanism’s message, allocation, transfer and participation rules.</p>
+<p>Likewise, distributing all surplus in a VCG auction to participants based on their own reported bids can change dominant-strategy incentives. Some rebates can be designed to preserve certain incentives, but that does not mean every efficient truthful mechanism can be made exactly budget balanced in every environment. The classic design trade-offs are sharper when private information, unrestricted type domains and voluntary participation are all imposed.</p>
+<h2 id="4-public-projects-versus-private-allocation">4. Public projects versus private allocation</h2>
+<p>A private-goods auction normally transfers an existing object from seller to buyer. If the seller is among the modeled agents, the transfer paid to the seller must be included to assess the entire economy’s budget, not just the auctioneer’s revenue. A public project differs because constructing it consumes real resources even if no person receives a payment equal to the cost. Mechanism designers distinguish budget balance among participants from financing an external production technology.</p>
+<p>In a simple bilateral trade, a buyer values an object at $v$ and a seller has opportunity cost $c$. Efficient trade occurs if <span class="math-inline">\(v\ge c\)</span>. Asking both agents to reveal their private values creates competing demands for truthful reporting, voluntary trade and zero-deficit transfers. With rich overlapping type distributions, there are fundamental impossibility results under familiar assumptions. Yet those conclusions do not cover every institutional detail: repeated trade, third-party subsidies, asymmetric information and restricted domains can change feasibility.</p>
+<h2 id="5-lindahl-prices-and-why-they-do-not-settle-revelation">5. Lindahl prices and why they do not settle revelation</h2>
+<p>The <a href="/concepts/lindahl-pricing/">Lindahl model</a> computes personalized public-good prices that add to marginal cost. In the linked logarithmic example, prices <span class="math-inline">\(2.4\)</span> and <span class="math-inline">\(1.6\)</span> sum to unit cost 4 at efficient provision <span class="math-inline">\(G=4\)</span>, and payments <span class="math-inline">\(9.6+6.4=16\)</span> finance the total linear cost exactly. This makes Lindahl prices attractive as a joint <em>allocation and cost-sharing benchmark</em>.</p>
+<p>However, each person’s personalized price requires knowledge of their marginal benefit. When people report their benefit functions strategically, the final price and quantity can depend on the reports. Price-taking optimization after prices are assigned is not proof that true reporting is optimal during price formation. The Lindahl and VCG examples therefore illustrate <strong>different institutional strengths and weaknesses</strong>: one is naturally aligned with marginal-cost financing given known valuations, and the other elicits values under particular incentive assumptions without automatically financing the project.</p>
+<h2 id="6-surpluses-subsidies-and-implementation">6. Surpluses, subsidies and implementation</h2>
+<p>A surplus does not disappear simply because it is labeled “mechanism revenue.” The institution must decide whether to retain it, spend it on public services, distribute it as rebates or return it to taxpayers. Those uses can affect incentives and distribution. A subsidy may be justified where providing the mechanism creates additional external benefits, but it needs a fiscal source. A mechanism balanced only after a contingent central-government bailout is not strictly balanced within the participants’ accounts.</p>
+<p>Public organizations also have administrative, verification and enforcement costs. Strong ex post balance may be required for financial sustainability, while ex ante balance might be acceptable for an agency with reserves and predictable large-scale pooling. A useful institutional proposal explicitly reports allocation efficiency, incentive properties, budget balance, individual participation, equity and robustness to collusion. It should not quietly swap the definition of balance when moving from theory to a policy recommendation.</p>
+<h2 id="7-empirical-and-strategic-limitations">7. Empirical and strategic limitations</h2>
+<p>The pivot-payment example assumes values are privately known, quasi-linear in money and do not exhibit interdependent valuations. Participants might coordinate reports, be liquidity constrained or have preferences about the fairness of contributions. Collective valuation of nonmarket benefits is difficult to measure. Administrative choices such as compulsory participation or external public financing can alter conclusions without changing the algebra of the pivot tax.</p>
+<p>The project example contains only two citizens and one yes/no decision; large school, procurement or spectrum mechanisms may require different payment and budget rules. A claim that a mechanism is “truthful, efficient and self-financing” must specify the equilibrium concept, domain, transfer convention, participation rule and financing boundary. Without these details, the property is neither demonstrated nor easily falsified.</p>
+<h2 id="8-exercises-and-solutions">8. Exercises and solutions</h2>
+<p><strong>A. Pivotal charges.</strong> A project costs 9 and two agents value it at 7 and 6. Compute the pivotal charges. <strong>Solution:</strong> agent 1 pays 3 and agent 2 pays 2, for total 5; the funding shortfall is 4.</p>
+<p><strong>B. Cost recovery.</strong> Why not automatically label the mechanism balanced because both agents make positive payments? <strong>Solution:</strong> positive collections are not sufficient; they must be compared to the actual project expense of 9.</p>
+<p><strong>C. Mandatory flat fee.</strong> Can a report-independent participation fee change whether a truthful mechanism is attractive to join? <strong>Solution:</strong> yes; even if truthfulness conditional on entry remains intact, participation constraints can fail when fees rise.</p>
+<h2 id="9-original-research-and-review-boundary">9. Original research and review boundary</h2>
+<p><a href="https://doi.org/10.1007/BF01726210" target="_blank" rel="noopener noreferrer">Clarke (1971)</a> develops pivotal pricing for public goods; <a href="https://green.scholars.harvard.edu/publications/incentives-public-decision-making" target="_blank" rel="noopener noreferrer">Green and Laffont (1979)</a> provide a classic treatment of public preference revelation and constraints; <a href="https://doi.org/10.2307/1925895" target="_blank" rel="noopener noreferrer">Samuelson (1954)</a> identifies the allocative efficiency condition. The two-agent example here is synthetic and the deficit is independently computed. This is not a full impossibility proof; stronger claims depend on the precise environment and should be checked against the original formal theorems before use in research or policy design.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/vcg-mechanism/"><span class="related-tag">RELATED CONCEPT</span><strong>VCG mechanism</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/public-goods-provision/"><span class="related-tag">RELATED CONCEPT</span><strong>Public goods</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/lindahl-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Lindahl pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-exact-versus-weak-balance" class="toc-level-2">1. Exact versus weak balance</a><a href="#2-a-transparent-public-project-example" class="toc-level-2">2. A transparent public-project example</a><a href="#3-why-this-is-an-incentive-problem-not-just-an-accounting-error" class="toc-level-2">3. Why this is an incentive problem, not just an accounting error</a><a href="#4-public-projects-versus-private-allocation" class="toc-level-2">4. Public projects versus private allocation</a><a href="#5-lindahl-prices-and-why-they-do-not-settle-revelation" class="toc-level-2">5. Lindahl prices and why they do not settle revelation</a><a href="#6-surpluses-subsidies-and-implementation" class="toc-level-2">6. Surpluses, subsidies and implementation</a><a href="#7-empirical-and-strategic-limitations" class="toc-level-2">7. Empirical and strategic limitations</a><a href="#8-exercises-and-solutions" class="toc-level-2">8. Exercises and solutions</a><a href="#9-original-research-and-review-boundary" class="toc-level-2">9. Original research and review boundary</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{% extends 'layout.html' %}
+{% from '_macros.html' import icon,topic_icon %}
+{% block main %}
+<section class="page-banner topic-banner"><div class="container-wide"><div class="breadcrumbs light"><a href="{{url('topics/')}}">Topics</a>{{icon('chevron')}}<span>{{topic.name}}</span></div><div class="big-topic-icon">{{topic_icon(topic.id)}}</div><h1>{{topic.name}}</h1><p>{{topic.description}}</p><div class="topic-stats"><span>{{topic.concepts|length}} concepts</span><span>{{topic.years|length}} Nobel chapters</span></div></div></section>
+<div class="container-wide section-space topic-detail-wrap"><section><div class="section-heading compact"><div><div class="eyebrow">THE KEY IDEAS</div><h2>Concepts in this topic</h2></div></div><div class="topic-concept-list">{% for c in topic.concepts %}<a href="{{c.url}}"><span><strong>{{c.title}}</strong><small>{{c.description}}</small></span>{{icon('arrow')}}</a>{% endfor %}</div></section><aside class="topic-chapters"><h3>Connected Nobel research</h3><p>Read the research in its original prize-year context.</p>{% for y in topic.years[:12] %}<a href="{{y.url}}"><span>{{y.year}}</span><strong>{{y.prize_research_short}}</strong>{{icon('chevron')}}</a>{% endfor %}{% if not topic.years %}<p>Explore concepts in this subject and their related prize-year links.</p>{% endif %}</aside></div>
+{% endblock %}

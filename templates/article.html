@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+{% from '_macros.html' import icon %}
+{% block main %}
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="{{url('years/')}}" class="side-link {% if kind=='year' %}active{% endif %}">{{icon('calendar')}} Nobel years</a><a href="{{url('topics/')}}" class="side-link">{{icon('network')}} Topics</a><a href="{{url('concepts/')}}" class="side-link {% if kind=='concept' %}active{% endif %}">{{icon('book')}} Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div>{% if kind=='concept' %}{% for c in item.related[:5] %}<a class="sidebar-related" href="{{c.url}}">{{c.title}}</a>{% endfor %}{% for y in item.related_years[:2] %}<a class="sidebar-related" href="{{y.url}}">{{y.year}} Nobel chapter</a>{% endfor %}{% else %}{% for c in item.related[:7] %}<a class="sidebar-related" href="{{c.url}}">{{c.title}}</a>{% endfor %}{% endif %}</div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="{{url('')}}">Home</a>{{icon('chevron')}}{% if kind=='concept' %}<a href="{{url('concepts/')}}">Concepts</a>{{icon('chevron')}}<span>{{item.title}}</span>{% else %}<a href="{{url('years/')}}">Nobel years</a>{{icon('chevron')}}<span>{{item.year}}</span>{% endif %}</nav>
+    <header class="article-header"><div class="article-kicker">{% if kind=='concept' %}ECONOMICS CONCEPT{% else %}NOBEL ECONOMIC SCIENCES · {{item.year}}{% endif %}</div><h1>{% if kind=='concept' %}{{item.h1}}{% else %}{{item.prize_research_short}}{% endif %}</h1>{% if kind=='concept' %}<p class="article-deck">{{item.description}}</p>{% else %}<p class="article-deck">{{item.plain_english}}</p><p class="article-authors">{{item.laureates|join(' · ')}}</p>{% endif %}
+      <div class="article-meta"><span>{{icon('book')}} {{item.read_minutes if kind=='concept' else item.reading}} min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url>{{icon('link')}} <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page {{icon('chevron')}}</summary><nav aria-label="Article contents">{% for h in toc if h.level==2 %}<a href="#{{h.id}}">{{h.title}}</a>{% endfor %}</nav></details>
+    <article class="prose" id="article-body">{{content|safe}}</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links">{% if kind=='concept' %}{% for c in item.related[:4] %}<a href="{{c.url}}"><span class="related-tag">RELATED CONCEPT</span><strong>{{c.title}}</strong>{{icon('arrow')}}</a>{% endfor %}{% for y in item.related_years[:2] %}<a href="{{y.url}}"><span class="related-tag">NOBEL YEAR · {{y.year}}</span><strong>{{y.prize_research_short}}</strong>{{icon('arrow')}}</a>{% endfor %}{% else %}{% for c in item.related[:6] %}<a href="{{c.url}}"><span class="related-tag">RELATED CONCEPT</span><strong>{{c.title}}</strong>{{icon('arrow')}}</a>{% endfor %}{% endif %}</div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents">{% for h in toc %}<a href="#{{h.id}}" class="toc-level-{{h.level}}">{{h.title}}</a>{% endfor %}</nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+{% endblock %}

@@ -1,0 +1,452 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="What natural experiments can reveal about causal policy effects">
+  <title>2021 Nobel Economics | Empirical labour economics and causal relationships</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/difference-in-differences/">Difference-in-differences</a><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a><a class="sidebar-related" href="/concepts/local-average-treatment-effect/">Local average treatment effects</a><a class="sidebar-related" href="/concepts/anderson-rubin-inference/">Anderson–Rubin inference</a><a class="sidebar-related" href="/concepts/beveridge-curve/">Beveridge curve</a><a class="sidebar-related" href="/concepts/bootstrap-inference/">Bootstrap inference</a><a class="sidebar-related" href="/concepts/causal-directed-acyclic-graphs/">Causal DAGs</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>2021</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 2021</div><h1>Empirical labour economics and causal relationships</h1><p class="article-deck">What natural experiments can reveal about causal policy effects</p><p class="article-authors">David Card · Joshua D. Angrist · Guido W. Imbens</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 28 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-association-is-not-causation">1. Why association is not causation</a><a href="#2-cards-contribution-study-real-labor-market-shocks">2. Card&#39;s contribution: study real labor-market shocks</a><a href="#3-worked-example-difference-in-differences">3. Worked example: difference-in-differences</a><a href="#4-angrist-and-imbens-what-an-instrumental-variable-estimates">4. Angrist and Imbens: what an instrumental variable estimates</a><a href="#5-what-changed-methodologically">5. What changed methodologically?</a><a href="#6-uses-and-later-research">6. Uses and later research</a><a href="#7-the-crucial-limitations">7. The crucial limitations</a><a href="#7a-extended-chapter-from-a-causal-question-to-a-credible-estimate">7A. Extended chapter: from a causal question to a credible estimate</a><a href="#8-original-research-and-links">8. Original research and links</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Official prize division:</strong> One half to David Card “for his empirical contributions to labour economics,” and the other half jointly to Joshua D. Angrist and Guido W. Imbens “for their methodological contributions to the analysis of causal relationships.” <a href="https://www.nobelprize.org/prizes/economic-sciences/2021/summary/" target="_blank" rel="noopener noreferrer">2021 Nobel prize</a>.</p>
+<blockquote>
+<p><strong>Central insight:</strong> A convincing causal claim needs a comparison that represents what would have happened <strong>without</strong> the policy. Natural experiments and carefully specified instruments can sometimes create that comparison even when researchers cannot randomly assign economic conditions.</p>
+</blockquote>
+<p><strong>Reading route:</strong> §1 distinguishes correlation and causal effects. §2–§3 cover Card’s labor work and a difference-in-differences example. §4–§5 derive the instrumental-variable/LATE framework. §6–§9 explain applications, disputes and primary research. All worked numerical examples are invented, not estimates from the cited empirical papers.</p>
+<h2 id="1-why-association-is-not-causation">1. Why association is not causation</h2>
+<p>Do people earn more because they complete more education, or do students with other advantages both study longer and earn more? Does a minimum-wage rise alter employment, or do wages and employment both move because the local economy is changing? Researchers rarely observe a labor market twice under identical conditions with and without the policy.</p>
+<p>The potential-outcomes framework defines a person’s effect as <span class="math-inline">\(Y_i(1)-Y_i(0)\)</span>, but only one of those is observed. Good research therefore searches for comparisons where <strong>assignment differs for reasons plausibly unrelated to potential outcomes</strong>, or where a transparent model states what can be learned without such comparability. <a href="/concepts/natural-experiment/">Natural experiments</a> arise from policies, boundaries, lotteries, birth dates or other variations not engineered by the researcher. Natural does not automatically mean random.</p>
+<h2 id="2-cards-contribution-study-real-labor-market-shocks">2. Card’s contribution: study real labor-market shocks</h2>
+<p>Card used observational data and quasi-experimental settings to revisit the effects of minimum wages, immigration and education on labor-market outcomes. With Alan Krueger, he studied fast-food employment around New Jersey’s 1992 minimum-wage increase, comparing it to Pennsylvania where the minimum wage did not change. The famous research challenged the claim that any increase in the minimum wage <em>necessarily</em> reduces measured employment in that setting.</p>
+<p>This does <strong>not</strong> show that every possible minimum wage at any level has zero employment cost; policy magnitude, labor-market power, prices, local industry and time horizon matter. The original evidence triggered substantial reanalysis and subsequent research, including disagreement over survey versus payroll data. An intellectually serious account treats that continuing empirical debate as part of the research legacy, not as a footnote to a slogan. See <a href="https://www.nber.org/papers/w4509" target="_blank" rel="noopener noreferrer">Card and Krueger working paper</a> and <a href="https://www.nber.org/papers/w5224" target="_blank" rel="noopener noreferrer">Neumark and Wascher reanalysis</a>.</p>
+<h2 id="3-worked-example-difference-in-differences">3. Worked example: difference-in-differences</h2>
+<p>Suppose employment per store changes as follows in a hypothetical setting:</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th style="text-align:right">Before policy</th>
+<th style="text-align:right">After policy</th>
+<th style="text-align:right">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Treated region</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">23</td>
+<td style="text-align:right">+3</td>
+</tr>
+<tr>
+<td>Comparison region</td>
+<td style="text-align:right">21</td>
+<td style="text-align:right">22</td>
+<td style="text-align:right">+1</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="/concepts/difference-in-differences/">difference-in-differences</a> estimate is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat\tau_{DID}=(23-20)-(22-21)=\boxed{2\text{ workers per store}}.
+\]</div>
+<p>The treated region added three workers; we subtract the <em>one worker</em> gained in the comparison region to approximate the counterfactual trend. If both groups would have followed <strong>parallel trends without the policy</strong>, the remaining difference can identify an average treatment effect on the treated in this design.</p>
+<p>A common regression implementation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y_{it}=\alpha_i+\lambda_t+\tau(\mathrm{Treated}_i\times\mathrm{Post}_t)+\varepsilon_{it},
+\]</div>
+<p>where <span class="math-inline">\(\alpha_i\)</span> and <span class="math-inline">\(\lambda_t\)</span> represent unit and common time effects. <strong>Parallel trends is an assumption about unobserved untreated outcomes</strong>, not automatically proven by observing two nearby states. Other threats include anticipation, spillovers, divergent industry composition, time-varying shocks, and aggregation across heterogeneous treatment times. Modern difference-in-differences methods explicitly address several of these complications.</p>
+<h2 id="4-angrist-and-imbens-what-an-instrumental-variable-estimates">4. Angrist and Imbens: what an instrumental variable estimates</h2>
+<p>Suppose a policy $Z$ randomly <strong>encourages</strong> taking a training program $D$, but some people do not comply. Random assignment of $Z$ is valuable, but it is not random assignment of actual take-up $D$. Under a valid binary instrument, the <a href="/concepts/instrumental-variables/">Wald estimand</a> is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\tau_{IV}=\frac{E[Y\mid Z=1]-E[Y\mid Z=0]}
+{E[D\mid Z=1]-E[D\mid Z=0]}.
+\]</div>
+<p>Angrist and Imbens clarified how, under <strong>instrument independence, exclusion, relevance, monotonicity and well-defined potential treatments</strong>, this ratio identifies the <strong>local average treatment effect</strong> (LATE) for <strong>compliers</strong>—people who take the treatment when encouraged but not otherwise.</p>
+<p>The assumptions do real work. Independence means instrument assignment does not itself depend on potential outcomes. Exclusion means the instrument influences the outcome only through actual treatment. Monotonicity rules out people whose take-up is pushed systematically in the <em>opposite</em> direction by the instrument. Relevance requires a nonzero first-stage effect on treatment.</p>
+<h3 id="worked-example-the-local-effect-not-the-universal-effect">Worked example: the local effect, not the universal effect</h3>
+<p>Imagine random encouragement raises take-up from <span class="math-inline">\(30\%\)</span> to <span class="math-inline">\(80\%\)</span>. Mean test scores are 68 for non-encouraged and 72 for encouraged participants. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ITT_Y=72-68=4,\qquad ITT_D=0.80-0.30=0.50,
+\]</div>
+<p>so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\boxed{LATE=\frac4{0.50}=8\text{ test-score points for compliers}}.
+\]</div>
+<p>A common mistake is to announce “training increases everyone’s score by eight points.” It does not follow. The eight-point number describes the effect among <em>compliers</em>, conditional on the assumptions. Always-takers, never-takers, and populations with a different response to encouragement may have different effects. If the encouragement offers tutoring <strong>as well as</strong> altering take-up, exclusion may fail.</p>
+<h2 id="5-what-changed-methodologically">5. What changed methodologically?</h2>
+<p>Older applied work often treated a statistically significant correlation as policy evidence. The research recognized in 2021 helped encourage more transparent discussions of <strong>identification assumptions, treatment heterogeneity, first-stage strength, local effects, pretrends and falsification checks</strong>. Angrist and Imbens refined interpretation of instruments and natural experiments; Card demonstrated how these ideas can transform substantive labor-market questions.</p>
+<p>This did not mean econometrics began in 2021 or that structural theory became obsolete. Experimental design, randomized programs (<a href="/years/2019/">2019</a>), Heckman-style selection models (<a href="/years/2000/">2000</a>) and theoretical models answer related but different questions. Strong research often integrates all of them.</p>
+<h2 id="6-uses-and-later-research">6. Uses and later research</h2>
+<ul>
+<li><strong>Minimum wage:</strong> credible comparison groups, regional or industry variation, and careful attention to labor-market power and measurement.</li>
+<li><strong>Education:</strong> compulsory schooling rules, school admissions lotteries and other institutional variation, with attention to who is induced into education.</li>
+<li><strong>Public health and social programs:</strong> eligibility thresholds, policy rollouts and natural variation in access.</li>
+<li><strong>Method innovation:</strong> event-study design, heterogeneous-treatment DID, weak-instrument robustness, regression-discontinuity methods, partial identification, and mediation analysis.</li>
+</ul>
+<p>A policy estimate from one local experiment is often valuable precisely because its assumptions are transparent; broad generalization requires additional models, datasets and judgment.</p>
+<h2 id="7-the-crucial-limitations">7. The crucial limitations</h2>
+<p><strong>Control groups:</strong> comparison workers or regions may experience different shocks. <strong>Exclusion restrictions:</strong> instruments may affect outcomes through channels other than treatment. <strong>Weak instruments:</strong> a near-zero first stage can produce unstable IV estimates. <strong>Heterogeneous effects:</strong> the average for compliers need not equal the average for everyone. <strong>Interference:</strong> cross-region spillovers violate simple separate-treatment assumptions. <strong>Historical disagreements:</strong> researchers can examine the same episode with different datasets or model choices and get different answers. Causal credibility comes from transparent assumptions, sensitivity checks and replication, not a particular acronym.</p>
+<h3 id="reader-exercise">Reader exercise</h3>
+<p>Take the toy DID table above. If untreated employment in the treated region would have risen by <strong>four</strong>, not one, the assumed counterfactual is wrong: its real policy effect would be <span class="math-inline">\(23-(20+4)=-1\)</span>, not <span class="math-inline">\(+2\)</span>. What observable pre-policy evidence or institutional information could make one counterfactual more credible than the other?</p>
+<h2 id="7a-extended-chapter-from-a-causal-question-to-a-credible-estimate">7A. Extended chapter: from a causal question to a credible estimate</h2>
+<p>The following sections move beyond memorizing econometric acronyms. They show how to specify a claim, derive what a research design identifies, diagnose failure modes, interpret actual prize-related papers, and avoid exaggerating results. The notation is standard but the numerical datasets are explicitly synthetic unless otherwise stated.</p>
+<h3 id="7a1-write-down-the-counterfactual-before-choosing-a-method">7A.1 Write down the counterfactual before choosing a method</h3>
+<p>Consider the question ‘Does a publicly funded job-training program raise earnings?’ Let <span class="math-inline">\(D_i=1\)</span> when person $i$ takes training and <span class="math-inline">\(D_i=0\)</span> otherwise. Define <span class="math-inline">\(Y_i(1)\)</span> as that person’s earnings with training and <span class="math-inline">\(Y_i(0)\)</span> as their earnings without training. Their individual treatment effect is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\tau_i=Y_i(1)-Y_i(0).
+\]</div>
+<p>We can only observe <span class="math-inline">\(Y_i=D_iY_i(1)+(1-D_i)Y_i(0)\)</span>, the outcome consistent with what actually happened. This is the <strong>fundamental missing-counterfactual problem</strong>. A well-specified study chooses an estimand rather than vaguely asking for ‘the effect.’ Common estimands are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE=\mathbb E[Y_i(1)-Y_i(0)],
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATT=\mathbb E[Y_i(1)-Y_i(0)\mid D_i=1],
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATU=\mathbb E[Y_i(1)-Y_i(0)\mid D_i=0].
+\]</div>
+<p>The ATE averages over everyone in a defined population; ATT averages over those treated; ATU describes those not treated. These are unequal if treatment effects differ across people. A local policy pilot can successfully estimate an ATT for participants in its city without identifying the ATE of a nationwide rollout.</p>
+<p>Why does a naive comparison fail? Expand the observed treated-versus-untreated difference by adding and subtracting the treated group’s untreated counterfactual:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{aligned}
+\mathbb E[Y\mid D=1]-\mathbb E[Y\mid D=0]
+&amp;=\mathbb E[Y(1)\mid D=1]-\mathbb E[Y(0)\mid D=0]\\
+&amp;=ATT+\underbrace{\big(\mathbb E[Y(0)\mid D=1]-\mathbb E[Y(0)\mid D=0]\big)}_{\text{selection bias}}.
+\end{aligned}
+\]</div>
+<p>Suppose trained participants earn $38,000 and nonparticipants $32,000. The raw gap is $6,000. If the participants would have earned $36,000 even without training because they had stronger prior skills, the true ATT is only $2,000 and selection contributes $4,000 of the observed gap. Conversely, participants might have been unemployed or disadvantaged beforehand, so a naive comparison could <strong>understate</strong> a useful program. Correlation can err in either direction; ‘biased upward’ is not a universal statement.</p>
+<p>Two further assumptions are often concealed. <strong>Consistency</strong> requires that the recorded treatment means the same intervention for everyone relevant to the question; a one-day workshop and a six-month apprenticeship cannot automatically be treated as interchangeable <span class="math-inline">\(D=1\)</span> treatments. <strong>Interference</strong> arises if one person’s treatment changes someone else’s outcomes, for example if newly trained workers compete for a fixed number of vacancies. The simple <span class="math-inline">\(Y_i(d)\)</span> notation assumes away such spillovers; policy evaluation may need richer potential outcomes <span class="math-inline">\(Y_i(\mathbf D)\)</span> that depend on the whole treatment allocation.</p>
+<h3 id="7a2-a-before-after-change-is-not-a-treatment-effect">7A.2 A before-after change is not a treatment effect</h3>
+<p>Suppose average earnings of participants rise from $24,000 to $30,000 after training. Even if all measurements are accurate, the $6,000 rise combines training, economy-wide wage growth, changes in employment, experience gained with age, and differences in who remains in the sample. The missing counterfactual is earnings in the same post-program period had they not trained. Using a control group whose earnings grew by $4,000 would suggest a treatment effect of $2,000 <strong>if</strong> both groups would have experienced similar trends without the program.</p>
+<p>This logic explains why Card’s designs were powerful. He did not merely run a regression with many controls; he looked for economically meaningful comparisons produced by policy changes and shocks. What makes the exercise credible is not the amount of data or sophisticated mathematics alone, but a transparent argument that the proposed comparison approximates the missing potential outcome.</p>
+<h3 id="7a3-deriving-difference-in-differences-from-potential-outcomes">7A.3 Deriving difference-in-differences from potential outcomes</h3>
+<p>Let <span class="math-inline">\(G\in\{0,1\}\)</span> identify comparison and treated groups, and <span class="math-inline">\(t\in\{0,1\}\)</span> the pre- and post-policy periods. Assume the treated group receives the policy only at <span class="math-inline">\(t=1\)</span>; the comparison group remains untreated. Define <span class="math-inline">\(Y_{it}(0)\)</span> as outcomes if not treated and <span class="math-inline">\(Y_{it}(1)\)</span> as outcomes if treated. The difference-in-differences estimator is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat\delta=
+\big(\overline Y_{G=1,t=1}-\overline Y_{G=1,t=0}\big)
+-\big(\overline Y_{G=0,t=1}-\overline Y_{G=0,t=0}\big).
+\]</div>
+<p>Its causal interpretation relies on <strong>parallel trends in untreated potential outcomes</strong>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[Y_{1}(0)-Y_{0}(0)\mid G=1]
+=\mathbb E[Y_{1}(0)-Y_{0}(0)\mid G=0].
+\]</div>
+<p>Together with no anticipation, stable group definitions and suitable sampling assumptions, this lets us replace the missing post-policy counterfactual trend in the treated group with the observed change in the comparison group. In the canonical two-period design, the estimand becomes the average effect among the treated at <span class="math-inline">\(t=1\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[\widehat\delta]\approx
+\mathbb E[Y_1(1)-Y_1(0)\mid G=1].
+\]</div>
+<p>The approximation acknowledges sampling and finite-sample issues. Parallel trends is <strong>not</strong> the claim that treated and control groups had the same employment levels before treatment, nor the claim that their economic structures are identical. They may start at very different levels if their untreated <em>changes</em> would have been comparable.</p>
+<h4 id="worked-example-with-two-pre-policy-years">Worked example with two pre-policy years</h4>
+<p>Imagine three annual observations of average full-time-equivalent workers per establishment:</p>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th style="text-align:right">Year -2</th>
+<th style="text-align:right">Year -1</th>
+<th style="text-align:right">Year 0 (policy)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Treated</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">22</td>
+<td style="text-align:right">25</td>
+</tr>
+<tr>
+<td>Comparison</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">33</td>
+</tr>
+</tbody>
+</table>
+<p>The pre-policy increments are <span class="math-inline">\(+2\)</span> in both groups, lending <strong>limited descriptive support</strong> to parallel trends. In the policy period, treated employment rises by <span class="math-inline">\(+3\)</span> while comparison employment rises by <span class="math-inline">\(+1\)</span>, producing</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat\delta=(25-22)-(33-32)=2.
+\]</div>
+<p>A reader might say ‘the policy created two jobs per store.’ The defensible statement is narrower: the difference-in-differences estimate is two full-time-equivalent workers per store <strong>if</strong> untreated treated-region employment would have followed the comparison group’s rise, and if no offsetting changes or spillovers invalidate that counterfactual. The additional pre-policy observation can reveal blatant divergence, but seeing one matched pretrend does not prove what would have happened after the policy. Policy anticipation and differential trends may remain.</p>
+<h4 id="a-quantified-violation-of-parallel-trends">A quantified violation of parallel trends</h4>
+<p>Suppose a new shopping center would have raised treated-region staffing by three workers <strong>even absent the policy</strong>, while comparison stores would have grown by one. The actual untreated changes are <span class="math-inline">\(+3\)</span> and <span class="math-inline">\(+1\)</span>, a two-worker trend difference. The true treatment effect in the toy table is then <span class="math-inline">\(25-(22+3)=0\)</span>, even though the ordinary DID estimate equals $2$. A difference-in-differences result should therefore be accompanied by an institutional assessment: are major local shocks, compositional changes or industry trends different across the regions?</p>
+<h3 id="7a4-the-new-jerseypennsylvania-minimum-wage-study-the-research-question-and-dispute">7A.4 The New Jersey–Pennsylvania minimum-wage study: the research question and dispute</h3>
+<p>The famous Card and Krueger study examined New Jersey’s April 1992 minimum-wage increase from $4.25 to $5.05 and compared fast-food restaurants in New Jersey with restaurants in neighboring Pennsylvania. The original article appeared in the <em>American Economic Review</em> in 1994; an earlier NBER working paper appeared in 1993. Card and Krueger collected restaurant-level information and challenged the claim that a modest minimum-wage increase <strong>must</strong> lower employment in this particular market <a href="https://www.nber.org/papers/w4509" target="_blank" rel="noopener noreferrer">original NBER paper</a>. The empirical issue is not whether a demand curve can slope downward under some assumptions. It is whether that highly stylized competitive labor model adequately describes the short-run response of these firms and workers to this law.</p>
+<p>The study generated serious challenges. Neumark and Wascher questioned the telephone-survey employment measures and presented payroll-based results suggesting a negative employment response <a href="https://www.nber.org/papers/w5224" target="_blank" rel="noopener noreferrer">their reanalysis</a>. Card and Krueger responded with administrative payroll evidence and reanalyses, disputing that this overturned their finding. Data construction, comparability, standard errors, geographic controls and outcome definitions all affected the debate. In this chapter the <strong>published disagreement is part of what readers must study</strong>, not an inconvenient exception to hide.</p>
+<p>There are also several distinct mechanisms compatible with a small measured employment effect. Employers could have some wage-setting power (a monopsony element); turnover and recruiting costs could fall; profits or prices could adjust; hours could change even without a decline in worker counts; and an increase might be small relative to prevailing productivity or market wages. Observing employment stability does not by itself identify which mechanism dominated. To distinguish them, a researcher would examine worker turnover, vacancies, hours, prices, establishment exits and profits alongside employment.</p>
+<p>An appropriate conclusion from this historical episode is therefore <strong>empirical and conditional</strong>: particular estimates were influential because they questioned a previously taken-for-granted universal prediction and helped transform the methods used in labor economics. A single state-border comparison cannot tell us what would happen under every minimum wage, in every industry, and at every employment horizon. Readers should compare the original article, the critique and subsequent responses, rather than learning one headline as doctrine.</p>
+<h3 id="7a5-a-second-david-card-case-the-mariel-boatlift">7A.5 A second David Card case: the Mariel Boatlift</h3>
+<p>Card also analyzed a different natural experiment: the 1980 arrival of large numbers of Cuban migrants in Miami, commonly called the Mariel Boatlift. The influx sharply increased the local supply of labor. A simple fixed-demand labor-market model predicts that an outward shift in labor supply lowers the wage, all else equal. Card compared employment and wages in Miami with those of workers in selected comparison cities and reported little evidence of major adverse wage or unemployment effects on less-skilled incumbent workers over his study window <a href="https://www.nber.org/papers/w3069" target="_blank" rel="noopener noreferrer">1989 working paper and 1990 article</a>.</p>
+<p>This design poses different identification questions from the minimum-wage study. Would Miami have experienced the same economic trends as comparison cities absent the arrivals? Was Miami especially prepared for Cuban immigration after previous waves? Did firms adapt production, did capital flow in, or did labor demand change? Were sample sizes for specific subgroups sufficient? Those are mechanisms and measurement issues, not technicalities. The research illustrates how a large labor-supply shift can be used to question oversimplified models, <strong>without</strong> implying that immigration never changes wages, employment composition or distribution in other settings.</p>
+<p>This is why the word <strong>natural</strong> in ‘natural experiment’ must be used carefully. Events are not randomized by an economist, and their assignment mechanism requires independent argument. A shock can be plausibly external to one outcome and still interact with local institutional characteristics that complicate inference.</p>
+<h3 id="7a6-instrumental-variables-derive-the-ratio-rather-than-memorizing-it">7A.6 Instrumental variables: derive the ratio rather than memorizing it</h3>
+<p>Suppose someone wants the causal effect of training participation $D$ on earnings $Y$, but more motivated workers are more likely to enroll. A potential instrument $Z$ could be a randomly assigned training invitation. An invitation affects enrollment without directly changing productivity <strong>only under an exclusion assumption</strong>. Assume both $D$ and $Z$ are binary for now.</p>
+<p>The reduced-form effect of the instrument on the outcome is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ITT_Y=\mathbb E[Y\mid Z=1]-\mathbb E[Y\mid Z=0].
+\]</div>
+<p>The first-stage effect on treatment is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ITT_D=\mathbb E[D\mid Z=1]-\mathbb E[D\mid Z=0].
+\]</div>
+<p>If every invitation induced precisely one additional participant, <span class="math-inline">\(ITT_D=1\)</span>, and the reduced form would identify the average treatment effect of that additional participation. But encouragement often changes take-up for only a subset. Dividing by the first stage yields the Wald estimand</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\tau_W=\frac{ITT_Y}{ITT_D},\qquad ITT_D\ne0.
+\]</div>
+<p>The ratio has a causal interpretation only with assumptions, not merely because we can calculate it. <strong>Instrument independence</strong> makes invited and noninvited people comparable in potential outcomes and treatment decisions. <strong>Exclusion</strong> rules out a direct effect of the invitation on earnings other than through enrollment. <strong>Relevance</strong> ensures it actually changes participation. <strong>Monotonicity</strong> rules out people who would take training when not invited but reject training <em>because</em> they were invited. <strong>Stable treatment versions and no interference</strong> help give potential outcomes a coherent meaning.</p>
+<h3 id="7a7-why-the-treatment-effect-is-local-the-four-compliance-types">7A.7 Why the treatment effect is <em>local</em>: the four compliance types</h3>
+<p>Let <span class="math-inline">\(D_i(1)\)</span> be a person’s training decision if invited, and <span class="math-inline">\(D_i(0)\)</span> their decision if not invited. There are four logically possible groups:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th style="text-align:right"><span class="math-inline">\(D_i(0)\)</span></th>
+<th style="text-align:right"><span class="math-inline">\(D_i(1)\)</span></th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Always-taker</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+<td>Participates either way</td>
+</tr>
+<tr>
+<td>Never-taker</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td>Never participates</td>
+</tr>
+<tr>
+<td>Complier</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">1</td>
+<td>Participates only when invited</td>
+</tr>
+<tr>
+<td>Defier</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+<td>Participates only when not invited</td>
+</tr>
+</tbody>
+</table>
+<p>Under monotonicity, defiers are absent. Only <strong>compliers</strong> change their treatment when the instrument changes. With instrument independence and exclusion, the average outcome change induced by the instrument is attributable to those changes in participation. Formally,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[Y\mid Z=1]-\mathbb E[Y\mid Z=0]
+=\Pr(C)\mathbb E[Y(1)-Y(0)\mid C],
+\]</div>
+<p>where $C$ denotes compliance. The difference in take-up probabilities equals the complier share:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[D\mid Z=1]-\mathbb E[D\mid Z=0]=\Pr(C).
+\]</div>
+<p>Dividing produces the <strong>local average treatment effect</strong>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\tau_W=\mathbb E[Y(1)-Y(0)\mid C].
+\]</div>
+<p>The result recognized in Angrist and Imbens’s work is important because it makes the target population explicit. An instrumental variable does not magically estimate a universal effect from imperfect data. It identifies an effect for people whose behavior is changed by this particular instrument, under transparent assumptions.</p>
+<h4 id="numerical-worked-example-1000-invitation-recipients">Numerical worked example: 1,000 invitation recipients</h4>
+<p>Imagine an experiment with 500 randomly invited workers and 500 noninvited workers. Thirty percent of the noninvited enroll in training, compared with sixty percent of the invited. Mean annual earnings are $28,000 for noninvited workers and $31,000 for invited workers. The instrument’s first stage is <span class="math-inline">\(0.60-0.30=0.30\)</span>, and its reduced-form earnings effect is <span class="math-inline">\(3,000\)</span>. Thus</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat{LATE}=\frac{31{,}000-28{,}000}{0.60-0.30}
+=\frac{3{,}000}{0.30}
+=10{,}000.
+\]</div>
+<p>In the simplified homogeneous-within-strata interpretation, invitations move 30% of the population into training, and the induced participants gain an average of $10,000 in annual earnings. That is a large effect in this <strong>invented</strong> example and should not be mistaken for any published estimate. If the invitation also provides valuable networking advice to everyone, exclusion fails and the result need not equal a training effect. If invited workers crowd noninvited workers out of jobs, interference also complicates interpretation.</p>
+<h3 id="7a8-weak-instruments-a-numerical-warning">7A.8 Weak instruments: a numerical warning</h3>
+<p>Suppose a training invitation raises take-up from 50.0% to only 50.5%, a first stage of <span class="math-inline">\(0.005\)</span>. If the observed earnings reduced form is $200, the Wald ratio is <span class="math-inline">\(200/0.005=\\)</span>40{,}000$. Now imagine measurement noise changes the reduced form to <span class="math-inline">\(100\)</span>. The estimate halves to $20,000 despite a tiny difference in the observed earnings means. If the first-stage estimate itself moves around zero because of sampling, the ratio can become extremely unstable or flip sign.</p>
+<p>This is a <strong>weak-instrument problem</strong>. It is not solved merely by reporting a conventional standard error for two-stage least squares. Researchers study first-stage strength, confidence sets robust to weak instruments, and alternative designs. The appropriate quantitative diagnostics depend on whether instruments are single or multiple, whether errors are heteroskedastic or clustered, and what other controls are included. A positive coefficient from a weak instrument should not be advertised as a reliable causal discovery.</p>
+<h3 id="7a9-the-quarter-of-birth-schooling-research-what-exclusion-actually-asks">7A.9 The quarter-of-birth schooling research: what exclusion actually asks</h3>
+<p>Angrist and Krueger’s 1991 education study used the interaction of school-start timing, compulsory-attendance laws and quarter of birth as a source of variation in schooling. Under the historical institutional arrangements, some students born earlier in the calendar year could reach the legal school-leaving age having completed slightly less education. The research used this timing variation to estimate returns to schooling <a href="https://www.nber.org/papers/w3572" target="_blank" rel="noopener noreferrer">NBER working paper</a> · <a href="https://doi.org/10.2307/2937954" target="_blank" rel="noopener noreferrer">journal record</a>.</p>
+<p>Readers should be able to specify the identifying assumptions in ordinary language. <strong>Relevance:</strong> birth timing, through school-entry and leaving rules, must shift completed schooling. <strong>Independence:</strong> conditional on the design and controls, birth timing must not pick out children with systematically different earnings potential. <strong>Exclusion:</strong> quarter of birth must affect earnings through schooling, rather than independent age-at-labor-market-entry or other channels. <strong>Monotonicity:</strong> the legal timing shift should not induce some people to leave school earlier and others to stay longer in systematic opposite directions. Each could be questioned, and its plausibility depends on the setting and period studied.</p>
+<p>The identified effect is local to schooling decisions changed by those legal arrangements. It is not the causal impact of a university degree on a typical adult, and it does not resolve how much schooling operates through human capital versus signaling. The 2001 chapter on <a href="/years/2001/">information asymmetry and signaling</a> provides the conceptual complement.</p>
+<h3 id="7a10-what-modern-differences-in-differences-research-changed">7A.10 What modern differences-in-differences research changed</h3>
+<p>The neat two-group, two-period equation is not a universal plug-in estimator. Many real policies are adopted at different dates by different jurisdictions. Analysts often estimate a single regression with unit and period fixed effects. When treatment effects vary by cohort or time since adoption, that coefficient can be a weighted combination of comparisons that do not correspond to the policy effect a reader thinks is being reported. Already-treated groups can become inappropriate ‘controls’ for newly treated groups; negative or counterintuitive weights may arise.</p>
+<p>Modern research develops group-time average treatment effects, event-study estimators and diagnostic tools that avoid treating this single coefficient as automatically meaningful. The review by Roth, Sant’Anna, Bilinski and Poe (2023) synthesizes methods for staggered adoption, pretrend assumptions, and uncertainty <a href="https://doi.org/10.1016/j.jeconom.2023.03.008" target="_blank" rel="noopener noreferrer">Journal of Econometrics DOI</a>. This literature was developed by many researchers after the original prize-winning contributions, and should be attributed accordingly.</p>
+<p>A more responsible workflow is to say which policy-adoption cohorts are compared with <strong>not-yet-treated</strong> or <strong>never-treated</strong> observations, report effects by event time, and explain what happens when treatment is anticipated. Showing similar trends in pre-policy years is informative, but a pretrend test with low statistical power does not prove the counterfactual assumption. Conversely, rejecting exact equality in huge samples may overstate practical problems. Institutional evidence and sensitivity analysis remain essential.</p>
+<h3 id="7a11-statistical-inference-the-unit-of-variation-matters">7A.11 Statistical inference: the unit of variation matters</h3>
+<p>Suppose a state passes a minimum-wage law, while thousands of employees are observed in that state. The policy does not vary independently across those thousands of people; it varies at a <strong>state and time</strong> level. Treating each employee as a separate random policy assignment can grossly understate uncertainty. The analysis may need state-level clustering, appropriate small-cluster corrections, randomization inference, or methods adapted to serial correlation.</p>
+<p>The same issue arises when an education reform applies to schools, an insurance rule to employers, or a trade shock to counties. Researchers must distinguish the number of data rows from the number of independent or plausibly comparable treatment units. A confidence interval is only as credible as its assignment and error-dependence assumptions.</p>
+<p>Other sources of fragility include sample attrition, changing survey methods, errors in treatment dates, selective reporting of many outcomes, post-treatment controls, and anticipation. In an event study, controlling for a variable that the policy <strong>itself changes</strong> can inadvertently remove part of the treatment effect or introduce a new bias. Good applied work is as much about institutional detail and measurement as about estimators.</p>
+<h3 id="7a12-worked-research-design-exercise-choose-the-right-comparison">7A.12 Worked research-design exercise: choose the right comparison</h3>
+<p>Imagine a city creates a subsidized apprenticeship in January 2025. Program participation is voluntary, but a computer lottery assigns invitations because demand exceeds available advising slots. Researchers observe monthly earnings and whether workers enrolled. Three candidate estimates are possible:</p>
+<ol>
+<li>Compare average wages of participants with nonparticipants.</li>
+<li>Compare wage changes among participants and nonparticipants.</li>
+<li>Compare wages of randomly invited and noninvited workers, then divide the invitation effect by the change in take-up when the IV assumptions are credible.</li>
+</ol>
+<p><strong>Solution.</strong> The first comparison is confounded by self-selection unless strong additional assumptions hold. The second difference does not automatically remove changing motivation, job opportunities or preexisting trends. The lottery in the third offers a plausible instrument because assignment is explicitly randomized. It estimates the effect of <em>invitation</em> without exclusion, and can identify a LATE for invitation compliers <strong>only</strong> if invitation does not directly affect earnings, no defiers are induced, and the other assumptions hold. If the advising invitation includes employment coaching that itself raises earnings, the design still credibly estimates the total <strong>intention-to-treat effect of the offer</strong>, but not the effect of apprenticeship participation alone.</p>
+<p>Next suppose employers hire fewer nonparticipants because apprentices fill a fixed number of vacancies. Then individual outcomes may depend on other people’s treatment, violating a simple no-interference assumption. The research question must expand from ‘effect on treated individuals’ to ‘marketwide employment and displacement effects.’ A randomized individual invitation is not enough to answer every general-equilibrium policy question.</p>
+<h3 id="7a13-exercises-with-solutions">7A.13 Exercises with solutions</h3>
+<p><strong>Exercise 1 — Selection bias.</strong> Participants earn $50,000; nonparticipants earn $44,000. A credible design implies participants would earn $47,000 without the program. Find ATT and selection bias.</p>
+<p><em>Solution.</em> ATT is <span class="math-inline">\(50,000-\)</span>47,000=$3,000. The untreated earnings difference is <span class="math-inline">\(47,000-\)</span>44,000=$3,000. They add to the raw gap of $6,000. The raw comparison doubles the true effect in this example.</p>
+<p><strong>Exercise 2 — Parallel trends.</strong> Pre/post employment is 10/12 in the treated region and 15/16 in the control. Compute DID. If treated-region employment would have grown by three instead of one absent policy, find the true effect.</p>
+<p><em>Solution.</em> The DID estimate is <span class="math-inline">\((12-10)-(16-15)=1\)</span>. Under the alternative untreated counterfactual, treated employment would be <span class="math-inline">\(10+3=13\)</span>, so the actual effect is <span class="math-inline">\(12-13=-1\)</span>. The estimated effect is biased upward by two because the counterfactual treated trend was two units faster than the control trend.</p>
+<p><strong>Exercise 3 — Compliance groups.</strong> Sixty percent of invited people take training, while twenty percent of noninvited do. Assume independence and monotonicity. What fraction are compliers?</p>
+<p><em>Solution.</em> The share is <span class="math-inline">\(0.60-0.20=0.40\)</span> or 40%. This alone does not say whether training raises earnings; a reduced-form outcome comparison is needed for LATE, and exclusion must hold.</p>
+<p><strong>Exercise 4 — Interpreting a reduced form.</strong> In Exercise 3, invitation raises average weekly earnings by $80. What is the Wald estimate?</p>
+<p><em>Solution.</em> Divide <span class="math-inline">\(80\)</span> by 0.40 to obtain $200 per week for compliers under the identifying assumptions. This is not necessarily the effect on always-takers or never-takers.</p>
+<p><strong>Exercise 5 — Policy power.</strong> A city runs an experiment in 100 neighborhoods but invites training at the individual level. The program also changes how employers recruit across neighborhoods. What estimand is missing from an individual IV estimate?</p>
+<p><em>Solution.</em> The individual complier treatment effect may not capture neighborhoodwide spillovers, changes in equilibrium wages, job displacement, or the costs of funding the program. A cluster-level rollout, spatial spillover analysis, or an explicit equilibrium model may be needed to evaluate net social consequences. We cannot infer the full policy welfare effect from one LATE.</p>
+<h3 id="7a14-reading-guide-and-research-genealogy">7A.14 Reading guide and research genealogy</h3>
+<p><strong>Card (1990): labor supply and immigration.</strong> Read the description of the Mariel shock and the selection of comparison cities. Identify wage and unemployment outcomes and ask how Miami might differ from other cities <a href="https://www.nber.org/papers/w3069" target="_blank" rel="noopener noreferrer">NBER working version</a>.</p>
+<p><strong>Card and Krueger (1994): minimum wages.</strong> Read the research design, the wage-change evidence showing the policy mattered, and the comparisons of employment changes. Then read <a href="https://www.nber.org/papers/w5224" target="_blank" rel="noopener noreferrer">Neumark–Wascher’s critique</a> and the later published response. Identify the statistical and data-source disagreements separately from disagreements over economic theory <a href="https://www.nber.org/papers/w4509" target="_blank" rel="noopener noreferrer">Card–Krueger working version</a>.</p>
+<p><strong>Angrist and Krueger (1991): compulsory schooling.</strong> Study why quarter of birth relates to schooling under the period’s laws and trace the proposed exclusion restriction <a href="https://www.nber.org/papers/w3572" target="_blank" rel="noopener noreferrer">working version</a>.</p>
+<p><strong>Imbens and Angrist (1994): LATE.</strong> Write down the independence, exclusion and monotonicity assumptions before reading the identification argument. Distinguish compliers from always- and never-takers <a href="https://www.nber.org/papers/t0118" target="_blank" rel="noopener noreferrer">NBER record</a> · <a href="https://scholar.google.com/scholar?q=Imbens+Angrist+1994+Identification+Estimation+Local+Average+Treatment+Effects" target="_blank" rel="noopener noreferrer">Google Scholar search</a>.</p>
+<p><strong>Angrist, Imbens and Rubin (1996): instrumental variables in a potential-outcomes framework.</strong> Focus on the relationship between randomized encouragement, compliance behavior and well-defined causal effects <a href="https://doi.org/10.1080/01621459.1996.10476902" target="_blank" rel="noopener noreferrer">publisher DOI</a>.</p>
+<p><strong>Roth and colleagues (2023): modern DID cautions.</strong> This is not a 2021 prize paper; it explains why staggered policies and changing effects require care beyond the classic two-period example <a href="https://doi.org/10.1016/j.jeconom.2023.03.008" target="_blank" rel="noopener noreferrer">DOI</a>.</p>
+<p><strong>Conceptual connections:</strong> <a href="/years/2000/">2000 Heckman and McFadden</a> addresses selection and choice; <a href="/years/2001/">2001 asymmetric information</a> shows why schooling credentials may signal unobserved ability; <a href="/years/2019/">2019 field experiments</a> supplies complementary randomized designs; <a href="/years/2023/">2023 Goldin</a> illustrates questions about gender and employment histories where causal identification is indispensable.</p>
+<p><strong>What this chapter does not settle:</strong> the overall economic effects of a nationwide immigration policy, the optimal minimum wage, or the national average payoff from training. Each requires a specifically defined intervention, population, time horizon and model for equilibrium adjustment. Causal inference is the discipline of making such limits legible.</p>
+<h3 id="7a15-an-economic-model-behind-the-minimum-wage-question-competition-versus-monopsony">7A.15 An economic model behind the minimum-wage question: competition versus monopsony</h3>
+<p>Causal inference is not a substitute for economic theory. A useful study asks <em>which predictions of competing mechanisms can be checked</em>. Consider first a simple, perfectly competitive labor market with an industry demand curve <span class="math-inline">\(L_D=a-bw\)</span>, where <span class="math-inline">\(a,b&gt;0\)</span>, and supply <span class="math-inline">\(L_S=cw\)</span> with <span class="math-inline">\(c&gt;0\)</span>. Competitive equilibrium requires</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+a-bw^*=cw^*,\qquad
+w^*=\frac{a}{b+c},\qquad
+L^*=\frac{ca}{b+c}.
+\]</div>
+<p>If a binding minimum wage <span class="math-inline">\(\bar w&gt;w^*\)</span> is introduced and firms’ labor-demand curves are unchanged, the number of people hired is <span class="math-inline">\(L_D(\bar w)=a-b\bar w\)</span>, lower than <span class="math-inline">\(L^*\)</span>. This is a clean prediction, but it rests on assumptions about market power, demand, substitutability, adjustment, and the relevance of the imposed floor.</p>
+<p>Now consider an employer with <strong>monopsony power</strong>, meaning its hiring choices affect the wage it must offer. Suppose labor supply to the firm is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w(L)=a+bL,
+\]</div>
+<p>and each worker produces $v$ units of revenue, so total revenue is <span class="math-inline">\(vL\)</span>. Without a minimum wage, payroll is <span class="math-inline">\((a+bL)L=aL+bL^2\)</span>. Profit is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Pi(L)=vL-aL-bL^2.
+\]</div>
+<p>Its first-order condition is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{d\Pi}{dL}=v-a-2bL=0,
+\qquad L_m=\frac{v-a}{2b},
+\qquad w_m=a+bL_m.
+\]</div>
+<p>The employer recognizes that hiring an additional worker may require raising wages for incumbent workers too, creating a marginal wage-bill cost above the wage itself. The outcome can involve lower wages and employment than an otherwise competitive benchmark.</p>
+<p>For an example, take <span class="math-inline">\(a=10\)</span>, <span class="math-inline">\(b=1\)</span>, <span class="math-inline">\(v=30\)</span>. Monopsony chooses <span class="math-inline">\(L_m=10\)</span> employees and pays wage <span class="math-inline">\(w_m=20\)</span>. A competitive benchmark with the same labor-supply curve and marginal revenue product <span class="math-inline">\(v=30\)</span> would employ <span class="math-inline">\(L_c=20\)</span> workers at wage <span class="math-inline">\(30\)</span>. A statutory minimum wage of <span class="math-inline">\(25\)</span> allows the firm to hire up to <span class="math-inline">\(L=15\)</span> people at the fixed wage <span class="math-inline">\(25\)</span> before it must raise pay to attract additional workers. On the flat part of that hiring schedule, each extra worker adds revenue <span class="math-inline">\(30\)</span> at wage cost <span class="math-inline">\(25\)</span>, so the firm expands from 10 toward 15. Beyond 15, the marginal hiring cost from the rising supply curve jumps above <span class="math-inline">\(30\)</span> at the kink, making 15 an optimum in this stylized setup. A moderate minimum wage <strong>raises</strong> employment from 10 to 15 here. If the minimum wage rises above <span class="math-inline">\(30\)</span>, hiring is unprofitable and employment falls to zero under these extreme assumptions.</p>
+<p>The point is not that real employers are exactly described by this one-firm formula, or that the optimal minimum wage is <span class="math-inline">\(25\)</span>. It is that the <em>sign</em> of the employment response is an empirical question when employers have wage-setting power and labor-market frictions. Observing little employment change does not, by itself, prove monopsony; there are other possible adjustments. A good study examines turnover, vacancies, product prices, profits and the scale of the policy.</p>
+<h3 id="7a16-a-simple-economic-model-behind-immigration-wage-predictions">7A.16 A simple economic model behind immigration-wage predictions</h3>
+<p>A similar caution applies to immigration. One basic neoclassical benchmark treats capital $K$ and total labor $L$ as inputs into a Cobb–Douglas production function,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y=AK^{\alpha}L^{1-\alpha},\qquad 0&lt;\alpha&lt;1.
+\]</div>
+<p>With perfectly competitive firms the real wage equals marginal product of labor:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w=\frac{\partial Y}{\partial L}
+=(1-\alpha)AK^{\alpha}L^{-\alpha}.
+\]</div>
+<p>Holding capital fixed, a 7% increase in labor scales wages by</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{w_{after}}{w_{before}}=(1.07)^{-\alpha}.
+\]</div>
+<p>If <span class="math-inline">\(\alpha=0.30\)</span>, the benchmark predicts roughly a 2% reduction in the marginal product of otherwise identical labor. This is a <strong>hypothetical model calculation</strong>, not Card’s estimated Mariel effect. The empirical case differed because immigrants and incumbent workers have varied skills, capital can adjust, new businesses can enter, goods demand can change, and Miami had a distinct immigration history. A model that assumes all labor is identical and capital cannot move should be treated as a hypothesis generator, not a universal verdict on immigration.</p>
+<p>A richer production function can distinguish education or occupations and allow varying substitutability. Such a model can produce wage losses for some groups, gains for complementary workers, and small average effects simultaneously. Card’s research helped force economists to compare such predictions with credible real-world comparisons rather than settle the issue by intuition alone.</p>
+<h3 id="7a17-how-to-assemble-an-academically-transparent-replication-appendix">7A.17 How to assemble an academically transparent replication appendix</h3>
+<p>A serious educational site should eventually supply a <strong>replication and data dictionary</strong> alongside selected chapters. For a Card-style difference-in-differences exercise, record: the unit (store, worker, state or commuting zone); the sampling frame; treatment date and geographical treatment rule; number of units by period; outcome definition; employment versus hours; missing observations; covariates; whether stores close or enter; and clustering/inference choices. Then state exactly which effect is being estimated, create a two-way pre/post table, graph the pre-policy trends where multiple periods exist, and redo the analysis with plausible alternative controls.</p>
+<p>For an IV exercise, record the instrument assignment rule, first-stage magnitude, outcome reduced form, compliance assumptions, monotonicity argument, uncertainty intervals and any direct mechanism from $Z$ to $Y$ that would violate exclusion. Describe who the compliers are likely to be and how they differ from other policy-relevant populations. A published estimate is much more educational when readers can reconstruct its identifying variation and understand which missing counterfactual it substitutes.</p>
+<p>A replication often yields different-looking estimates if the dataset, outcome definition or code version changes. That need not demonstrate fraud or scientific failure; it can reveal how sensitive a result is to measurement and specification. The educational obligation is to show the distinction between a faithfully implemented original design, a robustness reanalysis, and an entirely new estimand. No original study data are bundled with this v1.1 release, so this section is a <strong>protocol</strong>, not a claim that we have already replicated the historic studies.</p>
+<h2 id="8-original-research-and-links">8. Original research and links</h2>
+<ol>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2021/summary/" target="_blank" rel="noopener noreferrer">Official 2021 Nobel prize</a> and <a href="https://www.nobelprize.org/prizes/economic-sciences/2021/press-release/" target="_blank" rel="noopener noreferrer">press release</a> — prize shares and motivations.</li>
+<li><a href="https://www.nber.org/papers/w4509" target="_blank" rel="noopener noreferrer">Card and Krueger, <em>Minimum Wages and Employment</em> (1994)</a> — NBER working version; <a href="https://ideas.repec.org/a/aea/aecrev/v84y1994i4p772-93.html" target="_blank" rel="noopener noreferrer">published AER record</a>.</li>
+<li><a href="https://www.nber.org/papers/w5224" target="_blank" rel="noopener noreferrer">Neumark and Wascher, reanalysis (1995 working paper; 2000 journal comment)</a> — documented empirical debate; its conclusions are contested.</li>
+<li><a href="https://dash.harvard.edu/entities/publication/73120378-82c1-6bd4-e053-0100007fdf3b" target="_blank" rel="noopener noreferrer">Angrist, Imbens and Rubin, <em>Identification of Causal Effects Using Instrumental Variables</em> (1996)</a> — open institutional record; <a href="https://doi.org/10.1080/01621459.1996.10476902" target="_blank" rel="noopener noreferrer">journal DOI</a>.</li>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2021/advanced-information/" target="_blank" rel="noopener noreferrer">Nobel 2021 advanced scientific background</a> — techniques and historical context.</li>
+</ol>
+<p><strong>Related Nobel chapters:</strong> <a href="/years/2000/">2000, selection and choice</a> · <a href="/years/2010/">2010, labor-market matching</a> · <a href="/years/2019/">2019, randomized field trials</a> · <a href="/years/2023/">2023, gender outcomes</a>.</p>
+<p><strong>Remember:</strong> A causal estimate is a statement about <strong>a specific comparison, population and identifying assumptions</strong>. It is not a synonym for any regression coefficient.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/difference-in-differences/"><span class="related-tag">RELATED CONCEPT</span><strong>Difference-in-differences</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/instrumental-variables/"><span class="related-tag">RELATED CONCEPT</span><strong>Instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/local-average-treatment-effect/"><span class="related-tag">RELATED CONCEPT</span><strong>Local average treatment effects</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/anderson-rubin-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Anderson–Rubin inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/beveridge-curve/"><span class="related-tag">RELATED CONCEPT</span><strong>Beveridge curve</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bootstrap-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Bootstrap inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-why-association-is-not-causation" class="toc-level-2">1. Why association is not causation</a><a href="#2-cards-contribution-study-real-labor-market-shocks" class="toc-level-2">2. Card&#39;s contribution: study real labor-market shocks</a><a href="#3-worked-example-difference-in-differences" class="toc-level-2">3. Worked example: difference-in-differences</a><a href="#4-angrist-and-imbens-what-an-instrumental-variable-estimates" class="toc-level-2">4. Angrist and Imbens: what an instrumental variable estimates</a><a href="#worked-example-the-local-effect-not-the-universal-effect" class="toc-level-3">Worked example: the local effect, not the universal effect</a><a href="#5-what-changed-methodologically" class="toc-level-2">5. What changed methodologically?</a><a href="#6-uses-and-later-research" class="toc-level-2">6. Uses and later research</a><a href="#7-the-crucial-limitations" class="toc-level-2">7. The crucial limitations</a><a href="#reader-exercise" class="toc-level-3">Reader exercise</a><a href="#7a-extended-chapter-from-a-causal-question-to-a-credible-estimate" class="toc-level-2">7A. Extended chapter: from a causal question to a credible estimate</a><a href="#7a1-write-down-the-counterfactual-before-choosing-a-method" class="toc-level-3">7A.1 Write down the counterfactual before choosing a method</a><a href="#7a2-a-before-after-change-is-not-a-treatment-effect" class="toc-level-3">7A.2 A before-after change is not a treatment effect</a><a href="#7a3-deriving-difference-in-differences-from-potential-outcomes" class="toc-level-3">7A.3 Deriving difference-in-differences from potential outcomes</a><a href="#7a4-the-new-jerseypennsylvania-minimum-wage-study-the-research-question-and-dispute" class="toc-level-3">7A.4 The New Jersey–Pennsylvania minimum-wage study: the research question and dispute</a><a href="#7a5-a-second-david-card-case-the-mariel-boatlift" class="toc-level-3">7A.5 A second David Card case: the Mariel Boatlift</a><a href="#7a6-instrumental-variables-derive-the-ratio-rather-than-memorizing-it" class="toc-level-3">7A.6 Instrumental variables: derive the ratio rather than memorizing it</a><a href="#7a7-why-the-treatment-effect-is-local-the-four-compliance-types" class="toc-level-3">7A.7 Why the treatment effect is local: the four compliance types</a><a href="#7a8-weak-instruments-a-numerical-warning" class="toc-level-3">7A.8 Weak instruments: a numerical warning</a><a href="#7a9-the-quarter-of-birth-schooling-research-what-exclusion-actually-asks" class="toc-level-3">7A.9 The quarter-of-birth schooling research: what exclusion actually asks</a><a href="#7a10-what-modern-differences-in-differences-research-changed" class="toc-level-3">7A.10 What modern differences-in-differences research changed</a><a href="#7a11-statistical-inference-the-unit-of-variation-matters" class="toc-level-3">7A.11 Statistical inference: the unit of variation matters</a><a href="#7a12-worked-research-design-exercise-choose-the-right-comparison" class="toc-level-3">7A.12 Worked research-design exercise: choose the right comparison</a><a href="#7a13-exercises-with-solutions" class="toc-level-3">7A.13 Exercises with solutions</a><a href="#7a14-reading-guide-and-research-genealogy" class="toc-level-3">7A.14 Reading guide and research genealogy</a><a href="#7a15-an-economic-model-behind-the-minimum-wage-question-competition-versus-monopsony" class="toc-level-3">7A.15 An economic model behind the minimum-wage question: competition versus monopsony</a><a href="#7a16-a-simple-economic-model-behind-immigration-wage-predictions" class="toc-level-3">7A.16 A simple economic model behind immigration-wage predictions</a><a href="#7a17-how-to-assemble-an-academically-transparent-replication-appendix" class="toc-level-3">7A.17 How to assemble an academically transparent replication appendix</a><a href="#8-original-research-and-links" class="toc-level-2">8. Original research and links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

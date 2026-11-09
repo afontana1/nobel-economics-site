@@ -1,0 +1,142 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A model is overidentified when it supplies more linearly independent valid moments than parameters. A GMM J statistic measures how far the sample…">
+  <title>Overidentification tests | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a><a class="sidebar-related" href="/concepts/historical-instrument-exclusion/">Historical instrumental variables</a><a class="sidebar-related" href="/concepts/generalized-method-of-moments/">Generalized method of moments</a><a class="sidebar-related" href="/concepts/weak-instruments/">Weak instruments</a><a class="sidebar-related" href="/concepts/cross-fitting-orthogonal-scores/">Cross-fitting and orthogonal scores</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Overidentification tests</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Overidentification tests: checking excess moment restrictions</h1><p class="article-deck">Definition. A model is overidentified when it supplies more linearly independent valid moments than parameters. A GMM J statistic measures how far the sample…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-moments-parameters-and-a-minimized-criterion">1. Moments, parameters, and a minimized criterion</a><a href="#2-constructed-numerical-case">2. Constructed numerical case</a><a href="#3-why-a-validity-test-can-mislead">3. Why a validity test can mislead</a><a href="#4-distinguish-tests-of-moments-from-substantive-model-tests">4. Distinguish tests of moments from substantive model tests</a><a href="#5-solved-problems-and-further-questions">5. Solved problems and further questions</a><a href="#research-trail-and-applications">Research trail and applications</a><a href="#6-common-violations-and-the-logic-of-the-test">6. Common violations and the logic of the test</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A model is overidentified when it supplies more linearly independent valid moments than parameters. A GMM $J$ statistic measures how far the sample moments remain from zero after choosing the best-fitting parameters. Rejection provides evidence against the <em>joint restrictions</em> under the test assumptions; nonrejection does <strong>not</strong> demonstrate that all instruments are valid, that the model is correctly specified, or that the parameter is well identified.</p>
+<h2 id="1-moments-parameters-and-a-minimized-criterion">1. Moments, parameters, and a minimized criterion</h2>
+<p>Let <span class="math-inline">\(g_i(\theta)\)</span> be a $q$-vector of moment functions and <span class="math-inline">\(\theta\)</span> have $p$ parameters, with <span class="math-inline">\(q&gt;p\)</span>. GMM chooses an estimate minimizing:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Q_n(\theta)=\overline g_n(\theta)&#x27;W_n\overline g_n(\theta),\qquad\overline g_n(\theta)=\frac1n\sum_i g_i(\theta).
+\]</div>
+<p>With a suitable positive-definite weight matrix converging to the inverse of the long-run covariance of the moments, the overidentification statistic is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+J=n\overline g_n(\widehat\theta)&#x27;\widehat\Omega^{-1}\overline g_n(\widehat\theta)\overset{d}{\longrightarrow}\chi^2_{q-p}.
+\]</div>
+<p>This chi-square reference requires rank, differentiability, strong enough identification and correct moment covariance estimation. If moments are highly correlated, <span class="math-inline">\(\widehat\Omega\)</span> can be poorly conditioned. In an IV regression the moments are <span class="math-inline">\(E[Z(Y-X\beta)]=0\)</span>; additional instruments over and above endogenous variables create testable restrictions only conditional on identifying enough of the model.</p>
+<h2 id="2-constructed-numerical-case">2. Constructed numerical case</h2>
+<p>Suppose there is one scalar coefficient and two instruments. After fitting the coefficient, the estimated residual moment vector is <span class="math-inline">\(\overline g=(0.03,-0.02)&#x27;\)</span>, and a <em>hypothetical</em> covariance estimator is diagonal with entries <span class="math-inline">\((0.04,0.01)\)</span>. For <span class="math-inline">\(n=100\)</span>, the resulting quadratic statistic is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+J=100\left(\frac{0.03^2}{0.04}+\frac{(-0.02)^2}{0.01}\right)=6.25.
+\]</div>
+<p>Under the idealized conditions, this is compared with <span class="math-inline">\(\chi_1^2\)</span> because <span class="math-inline">\(q-p=1\)</span>, whose conventional 5% cutoff is about <span class="math-inline">\(3.84\)</span>; the model rejects. Note that an arbitrary moment vector after parameter fitting must also satisfy the estimator’s first-order conditions for the stated weight matrix. Here the values are an algebraic demonstration of the <em>test calculation</em>, not a fully specified internally estimated GMM dataset. A reproducible data example would recompute the fitted moments and covariance from raw observations.</p>
+<p>Consider a second example with <span class="math-inline">\(\overline g=(.01,-.005)&#x27;\)</span>, the same diagonal covariance and <span class="math-inline">\(n=100\)</span>: <span class="math-inline">\(J=100(.0001/.04+.000025/.01)=0.5\)</span>, so the restrictions would not be rejected at a conventional cutoff. Nonrejection remains consistent with both instruments sharing a proportional violation of exclusion or with weak power in a small sample.</p>
+<h2 id="3-why-a-validity-test-can-mislead">3. Why a validity test can mislead</h2>
+<p>Suppose two proposed instruments <span class="math-inline">\(Z_1\)</span> and <span class="math-inline">\(Z_2\)</span> both directly affect outcomes in roughly the same way as they move treatment. They can generate nearly the same biased IV estimand. In that case the instruments <strong>agree with each other</strong> even though both are invalid. A $J$ test mainly detects conflict among restrictions; it cannot measure a common shared exclusion failure. The substantive exclusion arguments from <a href="/concepts/instrumental-variables/">instrumental variables</a> and <a href="/concepts/historical-instrument-exclusion/">historical instrument exclusion</a> still apply.</p>
+<p>A second failure is weak relevance: normal GMM expansions used for a chi-square calibration may be inappropriate, and small samples can produce severe size distortion. A third is erroneous error structure: clustering or time-series autocorrelation can make an i.i.d. covariance matrix invalid. Finally, an analyst who searches for instrument combinations until $J$ stops rejecting has used the same data twice; nominal $p$ values no longer describe that selection procedure.</p>
+<h2 id="4-distinguish-tests-of-moments-from-substantive-model-tests">4. Distinguish tests of moments from substantive model tests</h2>
+<p>A rejection has several possible sources: exclusion violated; instrument correlated with unobserved structural shocks; moment functional form wrong; heterogeneous causal effects paired with incompatible moments; incorrect observation-level independence; or simply sampling fluctuation. A nonrejection does not rank these alternatives. When adding an instrument, compare its scientific rationale and the sensitivity of estimates to dropping it, not just the $J$ statistic. Difference-in-Hansen and subset tests introduce additional assumptions and nuisance identification issues; neither magically establishes causal validity.</p>
+<p>Good reporting states the number of overidentifying restrictions, exact moment functions, estimator and weighting choice, clusters or serial dependence adjustment, and any instrument selection procedures. Overidentification is useful as a <em>diagnostic disagreement test</em>, not an oracle. In asset pricing, rejected pricing Euler moments might reflect preferences, return measurement, timing, or incomplete state variables—not merely a bad investment portfolio.</p>
+<h2 id="5-solved-problems-and-further-questions">5. Solved problems and further questions</h2>
+<p><strong>Problem 1.</strong> Three moments estimate one parameter; what is the nominal reference degrees of freedom? <span class="math-inline">\(q-p=2\)</span>, conditional on regular identification. <strong>Problem 2.</strong> If <span class="math-inline">\(n=200\)</span>, one residual moment is <span class="math-inline">\(.01\)</span> and its variance is <span class="math-inline">\(.04\)</span>, its contribution to $J$ is <span class="math-inline">\(200(.01^2/.04)=0.5\)</span>. <strong>Problem 3.</strong> Two perfectly correlated moment vectors cannot provide independent restrictions; the covariance inverse is singular and a naive chi-square calculation fails. <strong>Problem 4.</strong> Can a $J$ nonrejection distinguish a structural parameter of 2 from one of 4 under essentially zero first stage? No. The moment model may be uninformative even when its restrictions agree.</p>
+<p><strong>Failure case:</strong> A researcher interprets a large $p$ value as 95% probability that the exclusion restriction is true. Frequentist nonrejection is not a posterior probability. A separate institutional argument and design-specific sensitivity study are required.</p>
+<h2 id="research-trail-and-applications">Research trail and applications</h2>
+<p>Sargan (1958), <a href="https://doi.org/10.2307/1907619" target="_blank" rel="noopener noreferrer">instrumental-variables research</a>, develops early overidentifying-restriction approaches; Hansen (1982), <a href="https://larspeterhansen.org/lph_research/large-sample-properties-of-generalized-method-of-moments-estimators/" target="_blank" rel="noopener noreferrer">GMM large-sample theory</a>, derives general moment estimation and test theory. See <a href="/years/2013/">2013 Fama–Hansen–Shiller</a>, <a href="/concepts/generalized-method-of-moments/">generalized method of moments</a>, <a href="/concepts/weak-instruments/">weak instruments</a>, and <a href="/concepts/cross-fitting-orthogonal-scores/">cross-fitting</a>.</p>
+<p><strong>Provenance:</strong> All data and statistics are constructed teaching examples. The exact conditions for chi-square calibration and original-paper details have not been independently peer reviewed here.</p>
+<h2 id="6-common-violations-and-the-logic-of-the-test">6. Common violations and the logic of the test</h2>
+<p>Consider a simplified structural model <span class="math-inline">\(Y=\beta D+\delta Z_1+u\)</span> with two proposed instruments. The coefficient <span class="math-inline">\(\delta\)</span> is an exclusion violation for <span class="math-inline">\(Z_1\)</span>. If <span class="math-inline">\(Z_2\)</span> is valid and sufficiently informative, a conflict between the two instrument-specific moments can trigger an overidentification rejection. But if both <span class="math-inline">\(Z_1\)</span> and <span class="math-inline">\(Z_2\)</span> have direct effects proportional to their first-stage effects, each can imply the same wrong treatment coefficient. Their shared bias may be impossible to discover by comparing them. The test says whether the moments <em>agree conditional on the model</em>, not whether the model is true.</p>
+<p>When errors have a common cluster component, treating household moments as independent changes <span class="math-inline">\(\widehat\Omega\)</span> and therefore the $J$ statistic. For time series the relevant moment covariance may include autocovariances across lags. Efficient GMM weighting therefore depends on an appropriate long-run covariance estimator and, for finite-sample practice, regularization or conditioning when many moments are used. A test calibrated for independent observations may have the wrong rejection frequency even when exclusion truly holds.</p>
+<p>The number of overidentifying restrictions is determined by <em>independent</em> moments after accounting for the unknown parameters and identification rank, not by the raw number of equations copied into a spreadsheet. Redundant instruments do not supply independent information. Likewise, including a highly predictive invalid instrument can change both the estimated parameter and the apparent agreement of moments; a good model-comparison report states which moment set was assumed rather than describing the resulting estimate as assumption free.</p>
+<p><strong>Exercise (solved).</strong> A researcher has four valid candidate orthogonality conditions and two identified coefficients; the nominal degrees of freedom are two. They find <span class="math-inline">\(J=1.5\)</span> and do not reject against a conventional <span class="math-inline">\(\chi^2_2\)</span> reference. This does not imply an 80% or 95% probability the restrictions are all true. If all four instruments share the same direct effect, nonrejection is possible. The proper answer is to continue checking design-specific pathways, sensitivity to instruments, and external evidence.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/instrumental-variables/"><span class="related-tag">RELATED CONCEPT</span><strong>Instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/historical-instrument-exclusion/"><span class="related-tag">RELATED CONCEPT</span><strong>Historical instrumental variables</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/generalized-method-of-moments/"><span class="related-tag">RELATED CONCEPT</span><strong>Generalized method of moments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/weak-instruments/"><span class="related-tag">RELATED CONCEPT</span><strong>Weak instruments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-moments-parameters-and-a-minimized-criterion" class="toc-level-2">1. Moments, parameters, and a minimized criterion</a><a href="#2-constructed-numerical-case" class="toc-level-2">2. Constructed numerical case</a><a href="#3-why-a-validity-test-can-mislead" class="toc-level-2">3. Why a validity test can mislead</a><a href="#4-distinguish-tests-of-moments-from-substantive-model-tests" class="toc-level-2">4. Distinguish tests of moments from substantive model tests</a><a href="#5-solved-problems-and-further-questions" class="toc-level-2">5. Solved problems and further questions</a><a href="#research-trail-and-applications" class="toc-level-2">Research trail and applications</a><a href="#6-common-violations-and-the-logic-of-the-test" class="toc-level-2">6. Common violations and the logic of the test</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,163 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Revenue equivalence says that, under specified conditions, mechanisms with identical interim allocation probabilities and the same expected payoff for the…">
+  <title>Revenue equivalence | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/revelation-principle/">Revelation principle</a><a class="sidebar-related" href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a><a class="sidebar-related" href="/concepts/common-value-auctions/">Common-value auctions</a><a class="sidebar-related" href="/concepts/vcg-mechanism/">VCG mechanism</a><a class="sidebar-related" href="/concepts/winners-curse/">Winner&#39;s curse</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a><a class="sidebar-related" href="/years/2007/">2007 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Revenue equivalence</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Revenue equivalence: deriving the payment identity and its limits</h1><p class="article-deck">Revenue equivalence says that, under specified conditions, mechanisms with identical interim allocation probabilities and the same expected payoff for the…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-theorem-not-the-slogan">1. The theorem, not the slogan</a><a href="#2-setup-and-interim-expected-utility">2. Setup and interim expected utility</a><a href="#3-worked-example-a-uniform-auction-with-three-bidders">3. Worked example A: uniform auction with three bidders</a><a href="#4-worked-example-b-a-common-reserve-and-why-normalization-matters">4. Worked example B: a common reserve, and why normalization matters</a><a href="#5-who-bears-risk-and-how-assumptions-can-fail">5. Who bears risk, and how assumptions can fail</a><a href="#6-empirical-use-and-inference">6. Empirical use and inference</a><a href="#7-exercises-and-solutions">7. Exercises and solutions</a><a href="#8-source-trail-and-provisional-status">8. Source trail and provisional status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-theorem-not-the-slogan">1. The theorem, not the slogan</h2>
+<p><strong>Revenue equivalence</strong> says that, under specified conditions, mechanisms with identical interim allocation probabilities and the same expected payoff for the lowest type induce the same <strong>expected payment at every type</strong>. The famous corollary is that standard first-price, second-price, English and Dutch auctions yield the same seller revenue <em>in expectation</em> in a symmetric independent-private-value, risk-neutral benchmark when they allocate efficiently and have corresponding payment normalizations. It does not say that the realized price, risk to bidders, information revelation, or entry decisions are the same. Nor is equality guaranteed in a common-value sale, with asymmetric bidders, reserves not held fixed, collusion, or uncertain participation.</p>
+<p>The result is a bridge between <a href="/concepts/revelation-principle/">revelation principle</a>, <a href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a>, <a href="/concepts/common-value-auctions/">auction formats</a> and <a href="/concepts/vcg-mechanism/">VCG mechanisms</a>. Read it alongside <a href="/years/1996/">1996 Vickrey</a> and <a href="/years/2020/">2020 Milgrom–Wilson</a>.</p>
+<h2 id="2-setup-and-interim-expected-utility">2. Setup and interim expected utility</h2>
+<p>There are <span class="math-inline">\(n\ge2\)</span> symmetric bidders, each with risk-neutral quasilinear utility <span class="math-inline">\(vx-p\)</span> when assigned the single object (<span class="math-inline">\(x\in\{0,1\}\)</span>), independent atomless private values from continuously differentiable distribution $F$ on <span class="math-inline">\([\underline v,\bar v]\)</span>, and no externalities. A direct Bayesian incentive-compatible mechanism offers type $v$ interim allocation probability <span class="math-inline">\(q(v)\)</span> and interim expected transfer <span class="math-inline">\(t(v)\)</span>. Its interim utility is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(v)=v q(v)-t(v).
+\]</div>
+<p>Truthful reporting implies for all <span class="math-inline">\(v,w\)</span> that <span class="math-inline">\(vq(v)-t(v)\ge vq(w)-t(w)\)</span>. Interchanging <span class="math-inline">\(v,w\)</span> and adding the two inequalities yields <span class="math-inline">\((v-w)(q(v)-q(w))\ge0\)</span>: <strong>interim allocation must be nondecreasing</strong>. The same inequalities sandwich the increment <span class="math-inline">\(U(v)-U(w)\)</span> between <span class="math-inline">\((v-w)q(w)\)</span> and <span class="math-inline">\((v-w)q(v)\)</span>, implying the envelope identity (at regular points)</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U&#x27;(v)=q(v),\quad U(v)=U(\underline v)+\int_{\underline v}^{v}q(z)\,dz.
+\]</div>
+<p>Therefore the <strong>payment identity</strong> is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+t(v)=v q(v)-\int_{\underline v}^{v}q(z)\,dz-U(\underline v).
+\]</div>
+<p>For two mechanisms with the same <span class="math-inline">\(q(v)\)</span> and <span class="math-inline">\(U(\underline v)\)</span>, the right-hand side agrees at every $v$; integrating over $F$ yields identical expected revenue. A convenient sufficient condition is allocation to the highest type with no transfers to the lowest type and a common reservation normalization. If agents differ systematically, the symmetry shortcut and efficient-allocation comparison must be redone.</p>
+<h2 id="3-worked-example-a-uniform-auction-with-three-bidders">3. Worked example A: uniform auction with three bidders</h2>
+<p>Let <span class="math-inline">\(n=3\)</span> and <span class="math-inline">\(v_i\sim U[0,1]\)</span> independently. Under a truthful second-price auction, a bidder of type $v$ wins precisely when both opponents have values below $v$. Thus <span class="math-inline">\(q(v)=v^2\)</span>. With <span class="math-inline">\(U(0)=0\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(v)=\int_0^v z^2dz=\frac{v^3}{3},\qquad
+t(v)=v^3-\frac{v^3}{3}=\frac{2v^3}{3}.
+\]</div>
+<p>Conditional on winning, its expected transfer is <span class="math-inline">\(t(v)/q(v)=2v/3\)</span> when <span class="math-inline">\(v&gt;0\)</span>: the expected second-highest value conditional on this bidder being highest. In a symmetric first-price auction, the bid function <span class="math-inline">\(b(v)=2v/3\)</span>. A bidder who bids $b$ corresponding to type report $r$ has chance <span class="math-inline">\(r^2\)</span> of winning; expected profit <span class="math-inline">\(r^2(v-2r/3)\)</span> is maximized by <span class="math-inline">\(r=v\)</span> for interior values. Hence first-price expected transfer is also <span class="math-inline">\(q(v)b(v)=2v^3/3\)</span>.</p>
+<p>To obtain the seller’s expected revenue, integrate over bidder types and sum:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[R]=3\int_0^1\frac{2v^3}{3}dv=\frac12.
+\]</div>
+<p>Equivalently, in a second-price auction expected revenue is the expectation of the second order statistic, <span class="math-inline">\((n-1)/(n+1)=2/4=1/2\)</span>. In any <em>particular</em> realization such as values <span class="math-inline">\((.9,.6,.2)\)</span>, second-price pays <span class="math-inline">\(.6\)</span>, while first-price equilibrium bidding by the winner pays <span class="math-inline">\(.6\)</span> coincidentally; for <span class="math-inline">\((.9,.8,.2)\)</span>, second-price pays <span class="math-inline">\(.8\)</span> while first-price pays <span class="math-inline">\(.6\)</span>. Equality is over the entire value distribution, not over either example.</p>
+<h2 id="4-worked-example-b-a-common-reserve-and-why-normalization-matters">4. Worked example B: a common reserve, and why normalization matters</h2>
+<p>With two independent uniform <span class="math-inline">\([0,1]\)</span> bidders and reserve <span class="math-inline">\(r=1/2\)</span>, the reserve-price <strong>second-price</strong> auction charges $r$ when exactly one bid clears it and the minimum bid when both clear. The probability exactly one clears is <span class="math-inline">\(2r(1-r)=1/2\)</span>, contributing expected revenue <span class="math-inline">\(r/2=1/4\)</span>. When both clear, the unconditional expectation of their minimum over the event is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+2\int_{1/2}^{1}t(1-t)\,dt=\frac16.
+\]</div>
+<p>Total expected revenue is <span class="math-inline">\(1/4+1/6=5/12\approx.4167\)</span>, greater than the no-reserve revenue <span class="math-inline">\(1/3\)</span>. A first-price auction with <strong>the same reserve-induced allocation rule</strong> and correct boundary utility can match this expected revenue in its symmetric equilibrium. But pairing a no-reserve first-price auction with a reserve-price second-price auction does not meet the same-allocation condition. Nor can one retain the no-reserve bid <span class="math-inline">\(b(v)=v/2\)</span> after changing the reserve; its equilibrium changes.</p>
+<p>For any two mechanisms with a payment normalization difference <span class="math-inline">\(U_A(\underline v)-U_B(\underline v)=\Delta\)</span>, their expected transfers differ by <span class="math-inline">\(-\Delta\)</span> even if allocation probabilities agree. A bidder-specific entry subsidy is the simplest counterexample: the object is assigned identically but the seller’s net receipts differ by the subsidy.</p>
+<h2 id="5-who-bears-risk-and-how-assumptions-can-fail">5. Who bears risk, and how assumptions can fail</h2>
+<p>Risk-neutral bidders compare expected <em>money</em> payoffs. If bidders are risk-averse, first-price auctions shift some payoff variation from whether and how much one pays to the bid/conditional payoff trade-off; standard rankings may differ. When values are affiliated or interdependent, observing that one’s bid wins is informative about the object’s value—see <a href="/concepts/winners-curse/">winner’s curse</a>, <a href="/concepts/affiliated-signals/">affiliated signals</a>, and <a href="/concepts/linkage-principle/">linkage principle</a>. Auction formats reveal different information, and their revenue may no longer coincide.</p>
+<p>Reserve prices, entry costs, budget constraints, bidder asymmetry, risk of default, affiliated participation and corruption can break the textbook conditions. Even in private-value settings, one must distinguish <strong>expected seller proceeds before auction costs</strong> from net public welfare: a high payment is a transfer and does not automatically represent greater allocative efficiency. A revenue-equivalent auction can generate radically different surplus dispersion or strategic complexity.</p>
+<h2 id="6-empirical-use-and-inference">6. Empirical use and inference</h2>
+<p>An empirical test cannot establish revenue equivalence by comparing average observed auction prices in two markets: auction choice, reserves, item quality, participants and competition are typically endogenous. One needs credible randomization across formats or a structural model of bidder values, entry, risk and information, plus checks that equilibrium bidding predictions fit. Revenue equivalence is useful as a baseline <em>null</em>, not a policy guarantee. For public assets, one should separately measure award completion, subsequent performance, bidder concentration, participation, and litigation.</p>
+<p>Another issue is that the payment identity describes <strong>interim expected transfers</strong>. The auctioneer may collect different realized revenues even when interim identities agree. The envelope derivation cannot by itself assert equality of revenue distributions, second moments or tail risk.</p>
+<h3 id="technical-extension-the-envelope-theorem-is-not-a-revenue-distribution-theorem">Technical extension: the envelope theorem is not a revenue-distribution theorem</h3>
+<p>The identity can be understood by comparing two nearby types. The high type <span class="math-inline">\(v+\delta\)</span> can mimic type $v$ and the lower type can mimic the higher. These two incentive comparisons bound the high type’s extra utility between <span class="math-inline">\(\delta q(v)\)</span> and <span class="math-inline">\(\delta q(v+\delta)\)</span>. Dividing by <span class="math-inline">\(\delta\)</span> and shrinking the interval yields <span class="math-inline">\(U&#x27;(v)=q(v)\)</span> when allocation is sufficiently regular. Note what is <em>not</em> held fixed: the <strong>realized transfer</strong> upon winning is different in the two formats. The envelope only recovers <em>interim expectations</em>, after integrating over opponents’ types.</p>
+<p>The private-value condition is also essential to the simple utility representation. When value depends on rivals’ unobserved signals, a bidder’s utility for an allocation rule may vary with the conditional distribution of those signals. A direct private-value envelope cannot simply be copied into an interdependent-value model. Likewise, if preferences are nonlinear in money, one cannot infer payment uniqueness by rearranging <span class="math-inline">\(U(v)=vq(v)-t(v)\)</span>, because that quasilinear identity no longer describes utility. These distinctions matter when applying revenue equivalence in auctions with financing constraints, environmental liabilities or royalty terms.</p>
+<h2 id="7-exercises-and-solutions">7. Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> For $n$ independent uniform <span class="math-inline">\([0,1]\)</span> bidders, derive the interim payment rule for an efficient mechanism with zero lowest-type utility. <strong>Solution:</strong> <span class="math-inline">\(q(v)=v^{n-1}\)</span>, <span class="math-inline">\(U(v)=v^n/n\)</span>, so <span class="math-inline">\(t(v)=(n-1)v^n/n\)</span>. Divide by <span class="math-inline">\(q(v)\)</span> for first-price equilibrium bid <span class="math-inline">\(b(v)=(n-1)v/n\)</span>. Summing expected transfers gives <span class="math-inline">\(n(n-1)/n\int_0^1v^n\,dv=(n-1)/(n+1)\)</span>.</p>
+<p><strong>Exercise 2.</strong> Two mechanisms have <span class="math-inline">\(q_A(v)=q_B(v)=v\)</span>, but <span class="math-inline">\(U_A(0)=0\)</span> and <span class="math-inline">\(U_B(0)=.2\)</span>. How do payments compare? <strong>Solution:</strong> <span class="math-inline">\(t_A(v)=v^2/2\)</span> and <span class="math-inline">\(t_B(v)=v^2/2-.2\)</span>. Hence B’s expected seller revenue is <span class="math-inline">\(.2\)</span> lower per bidder; the lowest-type normalization is essential.</p>
+<p><strong>Exercise 3.</strong> A winner pays <span class="math-inline">\(.8\)</span> in a second-price auction and <span class="math-inline">\(.6\)</span> in a first-price auction. Is that inconsistent with revenue equivalence? <strong>Solution:</strong> no; it is a single realization, whereas the theorem compares expectation over all bidder values and equilibrium bidding.</p>
+<h2 id="8-source-trail-and-provisional-status">8. Source trail and provisional status</h2>
+<ul>
+<li><a href="https://doi.org/10.1111/j.1540-6261.1961.tb02789.x" target="_blank" rel="noopener noreferrer">Vickrey (1961)</a>: original auction-theory groundwork, publisher record inspected.</li>
+<li><a href="https://doi.org/10.1287/moor.6.1.58" target="_blank" rel="noopener noreferrer">Myerson (1981)</a>: direct mechanism incentive/payment methods, publisher record inspected.</li>
+<li><a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/1982/a-theory-of-auctions-and-competitive-bidding/" target="_blank" rel="noopener noreferrer">Milgrom and Weber (1982)</a>: information structures in affiliated-value auctions, distinct from this benchmark.</li>
+</ul>
+<p>The uniform models and reserve calculation are synthetic instructional examples; economic conditions have not been calibrated to live auctions. Links and arithmetic are subject to checks, but theorem-generalization and source-claim comparison still require expert review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/revelation-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>Revelation principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bayesian-nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Bayesian Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/common-value-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Common-value auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/vcg-mechanism/"><span class="related-tag">RELATED CONCEPT</span><strong>VCG mechanism</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2007/"><span class="related-tag">NOBEL YEAR · 2007</span><strong>Mechanism design theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-theorem-not-the-slogan" class="toc-level-2">1. The theorem, not the slogan</a><a href="#2-setup-and-interim-expected-utility" class="toc-level-2">2. Setup and interim expected utility</a><a href="#3-worked-example-a-uniform-auction-with-three-bidders" class="toc-level-2">3. Worked example A: uniform auction with three bidders</a><a href="#4-worked-example-b-a-common-reserve-and-why-normalization-matters" class="toc-level-2">4. Worked example B: a common reserve, and why normalization matters</a><a href="#5-who-bears-risk-and-how-assumptions-can-fail" class="toc-level-2">5. Who bears risk, and how assumptions can fail</a><a href="#6-empirical-use-and-inference" class="toc-level-2">6. Empirical use and inference</a><a href="#technical-extension-the-envelope-theorem-is-not-a-revenue-distribution-theorem" class="toc-level-3">Technical extension: the envelope theorem is not a revenue-distribution theorem</a><a href="#7-exercises-and-solutions" class="toc-level-2">7. Exercises and solutions</a><a href="#8-source-trail-and-provisional-status" class="toc-level-2">8. Source trail and provisional status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

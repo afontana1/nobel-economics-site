@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="What is an event study? An event study indexes outcomes relative to the timing of a policy, birth, job loss, merger or treatment event. The phrase covers…">
+  <title>Event studies | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/difference-in-differences/">Difference-in-differences</a><a class="sidebar-related" href="/concepts/treatment-effect-heterogeneity/">Treatment-effect heterogeneity</a><a class="sidebar-related" href="/concepts/child-penalty/">Child penalties</a><a class="sidebar-related" href="/concepts/cohort-pseudo-panel/">Cohort pseudo-panels</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a><a class="sidebar-related" href="/years/2019/">2019 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Event studies</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Event studies: causal effects before and after treatment</h1><p class="article-deck">What is an event study? An event study indexes outcomes relative to the timing of a policy, birth, job loss, merger or treatment event. The phrase covers…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-potential-outcomes-with-staggered-adoption">1. Potential outcomes with staggered adoption</a><a href="#2-the-simple-two-period-logic">2. The simple two-period logic</a><a href="#3-why-conventional-two-way-fixed-effect-coefficients-can-mislead">3. Why conventional two-way fixed-effect coefficients can mislead</a><a href="#4-what-pretrends-can-and-cannot-tell-us">4. What pretrends can and cannot tell us</a><a href="#5-inference-and-responsible-presentation">5. Inference and responsible presentation</a><a href="#further-identification-details-risk-sets-and-anticipation">Further identification details: risk sets and anticipation</a><a href="#research-map-applicability-and-limitations">Research map, applicability and limitations</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>What is an event study?</strong> An event study indexes outcomes relative to the timing of a policy, birth, job loss, merger or treatment event. The phrase covers descriptive plots, financial-market announcement studies, and panel difference-in-differences designs. This article studies the <strong>causal panel</strong> use: estimating how treatment effects evolve over time while testing whether comparison groups plausibly represent untreated trends. A plotted coefficient at event time $k$ is not automatically causal, and an insignificant pretreatment coefficient does not demonstrate parallel trends.</p>
+<h2 id="1-potential-outcomes-with-staggered-adoption">1. Potential outcomes with staggered adoption</h2>
+<p>For unit $i$ and calendar period $t$, define first-treatment date <span class="math-inline">\(G_i\)</span>, with <span class="math-inline">\(G_i=\infty\)</span> for never-treated units, and event time <span class="math-inline">\(k=t-G_i\)</span>. Let <span class="math-inline">\(Y_{it}(0)\)</span> denote the outcome had unit $i$ not yet been treated; let <span class="math-inline">\(Y_{it}(g)\)</span> represent the outcome under treatment beginning at $g$. A natural estimand is the group-time average treatment effect:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATT(g,t)=E[Y_{it}(g)-Y_{it}(0)\mid G_i=g],\qquad t\geq g.
+\]</div>
+<p>Dynamic effects aggregate <span class="math-inline">\(ATT(g,g+k)\)</span> across groups eligible at event time $k$, with explicit <strong>nonnegative weights</strong> that identify which cohorts are included. If the treatment is irreversible, unexposed comparison units at time $t$ are those never treated or not yet treated. It is improper to treat early adopters as untreated comparisons for late adopters once early adopters have already received the program.</p>
+<h2 id="2-the-simple-two-period-logic">2. The simple two-period logic</h2>
+<p>Take a cohort <span class="math-inline">\(G=g\)</span> and a comparison group $C$ not yet exposed in periods <span class="math-inline">\(g-1\)</span> and $t$. Under consistency, no anticipatory effect at <span class="math-inline">\(g-1\)</span>, no uncontrolled spillovers and conditional or unconditional <strong>parallel trends</strong>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y_t(0)-Y_{g-1}(0)\mid G=g]
+=E[Y_t(0)-Y_{g-1}(0)\mid C],
+\]</div>
+<p>we obtain a cohort-specific estimator:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATT(g,t)=\{E[Y_t-Y_{g-1}\mid G=g]\}
+-\{E[Y_t-Y_{g-1}\mid C]\}.
+\]</div>
+<p>This is a difference-in-differences estimate repeated for each cohort and event horizon. If comparison composition changes, baseline-weighting and missing-data assumptions matter. If people anticipate policy and change behavior before formal implementation, the putatively pre-event observations are already treated in an economic sense. Announced eligibility and actual implementation require distinct event definitions.</p>
+<h2 id="3-why-conventional-two-way-fixed-effect-coefficients-can-mislead">3. Why conventional two-way fixed-effect coefficients can mislead</h2>
+<p>A frequently estimated regression is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y_{it}=\alpha_i+\lambda_t+\sum_{k\ne -1}\beta_k1\{t-G_i=k\}+\varepsilon_{it}.
+\]</div>
+<p>With staggered adoption and heterogeneous effects, the <span class="math-inline">\(\beta_k\)</span> need not equal a clean average of the causal <span class="math-inline">\(ATT(g,g+k)\)</span>. Regression residualization may compare already-treated cohorts against differently treated cohorts. The resulting weights can be unintuitive or even negative, making an apparent lead coefficient nonzero despite no anticipation in any cohort. It is wrong to say that including unit and calendar-time fixed effects alone resolves this problem. Modern approaches instead estimate cohort-time effects using appropriate never-/not-yet-treated controls, or impute untreated potential outcomes from observations untreated at each period, then transparently aggregate.</p>
+<p><strong>Synthetic calculation.</strong> Cohort A adopts in year 3. Between years 2 and 4 its outcome goes from 20 to 32; a cohort that remains untreated over the window goes from 18 to 24. The two-period effect for A at year 4 is <span class="math-inline">\((32-20)-(24-18)=6\)</span>. If a second cohort’s comparable effect is 2 and both cohorts have equal eligible populations, their event-horizon average is <span class="math-inline">\((6+2)/2=4\)</span>. An analyst who puts 80% weight on A instead reports <span class="math-inline">\(.8(6)+.2(2)=5.2\)</span>—a legitimate <em>different estimand</em> if those are declared population weights, not a universal treatment effect.</p>
+<h2 id="4-what-pretrends-can-and-cannot-tell-us">4. What pretrends can and cannot tell us</h2>
+<p>Event-time leads visualize outcome movements before treatment. A large systematic pretrend challenges the credibility of extrapolating control trends into the post-treatment period. Yet small pre-period samples can have low power, and conditioning on a successful pretrend test can itself distort inference. An absent pretrend does not establish the unobserved parallel-trends condition after treatment; differential shocks may begin with the event. Report individual leads, joint tests when useful, confidence bands, and the substantive size of plausible trend violations. Avoid interpreting noisy preperiod coefficients as evidence that effects start several years before an event without an actual anticipation mechanism.</p>
+<p><strong>Counterexample.</strong> A region adopts a worker-retraining program after its factories announce closures. Employment declines in anticipation. The measured event date is the program’s legal start, but part of the employment effect is driven by layoffs scheduled before that date; neither a leads plot nor a regression coefficient isolates the program without accounting for the simultaneous shock. Similarly, treatment may be timed in response to local outcomes; absorbing year effects does not make timing as-if random.</p>
+<h2 id="5-inference-and-responsible-presentation">5. Inference and responsible presentation</h2>
+<p>Treatment timing may cluster at states or hospitals, while outcomes are measured on individuals. Sampling thousands of people from only a handful of policy jurisdictions does not yield thousands of independent assignment units. Standard errors typically need clustering at the assignment level, with small-cluster inference or design-based alternatives when few groups exist. Event-time cells near the extremes may contain only early or late adopters. Plot the number and composition of contributing cohorts, use consistent baseline periods, explain never- versus not-yet-treated controls, and distinguish a balanced event horizon from one whose composition changes over time.</p>
+<p><strong>Worked assessment.</strong> (1) Two group-time effects are <span class="math-inline">\(-4\)</span> and <span class="math-inline">\(-10\)</span>, with 25 and 75 eligible treated units. The population-weighted horizon effect is <span class="math-inline">\((25(-4)+75(-10))/100=-8.5\)</span>. (2) If the control group becomes treated in the comparison period, the simple two-period formula is no longer an untreated counterfactual. (3) If a pre-event placebo estimate is .2 with standard error 2, failure to reject zero does <em>not</em> bound potential violations to .2; uncertainty is substantial. (4) Explain why average event-time estimates need their weights and risk sets disclosed rather than only their curves.</p>
+<h2 id="further-identification-details-risk-sets-and-anticipation">Further identification details: risk sets and anticipation</h2>
+<p>A group-time estimator can use the same never-treated cohort repeatedly, but the cohorts contributing to a horizon must be eligible to be observed at that horizon. For example, a cohort treated just before the panel ends cannot contribute to a five-year-later effect. Dropping it changes composition. Weighting group effects by fixed baseline cohort size rather than by the observed current sample can prevent attrition from silently changing the policy target, provided sample inclusion is well measured. If individuals move between regions after adoption, location-based exposure and longitudinal individual exposure may diverge.</p>
+<p>A careful sensitivity report asks how large a nonparallel post-period trend would be necessary to remove the estimated effect, not merely whether leads reject zero. Calendar-time controls address shocks shared by units; they cannot remove a shock that coincides with treatment for exactly the adopting cohort. Changing the event definition from announcement to implementation may change both the preperiod and the causal question. State whether the effect includes policy anticipation or only post-implementation exposure.</p>
+<h2 id="research-map-applicability-and-limitations">Research map, applicability and limitations</h2>
+<p>Callaway and Sant’Anna (2021) formalize staggered group-time effects: <a href="https://doi.org/10.1016/j.jeconom.2020.12.001" target="_blank" rel="noopener noreferrer">journal record</a>. Borusyak, Jaravel and Spiess (2024) develop efficient imputation-based event-study estimators: <a href="https://doi.org/10.1093/restud/rdae007" target="_blank" rel="noopener noreferrer">journal record</a>. Neither paper is reproduced empirically here; the adoption dates, outcomes and weights above are <strong>synthetic</strong>. Verify precise inference assumptions and software implementations against the original articles before scholarly use. Financial-market event studies also require separate return-generating-model assumptions and should not be conflated with this panel-policy design.</p>
+<p><strong>Related:</strong> <a href="/concepts/difference-in-differences/">Difference-in-differences</a> · <a href="/concepts/treatment-effect-heterogeneity/">Treatment-effect heterogeneity</a> · <a href="/concepts/child-penalty/">Child penalties</a> · <a href="/concepts/cohort-pseudo-panel/">Cohort pseudo-panel</a> · <a href="/years/2021/">2021 Nobel chapter</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/difference-in-differences/"><span class="related-tag">RELATED CONCEPT</span><strong>Difference-in-differences</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/treatment-effect-heterogeneity/"><span class="related-tag">RELATED CONCEPT</span><strong>Treatment-effect heterogeneity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/child-penalty/"><span class="related-tag">RELATED CONCEPT</span><strong>Child penalties</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cohort-pseudo-panel/"><span class="related-tag">RELATED CONCEPT</span><strong>Cohort pseudo-panels</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2019/"><span class="related-tag">NOBEL YEAR · 2019</span><strong>Experimental approaches to alleviating global poverty</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-potential-outcomes-with-staggered-adoption" class="toc-level-2">1. Potential outcomes with staggered adoption</a><a href="#2-the-simple-two-period-logic" class="toc-level-2">2. The simple two-period logic</a><a href="#3-why-conventional-two-way-fixed-effect-coefficients-can-mislead" class="toc-level-2">3. Why conventional two-way fixed-effect coefficients can mislead</a><a href="#4-what-pretrends-can-and-cannot-tell-us" class="toc-level-2">4. What pretrends can and cannot tell us</a><a href="#5-inference-and-responsible-presentation" class="toc-level-2">5. Inference and responsible presentation</a><a href="#further-identification-details-risk-sets-and-anticipation" class="toc-level-2">Further identification details: risk sets and anticipation</a><a href="#research-map-applicability-and-limitations" class="toc-level-2">Research map, applicability and limitations</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

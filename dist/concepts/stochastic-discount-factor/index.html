@@ -1,0 +1,154 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition and scope. A stochastic discount factor (SDF), or pricing kernel, is a random variable m{t+1} that values a payoff X{t+1} through…">
+  <title>Stochastic discount factors | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/state-price-density/">State prices, Arrow securities and the construction of pricing kernels</a><a class="sidebar-related" href="/concepts/generalized-method-of-moments/">Generalized method of moments</a><a class="sidebar-related" href="/concepts/no-arbitrage/">No-arbitrage pricing</a><a class="sidebar-related" href="/concepts/risk-neutral-pricing/">Risk-neutral valuation</a><a class="sidebar-related" href="/concepts/present-value-asset-pricing/">Present-value asset pricing</a><a class="sidebar-related" href="/years/1997/">1997 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Stochastic discount factors</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Stochastic discount factors: intertemporal marginal rates of substitution and priced risk</h1><p class="article-deck">Definition and scope. A stochastic discount factor (SDF), or pricing kernel, is a random variable m{t+1} that values a payoff X{t+1} through…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derive-the-consumption-based-kernel">1. Derive the consumption-based kernel</a><a href="#2-a-fully-specified-two-state-market">2. A fully specified two-state market</a><a href="#3-restrictions-from-return-data">3. Restrictions from return data</a><a href="#4-a-second-example-what-risk-neutral-probabilities-change">4. A second example: what risk-neutral probabilities change</a><a href="#5-model-checking-empirical-evidence-and-failures">5. Model checking, empirical evidence and failures</a><a href="#6-solved-assessment-and-counterexample">6. Solved assessment and counterexample</a><a href="#additional-distinction-conditional-versus-unconditional-restrictions">Additional distinction: conditional versus unconditional restrictions</a><a href="#7-research-lineage-provenance-and-further-reading">7. Research lineage, provenance and further reading</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition and scope.</strong> A stochastic discount factor (SDF), or pricing kernel, is a random variable <span class="math-inline">\(m_{t+1}\)</span> that values a payoff <span class="math-inline">\(X_{t+1}\)</span> through <span class="math-inline">\(P_t=E_t[m_{t+1}X_{t+1}]\)</span>, using an expectation conditional on information at the pricing date. An SDF is not necessarily a single investor’s actual consumption-growth ratio, an observed discount rate, or a probability distribution. In complete frictionless markets with strictly positive state prices a strictly positive kernel exists. In incomplete markets many kernels can price the traded payoffs, and an arbitrary fitted kernel may not be positive.</p>
+<h2 id="1-derive-the-consumption-based-kernel">1. Derive the consumption-based kernel</h2>
+<p>Consider an investor choosing today’s consumption <span class="math-inline">\(c_t\)</span> and tomorrow’s state-dependent consumption. Preferences are <span class="math-inline">\(u(c_t)+\beta E_t[u(c_{t+1})]\)</span> with differentiable, increasing, concave utility. Buying one extra unit of an asset at cost <span class="math-inline">\(P_t\)</span> reduces <span class="math-inline">\(c_t\)</span> by <span class="math-inline">\(P_t\)</span> but adds its state-contingent payoff <span class="math-inline">\(X_{t+1}\)</span>. The first-order condition for an interior optimal holding is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+-P_t u&#x27;(c_t)+\beta E_t[u&#x27;(c_{t+1})X_{t+1}]=0.
+\]</div>
+<p>Rearranging gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_t=E_t[m_{t+1}X_{t+1}],\qquad m_{t+1}=\beta\frac{u&#x27;(c_{t+1})}{u&#x27;(c_t)}.
+\]</div>
+<p>For CRRA utility, <span class="math-inline">\(u&#x27;(c)=c^{-\gamma}\)</span>, hence <span class="math-inline">\(m=\beta(c_{t+1}/c_t)^{-\gamma}\)</span>. High marginal utility in bad consumption states means those payoffs receive greater prices. This Euler-equation interpretation requires a marginal investor, appropriate trading and interiority assumptions; it need not describe every household, and market segmentation or constraints can break the representative-agent interpretation. This is the economic rather than merely algebraic route to the kernel.</p>
+<p>For a traded asset with gross return <span class="math-inline">\(R_{t+1}=X_{t+1}/P_t\)</span>, dividing the pricing equation by its price yields the central testable moment:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+1=E_t[m_{t+1}R_{t+1}].
+\]</div>
+<p>A risk-free gross return <span class="math-inline">\(R_f\)</span> satisfies <span class="math-inline">\(R_f E_t[m]=1\)</span>, so the mean kernel is <span class="math-inline">\(1/R_f\)</span>. Subtract <span class="math-inline">\(E[m]E[R]\)</span> from the risky-return equation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[R]-R_f=-R_f\operatorname{Cov}_t(m,R).
+\]</div>
+<p>The expected premium is positive when the asset pays relatively poorly in states of high marginal utility (negative covariance). The result is about covariance with the <em>pricing kernel</em>, not necessarily covariance with aggregate consumption in every practical model.</p>
+<h2 id="2-a-fully-specified-two-state-market">2. A fully specified two-state market</h2>
+<p>A stock costs 100 and pays 120 in an up state or 90 in a down state one period later; a risk-free investment grows by <span class="math-inline">\(R_f=1.05\)</span>. The physical probabilities are <span class="math-inline">\(0.6\)</span> and <span class="math-inline">\(0.4\)</span>. For this teaching market, no-arbitrage state prices are each <span class="math-inline">\(0.5/1.05=0.476190476\)</span>; the derivation appears in <a href="/concepts/state-price-density/">state prices</a>. Converting state prices into an SDF divides each state price by its physical probability:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+m_u=\frac{0.476190476}{0.6}\approx0.793651,\qquad m_d=\frac{0.476190476}{0.4}\approx1.190476.
+\]</div>
+<p>Then <span class="math-inline">\(E[m]=0.6(0.793651)+0.4(1.190476)=0.952381\)</span> and <span class="math-inline">\(E[mS_1]=100\)</span>. The stock’s gross return is 1.2 or 0.9, with <span class="math-inline">\(E[R]=1.08\)</span>; the premium of three percentage points is compensated by <span class="math-inline">\(\operatorname{Cov}(m,R)=1-E[m]E[R]\approx-0.028571\)</span>. The SDF is larger in the down state, consistent with the intuition that insurance against bad outcomes is valuable. All figures are synthetic, not estimates of an actual traded market.</p>
+<h2 id="3-restrictions-from-return-data">3. Restrictions from return data</h2>
+<p>Apply Cauchy–Schwarz to the covariance identity. Writing <span class="math-inline">\(\sigma\)</span> for standard deviation, the magnitude of a risk premium is bounded by <span class="math-inline">\(R_f\sigma(m)\sigma(R)\)</span>, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\sigma(m)}{E[m]}\geq\frac{|E[R]-R_f|}{\sigma(R)}.
+\]</div>
+<p>This Hansen–Jagannathan-style lower bound says that the market Sharpe ratio limits how <em>smooth</em> an admissible kernel can be. In our two-state market <span class="math-inline">\(\sigma(R)=\sqrt{0.6(0.4)}(1.2-0.9)\approx0.14697\)</span>, giving a lower bound near <span class="math-inline">\(0.194404\)</span> on <span class="math-inline">\(\sigma(m)\)</span>, attained in this one-risky-asset two-state example. A candidate consumption model whose fitted SDF is too stable cannot price all the observed return premia. Estimating such bounds requires assumptions about sample moments, measurement errors and return availability; an algebraic lower bound is not a directly observed welfare loss.</p>
+<h2 id="4-a-second-example-what-risk-neutral-probabilities-change">4. A second example: what risk-neutral probabilities change</h2>
+<p>Suppose the same state prices hold but the physical up probability becomes 0.8 instead of 0.6. Risk-neutral up probability remains 0.5 under unchanged <em>security prices</em>, but <span class="math-inline">\(m_u=0.476190/0.8=0.595238\)</span> and <span class="math-inline">\(m_d=0.476190/0.2=2.380952\)</span>. This teaches a crucial distinction: risk-neutral probabilities incorporate pricing of risk and are not ordinary frequencies. The larger SDF in the now rarer down state compensates for its greater marginal price per physical occurrence. One must not estimate the risk premium by replacing physical probabilities with the risk-neutral ones.</p>
+<h2 id="5-model-checking-empirical-evidence-and-failures">5. Model checking, empirical evidence and failures</h2>
+<p>Testing a kernel requires a declared payoff universe and an information set. Its sample pricing errors <span class="math-inline">\(\widehat E[mR_i]-1\)</span> are joint moments, potentially estimated using <a href="/concepts/generalized-method-of-moments/">GMM</a>. Return series may have stale prices, survivorship selection, bid–ask bounce and time-varying risk exposures. Treating an estimated consumption series as the investor’s marginal utility adds aggregation and preference assumptions. An unsuccessful model can reflect wrong preferences, incomplete markets, changing opportunities, measurement error, or genuinely violated equilibrium conditions: the moments alone do not distinguish these mechanisms.</p>
+<p>The no-arbitrage theorem concerns existence of positive linear prices under particular finite-state regularity conditions; it does not claim the economic SDF must be the CRRA ratio, or that markets are efficient in Fama’s informational sense. When markets are incomplete, projecting a candidate kernel onto traded-payoff space can give the same asset prices as several economically different underlying kernels. Outside finite-state settings, admissibility, integrability and trading-strategy restrictions matter.</p>
+<h2 id="6-solved-assessment-and-counterexample">6. Solved assessment and counterexample</h2>
+<p><strong>Problem A.</strong> A risk-free gross return is 1.10. What is the conditional mean SDF? <strong>Solution:</strong> <span class="math-inline">\(E_t[m]=1/1.10=0.909091\)</span>. It is <em>not</em> necessarily the realized kernel in every state. A constant kernel could price the bond, but could fail to price risky assets with premia.</p>
+<p><strong>Problem B.</strong> In a two-state market <span class="math-inline">\(P(u)=P(d)=0.5\)</span>, state prices are 0.4 and 0.5, and the payoff is 20 in $u$, zero in $d$. <strong>Solution:</strong> <span class="math-inline">\(m=(0.8,1.0)\)</span> and price <span class="math-inline">\(0.4(20)=8\)</span>. The risk-free gross return is <span class="math-inline">\(1/(0.4+0.5)=1.111111\)</span>. The physical expected payoff is 10, so the expected gross return is <span class="math-inline">\(10/8=1.25\)</span>.</p>
+<p><strong>Failure case.</strong> A proposed fitted kernel that takes negative values may reproduce some moment equations but cannot be interpreted as a positive state-price density in a finite-state frictionless economy with freely traded Arrow payoffs. Conversely, positive kernels can differ on unspanned states, so passing a short list of tests cannot establish a unique household consumption mechanism.</p>
+<h2 id="additional-distinction-conditional-versus-unconditional-restrictions">Additional distinction: conditional versus unconditional restrictions</h2>
+<p>The pricing equation is conditional on the information set available at the trade date. Replacing <span class="math-inline">\(E_t[mR]=1\)</span> with <span class="math-inline">\(E[mR]=1\)</span> loses information: an unconditional test may fit in the aggregate while failing systematically after a recession indicator or a policy announcement. For an instrument <span class="math-inline">\(z_t\)</span> measurable at $t$, the conditional restriction implies <span class="math-inline">\(E[z_t(mR-1)]=0\)</span> when moments exist. This is how empirical models can generate multiple restrictions from the same return series. A researcher must choose instruments without searching over hundreds of indicators until an attractive specification appears. Overidentification checks may reject a proposed model but cannot prove an accepted SDF is uniquely correct.</p>
+<p>In the two-state example, the SDF standard deviation is <span class="math-inline">\(\sqrt{0.6(0.4)}(1.190476-0.793651)\approx0.194404\)</span>; dividing by mean <span class="math-inline">\(0.952381\)</span> yields a coefficient of variation of about <span class="math-inline">\(0.204124\)</span>. The stock’s Sharpe ratio is <span class="math-inline">\(0.03/0.146969\approx0.204124\)</span>, consistent with the bound. Equality comes from the particular two-state spanning structure; with more independent sources of risk, the SDF may vary in ways uncorrelated with the one observed return. That unpriced-direction variation is why a single observed return cannot reveal every state price or marginal utility component.</p>
+<h2 id="7-research-lineage-provenance-and-further-reading">7. Research lineage, provenance and further reading</h2>
+<p>The consumption Euler equation is associated with intertemporal choice and the modern asset-pricing work of Lucas; Harrison and Kreps (1979) develop rigorous no-arbitrage reasoning; Hansen and Jagannathan (1991) characterize return-implied restrictions on discount factors. These are distinct contributions. Primary publication records: <a href="https://doi.org/10.1016/0022-0531(79)90043-7" target="_blank" rel="noopener noreferrer">Harrison–Kreps (1979)</a>, <a href="https://doi.org/10.1086/261749" target="_blank" rel="noopener noreferrer">Hansen–Jagannathan (1991)</a>, and the <a href="/years/2013/">2013 Nobel research context</a>. Related concepts are <a href="/concepts/no-arbitrage/">no-arbitrage</a>, <a href="/concepts/state-price-density/">state-price density</a>, <a href="/concepts/risk-neutral-pricing/">risk-neutral pricing</a>, and <a href="/concepts/present-value-asset-pricing/">present-value pricing</a>.</p>
+<p><strong>Source-by-claim boundary:</strong> cited research establishes its own theorem or empirical question; the numerical states, probabilities and exercises here were designed for this article. No original-paper data are replicated. Mathematical illustrations are subject to the Version 3.8 calculation checks, not independent scholarly peer review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/state-price-density/"><span class="related-tag">RELATED CONCEPT</span><strong>State prices, Arrow securities and the construction of pricing kernels</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/generalized-method-of-moments/"><span class="related-tag">RELATED CONCEPT</span><strong>Generalized method of moments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/no-arbitrage/"><span class="related-tag">RELATED CONCEPT</span><strong>No-arbitrage pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/risk-neutral-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Risk-neutral valuation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1997/"><span class="related-tag">NOBEL YEAR · 1997</span><strong>Methods for determining derivatives values</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-derive-the-consumption-based-kernel" class="toc-level-2">1. Derive the consumption-based kernel</a><a href="#2-a-fully-specified-two-state-market" class="toc-level-2">2. A fully specified two-state market</a><a href="#3-restrictions-from-return-data" class="toc-level-2">3. Restrictions from return data</a><a href="#4-a-second-example-what-risk-neutral-probabilities-change" class="toc-level-2">4. A second example: what risk-neutral probabilities change</a><a href="#5-model-checking-empirical-evidence-and-failures" class="toc-level-2">5. Model checking, empirical evidence and failures</a><a href="#6-solved-assessment-and-counterexample" class="toc-level-2">6. Solved assessment and counterexample</a><a href="#additional-distinction-conditional-versus-unconditional-restrictions" class="toc-level-2">Additional distinction: conditional versus unconditional restrictions</a><a href="#7-research-lineage-provenance-and-further-reading" class="toc-level-2">7. Research lineage, provenance and further reading</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

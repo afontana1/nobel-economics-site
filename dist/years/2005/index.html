@@ -1,0 +1,502 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Strategic conflict, bargaining, and repeated interaction">
+  <title>2005 Nobel Economics | Conflict and cooperation through game theory</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/game-theory/">Game theory</a><a class="sidebar-related" href="/concepts/repeated-games/">Repeated games</a><a class="sidebar-related" href="/concepts/credible-commitment/">Credible commitment</a><a class="sidebar-related" href="/concepts/focal-points/">Focal points</a><a class="sidebar-related" href="/concepts/common-knowledge/">Common knowledge</a><a class="sidebar-related" href="/concepts/correlated-equilibrium/">Correlated equilibrium</a><a class="sidebar-related" href="/concepts/equilibrium-selection/">Equilibrium selection</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>2005</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 2005</div><h1>Conflict and cooperation through game theory</h1><p class="article-deck">Strategic conflict, bargaining, and repeated interaction</p><p class="article-authors">Robert J. Aumann · Thomas C. Schelling</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 37 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-starting-puzzle">1. The starting puzzle</a><a href="#2-aumann-why-the-future-can-enforce-todays-cooperation">2. Aumann: why the future can enforce today&#39;s cooperation</a><a href="#3-why-cooperation-is-not-always-socially-good">3. Why cooperation is not always socially good</a><a href="#4-schelling-commitment-credibility-and-focal-points">4. Schelling: commitment, credibility and focal points</a><a href="#5-how-the-two-contributions-fit-together">5. How the two contributions fit together</a><a href="#6-applications-successors-and-limitations">6. Applications, successors and limitations</a><a href="#7-exercises-and-answers">7. Exercises and answers</a><a href="#8-original-research-and-reading-links">8. Original research and reading links</a><a href="#9-advanced-research-module-from-one-shot-strategy-to-durable-institutions">9. Advanced research module: from one-shot strategy to durable institutions</a><a href="#10-aumann-the-formal-architecture-of-repeated-interaction">10. Aumann: the formal architecture of repeated interaction</a><a href="#11-aumann-knowledge-beliefs-and-coordination">11. Aumann: knowledge, beliefs and coordination</a><a href="#12-schelling-commitment-bargaining-and-focal-coordination">12. Schelling: commitment, bargaining and focal coordination</a><a href="#13-schelling-micromotives-segregation-and-tipping">13. Schelling: micromotives, segregation and tipping</a><a href="#14-putting-aumann-and-schelling-together">14. Putting Aumann and Schelling together</a><a href="#15-experimental-and-empirical-tests-of-strategic-interaction">15. Experimental and empirical tests of strategic interaction</a><a href="#16-extended-solved-problem-set">16. Extended solved problem set</a><a href="#17-source-guide-applications-and-unresolved-questions">17. Source guide, applications and unresolved questions</a><a href="#18-advanced-synthesis-which-institution-can-actually-sustain-cooperation">18. Advanced synthesis: which institution can actually sustain cooperation?</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Laureates:</strong> Robert J. Aumann and Thomas C. Schelling. <strong>Official prize motivation:</strong> “for having enhanced our understanding of conflict and cooperation through game-theory analysis.” <a href="https://www.kva.se/en/news/ekonomipriset-2005-2/" target="_blank" rel="noopener noreferrer">Royal Swedish Academy announcement</a> · <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/ceremony-speech/" target="_blank" rel="noopener noreferrer">Nobel presentation</a>.</p>
+<blockquote>
+<p><strong>In a sentence:</strong> A short-run conflict of interest need not make cooperation impossible; the horizon of interaction, credibility of commitments and shared expectations alter what strategic behavior can sustain.</p>
+</blockquote>
+<h2 id="1-the-starting-puzzle">1. The starting puzzle</h2>
+<p>Two countries may benefit from a trade agreement but each can gain by breaking it once. Two companies may prefer high prices but face incentives to undercut each other. Two drivers want to avoid crashing, but must coordinate on which side of the road to use. Sometimes behavior depends on past encounters, sometimes on promises, and sometimes on people recognizing the same salient choice. A single one-shot payoff matrix can miss these distinctions.</p>
+<p>The <a href="/years/1994/">1994 prize</a> studied strategic equilibrium; the 2005 prize asked how conflict and coordination work across time and institutional contexts. The scholars’ approaches differed: Aumann developed formal theory for extended relationships, while Schelling applied strategic reasoning to credible threats, bargaining, conflict and tacit coordination. The official <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/advanced-information/" target="_blank" rel="noopener noreferrer">advanced research background</a> distinguishes the two contributions.</p>
+<h2 id="2-aumann-why-the-future-can-enforce-todays-cooperation">2. Aumann: why the future can enforce today’s cooperation</h2>
+<p>Consider a two-player prisoner’s dilemma. Payoffs are illustrative utility numbers, with the row player’s payoff listed first:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Other cooperates</th>
+<th>Other defects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cooperate</strong></td>
+<td>(3,3)</td>
+<td>(0,5)</td>
+</tr>
+<tr>
+<td><strong>Defect</strong></td>
+<td>(5,0)</td>
+<td>(1,1)</td>
+</tr>
+</tbody>
+</table>
+<p>In the one-shot game, <strong>defect</strong> strictly dominates cooperation: if the other cooperates, defect yields 5 rather than 3; if the other defects, it yields 1 rather than 0. The unique pure Nash outcome is (defect, defect), even though both would prefer (cooperate, cooperate).</p>
+<p>Now suppose the interaction repeats indefinitely, both sides observe previous actions perfectly, each discounts future payoffs by <span class="math-inline">\(\delta\in(0,1)\)</span>, and each follows <strong>grim trigger</strong>: cooperate until someone defects; afterward defect forever. Cooperating every period yields:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V_C=R+\delta R+\delta^2R+\cdots=\frac{R}{1-\delta}.
+\]</div>
+<p>A one-time deviation while the other cooperates gives a high immediate payoff $T$, followed by the punishment payoff $P$ forever:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V_D=T+\frac{\delta P}{1-\delta}.
+\]</div>
+<p>Cooperation is sustainable against that one-shot deviation when:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{R}{1-\delta}\ge T+\frac{\delta P}{1-\delta}
+\quad\Longleftrightarrow\quad
+\delta\ge\frac{T-R}{T-P}.
+\]</div>
+<p><strong>Worked example:</strong> use <span class="math-inline">\(T=5\)</span>, <span class="math-inline">\(R=3\)</span>, <span class="math-inline">\(P=1\)</span>. Then:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\delta\ge\frac{5-3}{5-1}=\frac{2}{4}=0.5.
+\]</div>
+<p>If <span class="math-inline">\(\delta=0.75\)</span>, perpetual cooperation is worth <span class="math-inline">\(3/(1-.75)=12\)</span>, while a deviation is worth <span class="math-inline">\(5+.75/(1-.75)=8\)</span>. Cooperation can be supported. If <span class="math-inline">\(\delta=0.25\)</span>, the cooperative value is 4, whereas defection yields about 5.333; grim-trigger cooperation does not satisfy the incentive constraint. This is a <strong>teaching illustration of repeated-game incentives</strong>, not a forecast of a particular firm’s behavior. More forgiving punishments, finite horizons, imperfect monitoring and asymmetric players change the answer.</p>
+<p><strong>What Aumann enabled:</strong> formal analysis of how long-run relationships support mutually beneficial conduct even when individual one-shot incentives point elsewhere. The <a href="https://www.ma.huji.ac.il/raumann/pdf/Acceptable%20Points%20in%20General.pdf" target="_blank" rel="noopener noreferrer">1959 original paper on acceptable points</a> is available on the author’s institutional page. This illustrative prisoner’s-dilemma derivation should not be mistaken for a complete statement of Aumann’s theorems or the full folk theorem literature.</p>
+<h2 id="3-why-cooperation-is-not-always-socially-good">3. Why cooperation is not always socially good</h2>
+<p>Two firms repeating a pricing game might learn to maintain a collusive high-price outcome. That increases their profits while harming consumers. Aumann’s mathematics establishes what certain incentives can sustain; it does <strong>not</strong> say that cooperation is always ethical, lawful or efficient. Competition authorities care about precisely this distinction. Similarly, international promises can advance cooperation, but actual treaty compliance depends on measurement, enforcement and politics outside a simple model.</p>
+<h2 id="4-schelling-commitment-credibility-and-focal-points">4. Schelling: commitment, credibility and focal points</h2>
+<p>Schelling emphasized that <strong>strategic options have value through how they change others’ expectations</strong>. A threat matters only if following through would be credible under the circumstances. A party that cannot credibly commit may obtain a worse bargaining position, even if it has substantial resources. Making a commitment observable can influence the opponent’s incentives; making an irreversible promise can also create costly fragility. These are propositions about interdependent choices, not endorsements of real-world threats.</p>
+<p>A simple coordination game shows a different difficulty from the prisoner’s dilemma. Two organizations independently choose which of two data standards to adopt, A or B:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Other chooses A</th>
+<th>Other chooses B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Choose A</strong></td>
+<td>(4,4)</td>
+<td>(0,0)</td>
+</tr>
+<tr>
+<td><strong>Choose B</strong></td>
+<td>(0,0)</td>
+<td>(2,2)</td>
+</tr>
+</tbody>
+</table>
+<p>There are two pure Nash equilibria, (A,A) and (B,B). Even though (A,A) is payoff-dominant, neither side necessarily knows which standard the other will choose. A <a href="/concepts/focal-points/">focal point</a>—an established convention, salient label, or public announcement—can align beliefs without changing the material payoffs. It <strong>need not</strong> be Pareto-optimal, and salience is context-dependent.</p>
+<h3 id="worked-example-public-commitment-as-a-coordination-device">Worked example: public commitment as a coordination device</h3>
+<p>Suppose both firms publicly announce support for standard A and each believes with probability $p$ that the other will choose A. Under the table, expected payoff from choosing A is <span class="math-inline">\(4p\)</span>; expected payoff from B is <span class="math-inline">\(2(1-p)\)</span>. Choose A if:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+4p\ge2(1-p)\quad\Longleftrightarrow\quad p\ge\frac13.
+\]</div>
+<p>A credible public announcement that raises beliefs beyond one-third can move the firms toward A. If announcements are cheap and untrustworthy, they may not change $p$ at all. That distinction separates <strong>communication</strong> from <strong>credible commitment</strong>.</p>
+<p>Schelling’s <a href="https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=vo-RvgEACAAJ" target="_blank" rel="noopener noreferrer"><em>The Strategy of Conflict</em> (1960)</a> established his approach to bargaining, coordination and the mixture of common and opposed interests in strategic settings. The book listing is not a verified open-access full text.</p>
+<h2 id="5-how-the-two-contributions-fit-together">5. How the two contributions fit together</h2>
+<p>Aumann’s repeated-game analysis asks which actions remain stable after allowing the future to reward or punish. Schelling’s approach emphasizes how bargaining positions, observability, shared expectations and self-binding change the strategic environment. The connection is more than wordplay: stable cooperation needs both <strong>incentives over time</strong> and a <strong>shared understanding of what behavior counts as cooperation or deviation</strong>.</p>
+<p>For example, a community managing a fishery may use repeated encounters and social sanctions to deter overharvesting. But community rules also need clear boundaries, publicly recognized norms and meaningful monitoring. This leads to <a href="/years/2009/">Elinor Ostrom’s 2009 prize</a>. In a marketplace, sustaining collusive prices through repeated contacts raises the opposite welfare problem, connecting to <a href="/years/2014/">Tirole’s 2014 regulation research</a>.</p>
+<h2 id="6-applications-successors-and-limitations">6. Applications, successors and limitations</h2>
+<p><strong>Applications:</strong> bargaining and negotiation; price wars and repeated procurement; trade agreements; environmental cooperation; technical standards; arms-control diplomacy; long-term professional relationships. Formal game theory informs the analysis of these problems, but real adoption cannot be inferred from the model alone.</p>
+<p><strong>Research the work helped develop:</strong> repeated and stochastic games, imperfect public monitoring, reputation models, correlated and common-knowledge reasoning, experimental cooperation, institutional collective-action studies, and applied bargaining research.</p>
+<p><strong>Limitations:</strong> actors may be impatient, interactions may end unexpectedly, retaliation may be costly or legally prohibited, signals can be noisy, and people may coordinate on inefficient outcomes. There can be many equilibria; proving an equilibrium exists does not tell us which one a particular community will achieve. Cooperation between firms may be cartel behavior. The social value of the outcome requires an independent welfare judgment.</p>
+<h2 id="7-exercises-and-answers">7. Exercises and answers</h2>
+<ol>
+<li>For <span class="math-inline">\(T=8\)</span>, <span class="math-inline">\(R=5\)</span>, <span class="math-inline">\(P=2\)</span>, find the grim-trigger threshold. <strong>Answer:</strong> <span class="math-inline">\(\delta\ge(8-5)/(8-2)=0.5\)</span>.</li>
+<li>If the coordination game has belief <span class="math-inline">\(p=0.2\)</span>, which standard maximizes expected payoff? <strong>Answer:</strong> choose B, since A pays <span class="math-inline">\(0.8\)</span> and B pays <span class="math-inline">\(1.6\)</span>.</li>
+<li>Is a promise always credible if spoken publicly? <strong>Answer:</strong> no; credibility depends on the incentives and institutions affecting whether it will be kept.</li>
+</ol>
+<h2 id="8-original-research-and-reading-links">8. Original research and reading links</h2>
+<ol>
+<li><a href="https://www.kva.se/en/news/ekonomipriset-2005-2/" target="_blank" rel="noopener noreferrer">Academy: 2005 press release</a> — official attribution and context.</li>
+<li>Aumann (1959), <a href="https://www.ma.huji.ac.il/raumann/pdf/Acceptable%20Points%20in%20General.pdf" target="_blank" rel="noopener noreferrer"><em>Acceptable Points in General Cooperative n-Person Games</em></a> — author-hosted PDF; check usage rights before redistribution.</li>
+<li>Schelling (1960), <a href="https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=vo-RvgEACAAJ" target="_blank" rel="noopener noreferrer"><em>The Strategy of Conflict</em></a> — bibliographic record; access may be restricted.</li>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2005/ceremony-speech/" target="_blank" rel="noopener noreferrer">2005 Nobel award ceremony explanation</a> — accessible overview of the laureates’ contributions.</li>
+<li><a href="https://scholar.google.com/scholar?q=Aumann+Schelling+repeated+games+conflict+cooperation" target="_blank" rel="noopener noreferrer">Google Scholar search: Aumann Schelling repeated games</a> — scholarly discovery link.</li>
+</ol>
+<hr>
+<h2 id="9-advanced-research-module-from-one-shot-strategy-to-durable-institutions">9. Advanced research module: from one-shot strategy to durable institutions</h2>
+<p>The 2005 Nobel Prize united two unusually complementary research programs. Robert Aumann gave formal tools for understanding how relationships extending over time change strategic incentives, while Thomas Schelling investigated bargaining, credible commitments, tacit coordination, and the emergence of collective patterns from local decisions. This was not a shared discovery of a single “cooperation formula.” Aumann’s mathematics asks what behavior can be sustained under specified information and continuation incentives. Schelling’s strategic analysis asks what people communicate, believe, and credibly bind themselves to do. The <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/advanced-information/" target="_blank" rel="noopener noreferrer">Royal Swedish Academy’s prize explanation</a> and <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/ceremony-speech/" target="_blank" rel="noopener noreferrer">Nobel award speech</a> explicitly distinguish these contributions.</p>
+<p>A recurring difficulty is that the same game can have many equilibria, including collusion or social exclusion. An equilibrium is an incentive-consistent prediction conditional on its information and strategy assumptions, <strong>not</strong> a certificate of fairness or desirability. Both laureates opened up questions about when institutions align privately rational decisions with collective goals, but neither demonstrated that cooperation is always good or that every treaty or business relationship actually implements a repeated-game equilibrium.</p>
+<h2 id="10-aumann-the-formal-architecture-of-repeated-interaction">10. Aumann: the formal architecture of repeated interaction</h2>
+<h3 id="91-starting-from-a-stage-game">9.1 Starting from a stage game</h3>
+<p>A <em>stage game</em> specifies players, available actions and payoffs for a single encounter. In the prisoner’s dilemma, let $T$ be the payoff from defecting when the other cooperates, $R$ the payoff from mutual cooperation, $P$ from mutual defection and $S$ from being the lone cooperator, with:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+T&gt;R&gt;P&gt;S.
+\]</div>
+<p>For a common payoff example, take <span class="math-inline">\((T,R,P,S)=(5,3,1,0)\)</span>. Defection is strictly dominant in the one-shot game: a player does better defecting regardless of the other’s action. Yet the two players would jointly prefer mutual cooperation, which yields 3 each rather than 1 each. Repeating the interaction changes the comparison because actions affect future behavior.</p>
+<p>With common discount factor <span class="math-inline">\(\delta\in(0,1)\)</span>, constant annual payoff $x$ forever has present value:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V(x)=x+\delta x+\delta^2x+\cdots=\frac{x}{1-\delta}.
+\]</div>
+<p>The familiar <em>grim trigger</em> strategy begins with cooperation, continues cooperating while both sides have always cooperated, and permanently defects after any observed defection. This is a severe strategy but useful because continuation incentives have a closed form. Cooperating on the intended path yields <span class="math-inline">\(R/(1-\delta)\)</span>. Deviating once yields $T$ immediately and then $P$ forever, or <span class="math-inline">\(T+\delta P/(1-\delta)\)</span>. Cooperation is individually incentive-compatible when:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{R}{1-\delta}\ge T+\frac{\delta P}{1-\delta}
+\quad\Longleftrightarrow\quad
+\delta\ge\frac{T-R}{T-P}.
+\]</div>
+<p>With <span class="math-inline">\((5,3,1,0)\)</span>, the threshold is <span class="math-inline">\(\delta\ge(5-3)/(5-1)=1/2\)</span>. The intuition is not that the future is always worth waiting for. Rather, the discounted loss of future cooperation must offset today’s temptation. If players have different discount factors, each must individually satisfy an incentive constraint. If one player’s best deviation is larger, that player may be the binding constraint.</p>
+<h3 id="92-why-the-punishment-must-itself-be-credible">9.2 Why the punishment must itself be credible</h3>
+<p>An equilibrium analysis must check behavior after histories that were <em>not</em> supposed to occur. Under grim trigger, permanent mutual defection is a Nash equilibrium of the stage game. After a deviation, neither player gains by unilaterally cooperating while the other defects; therefore the specified punishment can be credible as a continuation strategy. This is the idea underlying <strong>subgame perfection</strong>, connected to <a href="/years/1994/">Selten’s 1994 prize</a>.</p>
+<p>Contrast a strategy threatening to play an action that gives the punisher <span class="math-inline">\(-10\)</span> every period although an alternative would yield <span class="math-inline">\(+1\)</span> no matter what the other does. Such a threat will normally fail the continuation rationality test, even if it would intimidate an opponent before the game starts. Aumann’s repeated-game analysis and Schelling’s emphasis on commitment are connected precisely by this question of whether promised future behavior will actually be in the actor’s interest.</p>
+<h3 id="93-finite-horizons-and-backward-induction">9.3 Finite horizons and backward induction</h3>
+<p>Now suppose the prisoner’s dilemma is played exactly twice, and everyone knows this. In the second period there is no future relationship, so defection is a dominant action. The first-period players anticipate this and have no second-period cooperation to lose. Therefore they defect in the first period as well. The same reasoning works backward for any commonly known finite number of periods, under the stage-game assumptions. This is the <strong>finite-horizon unraveling</strong> argument.</p>
+<p>It is not a theorem that real interactions with finite lives never cooperate. People may be uncertain when a relationship ends, care directly about others, have incomplete information about preferences, value reputation outside the modeled relationship, or face contracts and sanctions. Those features alter the game. The difference between a clean theoretical prediction and observed sustained cooperation is often a research opportunity, not a refutation by anecdote.</p>
+<h3 id="94-the-folk-theorem-much-is-possible-little-is-selected">9.4 The folk theorem: much is possible, little is selected</h3>
+<p>The <em>folk theorem</em> is a family of results. Broadly, sufficiently patient players in repeated games can sustain a large set of feasible, individually rational payoffs under appropriate strategies and monitoring. A stylized representation is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathcal F=\operatorname{conv}\{u(a):a\in A\},
+\qquad v_i\ge\underline v_i,
+\]</div>
+<p>where <span class="math-inline">\(\mathcal F\)</span> is the feasible payoff set and <span class="math-inline">\(\underline v_i\)</span> is an appropriate minmax benchmark for player $i$. The exact characterization depends on the game, payoff dimensionality, discounting, monitoring and equilibrium concept. A researcher cannot infer from the folk theorem that any desired historical outcome occurred or that a given public institution has the predicted continuation strategies.</p>
+<p>What this insight <em>solves</em> is a conceptual puzzle: short-run incentives to defect do not logically exclude long-run cooperation. What it does <em>not solve</em> is equilibrium selection. Many equilibria may survive, with different distributions, risk exposure and welfare. This motivates work on renegotiation, communication, norms, bounded rationality and evolutionary learning. Later work by Fudenberg and Maskin and by Abreu, Pearce and Stacchetti developed more complete repeated-game results under richer information structures (<a href="https://ideas.repec.org/a/ecm/emetrp/v58y1990i5p1041-63.html" target="_blank" rel="noopener noreferrer">imperfect-monitoring article record</a>).</p>
+<h3 id="95-imperfect-monitoring-false-accusations-and-diluted-punishment">9.5 Imperfect monitoring: false accusations and diluted punishment</h3>
+<p>Real actors rarely observe one another perfectly. Instead of seeing an action, they may receive a public signal—say, “poor performance”—that is more likely after deviation but sometimes arrives even after cooperation. Let <span class="math-inline">\(q_C\)</span> be the probability of a bad signal when both cooperate and <span class="math-inline">\(q_D\)</span> the probability after one player deviates, with <span class="math-inline">\(q_D&gt;q_C\)</span>. In a simplified <strong>permanent public-trigger strategy</strong>, both cooperate until the first bad signal and then defect forever. Let <span class="math-inline">\(V_C\)</span> be the value at the start of the cooperative state and <span class="math-inline">\(V_P=P/(1-\delta)\)</span> the value in punishment:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V_C=R+\delta[(1-q_C)V_C+q_CV_P].
+\]</div>
+<p>Solving the Bellman equation gives:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V_C-V_P=\frac{R-P}{1-\delta(1-q_C)}.
+\]</div>
+<p>A one-period deviation increases the current reward by <span class="math-inline">\(T-R\)</span> but raises the probability of falling into punishment by <span class="math-inline">\(q_D-q_C\)</span>. Thus a necessary cooperation incentive condition for this construction is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\delta(q_D-q_C)(V_C-V_P)\ge T-R.
+\]</div>
+<p>Equivalently:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\delta(q_D-q_C)(R-P)}{1-\delta(1-q_C)}\ge T-R.
+\]</div>
+<p>This model captures two separate costs of noisy information. If <span class="math-inline">\(q_D\)</span> is close to <span class="math-inline">\(q_C\)</span>, signals barely distinguish deviation from honest behavior. If <span class="math-inline">\(q_C\)</span> is high, cooperation frequently collapses by mistake. Severe punishment can therefore be unstable or inefficient even when it deters deliberate deviations. The model is deliberately more elementary than the sophisticated self-generating equilibrium-set methods used in the later imperfect-public-monitoring literature.</p>
+<p><strong>Numerical comparison.</strong> Let <span class="math-inline">\(R=3\)</span>, <span class="math-inline">\(P=1\)</span>, <span class="math-inline">\(T=5\)</span>, <span class="math-inline">\(q_C=0.10\)</span>, <span class="math-inline">\(q_D=0.70\)</span>. At <span class="math-inline">\(\delta=0.8\)</span>, the left side of the constraint is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{0.8(0.6)(2)}{1-0.8(0.9)}=\frac{0.96}{0.28}\approx3.43.
+\]</div>
+<p>The current deviation gain is <span class="math-inline">\(T-R=2\)</span>, so cooperation is incentive-compatible for this trigger construction. At <span class="math-inline">\(\delta=0.5\)</span>, the left side becomes <span class="math-inline">\(0.6/(1-0.45)\approx1.09&lt;2\)</span> and it fails. For the same numerical example, false bad signals can still end cooperation; meeting the deviation constraint does not mean the equilibrium is efficient or safe against mistakes.</p>
+<h3 id="96-finite-punishment-and-renegotiation">9.6 Finite punishment and renegotiation</h3>
+<p>Permanent punishment can be excessively costly to both players, and they may prefer to forgive and restart cooperation. That creates a <em>renegotiation problem</em>: the stronger the planned sanction, the less willing parties may be to carry it out after a deviation. Strategies using finite or graduated penalties can reduce this fragility, but then the incentive constraints must be rederived. Consider a single-period punishment action giving $P$ before returning to cooperation. If a defector gains <span class="math-inline">\(T-R\)</span> today and causes one unit of lost future cooperative surplus <span class="math-inline">\(R-P\)</span> next period, a simple condition is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\delta(R-P)\ge T-R.
+\]</div>
+<p>With <span class="math-inline">\(T=5,R=3,P=1\)</span>, this demands <span class="math-inline">\(2\delta\ge2\)</span>, impossible for <span class="math-inline">\(\delta&lt;1\)</span>. The one-period sanction in this stylized game is too mild; longer punishments or different continuation states may work. But arbitrarily escalating sanctions can reduce social welfare and credibility. Explicitly checking the continuation equilibrium is essential.</p>
+<h2 id="11-aumann-knowledge-beliefs-and-coordination">11. Aumann: knowledge, beliefs and coordination</h2>
+<h3 id="101-common-knowledge-is-stronger-than-everyone-knowing">10.1 Common knowledge is stronger than everyone knowing</h3>
+<p>Game theory must specify not only what each person knows but what each thinks others know. If both people see a public announcement and know the other saw it and know that the other knows this, and so on, the event may become <em>common knowledge</em>. A private letter read by two people at separate times need not achieve the same infinite hierarchy of beliefs, even if the content is identical. This distinction can change whether a group coordinates on a new norm or policy.</p>
+<p>Aumann’s influential <a href="https://doi.org/10.1214/aos/1176343654" target="_blank" rel="noopener noreferrer">“Agreeing to Disagree” (1976)</a> establishes a surprising result under explicit conditions: when agents share a common prior and their posterior probabilities of an event are common knowledge, their posteriors must agree. It does <strong>not</strong> imply that real people with different beliefs must be dishonest, that two people cannot disagree after a discussion, or that everyone shares a common prior.</p>
+<p>For finite states of nature, the mathematical idea is concise. Let $E$ be the event of interest, $P$ a common prior, and <span class="math-inline">\(\mathcal I_i\)</span> each player’s information partition. A player’s posterior at state <span class="math-inline">\(\omega\)</span> is <span class="math-inline">\(P(E\mid \mathcal I_i(\omega))\)</span>. If it is common knowledge that player 1’s posterior is $a$ and player 2’s is $b$, take a common-knowledge cell $C$ on which those posterior reports hold. Using the law of iterated expectations over each player’s information cells within $C$ gives:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(E\mid C)=a= b.
+\]</div>
+<p>The proof depends on positive-probability events and the information-partition structure. Without common knowledge of the reports, or if the agents use different priors, the conclusion need not hold. See <a href="https://www.haverford.edu/sites/default/files/Aumann1976.pdf" target="_blank" rel="noopener noreferrer">Aumann’s original article, accessible reading copy</a>; copyright remains with the publisher and the PDF is linked, not redistributed.</p>
+<h3 id="102-correlated-equilibrium-extends-independent-randomization">10.2 Correlated equilibrium extends independent randomization</h3>
+<p>A Nash mixed-strategy equilibrium has each player choose independently according to a probability distribution. A <em>correlated equilibrium</em> allows players to receive private recommendations generated by a common probability distribution, provided no one benefits by disobeying a recommendation. Aumann contributed crucial formal work connecting this concept to Bayesian rationality; see his <a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i1p1-18.html" target="_blank" rel="noopener noreferrer">1987 paper</a>. This is a broader research contribution and not identical to the Nobel committee’s central emphasis on repeated interactions.</p>
+<p>Let a mediator draw an action profile $a$ with probability <span class="math-inline">\(\mu(a)\)</span> and privately recommend component <span class="math-inline">\(a_i\)</span> to player $i$. Correlated obedience requires, for all players $i$ and pairs of actions <span class="math-inline">\(a_i,a_i&#x27;\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sum_{a_{-i}}\mu(a_i,a_{-i})
+\big[u_i(a_i,a_{-i})-u_i(a_i&#x27;,a_{-i})\big]\ge0.
+\]</div>
+<p>The condition is an <em>unconditional</em> version of expected obedience conditional on receiving a recommendation, multiplied by the probability of that recommendation. Recommendations that are never sent produce vacuous constraints. Correlation can align expectations without directly changing payoffs or forcing an action.</p>
+<p><strong>Traffic-coordination example.</strong> Two drivers independently choose Go (G) or Yield (Y) at a bottleneck. If both choose G, a dangerous conflict produces payoff <span class="math-inline">\((-5,-5)\)</span>; if both choose Y, neither proceeds and payoffs are <span class="math-inline">\((0,0)\)</span>. If one goes and one yields, the goer receives 3 and the yielder receives 1. These invented utility numbers are not a traffic-safety estimate. Suppose a private signal recommends G to one driver and Y to the other, with either assignment equally likely. Obedience yields either <span class="math-inline">\((3,1)\)</span> or <span class="math-inline">\((1,3)\)</span>, so each player’s expected payoff is 2. Given a G recommendation, the driver knows the other will yield: G pays 3 versus Y paying 0. Given a Y recommendation, the other will go: Y pays 1 versus G paying -5. Both recommendations are incentive-compatible.</p>
+<p>If drivers instead use independent symmetric mixed strategies, each must be indifferent between G and Y. Let $p$ denote the probability the <em>other</em> goes. Then:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+EU(G)=3(1-p)-5p=3-8p,
+\qquad EU(Y)=p.
+\]</div>
+<p>Setting them equal gives <span class="math-inline">\(p=1/3\)</span>, with expected payoff <span class="math-inline">\(1/3\)</span> per driver. The correlated plan generates payoff 2 per driver while avoiding the conflict outcome altogether. A functioning traffic signal or right-of-way convention can coordinate actions in this spirit, though real road design involves legal rules and safety engineering beyond the game. The example teaches why shared information can create value without changing material preferences.</p>
+<h3 id="103-information-hierarchies-and-coordination-failures">10.3 Information hierarchies and coordination failures</h3>
+<p>Imagine a financial institution that will rescue a failing project only if enough other institutions simultaneously act. Each party might believe rescue is desirable, but be uncertain whether others believe that enough people will act. A public, reliable announcement can synchronize beliefs; an uncertain private rumor may not. The same reasoning applies to adoption of technology standards, bank-deposit confidence, and treaty credibility. But the strength of common-knowledge assumptions is precisely why the theory is hard to apply mechanically. Communication can be delayed, misinterpreted or strategically manipulated. Modern global-games research emphasizes how small information differences can change equilibrium selection and coordination without requiring literal infinite epistemic reasoning.</p>
+<h2 id="12-schelling-commitment-bargaining-and-focal-coordination">12. Schelling: commitment, bargaining and focal coordination</h2>
+<h3 id="111-from-dividing-surplus-to-changing-the-game">11.1 From dividing surplus to changing the game</h3>
+<p>Standard bargaining starts with a set of mutually advantageous deals and asks which one the participants choose. Schelling’s <a href="https://scholar.google.com/scholar?q=Thomas+Schelling+1956+An+Essay+on+Bargaining" target="_blank" rel="noopener noreferrer">“An Essay on Bargaining” (1956)</a> and <a href="https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=vo-RvgEACAAJ" target="_blank" rel="noopener noreferrer"><em>The Strategy of Conflict</em> (1960)</a> show why negotiating tactics, credible commitments and the interpretation of threats can determine the outcome. Parties often affect each other’s choices not by changing immediate material resources, but by changing beliefs about future behavior.</p>
+<p>Suppose a supplier and a purchaser can sign a service contract that creates an additional $100 of value compared with both parties’ outside options. They need a price and performance guarantee. In a symmetric Nash-bargaining <em>benchmark</em> with transferable utility, they maximize the product of gains:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\max_{0\le x\le100} x(100-x).
+\]</div>
+<p>The first-order condition gives <span class="math-inline">\(100-2x=0\)</span>, hence <span class="math-inline">\(x=50\)</span>. However, the solution is only as useful as the disagreement point, information and commitment assumptions. Schelling emphasized how a threatened walkout, public declaration or restricted authority can alter those conditions. A party might credibly promise not to accept a lower offer if the other side knows a binding institutional restriction prevents acceptance. Without such a restriction, an announcement may be <em>cheap talk</em> with no effect.</p>
+<h3 id="112-credibility-by-changing-ex-post-incentives">11.2 Credibility by changing ex-post incentives</h3>
+<p>Consider a company choosing whether to honor a customer service commitment. At the relevant later decision point, honoring yields a payoff of 5; breaking it would yield 8. Without a commitment technology, the company will break the promise, so the promise is not credible. Suppose a legally enforceable performance bond imposes a 6-unit cost if it breaks the promise. Then breaking yields <span class="math-inline">\(8-6=2\)</span>, while honoring still yields 5. The company now prefers to honor the commitment.</p>
+<p>The distinction is formal:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\text{Honor if }H\ge D-K,
+\]</div>
+<p>where $H$ is the payoff from honoring, $D$ the payoff from deviating without a penalty, and $K$ a credible loss imposed upon breach. A bond works only if verifiable performance triggers enforceable payment; otherwise the alleged $K$ is imaginary. This is relevant to contract guarantees, escrow, institutional veto powers, and <a href="/years/2016/">Hart and Holmström’s contract research (2016)</a>. It is <strong>not</strong> a general endorsement of irreversible commitments: flexibility can have substantial option value when new information arrives.</p>
+<h3 id="113-threats-promises-and-the-willingness-to-carry-them-out">11.3 Threats, promises and the willingness to carry them out</h3>
+<p>A threat warns of adverse consequences if an opponent acts in a certain way; a promise offers benefits conditional on behavior. Both matter only through expectations. A party can sometimes make a threat more credible by delegating authority, taking a publicly observable action or locking in a rule. These devices can improve cooperation in some bargaining environments, but can also cause costly impasses when parties face new evidence. In international security Schelling analyzed deterrence and the communication of intentions, while recognizing that crisis outcomes depend on perceptions, mistakes and institutions that resist simple payoff measurement. His 1966 book <a href="https://doi.org/10.2307/j.ctt5vm52s" target="_blank" rel="noopener noreferrer"><em>Arms and Influence</em></a> explores these themes. Its historical analysis is distinct from empirical proof that any particular diplomatic action was effective.</p>
+<p>A clean comparison is a <em>credible assurance</em>: two organizations will jointly invest only if the other can verify a matching contribution. A written agreement with transparent milestones can change the game from trust-based promises to conditional disbursements. Conversely, threats with no clear off-ramp may make beneficial agreement harder. Good institutional design asks not only whether a promise can be enforced, but also how the contract accommodates unexpected states of the world.</p>
+<h3 id="114-focal-points-choosing-among-multiple-equilibria">11.4 Focal points: choosing among multiple equilibria</h3>
+<p>In a coordination game, two equilibria can be self-enforcing even when players cannot directly communicate. How do they identify the same one? Schelling emphasized <em>salience</em>: a recognizable meeting place, round number, prevailing norm or publicly known convention can direct expectations toward one equilibrium. Salience can arise from shared culture and history; it need not reflect efficiency.</p>
+<p>Take the payoff matrix for choosing a shared standard:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Other chooses A</th>
+<th>Other chooses B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Choose A</td>
+<td>(4,4)</td>
+<td>(0,0)</td>
+</tr>
+<tr>
+<td>Choose B</td>
+<td>(0,0)</td>
+<td>(2,2)</td>
+</tr>
+</tbody>
+</table>
+<p>Both <span class="math-inline">\((A,A)\)</span> and <span class="math-inline">\((B,B)\)</span> are Nash equilibria, but <span class="math-inline">\((A,A)\)</span> creates greater joint payoff. If a player believes the other chooses A with probability $p$, the expected payoff from A is <span class="math-inline">\(4p\)</span> and from B is <span class="math-inline">\(2(1-p)\)</span>. The best response selects A when <span class="math-inline">\(p\ge1/3\)</span>. A highly visible historical convention favoring B can nonetheless sustain <span class="math-inline">\((B,B)\)</span> despite its lower payoff. The lesson is that <strong>equilibrium existence and efficient selection are distinct questions</strong>.</p>
+<h3 id="115-risk-dominance-and-why-payoff-superiority-is-not-enough">11.5 Risk dominance and why payoff superiority is not enough</h3>
+<p>For the above game, one can ask which equilibrium has the larger <em>basin of attraction</em> under simple best-response dynamics. Starting from belief <span class="math-inline">\(p=1/2\)</span>, a player chooses A because <span class="math-inline">\(4(1/2)=2\)</span> is greater than <span class="math-inline">\(2(1/2)=1\)</span>. More generally, equilibrium A attracts beliefs above <span class="math-inline">\(1/3\)</span> and B beliefs below <span class="math-inline">\(1/3\)</span>. This makes A both payoff-dominant and risk-dominant in this particular example. But alternative games can feature an efficient equilibrium requiring high coordination confidence and a lower-payoff equilibrium safer under uncertainty.</p>
+<p>Suppose instead <span class="math-inline">\((A,A)\)</span> pays <span class="math-inline">\((8,8)\)</span>, <span class="math-inline">\((B,B)\)</span> pays <span class="math-inline">\((5,5)\)</span>, and after a mismatch the A chooser receives <span class="math-inline">\(-10\)</span> while the B chooser receives <span class="math-inline">\(-1\)</span>. If the opponent chooses A with probability $p$, choosing A yields <span class="math-inline">\(18p-10\)</span> and choosing B yields <span class="math-inline">\(5-6p\)</span>. The threshold is <span class="math-inline">\(p\ge15/24=0.625\)</span>: B is the safer best response when there is substantial uncertainty, even though A gives more to both when coordinated. The precise conclusion depends on the complete payoff table, not merely the observation that one equilibrium has a larger number on its diagonal. The main policy question is whether institutions lower coordination risk, improve observability and allow experimentation without making participants bear excessive private losses.</p>
+<h2 id="13-schelling-micromotives-segregation-and-tipping">13. Schelling: micromotives, segregation and tipping</h2>
+<h3 id="121-the-surprising-macro-effect-of-mild-local-rules">12.1 The surprising macro effect of mild local rules</h3>
+<p>Schelling’s <a href="https://doi.org/10.1080/0022250X.1971.9989794" target="_blank" rel="noopener noreferrer">“Dynamic Models of Segregation” (1971)</a> studied how local movement and preference rules can produce patterns of separation that are much stronger than a simple reading of individual motives would predict. This is a demonstration of an <em>emergent</em> outcome: macro-level structure depends on interactions between choices. It is not an empirical claim that segregation is caused only by voluntary neighbor preference. Housing discrimination, wealth inequality, redlining, state policy, information, transportation and many other institutions can independently generate or reinforce segregation.</p>
+<p>A stylized process uses a grid of residential positions. Each occupied cell has a type $A$ or $B$. A resident is “satisfied” when the share of nearby occupied cells matching their type is at least threshold <span class="math-inline">\(\theta\)</span>. Residents who are dissatisfied may relocate to a vacant cell meeting the condition. The composition changes after each move, so one person’s decision changes the feasibility and attractiveness of subsequent moves. The model is algorithmic and path dependent: initial conditions, neighborhood definition, vacancies, boundaries, thresholds and update order matter.</p>
+<p>The <strong>dissimilarity index</strong> is one summary of realized segregation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+D=\frac12\sum_{k=1}^{K}\left|\frac{A_k}{A}-\frac{B_k}{B}\right|,
+\]</div>
+<p>where <span class="math-inline">\(A_k,B_k\)</span> are counts of groups A and B in area $k$ and <span class="math-inline">\(A,B\)</span> their population totals. Zero indicates that each area has the same proportional composition; one indicates complete group separation across these areas. It depends on how areas are defined and omits other meaningful dimensions of neighborhood access.</p>
+<p><strong>Numerical exercise.</strong> Two equal-size neighborhoods initially contain <span class="math-inline">\((A_1,B_1)=(60,40)\)</span> and <span class="math-inline">\((A_2,B_2)=(40,60)\)</span>. Total A and B populations are both 100. Their dissimilarity is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+D_0=\tfrac12(|0.6-0.4|+|0.4-0.6|)=0.20.
+\]</div>
+<p>Suppose a sequence of moves produces <span class="math-inline">\((80,20)\)</span> and <span class="math-inline">\((20,80)\)</span>, with each neighborhood’s population still 100. Then:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+D_1=\tfrac12(|0.8-0.2|+|0.2-0.8|)=0.60.
+\]</div>
+<p>The hypothetical change is an increase of 0.40 index points. This calculation <strong>does not establish why</strong> the move sequence occurred, whether any residents preferred it, or whether it would occur under Schelling’s original algorithm. A causal explanation requires a specified movement rule and data. The broader intellectual contribution is that aggregate patterns cannot be read directly off stated individual intentions (<a href="https://www.tandfonline.com/doi/abs/10.1080/0022250X.1971.9989794" target="_blank" rel="noopener noreferrer">publisher abstract</a>).</p>
+<h3 id="122-threshold-models-beyond-neighborhoods">12.2 Threshold models beyond neighborhoods</h3>
+<p>A threshold mechanism can appear in technology adoption, demonstrations, labor markets, social norms and financial withdrawal decisions. Suppose individual $i$ adopts a new standard if the fraction $x$ of other adopters exceeds individual threshold <span class="math-inline">\(\theta_i\)</span>. With threshold cumulative distribution $F$, a simplified population dynamic is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_{t+1}=F(x_t).
+\]</div>
+<p>Any fixed point <span class="math-inline">\(x^*=F(x^*)\)</span> is a possible stable or unstable adoption configuration, depending on the slope and adjustment process. If <span class="math-inline">\(F&#x27;(x^*)&lt;1\)</span> locally (and the derivative is nonnegative), iterative updating is locally stable; if <span class="math-inline">\(F&#x27;(x^*)&gt;1\)</span>, a small deviation can grow. <strong>Tipping</strong> is not proof that any society will move suddenly or that small interventions always produce large effects; the distribution of thresholds and network structure must support it.</p>
+<p>For a transparent constructed example, suppose <span class="math-inline">\(F(x)=x^2\)</span> for <span class="math-inline">\(0\le x\le1\)</span>. Fixed points are 0 and 1. Starting at <span class="math-inline">\(x_0=0.6\)</span> yields <span class="math-inline">\(x_1=0.36\)</span>, <span class="math-inline">\(x_2=0.1296\)</span>, and continued decline toward zero; the high-adoption fixed point is unstable under this update. If instead <span class="math-inline">\(F(x)=\sqrt{x}\)</span>, starting at <span class="math-inline">\(0.36\)</span> gives <span class="math-inline">\(0.6\)</span>, then approximately <span class="math-inline">\(0.775\)</span>, moving toward one. These functions encode different threshold distributions and should not be mistaken for an estimate of any real diffusion process.</p>
+<h3 id="123-what-the-models-cannot-identify-on-their-own">12.3 What the models cannot identify on their own</h3>
+<p>A model reproducing a segregated spatial map is not evidence that preference-driven relocation rather than exclusionary zoning, discriminatory lending or past displacement caused the real map. Different mechanisms can generate similar aggregate patterns—a problem of <em>observational equivalence</em>. Testing a mechanism requires independent evidence on individual preferences, constraints, housing stock, moves, enforcement, and historical policy. Even a preference survey may reflect adaptation to past discrimination. The lesson of Schelling’s modeling is to investigate interaction and feedback, not to absolve institutions of responsibility.</p>
+<h2 id="14-putting-aumann-and-schelling-together">14. Putting Aumann and Schelling together</h2>
+<p>A repeated-game equilibrium presumes agreement about which behavior counts as a deviation and which continuation action follows. A focal point or public convention can provide that common frame. In a resource-management community, monitoring may reveal extraction, while a recognized norm identifies permissible use and credible sanctions. The mechanism links <a href="/years/2009/">Ostrom’s 2009 commons chapter</a> to Aumann’s repeated games and Schelling’s coordination. It can support sustainability or, in another setting, exclusionary norms. Good evaluation must distinguish individual strategy stability from consequences for outsiders.</p>
+<p>In commercial markets, regular rivals may have repeated contacts and useful information about each other. The same mathematics that makes joint resource stewardship plausible can make collusive prices self-enforcing. That is why <a href="/years/2014/">Tirole’s 2014 industrial-organization research</a> and antitrust enforcement are important counterweights. Cooperation is not a synonym for welfare. Nor does mere repeated contact prove tacit collusion: market structure, demand shocks, costs, entry, monitoring and legal institutions matter.</p>
+<p>In international relations, agreements can provide public signals, monitoring, verification and reputational consequences, but these alone do not quantify compliance or establish causality. Scholars need archival records, policy variation and careful counterfactual reasoning. Schelling’s analysis of conflict is a theory of strategic communication and commitment under risk, not a verified universal handbook for avoiding crises.</p>
+<h2 id="15-experimental-and-empirical-tests-of-strategic-interaction">15. Experimental and empirical tests of strategic interaction</h2>
+<p>Game experiments let researchers distinguish some theoretical predictions when preferences and payoffs are controlled. In laboratory repeated prisoner’s dilemmas, cooperation can vary with expected continuation, the visibility of actions, communication, subjects’ social preferences and opportunities for punishment. Even when a model accurately predicts a comparative static, its assumptions may not explain individual play. People can reciprocate, misunderstand payoffs or behave conditionally on social norms. Experimental results depend on recruitment, instructions, stakes and external validity to actual treaties, workplaces or neighborhoods.</p>
+<p>Field applications face deeper identification challenges. A shift in cartel prices following increased monitoring may reflect cost or demand changes; sustained cooperation in a commons can arise from legal property arrangements as well as peer sanctions; and neighborhood segregation can be shaped by housing supply and historical policy rather than local preferences alone. Strong research designs use institutional changes, historical records, carefully measured outcomes and robustness checks. The theoretical equations identify candidate mechanisms, not empirical effect sizes.</p>
+<p>Subsequent work expanded imperfect public monitoring, reputation, incomplete-information repeated games, common knowledge, correlated equilibrium, network games, learning and institutional governance. <a href="https://ideas.repec.org/a/ecm/emetrp/v58y1990i5p1041-63.html" target="_blank" rel="noopener noreferrer">Abreu, Pearce and Stacchetti (1990)</a> is a key development in imperfect-monitoring equilibrium methods. <a href="https://doi.org/10.1214/aos/1176343654" target="_blank" rel="noopener noreferrer">Aumann (1976)</a> and <a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i1p1-18.html" target="_blank" rel="noopener noreferrer">Aumann (1987)</a> expanded the analysis of information and beliefs. Schelling’s segregation work helped establish agent-interaction models and the study of macro patterns produced by simple local decision rules. These papers differ in date, mechanism and purpose; they should not be rolled into a single alleged theorem by the 2005 laureates.</p>
+<h2 id="16-extended-solved-problem-set">16. Extended solved problem set</h2>
+<ol>
+<li><strong>Grim-trigger threshold.</strong> In a prisoner’s dilemma with <span class="math-inline">\(T=9,R=5,P=2,S=0\)</span>, find the lowest discount factor sustaining cooperation. <strong>Solution:</strong> <span class="math-inline">\((9-5)/(9-2)=4/7\approx0.5714\)</span>.</li>
+<li><strong>Deviation payoff.</strong> With <span class="math-inline">\(T=5,R=3,P=1\)</span> and <span class="math-inline">\(\delta=0.6\)</span>, calculate cooperation and one-shot deviation values. <strong>Solution:</strong> cooperation is <span class="math-inline">\(3/0.4=7.5\)</span>; deviation is <span class="math-inline">\(5+0.6/0.4=6.5\)</span>, so cooperating is preferred.</li>
+<li><strong>Finite horizon.</strong> Why does a known three-period prisoner’s dilemma unravel? <strong>Solution:</strong> defection is dominant in period 3, so periods 1–2 cannot use period-3 cooperation as a reward; repeat backward induction for periods 2 and 1.</li>
+<li><strong>Monitoring.</strong> For <span class="math-inline">\(R=3,P=1,T=5,q_C=0.1,q_D=0.7,\delta=0.8\)</span>, test the public-trigger incentive inequality. <strong>Solution:</strong> future deterrence term <span class="math-inline">\(0.8(0.6)(2)/[1-0.8(0.9)]\approx3.43&gt;2\)</span>, so the deviation is unprofitable under the stated construction.</li>
+<li><strong>False signals.</strong> Holding all else fixed, what happens if <span class="math-inline">\(q_C\)</span> increases? <strong>Solution:</strong> erroneous punishment becomes more frequent, lowering the cooperative value. The incentive comparison may worsen, and welfare on the equilibrium path certainly declines when punishment is costly.</li>
+<li><strong>Focal-point belief.</strong> In the standard-coordination game above, find the belief threshold for A. <strong>Solution:</strong> <span class="math-inline">\(4p\ge2(1-p)\)</span> gives <span class="math-inline">\(p\ge1/3\)</span>.</li>
+<li><strong>Commitment bond.</strong> Honor payoff 5, breach payoff 8, penalty $K$. What is the minimum penalty making honor weakly optimal? <strong>Solution:</strong> <span class="math-inline">\(5\ge8-K\)</span>, or <span class="math-inline">\(K\ge3\)</span>, assuming enforcement is certain and all other payoffs unchanged.</li>
+<li><strong>Bargaining solution.</strong> Find the symmetric Nash-bargaining division of total transferable surplus 80. <strong>Solution:</strong> maximize <span class="math-inline">\(x(80-x)\)</span>, giving <span class="math-inline">\(x=40\)</span>.</li>
+<li><strong>Correlated signal.</strong> In the traffic example, what is the payoff from disobeying a G recommendation and choosing Y? <strong>Solution:</strong> because the other was told Y and follows it, a switch produces <span class="math-inline">\((Y,Y)\)</span> and payoff 0, below 3 from obedience.</li>
+<li><strong>Mixed traffic game.</strong> Derive the symmetric independent mixing probability of Go. <strong>Solution:</strong> <span class="math-inline">\(3-8p=p\)</span>, so <span class="math-inline">\(p=1/3\)</span>.</li>
+<li><strong>Common priors.</strong> Does Aumann’s agreement theorem apply if posteriors are known to one player but not common knowledge? <strong>Solution:</strong> not generally; the knowledge conditions are stronger than unilateral awareness.</li>
+<li><strong>Segregation index.</strong> Two equal-population districts contain <span class="math-inline">\((A,B)=(70,30)\)</span> and <span class="math-inline">\((30,70)\)</span>, with total counts 100 each. Compute $D$. <strong>Solution:</strong> <span class="math-inline">\(D=0.5(|0.7-0.3|+|0.3-0.7|)=0.4\)</span>.</li>
+<li><strong>Threshold dynamic.</strong> With <span class="math-inline">\(F(x)=x^2\)</span> and <span class="math-inline">\(x_0=0.8\)</span>, find <span class="math-inline">\(x_2\)</span>. <strong>Solution:</strong> <span class="math-inline">\(x_1=0.64\)</span>, <span class="math-inline">\(x_2=0.4096\)</span>.</li>
+<li><strong>Efficiency.</strong> Two competitors sustain high prices with credible punishments. Does repetition prove prices are socially efficient? <strong>Solution:</strong> no; an equilibrium may transfer surplus away from consumers and reduce total welfare.</li>
+<li><strong>Identification.</strong> A neighborhood is highly segregated. Does that prove its residents have strong in-group preferences? <strong>Solution:</strong> no; many institutional and historical processes can produce the same distribution, and even weak local incentives can amplify through interaction.</li>
+<li><strong>Renegotiation.</strong> Why may permanent grim-trigger punishment be hard to sustain in practice? <strong>Solution:</strong> after a mistake or deviation, both players may prefer restarting cooperation; without credible commitment to punishment, the threatened continuation may unravel.</li>
+</ol>
+<h2 id="17-source-guide-applications-and-unresolved-questions">17. Source guide, applications and unresolved questions</h2>
+<p><strong>Official scholarship.</strong> <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/advanced-information/" target="_blank" rel="noopener noreferrer">2005 Nobel advanced information</a>, <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/ceremony-speech/" target="_blank" rel="noopener noreferrer">official presentation speech</a>, <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/" target="_blank" rel="noopener noreferrer">2005 Nobel lectures</a> and primary bibliography define the prize’s scope. These materials are an orientation, not a substitute for reading the original models.</p>
+<p><strong>Aumann’s original and related papers.</strong> <a href="https://www.ma.huji.ac.il/raumann/pdf/Acceptable%20Points%20in%20General.pdf" target="_blank" rel="noopener noreferrer">“Acceptable Points in General Cooperative n-Person Games” (1959), author-hosted reading copy</a>; <a href="https://doi.org/10.1214/aos/1176343654" target="_blank" rel="noopener noreferrer">“Agreeing to Disagree” (1976)</a>; <a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i1p1-18.html" target="_blank" rel="noopener noreferrer">“Correlated Equilibrium as an Expression of Bayesian Rationality” (1987)</a>. Aumann’s concepts connect to repeated games, epistemic rationality and information, but the dates should be retained to distinguish direct prize motivations from later or adjacent contributions.</p>
+<p><strong>Schelling’s original scholarship.</strong> <a href="https://scholar.google.com/scholar?q=Thomas+Schelling+An+Essay+on+Bargaining+1956" target="_blank" rel="noopener noreferrer">“An Essay on Bargaining” (1956), scholarly search</a>; <a href="https://books.google.com/books/about/The_Strategy_of_Conflict.html?id=vo-RvgEACAAJ" target="_blank" rel="noopener noreferrer"><em>The Strategy of Conflict</em> (1960), bibliographic route</a>; <a href="https://doi.org/10.2307/j.ctt5vm52s" target="_blank" rel="noopener noreferrer"><em>Arms and Influence</em> (1966)</a>; <a href="https://doi.org/10.1080/0022250X.1971.9989794" target="_blank" rel="noopener noreferrer">“Dynamic Models of Segregation” (1971)</a>; and <em>Micromotives and Macrobehavior</em> (1978). Publisher access varies; no copyrighted full-text copies are repackaged.</p>
+<p><strong>Later theory and extensions.</strong> <a href="https://ideas.repec.org/a/ecm/emetrp/v58y1990i5p1041-63.html" target="_blank" rel="noopener noreferrer">Abreu, Pearce and Stacchetti (1990), imperfect monitoring</a>; <a href="/years/1994/">1994 — Nash, Harsanyi and Selten</a>; <a href="/years/2009/">2009 — Ostrom and Williamson</a>; <a href="/years/2012/">2012 — matching</a>; <a href="/years/2014/">2014 — regulation</a>; <a href="/years/2016/">2016 — contracts</a>. The different disciplines require different evidence standards: observing cooperation is not enough to identify repeated-game sanctions, and observing segregation is not enough to establish preference-driven movement.</p>
+<p><strong>Open verification and teaching limitations.</strong> Payoff tables, threshold distributions, computed indices and signal mechanisms here are constructed teaching examples, not empirical estimates. The imperfect-monitoring derivation uses a deliberately narrow public-trigger strategy and does not establish the full folk theorem with noisy signals. The correlated-recommendation exercise presumes common knowledge of the mediator’s protocol and obedient behavior, conditions that may be absent in practice. Historical interpretations of security crises need independent archival scrutiny; applications to business cooperation should be vetted against applicable competition law. These are <strong>deep, unreviewed manuscripts</strong>, not claims of independent peer review or full empirical replication.</p>
+<h2 id="18-advanced-synthesis-which-institution-can-actually-sustain-cooperation">18. Advanced synthesis: which institution can actually sustain cooperation?</h2>
+<h3 id="171-comparing-monitoring-technologies-with-the-same-payoff-matrix">17.1 Comparing monitoring technologies with the same payoff matrix</h3>
+<p>Take the stage-game rewards <span class="math-inline">\((T,R,P,S)=(5,3,1,0)\)</span> and assume interactions continue with discount factor <span class="math-inline">\(\delta=0.8\)</span>. If both actions are perfectly observed, grim trigger sustains cooperation because <span class="math-inline">\(0.8\ge0.5\)</span>. But perfect observation may be costly. Consider an institution that publishes a quarterly compliance report with false-alarm probability <span class="math-inline">\(q_C=0.10\)</span> and detection-of-deviation probability <span class="math-inline">\(q_D=0.70\)</span>. The noisy-trigger calculation above gives a future deterrence term of about 3.43, above the immediate gain of 2. Now compare a low-quality reporting system with <span class="math-inline">\(q_D=0.25\)</span>, holding <span class="math-inline">\(q_C=0.10\)</span>. Its deterrence term is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{0.8(0.25-0.10)(3-1)}{1-0.8(1-0.10)}
+=\frac{0.24}{0.28}\approx0.857.
+\]</div>
+<p>Cooperation no longer satisfies the one-shot incentive constraint under that strategy. Monitoring quality can matter as much as patience. But introducing a very accurate report may itself be expensive or invasive. A cost-benefit analysis would compare the value of cooperation, false-positive punishments, administrative cost, privacy burdens and effects on outsiders. The equations provide a transparent way to ask the questions, not an automatic endorsement of surveillance or punitive rules.</p>
+<h3 id="172-aumanns-theorem-and-schellings-salience-different-information-problems">17.2 Aumann’s theorem and Schelling’s salience: different information problems</h3>
+<p>Two players can have correct and common knowledge of payoffs yet fail to coordinate when there are multiple equilibria. A focal signal addresses the <strong>selection</strong> problem. Conversely, two players could agree on a target outcome but fail to sustain it if each has an attractive unilateral deviation. A long-run punishment strategy addresses the <strong>incentive</strong> problem. Aumann’s agreement theorem adds a third distinction: if the players’ posterior beliefs differ, one needs to ask whether they share a prior and whether the posterior reports are genuinely common knowledge. It is a logical error to solve these three different problems with the same “more information” slogan.</p>
+<p>A useful diagnostic table for any real organization is:</p>
+<table>
+<thead>
+<tr>
+<th>Research question</th>
+<th>Candidate mechanism</th>
+<th>Observable evidence needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Why do partners break an agreement?</td>
+<td>Immediate gain exceeds discounted loss of future cooperation</td>
+<td>Contract history, renewal probabilities, detection, payoffs</td>
+</tr>
+<tr>
+<td>Why can partners not settle on a standard?</td>
+<td>Multiple self-enforcing conventions</td>
+<td>Beliefs, public announcements, compatibility costs</td>
+</tr>
+<tr>
+<td>Why do perceptions diverge?</td>
+<td>Different signals, priors or interpretations</td>
+<td>Information access, survey elicitation, common messages</td>
+</tr>
+<tr>
+<td>Why do neighborhoods become separated?</td>
+<td>Local adjustment amplifies initial differences</td>
+<td>Move histories, housing constraints, amenities, discriminatory rules</td>
+</tr>
+<tr>
+<td>Why do rivals maintain high prices?</td>
+<td>Market structure, common shocks or repeated interaction</td>
+<td>Cost and demand evidence, entry, coordination channels, institutional setting</td>
+</tr>
+</tbody>
+</table>
+<p>The table resists the temptation to label every recurring social pattern an equilibrium of one favorite game. It makes the mechanism falsifiable and indicates where the necessary evidence may be missing.</p>
+<h3 id="173-reputation-when-the-opponents-type-is-uncertain">17.3 Reputation when the opponent’s type is uncertain</h3>
+<p>Consider a lender interacting with a borrower who can exert costly repayment effort. The lender does not know whether the borrower is committed to repeated cooperation or will default when doing so is privately profitable. Early behavior may affect later credit terms as an informative signal. A reputation mechanism is plausible, but its formal analysis requires specifying borrower types, priors, the likelihood of signals, updating rules and outside options. A few punctual repayments may improve beliefs without proving the borrower will always repay. Similarly, a firm’s history of honoring a price or service commitment can support trust but may lose value when ownership, regulation or market demand changes.</p>
+<p>The repeated-game lesson is that reputation is an <em>asset</em> only because future counterparties adjust behavior. Without future interaction, reliable identification or memory, the reputation incentive weakens. The notion is related to <a href="/years/2001/">Spence’s signaling research</a> and <a href="/years/2016/">contract incentives</a>. Aumann’s complete-information repeated games and later incomplete-information reputation models should be clearly distinguished; the latter are important extensions, not all original 1959 results.</p>
+<h3 id="174-renegotiation-as-a-constraint-on-punishment">17.4 Renegotiation as a constraint on punishment</h3>
+<p>Return to two partners who lose <span class="math-inline">\(R-P\)</span> each period during punishment. Even when a severe punishment would have deterred the original deviation, once punishment begins the partners may prefer to agree on a restart. If the punishment is renegotiated away whenever it is due, a sophisticated actor may discount the threat in advance. A credible sanction requires an institution, outside enforcement, reputation with future partners or a continuation equilibrium in which adhering to the rule is individually rational. This is a form of <em>time consistency</em>: the plan chosen before a deviation should still be optimal afterward under its rules.</p>
+<p>An alternative is proportional restitution. Suppose a violation creates an immediate $$10$ benefit for a party but causes $$15$ verifiable harm to its partner. A legally collectible $$15$ restitution payment changes the violator’s private net gain from <span class="math-inline">\(+\\)</span>10$ to <span class="math-inline">\(-\\)</span>5$. But it may fail if harm is unobservable, the violator cannot pay or enforcement is unreliable. The example is not from Aumann or Schelling; it shows how the logic of credible future responses can inform institution design, connecting to <a href="/years/2007/">mechanism design (2007)</a>.</p>
+<h3 id="175-tipping-points-and-fragile-equilibria-in-policy-discussion">17.5 Tipping points and fragile equilibria in policy discussion</h3>
+<p>“Schelling tipping” is often used loosely to mean any sudden change. The real analytical insight is about the feedback between individual thresholds and aggregate states. An empirical study should recover—or at least bound—the relevant threshold distribution and interaction network. If adoption changes slowly, a tipping model may still fit; if a dramatic transition occurs, it may have been caused by an external shock rather than endogenous amplification. Hysteresis requires still more structure: the path needed to reverse a transition can differ from the path that created it.</p>
+<p>For a stylized adoption map <span class="math-inline">\(x_{t+1}=F(x_t)\)</span>, perturb a fixed point <span class="math-inline">\(x^*\)</span> by a small <span class="math-inline">\(\varepsilon_t\)</span>. Linearizing gives:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\varepsilon_{t+1}\approx F&#x27;(x^*)\varepsilon_t.
+\]</div>
+<p>If <span class="math-inline">\(|F&#x27;(x^*)|&lt;1\)</span>, the perturbation tends to shrink locally; if <span class="math-inline">\(|F&#x27;(x^*)|&gt;1\)</span>, it tends to grow. The derivative is a property of the assumed update function, not a universal feature of political protests, bank runs or neighborhood composition. One must identify the correct time scale and recognize that real people can anticipate change rather than update mechanically.</p>
+<h3 id="176-a-research-design-for-measuring-institutional-cooperation">17.6 A research design for measuring institutional cooperation</h3>
+<p>Suppose an irrigation association introduces a publicly observed rule about water withdrawal. To examine whether repeated interactions support compliance, analysts should measure withdrawals before and after the rule, rule enforcement, seasonality, water availability, alternative suppliers, membership turnover and downstream impacts. A simple before-after reduction is weak evidence because rainfall or agricultural prices may change simultaneously. A comparison with similar associations can help, but its credibility depends on pre-trends and spillovers. Ethnographic evidence on accepted norms may be necessary to know whether sanctions are actually credible. A repeated-game mechanism is more convincing if the observed response changes with expected future interaction or the probability that deviations are detected.</p>
+<p>In a commercial context, the same evaluation principles cannot be used to assume that persistent high prices are efficient cooperation. Consumer harm, market entry and competition policy enter separately. Theory of strategic stability and theory of social welfare answer different questions; a textbook chapter needs both.</p>
+<h3 id="177-how-the-research-expands-the-rest-of-this-encyclopedia">17.7 How the research expands the rest of this encyclopedia</h3>
+<p>Aumann’s repeated relationships link directly to <a href="/years/1994/">1994 equilibrium refinement</a>, <a href="/years/2007/">2007 incentives</a>, and <a href="/years/2009/">2009 governance</a>. Schelling’s credible commitment links to <a href="/years/2016/">2016 incomplete contracts</a>, while his spatial interaction models connect to <a href="/years/2008/">2008 economic geography</a> and <a href="/years/2024/">2024 institutional development</a>. The same formal device—a best-response threshold—can describe different economic environments, but its meaning changes with the definition of action, cost, measurement and institution. That is the purpose of cross-linking: to show shared mathematical tools while respecting the distinct substantive evidence behind each application.</p>
+<p><strong>Editorial distinction:</strong> the models of quarterly reports, restitution, repayment reputation and irrigation evaluation in this synthesis are our constructed teaching extensions. They are not documented institutional implementations by either 2005 laureate. Before publication, these examples should be checked for consistency with the relevant specialized literature and the broader history of the fields.</p>
+<h2 id="19-further-derivation-the-value-of-better-public-information">19. Further derivation: the value of better public information</h2>
+<p>The noisy-monitoring example can be inverted to find the <strong>minimum quality of deviation detection</strong> needed to support cooperation. Begin with:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\delta(q_D-q_C)(R-P)}{1-\delta(1-q_C)}\ge T-R.
+\]</div>
+<p>Solving for <span class="math-inline">\(q_D\)</span> gives:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+q_D\ge q_C+\frac{(T-R)[1-\delta(1-q_C)]}{\delta(R-P)}.
+\]</div>
+<p>With <span class="math-inline">\(T=5,R=3,P=1,\delta=0.8,q_C=0.1\)</span>, the minimum value is <span class="math-inline">\(0.1+2(0.28)/(0.8\cdot2)=0.45\)</span>. Thus a reporting system with <span class="math-inline">\(q_D=0.7\)</span> passes this particular incentive test, while <span class="math-inline">\(q_D=0.25\)</span> does not. This is an <strong>exact comparative static for the constructed strategy</strong>; it is not a general empirical threshold. If the right side exceeds one, this trigger strategy cannot support cooperation, however good the available signal becomes. A mechanism designer may then need to change punishment, stage payoffs, duration or information structure.</p>
+<p>One can also make the cost of erroneous sanctions explicit. When compliance persists, a public bad signal arrives with probability <span class="math-inline">\(q_C\)</span> each round. Given the permanent-trigger construction, the probability cooperation is still active at the start of period $t$ is <span class="math-inline">\((1-q_C)^{t-1}\)</span>. Expected discounted cooperative-duration weight therefore is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sum_{t=1}^{\infty}\delta^{t-1}(1-q_C)^{t-1}
+=\frac{1}{1-\delta(1-q_C)}.
+\]</div>
+<p>This formula explains the denominator in the value difference. False alarms cause foregone future cooperation even when neither party deviates. A stronger sanction can sometimes support incentives while leaving everyone worse off because compliance is frequently mistaken for a violation. Comparing policies therefore requires two questions: <em>Can the rule sustain compliant behavior?</em> and <em>Is the resulting institution valuable after administration, mistakes and distributional consequences?</em></p>
+<p>For experimental economics the derivation suggests a clean test: randomly vary public-signal precision while holding stage payoffs and expected continuation fixed, then measure cooperative behavior and punishment paths. A rise in cooperation when <span class="math-inline">\(q_D-q_C\)</span> increases would be consistent with the model’s comparative static, but alternative explanations—learning, mistaken beliefs and experimenter effects—must still be considered. Translating that insight into a field setting requires verifiable outcomes and safeguards against the harms of erroneous enforcement.</p>
+<h2 id="20-capstone-question-is-lasting-cooperation-necessarily-a-success">20. Capstone question: is lasting cooperation necessarily a success?</h2>
+<p>A city and two private waste contractors might repeatedly coordinate on collection schedules and information sharing. Better coordination can reduce missed pickups and increase public welfare. The <em>same</em> repeated relationships might also make an unlawful agreement not to compete for contracts easier to sustain. In either case the mathematical question is whether unilateral deviations are attractive. But the normative question is entirely different: who benefits, who pays, and which obligations are being violated? A research report should therefore separate an <strong>incentive analysis</strong>, a <strong>causal evaluation</strong>, and a <strong>welfare and rights assessment</strong>.</p>
+<p>The framework also helps compare private conventions with public rules. A stable norm may reduce bargaining costs, yet remain exclusionary. A formal contract may improve clarity, yet be difficult to adapt when unforeseen events occur. A public announcement may coordinate expectations but convey misinformation if its source is unreliable. Readers should treat model equilibrium as a starting point for asking these questions—not as an endpoint. The practical educational value of the 2005 prize lies in seeing why cooperation, coordination, credibility and collective welfare are four different analytical objects.</p>
+<h2 id="related-concepts-and-chapters">Related concepts and chapters</h2>
+<p><a href="/concepts/repeated-games/">Repeated games</a> · <a href="/concepts/credible-commitment/">Credible commitment</a> · <a href="/concepts/focal-points/">Focal points</a> · <a href="/concepts/nash-equilibrium/">Nash equilibrium</a> · <a href="/years/1994/">1994</a> · <a href="/years/2007/">2007</a> · <a href="/years/2009/">2009</a> · <a href="/years/2014/">2014</a>.</p>
+<h2 id="editorial-status-and-open-checks">Editorial status and open checks</h2>
+<p><strong>Deep revision in progress (v2.1); not independently academically reviewed.</strong> The payoffs are pedagogical inventions, and the repeated-game derivation rests on perfect observation and specific trigger strategies. The advanced modules now add an imperfect-public-monitoring example, finite-game unraveling and equilibrium selection. Historical applications, full-text paper review and independent subject-matter assessment are still pending.</p>
+<p><strong>Further interconnected concepts:</strong> <a href="/concepts/public-monitoring-repeated-games/">imperfect public monitoring</a>, <a href="/concepts/correlated-equilibrium/">correlated equilibrium</a>, <a href="/concepts/common-knowledge/">common knowledge</a>, and <a href="/concepts/schelling-tipping-dynamics/">Schelling tipping dynamics</a>.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/game-theory/"><span class="related-tag">RELATED CONCEPT</span><strong>Game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/repeated-games/"><span class="related-tag">RELATED CONCEPT</span><strong>Repeated games</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/credible-commitment/"><span class="related-tag">RELATED CONCEPT</span><strong>Credible commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/focal-points/"><span class="related-tag">RELATED CONCEPT</span><strong>Focal points</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/common-knowledge/"><span class="related-tag">RELATED CONCEPT</span><strong>Common knowledge</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/correlated-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Correlated equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-starting-puzzle" class="toc-level-2">1. The starting puzzle</a><a href="#2-aumann-why-the-future-can-enforce-todays-cooperation" class="toc-level-2">2. Aumann: why the future can enforce today&#39;s cooperation</a><a href="#3-why-cooperation-is-not-always-socially-good" class="toc-level-2">3. Why cooperation is not always socially good</a><a href="#4-schelling-commitment-credibility-and-focal-points" class="toc-level-2">4. Schelling: commitment, credibility and focal points</a><a href="#worked-example-public-commitment-as-a-coordination-device" class="toc-level-3">Worked example: public commitment as a coordination device</a><a href="#5-how-the-two-contributions-fit-together" class="toc-level-2">5. How the two contributions fit together</a><a href="#6-applications-successors-and-limitations" class="toc-level-2">6. Applications, successors and limitations</a><a href="#7-exercises-and-answers" class="toc-level-2">7. Exercises and answers</a><a href="#8-original-research-and-reading-links" class="toc-level-2">8. Original research and reading links</a><a href="#9-advanced-research-module-from-one-shot-strategy-to-durable-institutions" class="toc-level-2">9. Advanced research module: from one-shot strategy to durable institutions</a><a href="#10-aumann-the-formal-architecture-of-repeated-interaction" class="toc-level-2">10. Aumann: the formal architecture of repeated interaction</a><a href="#91-starting-from-a-stage-game" class="toc-level-3">9.1 Starting from a stage game</a><a href="#92-why-the-punishment-must-itself-be-credible" class="toc-level-3">9.2 Why the punishment must itself be credible</a><a href="#93-finite-horizons-and-backward-induction" class="toc-level-3">9.3 Finite horizons and backward induction</a><a href="#94-the-folk-theorem-much-is-possible-little-is-selected" class="toc-level-3">9.4 The folk theorem: much is possible, little is selected</a><a href="#95-imperfect-monitoring-false-accusations-and-diluted-punishment" class="toc-level-3">9.5 Imperfect monitoring: false accusations and diluted punishment</a><a href="#96-finite-punishment-and-renegotiation" class="toc-level-3">9.6 Finite punishment and renegotiation</a><a href="#11-aumann-knowledge-beliefs-and-coordination" class="toc-level-2">11. Aumann: knowledge, beliefs and coordination</a><a href="#101-common-knowledge-is-stronger-than-everyone-knowing" class="toc-level-3">10.1 Common knowledge is stronger than everyone knowing</a><a href="#102-correlated-equilibrium-extends-independent-randomization" class="toc-level-3">10.2 Correlated equilibrium extends independent randomization</a><a href="#103-information-hierarchies-and-coordination-failures" class="toc-level-3">10.3 Information hierarchies and coordination failures</a><a href="#12-schelling-commitment-bargaining-and-focal-coordination" class="toc-level-2">12. Schelling: commitment, bargaining and focal coordination</a><a href="#111-from-dividing-surplus-to-changing-the-game" class="toc-level-3">11.1 From dividing surplus to changing the game</a><a href="#112-credibility-by-changing-ex-post-incentives" class="toc-level-3">11.2 Credibility by changing ex-post incentives</a><a href="#113-threats-promises-and-the-willingness-to-carry-them-out" class="toc-level-3">11.3 Threats, promises and the willingness to carry them out</a><a href="#114-focal-points-choosing-among-multiple-equilibria" class="toc-level-3">11.4 Focal points: choosing among multiple equilibria</a><a href="#115-risk-dominance-and-why-payoff-superiority-is-not-enough" class="toc-level-3">11.5 Risk dominance and why payoff superiority is not enough</a><a href="#13-schelling-micromotives-segregation-and-tipping" class="toc-level-2">13. Schelling: micromotives, segregation and tipping</a><a href="#121-the-surprising-macro-effect-of-mild-local-rules" class="toc-level-3">12.1 The surprising macro effect of mild local rules</a><a href="#122-threshold-models-beyond-neighborhoods" class="toc-level-3">12.2 Threshold models beyond neighborhoods</a><a href="#123-what-the-models-cannot-identify-on-their-own" class="toc-level-3">12.3 What the models cannot identify on their own</a><a href="#14-putting-aumann-and-schelling-together" class="toc-level-2">14. Putting Aumann and Schelling together</a><a href="#15-experimental-and-empirical-tests-of-strategic-interaction" class="toc-level-2">15. Experimental and empirical tests of strategic interaction</a><a href="#16-extended-solved-problem-set" class="toc-level-2">16. Extended solved problem set</a><a href="#17-source-guide-applications-and-unresolved-questions" class="toc-level-2">17. Source guide, applications and unresolved questions</a><a href="#18-advanced-synthesis-which-institution-can-actually-sustain-cooperation" class="toc-level-2">18. Advanced synthesis: which institution can actually sustain cooperation?</a><a href="#171-comparing-monitoring-technologies-with-the-same-payoff-matrix" class="toc-level-3">17.1 Comparing monitoring technologies with the same payoff matrix</a><a href="#172-aumanns-theorem-and-schellings-salience-different-information-problems" class="toc-level-3">17.2 Aumann&#39;s theorem and Schelling&#39;s salience: different information problems</a><a href="#173-reputation-when-the-opponents-type-is-uncertain" class="toc-level-3">17.3 Reputation when the opponent&#39;s type is uncertain</a><a href="#174-renegotiation-as-a-constraint-on-punishment" class="toc-level-3">17.4 Renegotiation as a constraint on punishment</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

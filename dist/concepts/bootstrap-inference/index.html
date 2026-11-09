@@ -1,0 +1,137 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A nonparametric bootstrap approximates the sampling behavior of a statistic by repeatedly sampling from the empirical distribution of the observed…">
+  <title>Bootstrap inference | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/cluster-robust-inference/">Cluster-robust inference</a><a class="sidebar-related" href="/concepts/randomized-controlled-trial/">Randomized controlled trials</a><a class="sidebar-related" href="/concepts/partial-identification/">Partial identification</a><a class="sidebar-related" href="/concepts/weak-instruments/">Weak instruments</a><a class="sidebar-related" href="/years/2000/">2000 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Bootstrap inference</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Bootstrap inference: approximating a sampling distribution by resampling</h1><p class="article-deck">Definition. A nonparametric bootstrap approximates the sampling behavior of a statistic by repeatedly sampling from the empirical distribution of the observed…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-empirical-distribution-as-a-plug-in-model">1. Empirical distribution as a plug-in model</a><a href="#2-exact-miniature-enumeration">2. Exact miniature enumeration</a><a href="#3-resample-the-assignment-and-dependence-design">3. Resample the assignment and dependence design</a><a href="#4-when-ordinary-bootstrap-fails">4. When ordinary bootstrap fails</a><a href="#5-worked-exercises-workflow-and-evidence">5. Worked exercises, workflow, and evidence</a><a href="#6-bootstrap-algorithms-are-hypotheses-about-sampling">6. Bootstrap algorithms are hypotheses about sampling</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A nonparametric bootstrap approximates the sampling behavior of a statistic by repeatedly sampling from the empirical distribution of the observed data. It can estimate standard errors, bias, and confidence intervals without an explicit parametric distribution for every observation. Bootstrap validity still depends on the sampling design, regularity of the statistic, and whether the resampling units reproduce the actual dependence structure.</p>
+<h2 id="1-empirical-distribution-as-a-plug-in-model">1. Empirical distribution as a plug-in model</h2>
+<p>For independent observations <span class="math-inline">\(W_1,\ldots,W_n\)</span> from distribution $F$, the empirical distribution assigns mass <span class="math-inline">\(1/n\)</span> to each recorded observation. A statistic is a functional <span class="math-inline">\(T(\widehat F_n)\)</span>. The ordinary pairs bootstrap draws <span class="math-inline">\(W_1^*,\ldots,W_n^*\)</span> with replacement from <span class="math-inline">\(\widehat F_n\)</span> and recalculates <span class="math-inline">\(T^*=T(\widehat F_n^*)\)</span>. Repeating $B$ times approximates the conditional distribution of <span class="math-inline">\(T^*-T\)</span>. The Monte Carlo bootstrap standard error is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat{se}_{boot}=\sqrt{\frac{1}{B-1}\sum_{b=1}^B\left(T_b^*-\overline T^*\right)^2}.
+\]</div>
+<p>A simple percentile interval uses quantiles of <span class="math-inline">\(T_b^*\)</span>; a basic interval reflects quantiles around <span class="math-inline">\(2\widehat T\)</span>; studentized and bias-corrected methods use additional approximations. These methods are not equivalent in finite samples, and different targets require different validity arguments. A low number of replicates adds Monte Carlo error; raising $B$ reduces this computational variability but not the underlying sampling bias or invalid assumptions.</p>
+<h2 id="2-exact-miniature-enumeration">2. Exact miniature enumeration</h2>
+<p>For a synthetic sample <span class="math-inline">\((1,3)\)</span>, the empirical distribution puts probability <span class="math-inline">\(1/2\)</span> on each value. A size-two bootstrap sample has four ordered possibilities: <span class="math-inline">\((1,1),(1,3),(3,1),(3,3)\)</span> with equal probability <span class="math-inline">\(1/4\)</span>. Their means are <span class="math-inline">\(1,2,2,3\)</span>, with bootstrap mean 2 and bootstrap distribution variance:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Var_*(\overline X^*)=\frac{(1-2)^2+0+0+(3-2)^2}{4}=\frac12,
+\]</div>
+<p>so the exact conditional bootstrap standard deviation is <span class="math-inline">\(\sqrt{1/2}\approx .7071\)</span>. The ordinary empirical sample-standard-deviation estimate for the mean with <span class="math-inline">\(n=2\)</span> is $1$; bootstrap plug-in variance uses the empirical distribution with denominator $n$, explaining the difference. Neither number promises reliable 95% coverage when only two independent observations are available.</p>
+<p>As a second example, for bootstrap coefficient replicates <span class="math-inline">\(1.2,1.4,1.0,1.6\)</span>, the replicate mean is <span class="math-inline">\(1.3\)</span>, squared deviations sum to <span class="math-inline">\(.20\)</span>, and the ordinary sample standard deviation across these four replicates is <span class="math-inline">\(\sqrt{.20/3}\approx0.2582\)</span>. Four replicates are dramatically inadequate for percentile-tail inference, even though the arithmetic of the standard error is correct.</p>
+<h2 id="3-resample-the-assignment-and-dependence-design">3. Resample the assignment and dependence design</h2>
+<p>In a randomized controlled trial, resampling people independently may approximate an i.i.d. superpopulation estimand under certain conditions. But if assignment and outcomes are clustered by school, resample schools as clusters or use a justified design-based procedure rather than reconstructing fictitious independence. For panel data, a block bootstrap may preserve serial dependence if block length and process assumptions are appropriate; resampling individual time points destroys autocorrelation. With stratified samples, the strata and sampling weights may need to be incorporated into each replicate.</p>
+<p>A residual bootstrap fixes covariates and resamples estimated residuals; it needs its own variance and independence conditions. A wild bootstrap perturbs residuals using mean-zero random multipliers, useful in some heteroskedastic settings. A wild-cluster bootstrap acts at cluster level. These are <em>different algorithms</em> with different guarantees; simply calling any of them “bootstrap” is insufficient for reproducible inference.</p>
+<h2 id="4-when-ordinary-bootstrap-fails">4. When ordinary bootstrap fails</h2>
+<p>Non-smooth estimators and boundary parameters can defeat naive resampling. The maximum of a distribution with a finite endpoint, a weak-IV ratio with a near-zero denominator, and a parameter selected by an irregular threshold may have sampling laws that the ordinary $n<span class="math-inline">\(-out-of-\)</span>n$ bootstrap fails to mimic. Fixed-dimensional sample quantiles often behave well under positive smooth densities at the quantile, but that does not imply all quantile or extreme-value settings are safe. Researchers may need subsampling, $m<span class="math-inline">\(-out-of-\)</span>n$ procedures, analytic identification-robust methods, or specialized resampling calibrated to the problem.</p>
+<p>The bootstrap cannot identify a causal effect without an identifying design. If a regression’s treatment variable is confounded, resampling it one million times produces an exquisitely estimated distribution around a potentially biased target. Nor do bootstrap confidence intervals validate exclusion restrictions, common trends, no interference, or nonresponse assumptions.</p>
+<h2 id="5-worked-exercises-workflow-and-evidence">5. Worked exercises, workflow, and evidence</h2>
+<p><strong>Exercise A.</strong> With <span class="math-inline">\(B=5\)</span> bootstrap estimates <span class="math-inline">\((2,3,2,4,4)\)</span>, mean 3 and squared deviation sum 4, the bootstrap SE is <span class="math-inline">\(\sqrt{4/4}=1\)</span>. <strong>Exercise B.</strong> If a sample contains 10 villages with 100 participants each and villages were randomized to treatment, which resampling unit is defensible? The village, not an isolated resident, subject to the intended inference. <strong>Exercise C.</strong> Why can 10,000 bootstrap replications leave first-stage identification unresolved? They resample an almost-zero denominator rather than provide new instrument relevance. <strong>Exercise D.</strong> State the difference between a percentile interval and an identified set: a percentile interval estimates sampling uncertainty for an identified statistical target under its regularity assumptions; a partial identified set encodes population ambiguity under maintained restrictions.</p>
+<p><strong>Practical checklist:</strong> freeze target and sample restrictions; document random seeds, number of replicates, rejected or nonconvergent fits, whether nuisance models are re-estimated in every draw, resampling unit, and treatment-assignment scheme. Quantify Monte Carlo precision of tails when needed. Compare resampling results to sandwich or randomization-based inference and explain substantive discrepancies rather than choosing the narrowest interval.</p>
+<p><strong>Sources:</strong> Efron (1979), <a href="https://doi.org/10.1214/aos/1176344552" target="_blank" rel="noopener noreferrer">original bootstrap article</a>; Cameron and Miller (2015), <a href="https://doi.org/10.3368/jhr.50.2.317" target="_blank" rel="noopener noreferrer">clustered inference and resampling discussion</a>. Related: <a href="/concepts/cluster-robust-inference/">cluster-robust inference</a>, <a href="/concepts/randomized-controlled-trial/">randomized controlled trials</a>, <a href="/concepts/partial-identification/">partial identification</a>, <a href="/concepts/weak-instruments/">weak instruments</a>, and <a href="/years/2021/">2021 Nobel chapter</a>.</p>
+<p><strong>Provenance:</strong> all small numerical examples are exactly enumerable synthetic constructions. This entry does not certify resampling validity for any original dataset or empirical estimate.</p>
+<h2 id="6-bootstrap-algorithms-are-hypotheses-about-sampling">6. Bootstrap algorithms are hypotheses about sampling</h2>
+<p>A bootstrap replicate is not an additional real observation; it is a hypothetical draw under an estimated sampling model. In the ordinary pairs bootstrap that model is the empirical distribution of independent observations. In the residual bootstrap, the model fixes covariates and resamples regression residuals, which can fail under heteroskedasticity unless adapted. A parametric bootstrap instead simulates from a fitted distribution and inherits the parametric model’s assumptions. Every algorithm should specify exactly what is held fixed and what is resampled.</p>
+<p>The distinction between sampling and randomization distributions matters. In a randomized experiment with a fixed set of eligible units, assignment randomness can provide exact or design-based tests of sharp null hypotheses. Resampling units with replacement is not the same operation as enumerating treatment assignments. A permutation test that ignores the original blocked or cluster randomization can be invalid even when it has the superficially appealing label “nonparametric.” For a cluster-assigned policy with only a few clusters, a carefully specified randomization test may be more informative than an ordinary row bootstrap.</p>
+<p>Bootstrap confidence-interval methods solve different approximation problems. The percentile method takes quantiles directly from bootstrap estimates and is invariant under monotone parameter transformations, but may have coverage issues from bias and skewness. A studentized method attempts to estimate the distribution of an approximately pivotal standardized statistic and may require nested variance estimation. The bias-corrected and accelerated approach modifies quantile locations based on estimated bias and acceleration; numerical complexity is not automatically greater validity for a nonsmooth estimator.</p>
+<p><strong>Solved enumeration extension.</strong> The <span class="math-inline">\((1,3)\)</span> sample yields bootstrap sample means <span class="math-inline">\((1,2,2,3)\)</span> as shown. The percentile endpoints at nominal 2.5% and 97.5% would be drawn from an extremely discrete distribution with only four outcomes and cannot approximate genuine tail coverage well. Increasing $B$ to one million would merely estimate this four-point bootstrap distribution more precisely. Only adding actual sample information or justified modeling assumptions could address its fundamental thinness.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/cluster-robust-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Cluster-robust inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/randomized-controlled-trial/"><span class="related-tag">RELATED CONCEPT</span><strong>Randomized controlled trials</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/partial-identification/"><span class="related-tag">RELATED CONCEPT</span><strong>Partial identification</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/weak-instruments/"><span class="related-tag">RELATED CONCEPT</span><strong>Weak instruments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2000/"><span class="related-tag">NOBEL YEAR · 2000</span><strong>Microeconometrics: selection and discrete choice</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-empirical-distribution-as-a-plug-in-model" class="toc-level-2">1. Empirical distribution as a plug-in model</a><a href="#2-exact-miniature-enumeration" class="toc-level-2">2. Exact miniature enumeration</a><a href="#3-resample-the-assignment-and-dependence-design" class="toc-level-2">3. Resample the assignment and dependence design</a><a href="#4-when-ordinary-bootstrap-fails" class="toc-level-2">4. When ordinary bootstrap fails</a><a href="#5-worked-exercises-workflow-and-evidence" class="toc-level-2">5. Worked exercises, workflow, and evidence</a><a href="#6-bootstrap-algorithms-are-hypotheses-about-sampling" class="toc-level-2">6. Bootstrap algorithms are hypotheses about sampling</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

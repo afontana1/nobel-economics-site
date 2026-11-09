@@ -1,0 +1,136 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Core question. WTA/WTP comparison, reference-dependent trade and design identification. This page presents a teaching reconstruction, not an empirical…">
+  <title>Endowment effect | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/consumer-welfare/">Consumer welfare</a><a class="sidebar-related" href="/concepts/behavioral-welfare/">Behavioral welfare economics</a><a class="sidebar-related" href="/concepts/behavioral-field-experiments/">Behavioral field experiments</a><a class="sidebar-related" href="/concepts/present-bias/">Present bias, dynamic inconsistency and commitment</a><a class="sidebar-related" href="/concepts/choice-architecture/">Choice architecture</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Endowment effect</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Endowment effect: reference points, exchange and experimental design</h1><p class="article-deck">Core question. WTA/WTP comparison, reference-dependent trade and design identification. This page presents a teaching reconstruction, not an empirical…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#what-ownership-can-change">What ownership can change</a><a href="#reference-dependent-utility-model">Reference-dependent utility model</a><a href="#numerical-exchange-calculation">Numerical exchange calculation</a><a href="#how-the-canonical-experimental-comparison-works">How the canonical experimental comparison works</a><a href="#evidence-learning-and-external-validity">Evidence, learning and external validity</a><a href="#policy-applications-without-overclaiming">Policy applications without overclaiming</a><a href="#problems-with-solutions">Problems with solutions</a><a href="#sources-and-replication-limits">Sources and replication limits</a><a href="#further-applications-and-identification-safeguards">Further applications and identification safeguards</a><a href="#related-concepts-and-study-path">Related concepts and study path</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Core question.</strong> WTA/WTP comparison, reference-dependent trade and design identification. This page presents a teaching reconstruction, not an empirical replication or an independently verified theorem.</p>
+<h2 id="what-ownership-can-change">What ownership can change</h2>
+<p>The endowment effect is the finding that people sometimes demand more to surrender a good they own than they would pay to acquire the same good. Under stable preferences with negligible income effects and transaction costs, willingness to accept (WTA) and willingness to pay (WTP) should often be close for small stakes. Observed differences motivate models of reference-dependent preferences, but a gap does not uniquely identify loss aversion. Limited market experience, price uncertainty, strategic misreporting, imprecise value elicitation, and trade frictions can also matter. An experiment must therefore be designed to separate ownership from changes in information or expected social obligations.</p>
+<h2 id="reference-dependent-utility-model">Reference-dependent utility model</h2>
+<p>Write utility as ordinary consumption value <span class="math-inline">\(v(x)\)</span> plus a gain/loss term <span class="math-inline">\(g(x-r)\)</span> relative to reference endowment $r$. A simple piecewise-linear value function is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ g(z)=\begin{cases}z,&amp;z\geq0,\\\lambda z,&amp;z&lt;0,\end{cases}\quad\lambda&gt;1.
+\]</div>
+<p>This is a local teaching approximation, not the full cumulative-prospect-theory model of uncertain outcomes. If surrendering a mug feels like a loss of 8 units and acquiring it gives a gain of only 5 units, the owner’s minimum cash compensation may exceed the nonowner’s bid. The example captures a possible asymmetry in reference-dependent valuation, but ownership might also alter subjective product information or beliefs about scarcity.</p>
+<h2 id="numerical-exchange-calculation">Numerical exchange calculation</h2>
+<p>Imagine fifty initial mug owners each requiring at least $8$ and fifty initial nonowners each willing to pay at most $5$. No mutually beneficial bilateral trade is possible because the highest modeled bid is below the lowest modeled ask. The WTA/WTP ratio is <span class="math-inline">\(8/5=1.6\)</span>. This is a <strong>synthetic homogeneous-valuation illustration</strong>, not a claim about average experimentally observed ratios. With heterogeneity, some trades may still occur even when average WTA exceeds average WTP. Without a randomized initial allocation, sellers may have inherently greater tastes for mugs than buyers, producing a gap that has nothing to do with reference dependence.</p>
+<h2 id="how-the-canonical-experimental-comparison-works">How the canonical experimental comparison works</h2>
+<p>In an experimental market, randomly assigning an object changes endowment without deliberately changing ordinary preferences. Participants then state bids or asks under an incentive-compatible mechanism. The original Kahneman–Knetsch–Thaler study used exchange settings and induced-value market checks; interpreting its results requires attention to how trade is elicited, whether participants understand payments, and whether the object is a consumption good or an induced-value token. The null of efficient trading under the standard benchmark requires more than the abstract assertion that any random allocation must lead to exactly half the objects trading. That count depends on the design and distributions of valuations.</p>
+<h2 id="evidence-learning-and-external-validity">Evidence, learning and external validity</h2>
+<p>Market experience is an empirically important moderator. List’s <a href="https://doi.org/10.1162/00335530360535144" target="_blank" rel="noopener noreferrer">2003 field experiment</a> examined experience and endowment anomalies in actual marketplaces, with a subsequent <a href="https://doi.org/10.1257/aer.101.3.313" target="_blank" rel="noopener noreferrer">2011 exogenous-experience design</a>. None implies the endowment effect vanishes in every context. Experienced traders, inexperienced consumers, housing transactions and medical decisions differ in stakes, information, social norms and learning. Researchers should vary endowment, reference framing, payment mechanism and familiarity separately. A WTA–WTP gap may also be affected by risk preferences and the budget consequence of losing versus gaining a good.</p>
+<h2 id="policy-applications-without-overclaiming">Policy applications without overclaiming</h2>
+<p>Endowment effects can influence opt-in defaults, property-right assignments, bargaining, and willingness to accept environmental losses. Yet policy cost–benefit analysis should not automatically pick whichever valuation, WTP or WTA, happens to favor a preferred intervention. Reference-dependent estimates can be sensitive to how rights are assigned and understood. One must also account for objective costs, equity, compensation rules and whether the reference point is morally or legally appropriate. The <a href="/concepts/consumer-welfare/">consumer welfare</a> and <a href="/concepts/behavioral-welfare/">behavioral welfare</a> entries clarify why a positive descriptive anomaly alone is not a welfare criterion.</p>
+<h2 id="problems-with-solutions">Problems with solutions</h2>
+<p><strong>Exercise 1.</strong> In the homogeneous $8$ ask, $5$ bid example, find the maximum number of mutually beneficial trades. <strong>Solution:</strong> zero under those assumptions; any price acceptable to buyers is below sellers’ minimum. <strong>Exercise 2.</strong> If half the sellers instead have asks of $4$, are all trades ruled out? <strong>Solution:</strong> no; buyers with WTP $5$ can trade with those sellers at a price between $4$ and $5$. <strong>Exercise 3.</strong> If owners received their mugs through self-selection rather than random assignment, what threatens inference? <strong>Solution:</strong> owners may simply like the object more before ownership.</p>
+<h2 id="sources-and-replication-limits">Sources and replication limits</h2>
+<p>The primary source is <a href="https://doi.org/10.1086/261737" target="_blank" rel="noopener noreferrer">Kahneman, Knetsch and Thaler (1990)</a>, relevant to <a href="/years/2002/">2002</a> and <a href="/years/2017/">2017</a>. The WTA and WTP values above are constructed teaching numbers, not a replication. Further analysis should check elicitation incentives, participant comprehension, demand artifacts, and design-specific trade benchmarks. The <a href="/concepts/behavioral-field-experiments/">behavioral field experiments</a> article separates randomization from causal mediation claims.</p>
+<h2 id="further-applications-and-identification-safeguards">Further applications and identification safeguards</h2>
+<h3 id="extension-design-and-interpretation-of-laboratory-markets">Extension: design and interpretation of laboratory markets</h3>
+<p>Consider two elicitation procedures: one directly asks for a stated selling price; the other implements a random transaction price and makes it optimal for subjects to report the true minimum acceptable price. The procedures need not produce identical behavior because misunderstanding and hypothetical bias vary across formats. Researchers should show evidence that participants understand the mechanism and know payments are real. In an endowed-object market, assignment must be random if the target is ownership rather than prior tastes. Repeated trading rounds provide a way to study learning, but they may also change the subjective value of the object or create wealth effects. A null difference after repeated rounds is not evidence that inexperienced consumers never experience an initial reference effect.</p>
+<h3 id="extension-environment-and-welfare">Extension: environment and welfare</h3>
+<p>The reference point can be an owned object, a previously quoted price, a default entitlement or an expected future outcome. Not all reference points are chosen voluntarily. A rent-control entitlement, for instance, may change the tenant’s perceived losses from moving while also changing financial incentives and supply. The researcher should model the objective budget and reference component separately. Assigning property rights can generate different initial welfare distributions even if markets eventually clear. A compensation measure based on WTA may be ethically relevant when an established right is removed, but it cannot automatically replace explicit legal and distributional analysis. Questions about willingness to accept and the broader quality of life may disagree if respondents misunderstand long-run consequences, making measurement and consent central to policy appraisal.</p>
+<h2 id="related-concepts-and-study-path">Related concepts and study path</h2>
+<p><a href="/concepts/behavioral-field-experiments/">behavioral field experiments</a> · <a href="/concepts/behavioral-welfare/">behavioral welfare</a> · <a href="/concepts/consumer-welfare/">consumer welfare</a> · <a href="/concepts/present-bias/">present bias</a> · <a href="/concepts/choice-architecture/">choice architecture</a></p>
+<p>See also the linked Nobel chapter manuscripts in the source discussion. Read the theoretical assumptions before applying a worked numerical result to policy.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/consumer-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Consumer welfare</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/behavioral-welfare/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral welfare economics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/behavioral-field-experiments/"><span class="related-tag">RELATED CONCEPT</span><strong>Behavioral field experiments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/present-bias/"><span class="related-tag">RELATED CONCEPT</span><strong>Present bias, dynamic inconsistency and commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#what-ownership-can-change" class="toc-level-2">What ownership can change</a><a href="#reference-dependent-utility-model" class="toc-level-2">Reference-dependent utility model</a><a href="#numerical-exchange-calculation" class="toc-level-2">Numerical exchange calculation</a><a href="#how-the-canonical-experimental-comparison-works" class="toc-level-2">How the canonical experimental comparison works</a><a href="#evidence-learning-and-external-validity" class="toc-level-2">Evidence, learning and external validity</a><a href="#policy-applications-without-overclaiming" class="toc-level-2">Policy applications without overclaiming</a><a href="#problems-with-solutions" class="toc-level-2">Problems with solutions</a><a href="#sources-and-replication-limits" class="toc-level-2">Sources and replication limits</a><a href="#further-applications-and-identification-safeguards" class="toc-level-2">Further applications and identification safeguards</a><a href="#extension-design-and-interpretation-of-laboratory-markets" class="toc-level-3">Extension: design and interpretation of laboratory markets</a><a href="#extension-environment-and-welfare" class="toc-level-3">Extension: environment and welfare</a><a href="#related-concepts-and-study-path" class="toc-level-2">Related concepts and study path</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

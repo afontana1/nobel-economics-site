@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Cliometrics is quantitative economic history: the explicit use of economic theory, historically situated data, statistical inference, and counterfactual…">
+  <title>Cliometrics | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/social-savings/">Social savings</a><a class="sidebar-related" href="/concepts/institutions/">Institutions</a><a class="sidebar-related" href="/years/1993/">1993 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Cliometrics</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Cliometrics: models, archives, and historical counterfactuals</h1><p class="article-deck">Cliometrics is quantitative economic history: the explicit use of economic theory, historically situated data, statistical inference, and counterfactual…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#meaning-and-historical-motivation">Meaning and historical motivation</a><a href="#potential-outcomes-identification-and-the-missing-world">Potential outcomes, identification and the missing world</a><a href="#worked-example-1-counterfactual-freight-costs">Worked example 1: counterfactual freight costs</a><a href="#worked-example-2-a-simple-difference-in-differences-design">Worked example 2: a simple difference-in-differences design</a><a href="#what-a-rigorous-historical-data-workflow-entails">What a rigorous historical data workflow entails</a><a href="#interpretation-distribution-and-failure-cases">Interpretation, distribution and failure cases</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-with-worked-solutions">Exercises with worked solutions</a><a href="#editorial-status-and-provenance">Editorial status and provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="meaning-and-historical-motivation">Meaning and historical motivation</h2>
+<p>Cliometrics is quantitative economic history: the explicit use of economic theory, historically situated data, statistical inference, and counterfactual reasoning to examine changes in living standards, institutions, technology, and markets. It is not the proposition that numbers replace narrative, or that a regression automatically establishes what happened. A historian must decide whether an archival series describes the population of interest, what transactions were excluded, and which social mechanisms could produce the observed pattern. The term became associated with the new economic history of the mid-twentieth century. Robert Fogel and Douglass North received the 1993 economics prize for major contributions to economic and institutional history; their work took different but complementary directions. See the <a href="/years/1993/">1993 research chapter</a>, <a href="/concepts/social-savings/">social savings</a> and <a href="/concepts/institutions/">institutions</a>.</p>
+<p>The distinctive cliometric habit is to make an implicit comparison explicit. Instead of asking whether a railway was important because many tons traveled over it, ask what freight would have cost with canals, roads, adjusted production locations and substitute investment if that railway had not existed. Instead of assuming a legal reform raised growth because growth followed it, construct a defensible comparison and explain which competing influences might differ. These are questions about feasible historical alternatives, not abstract thought experiments disconnected from evidence.</p>
+<h2 id="potential-outcomes-identification-and-the-missing-world">Potential outcomes, identification and the missing world</h2>
+<p>Suppose region $i$ has outcome <span class="math-inline">\(Y_i(1)\)</span> with a transport innovation and <span class="math-inline">\(Y_i(0)\)</span> without it. A causal effect is <span class="math-inline">\(\tau_i=Y_i(1)-Y_i(0)\)</span>. The historical record reveals at most one of these potential outcomes. The other must be inferred through a model, another place, a period before adoption, engineering cost estimates or some mixture. Even if adoption <span class="math-inline">\(D_i\)</span> is observed, the difference in observed means has a selection term:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid D=1]-E[Y\mid D=0]=E[Y(1)-Y(0)\mid D=1]+\{E[Y(0)\mid D=1]-E[Y(0)\mid D=0]\}.
+\]</div>
+<p>The second bracket need not vanish: railways were built where traffic or politically influential investors made them attractive. A naive treated-versus-untreated comparison can therefore misattribute preexisting opportunities to the technology. Likewise, a price series might reflect quality changes, seasonal selection, alternative currencies or a shifting basket of goods. An explicit causal framework can diagnose these concerns without claiming the data always identify a unique effect.</p>
+<h2 id="worked-example-1-counterfactual-freight-costs">Worked example 1: counterfactual freight costs</h2>
+<p>Imagine 100,000 ton-miles of grain shipped annually. Rail costs 2 cents per ton-mile and the best feasible canal-and-road alternative costs 3.5 cents, including transshipment. Holding volume and locations fixed, resource-cost saving is <span class="math-inline">\((0.035-0.020)\times100{,}000=\\)</span>1{,}500$ per year. If historical national output were hypothetically $$300{,}000$, this is <span class="math-inline">\(0.5\%\)</span> of output. That percentage is not an estimate of a real country’s railroad contribution. It is a disciplined calculation under a defined fixed-volume assumption. If the canal requires an uncounted new port, or freight volume responds to lower transport cost, the answer changes.</p>
+<p>Suppose instead the substitute system can carry only 60,000 ton-miles and has marginal cost rising steeply thereafter. Using a uniform 3.5-cent price for all 100,000 units understates the scarcity and adjustment problem; alternatively, assuming the remaining 40,000 units simply vanish may overstate a loss by ignoring relocation and substitutions. The true counterfactual needs a supply curve for alternative carriage and a demand response. That is why historical detail is part of the economic model, not an inconvenient footnote.</p>
+<h2 id="worked-example-2-a-simple-difference-in-differences-design">Worked example 2: a simple difference-in-differences design</h2>
+<p>Suppose wages in exposed districts rise from 10 to 16 units and wages in comparison districts rise from 9 to 12 after a reform. The difference-in-differences estimate is <span class="math-inline">\((16-10)-(12-9)=3\)</span> wage units. The calculation is correct but causal interpretation requires a parallel-trends premise: without the reform, exposed wages would have changed as comparison wages did. Pre-reform trajectories, industrial structure, migration and market integration should be examined. A one-year comparison with no pretrend evidence is not strong proof. If the reform caused workers to migrate between the groups, the comparison itself may be contaminated by the intervention.</p>
+<p>Researchers may supplement these calculations with instrumental variables, linked census records, historical geographic information, family reconstructions or price indices. Instruments require both relevance and an exclusion restriction; neither can be confirmed just because a first-stage statistic looks convincing. Placebo years, alternative outcome definitions, surviving documentary accounts and sensitivity bounds are practical ways to test fragile inferences.</p>
+<h2 id="what-a-rigorous-historical-data-workflow-entails">What a rigorous historical data workflow entails</h2>
+<p>Begin with the population represented by the records: taxable land is not all land, registered births are not all births, and surviving firms are not the firms that failed. Record changes in jurisdiction, accounting conventions, geographic borders, ages, prices and currency units. Quantities recorded for fiscal purposes may be strategically misreported. Distinguish a physical count from a calculated estimate and document how each missing observation was handled. When merging datasets, preserve provenance and report how many records remain unmatched.</p>
+<p>Next specify the mechanism: prices may transmit scarcity, bargaining power may change observed wages, or land rights may affect investment by changing expected returns. The mechanism dictates which comparisons are useful and which controls are bad controls. For example, conditioning on post-reform investment when estimating the total effect of a reform could remove part of the very effect of interest. Historical narratives help distinguish preexisting causes from intervening channels. An equation alone cannot settle the timing of a rebellion, an epidemic or an administrative decree.</p>
+<h2 id="interpretation-distribution-and-failure-cases">Interpretation, distribution and failure cases</h2>
+<p>Aggregate growth need not be an improvement for everyone. An innovation that reduces shipping costs may raise land rents in connected districts while displacing workers elsewhere; a policy can increase marketed output while reducing informal rights or household security. Cliometric studies should examine heterogeneity across groups, locations and generations and consider whether estimates are net of forced labor, environmental damage and other unpriced costs. Social categories recorded in historical sources can reflect the classifications of authorities rather than the identities or choices of the people classified.</p>
+<p>A failure case is a precise-looking coefficient based on a systematically mismeasured denominator. Another is a transport counterfactual that allows no substitute despite documentary evidence of extensive river trade. Yet another is attributing a discontinuity at a country’s border to institutions without accounting for ecology, security or selective settlement. A useful study often reports a range of estimates under explicit assumptions instead of one confident figure. Replication means reproducing the original calculations and documenting adjustments; independent interpretation remains necessary.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://www.nber.org/news/robert-w-fogel-and-douglass-c-north-won-1993-nobel-prize-contributions-economic-history" target="_blank" rel="noopener noreferrer">NBER on Fogel and North’s 1993 prize</a>: attribution and overview, not validation of our toy estimates.</li>
+<li><a href="https://books.google.com/books/about/Railroads_and_American_Economic_Growth.html?id=HxloAAAAIAAJ" target="_blank" rel="noopener noreferrer">Fogel, <em>Railroads and American Economic Growth</em> (1964)</a>: historical counterfactual and railway social savings.</li>
+<li><a href="https://doi.org/10.1017/S0022050700096285" target="_blank" rel="noopener noreferrer">Fogel, <em>Notes on the Social Saving Controversy</em> (1979)</a>: explicit discussion of counterfactual debate and measurement limits.</li>
+</ul>
+<h2 id="exercises-with-worked-solutions">Exercises with worked solutions</h2>
+<p><strong>Exercise 1.</strong> Freight volume is 80,000 ton-miles; rail costs $0.02 and an alternative costs $0.03 per ton-mile. What is the fixed-quantity resource saving? <strong>Solution:</strong> <span class="math-inline">\((0.03-0.02)\times80{,}000=\\)</span>800$. This is not a general-equilibrium welfare estimate.</p>
+<p><strong>Exercise 2.</strong> Exposed prices move 8 to 12 and controls 7 to 9. Calculate difference in differences. <strong>Solution:</strong> <span class="math-inline">\((12-8)-(9-7)=2\)</span>. Parallel trends still require independent support.</p>
+<p><strong>Exercise 3.</strong> Can an archive containing only surviving enterprises estimate a technology’s effect on firm survival without other data? <strong>Solution:</strong> Not reliably: selection on survival removes failed enterprises, so the sample excludes part of the outcome distribution. Seek registries, exit records or explicit selection bounds.</p>
+<h2 id="editorial-status-and-provenance">Editorial status and provenance</h2>
+<p><strong>Version 5.2, unreviewed teaching manuscript (9 November 2026).</strong> All numerical examples are hypothetical teaching constructions, not measured historical observations or results replicated from the cited publications. References support the research question and attribution; checking publisher records is not a full paper audit. Independent scholarly, historical-data and mathematical review is required before treating this article as authoritative.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/social-savings/"><span class="related-tag">RELATED CONCEPT</span><strong>Social savings</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/institutions/"><span class="related-tag">RELATED CONCEPT</span><strong>Institutions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1993/"><span class="related-tag">NOBEL YEAR · 1993</span><strong>Economic history using theory and quantitative methods</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#meaning-and-historical-motivation" class="toc-level-2">Meaning and historical motivation</a><a href="#potential-outcomes-identification-and-the-missing-world" class="toc-level-2">Potential outcomes, identification and the missing world</a><a href="#worked-example-1-counterfactual-freight-costs" class="toc-level-2">Worked example 1: counterfactual freight costs</a><a href="#worked-example-2-a-simple-difference-in-differences-design" class="toc-level-2">Worked example 2: a simple difference-in-differences design</a><a href="#what-a-rigorous-historical-data-workflow-entails" class="toc-level-2">What a rigorous historical data workflow entails</a><a href="#interpretation-distribution-and-failure-cases" class="toc-level-2">Interpretation, distribution and failure cases</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-with-worked-solutions" class="toc-level-2">Exercises with worked solutions</a><a href="#editorial-status-and-provenance" class="toc-level-2">Editorial status and provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Clean-innovation spillovers are benefits from research that improves low-emissions production or mitigation technologies but are not fully captured by the…">
+  <title>Clean-innovation spillovers and the two-policy-wedge problem | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/directed-technical-change/">Directed technical change</a><a class="sidebar-related" href="/concepts/research-appropriability/">Research appropriability</a><a class="sidebar-related" href="/concepts/carbon-pricing/">Carbon pricing</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a><a class="sidebar-related" href="/years/2025/">2025 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Clean-innovation spillovers and the two-policy-wedge problem</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Clean-innovation spillovers and the two-policy-wedge problem</h1><p class="article-deck">Clean-innovation spillovers are benefits from research that improves low-emissions production or mitigation technologies but are not fully captured by the…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definition-and-two-distinct-externalities">Definition and two distinct externalities</a><a href="#a-two-activity-social-cost-calculation">A two-activity social-cost calculation</a><a href="#solved-example-1-an-incremental-cleaner-process">Solved example 1: an incremental cleaner process</a><a href="#solved-example-2-complementarity-of-two-instruments">Solved example 2: complementarity of two instruments</a><a href="#counterexample-a-subsidy-that-steers-research-badly">Counterexample: a subsidy that steers research badly</a><a href="#research-incentives-identification-and-distribution">Research incentives, identification and distribution</a><a href="#primary-sources-and-what-they-support">Primary sources and what they support</a><a href="#assessment-with-solutions">Assessment with solutions</a><a href="#editorial-provenance">Editorial provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definition-and-two-distinct-externalities">Definition and two distinct externalities</h2>
+<p><strong>Clean-innovation spillovers</strong> are benefits from research that improves low-emissions production or mitigation technologies but are not fully captured by the original researcher. They are distinct from the <strong>emissions externality</strong>: a producer may fail to pay for the climate damage from pollution, while a clean-technology inventor may fail to receive payment for follow-on research and adoption enabled by its design. One activity creates harm that is underpriced; the other creates information benefits that are under-rewarded.</p>
+<p>This distinction explains why pricing emissions and supporting clean research can be complementary rather than substitute policies. A carbon price changes private incentives to produce and consume emissions-intensive output. A research subsidy, publicly funded research program, prize, or procurement contract may help bridge the gap between private and social returns to invention. The relative merits depend on institutional design, research additionality, substitution between technologies, and fiscal costs.</p>
+<p>The <a href="/years/2018/">2018 Nobel chapter</a> relates growth and climate-economy modeling. Acemoglu, Aghion, Bursztyn and Hemous (2012) develop a later directed-technical-change model with clean and dirty sectors; this is not a theorem jointly awarded in 2018. Related pages include <a href="/concepts/directed-technical-change/">directed technical change</a>, <a href="/concepts/research-appropriability/">research appropriability</a>, and <a href="/concepts/carbon-pricing/">carbon pricing</a>.</p>
+<h2 id="a-two-activity-social-cost-calculation">A two-activity social-cost calculation</h2>
+<p>Let a firm generate output benefit <span class="math-inline">\(B(q)\)</span> from production $q$, incur real production costs <span class="math-inline">\(C(q)\)</span>, and cause emissions <span class="math-inline">\(e(q,z)\)</span> that decline with investment in clean technology $z$. Let <span class="math-inline">\(D(e)\)</span> represent social climate damages, and <span class="math-inline">\(R(z)\)</span> real innovation effort costs. Let an external discovery benefit <span class="math-inline">\(S(z)\)</span> accrue to future innovators and adopters. Then a stylized social objective is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ W(q,z)=B(q)-C(q)-D(e(q,z))-R(z)+S(z).
+\]</div>
+<p>The firm without policy takes $D$ and $S$ as external. Its marginal production and innovation decisions can depart from the social benchmark in <em>different ways</em>. For interior choices, the social production condition includes damage from marginal emissions, while the innovation condition includes both avoided damage and the additional discovery spillover:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ B&#x27;(q)-C&#x27;(q)=D&#x27;(e)e_q,\qquad
+ R&#x27;(z)=-D&#x27;(e)e_z+S&#x27;(z).
+\]</div>
+<p>Here <span class="math-inline">\(e_q&gt;0\)</span> and <span class="math-inline">\(e_z&lt;0\)</span> under the stated assumptions; <span class="math-inline">\(-D&#x27;(e)e_z\)</span> is the damage reduction generated by more research. These equalities assume smooth functions and ignore the dynamics of adoption. A carbon price equal to marginal damage can align the firm’s emissions incentives in the simple benchmark, while a subsidy aimed at non-appropriable research benefits can address the additional <span class="math-inline">\(S&#x27;\)</span> wedge. Carbon taxation may itself induce innovation; the two instruments interact.</p>
+<h2 id="solved-example-1-an-incremental-cleaner-process">Solved example 1: an incremental cleaner process</h2>
+<p>Suppose a new production technique costs 30 in real research resources and saves 20 units of climate damage at the contemplated deployment level. It also produces knowledge spillovers valued at 18 for other firms, while the inventor captures additional commercial value of only 4. If the inventor ignores climate damage and spillovers, it sees private net value <span class="math-inline">\(4-30=-26\)</span> and does not invest. Under the illustrative accounting convention, combined additional benefit is <span class="math-inline">\(4+20+18=42\)</span>, yielding social net benefit <span class="math-inline">\(42-30=12\)</span>. The calculation assumes these categories do <strong>not</strong> overlap and that all are measured in the same present-value units. Actual cost-benefit analysis would require discounting, uncertainty, rebound effects and a careful definition of baseline emissions.</p>
+<h2 id="solved-example-2-complementarity-of-two-instruments">Solved example 2: complementarity of two instruments</h2>
+<p>Consider a firm deciding whether to adopt a cleaner design that costs 12 more than the dirty alternative and reduces emissions by 4 tonnes. A carbon charge of 2 per tonne creates a private emissions-cost saving of <span class="math-inline">\(4\times2=8\)</span>, still below the extra adoption cost. A separate adoption or innovation credit of 5 would make the combined private advantage <span class="math-inline">\(8+5-12=1\)</span>, and the firm chooses the clean design. If marginal climate damage is actually 3 per tonne and the 5 credit genuinely reflects non-overlapping knowledge benefits, the social gross gain is <span class="math-inline">\(4\times3+5=17\)</span> against cost 12. But if the 5 credit merely duplicates the same avoided damage already counted in the emissions price, the justification fails.</p>
+<h2 id="counterexample-a-subsidy-that-steers-research-badly">Counterexample: a subsidy that steers research badly</h2>
+<p>Suppose a subsidized technology is labeled clean but requires rare minerals with highly damaging extraction, a carbon-intensive supply chain, or low reliability that demands fossil backup. A generous technology-specific subsidy can crowd out a lower-emission alternative. Lifecycle emissions, upstream effects, alternative uses for research labor, and possible rebound consumption all matter. The sign of the climate benefit must not be inferred from a technology’s marketing label.</p>
+<p>Similarly, clean and dirty production may be complements rather than easy substitutes in the short run. Research that reduces the fuel needed per unit can lower operating costs enough to increase total demand; emissions may fall less than the engineering efficiency calculation predicts. Dynamic climate damages and path dependence create additional complications: the stock of atmospheric greenhouse gases responds to cumulative emissions, not only the current annual flow.</p>
+<h2 id="research-incentives-identification-and-distribution">Research incentives, identification and distribution</h2>
+<p>Clean patent counts, R&amp;D expenditures and adoption statistics measure different stages of innovation. A policy may shift patent classifications without reducing emissions, or it may improve production processes that are never patented. To isolate causal effects, researchers can study variation in energy prices, environmental regulations, grants, or procurement, but these often respond to preexisting innovation trends. Outcomes should include measured lifecycle emissions, cost and reliability, follow-on citations, technology diffusion and displaced conventional research.</p>
+<p>Policy packages have distributional consequences. Emissions prices can raise energy and transport costs for low-income households without compensating transfers. Research subsidies are financed by taxpayers and can favor firms with the administrative ability to apply. Successful clean technology can lower future energy costs, yet workers in incumbent sectors may face concentrated losses. A transparent analysis separates efficiency, climate externalities, dynamic innovation spillovers and distributional objectives.</p>
+<p>A permanent subsidy is not always necessary. If new clean designs create a self-reinforcing knowledge base, temporary support may move the economy toward a different innovation trajectory under conditions of sufficiently strong substitutability. That is a conditional modeling result, not a guarantee. Policy timing may matter because investment in dirty capital and expertise can lock in future technological choices.</p>
+<h2 id="primary-sources-and-what-they-support">Primary sources and what they support</h2>
+<ul>
+<li><a href="https://doi.org/10.1257/aer.102.1.131" target="_blank" rel="noopener noreferrer">Acemoglu, Aghion, Bursztyn and Hemous (2012), <em>The Environment and Directed Technical Change</em></a>: model of environmental damage, clean and dirty innovation, and multiple policy instruments.</li>
+<li><a href="https://www.nber.org/papers/w3210" target="_blank" rel="noopener noreferrer">Romer (1990), <em>Endogenous Technological Change</em></a>: general research incentives and non-rival idea production, not a specific climate-policy estimate.</li>
+<li><a href="https://doi.org/10.3982/ECTA9466" target="_blank" rel="noopener noreferrer">Bloom, Schankerman and Van Reenen (2013), <em>Technology Spillovers and Product Market Rivalry</em></a>: evidence and identification issues for general R&amp;D spillovers, not the hypothetical emissions savings above.</li>
+</ul>
+<h2 id="assessment-with-solutions">Assessment with solutions</h2>
+<p><strong>Exercise 1.</strong> A cleaner process avoids 6 tonnes at marginal damage 4 per tonne and costs 18 in real resources. Ignore other effects. Is it socially valuable? <strong>Solution:</strong> avoided damage <span class="math-inline">\(6\times4=24\)</span> exceeds 18, giving net surplus 6.</p>
+<p><strong>Exercise 2.</strong> If the inventor captures 3 from an improvement costing 10 while other firms gain 9, should the project be rejected socially? <strong>Solution:</strong> under the no-overlap assumption, total benefit is 12 and social net gain is 2; private net gain is <span class="math-inline">\(-7\)</span>.</p>
+<p><strong>Exercise 3.</strong> Why should patent counts not be equated to emissions reduction? <strong>Solution:</strong> patents vary in usefulness and may never be commercialized; adoption, energy-system interactions and lifecycle effects determine actual emissions.</p>
+<h2 id="editorial-provenance">Editorial provenance</h2>
+<p>This is an <strong>unreviewed teaching manuscript</strong>. All examples are illustrative and do not estimate climate damages, additionality, optimal tax rates or the effectiveness of any particular policy package.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/directed-technical-change/"><span class="related-tag">RELATED CONCEPT</span><strong>Directed technical change</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/research-appropriability/"><span class="related-tag">RELATED CONCEPT</span><strong>Research appropriability</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/carbon-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Carbon pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2025/"><span class="related-tag">NOBEL YEAR · 2025</span><strong>Innovation-driven economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definition-and-two-distinct-externalities" class="toc-level-2">Definition and two distinct externalities</a><a href="#a-two-activity-social-cost-calculation" class="toc-level-2">A two-activity social-cost calculation</a><a href="#solved-example-1-an-incremental-cleaner-process" class="toc-level-2">Solved example 1: an incremental cleaner process</a><a href="#solved-example-2-complementarity-of-two-instruments" class="toc-level-2">Solved example 2: complementarity of two instruments</a><a href="#counterexample-a-subsidy-that-steers-research-badly" class="toc-level-2">Counterexample: a subsidy that steers research badly</a><a href="#research-incentives-identification-and-distribution" class="toc-level-2">Research incentives, identification and distribution</a><a href="#primary-sources-and-what-they-support" class="toc-level-2">Primary sources and what they support</a><a href="#assessment-with-solutions" class="toc-level-2">Assessment with solutions</a><a href="#editorial-provenance" class="toc-level-2">Editorial provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

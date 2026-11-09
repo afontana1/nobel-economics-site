@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. The dynamic IS relation is an intertemporal demand equation derived from optimizing household choices in a particular macroeconomic equilibrium. It…">
+  <title>The New Keynesian IS equation | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/euler-equation/">Euler equation</a><a class="sidebar-related" href="/concepts/new-keynesian-phillips/">New Keynesian Phillips curve</a><a class="sidebar-related" href="/concepts/taylor-principle/">The Taylor principle</a><a class="sidebar-related" href="/concepts/forward-guidance/">Forward guidance</a><a class="sidebar-related" href="/years/2026/">2026 Nobel chapter</a><a class="sidebar-related" href="/years/1995/">1995 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>The New Keynesian IS equation</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>The New Keynesian IS equation: why expected future real rates influence demand today</h1><p class="article-deck">Definition. The dynamic IS relation is an intertemporal demand equation derived from optimizing household choices in a particular macroeconomic equilibrium. It…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-objects-timing-and-assumptions">1. Objects, timing and assumptions</a><a href="#2-derivation-from-the-consumption-euler-equation">2. Derivation from the consumption Euler equation</a><a href="#3-worked-two-period-example">3. Worked two-period example</a><a href="#4-what-an-empirical-test-would-require">4. What an empirical test would require</a><a href="#5-misconceptions-extensions-and-source-map">5. Misconceptions, extensions and source map</a><a href="#6-solving-a-joint-policy-and-demand-equilibrium">6. Solving a joint policy-and-demand equilibrium</a><a href="#7-demand-shocks-fiscal-disturbances-and-imperfect-pass-through">7. Demand shocks, fiscal disturbances and imperfect pass-through</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> The dynamic IS relation is an intertemporal demand equation derived from optimizing household choices in a particular macroeconomic equilibrium. It connects the current <strong>output gap</strong> to expected future gaps and the difference between the actual expected real interest rate and the rate consistent with flexible-price equilibrium. It is neither the old Keynesian cross nor a law that every future policy announcement must boost current GDP.</p>
+<h2 id="1-objects-timing-and-assumptions">1. Objects, timing and assumptions</h2>
+<p>Let <span class="math-inline">\(x_t\)</span> denote the log deviation of output from the model’s natural output level, <span class="math-inline">\(i_t\)</span> a one-period nominal policy rate deviation, <span class="math-inline">\(E_t\pi_{t+1}\)</span> expected inflation over the same period, and <span class="math-inline">\(r_t^n\)</span> the corresponding natural real rate. The substitution parameter is <span class="math-inline">\(\sigma&gt;0\)</span>, usually the inverse intertemporal elasticity in a representative-household CRRA model. The basic equation is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_t=E_tx_{t+1}-\frac{1}{\sigma}\big(i_t-E_t\pi_{t+1}-r_t^n\big).
+\]</div>
+<p>The term in parentheses is an expected <strong>real-rate gap</strong>. Real rates must be measured over the same horizon as the nominal rate, and the natural rate is an equilibrium object—not a survey observation nor the nominal policy target. In this normalization, a positive real-rate gap depresses current demand compared with the expected next-period gap.</p>
+<h2 id="2-derivation-from-the-consumption-euler-equation">2. Derivation from the consumption Euler equation</h2>
+<p>Take an optimizing representative consumer with log utility or more general CRRA preferences, access to one-period nominal bonds, rational expectations and an interior optimum. The nominal-bond condition is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+1=\beta(1+i_t)E_t\left[\frac{u&#x27;(c_{t+1})}{u&#x27;(c_t)}\frac{P_t}{P_{t+1}}\right].
+\]</div>
+<p>Log-linearizing under standard approximations gives <span class="math-inline">\(\widehat c_t=E_t\widehat c_{t+1}-\sigma^{-1}(\widehat i_t-E_t\pi_{t+1}-\widehat r_t^{\mathrm{pref}})\)</span>. To turn a consumption equation into an <em>output-gap</em> equation, one additionally needs assumptions about market clearing, consumption’s share of demand, government purchases, investment, equilibrium labor supply, and shocks. Subtracting the flexible-price counterpart yields the gap form above. Not every representative-consumer economy has exactly that reduced form; investment and fiscal shocks often introduce additional terms.</p>
+<p>Iterating $H$ periods forward gives:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x_t=E_tx_{t+H}-\frac1\sigma\sum_{j=0}^{H-1}E_t\big(i_{t+j}-\pi_{t+j+1}-r^n_{t+j}\big).
+\]</div>
+<p>The equation shows <em>where forward guidance enters</em>: the expected path of real rate gaps matters today. It does <strong>not</strong> establish that policymakers can change one future rate while holding future inflation, output and beliefs fixed. All expectations are jointly determined in an equilibrium, and terminal conditions are substantive assumptions, not bookkeeping.</p>
+<h2 id="3-worked-two-period-example">3. Worked two-period example</h2>
+<p>Assume <span class="math-inline">\(\sigma=2\)</span>, a terminal expected output gap of zero and two expected real-rate gaps of 100 basis points (0.01). Then <span class="math-inline">\(x_t=-\frac12(.01+.01)=-.01\)</span>: current demand is 1% below the natural benchmark in the linear approximation. If credible news reduces only the second gap to zero, the new current gap is <span class="math-inline">\(-.005\)</span>. The predicted shift is <strong>+0.5 percentage point</strong>, conditional on a controlled expectations exercise. It is not a quantitative statement about actual Federal Reserve guidance. If the same news raises expected future inflation or alters the natural rate, those reactions must also enter the calculation.</p>
+<p>A related one-period example sets <span class="math-inline">\(E_tx_{t+1}=0\)</span>, <span class="math-inline">\(r_t^n=0\)</span>, <span class="math-inline">\(\sigma=1\)</span> and real policy gap <span class="math-inline">\(+0.02\)</span>. The predicted gap is <span class="math-inline">\(-0.02\)</span>. If an output gap were already negative due to a separate financial shock, additional spread or credit terms might be required; treating the policy rate as the household’s actual borrowing rate would fail.</p>
+<h2 id="4-what-an-empirical-test-would-require">4. What an empirical test would require</h2>
+<p>A central bank’s announced rate path is endogenous to its forecast of inflation and activity. A recession may produce <strong>both</strong> a rate cut and weak demand; regressing GDP on rates without a shock-identification strategy can yield the wrong sign. High-frequency surprises around announcements, survey expectation revisions and structural VARs provide different pieces of evidence, but each comes with limits. The natural interest rate and output gap are unobserved, estimates may be revised, and household expectations need not match a representative model’s conditional expectations.</p>
+<p>Heterogeneous-agent New Keynesian research highlights distributional transmission: mortgagors, renters, liquid savers, indebted firms and unemployed workers may react through different channels. In complete markets the simple Euler relation is coherent; in incomplete markets the aggregate consumption response may involve transfers, earnings and wealth changes not summarized by a single <span class="math-inline">\(\sigma\)</span>.</p>
+<h2 id="5-misconceptions-extensions-and-source-map">5. Misconceptions, extensions and source map</h2>
+<p>The relation is sometimes called a “demand curve,” but a positive nominal rate need not mean contraction if expected inflation and the natural rate are even higher. Nor does a low interest rate prove monetary policy is loose. A credible policy rule is a function of economic conditions, not necessarily a fixed future interest-rate promise. An effective lower bound changes which expected rate paths are feasible. The forward-guidance puzzle concerns excessive effects of distant rate changes in some representative-agent calibrations, not a mathematical error in the one-period Euler condition.</p>
+<p><strong>Exercises.</strong> (1) With <span class="math-inline">\(\sigma=2\)</span>, <span class="math-inline">\(E_tx_{t+1}=.01\)</span> and a real-rate gap of .02, calculate <span class="math-inline">\(x_t=0\)</span>. (2) With a five-quarter horizon and each real rate gap .004, terminal output gap zero, the naive path sum gives <span class="math-inline">\(x_t=-.01\)</span> when <span class="math-inline">\(\sigma=2\)</span>. What condition makes this exercise misleading? Future real-rate gaps must be consistent with inflation, income, credibility and policy equilibrium, rather than set independently.</p>
+<p><strong>Sources:</strong> Woodford, <a href="https://press.princeton.edu/books/hardcover/9780691010496/interest-and-prices" target="_blank" rel="noopener noreferrer"><em>Interest and Prices</em></a> (2003); Giannoni and Woodford, <a href="https://www.nber.org/papers/w9419" target="_blank" rel="noopener noreferrer">NBER 9419</a>; the <a href="/years/2026/">2026 research chapter</a>. See <a href="/concepts/euler-equation/">intertemporal Euler equation</a>, <a href="/concepts/new-keynesian-phillips/">New Keynesian Phillips curve</a>, <a href="/concepts/taylor-principle/">Taylor principle</a> and <a href="/concepts/forward-guidance/">forward guidance</a>. All calculations are synthetic; exact aggregation requires specialist review.</p>
+<h2 id="6-solving-a-joint-policy-and-demand-equilibrium">6. Solving a joint policy-and-demand equilibrium</h2>
+<p>To see why expectations cannot be treated as arbitrary inputs, combine a one-period terminal IS equation <span class="math-inline">\(x=-\sigma^{-1}(i-r^n)\)</span> with a Phillips curve <span class="math-inline">\(\pi=\kappa x+u\)</span> and policy rule <span class="math-inline">\(i=r^n+\phi_\pi\pi+\phi_xx\)</span>. Expected next-period gaps and inflation are set to zero as an explicit terminal condition. Substituting the rule into IS gives <span class="math-inline">\(x=-\sigma^{-1}(\phi_\pi\pi+\phi_xx)\)</span>. Using <span class="math-inline">\(\pi=\kappa x+u\)</span> yields:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x=-\frac{\phi_\pi u}{\sigma+\phi_x+\phi_\pi\kappa},\qquad
+\pi=\frac{(\sigma+\phi_x)u}{\sigma+\phi_x+\phi_\pi\kappa}.
+\]</div>
+<p>This illustrates a complete small equilibrium conditional on the terminal simplification. With <span class="math-inline">\(u=.02\)</span>, <span class="math-inline">\(\sigma=1\)</span>, <span class="math-inline">\(\phi_\pi=1.5\)</span>, <span class="math-inline">\(\phi_x=.5\)</span> and <span class="math-inline">\(\kappa=.5\)</span>, output is <span class="math-inline">\(-1.333\%\)</span> and inflation is <span class="math-inline">\(+1.333\%\)</span> in the log-gap normalization. Changing <span class="math-inline">\(\phi_\pi\)</span> affects both the policy instrument and private-sector quantities. The real experiment is not changing $i$ holding <span class="math-inline">\(\pi\)</span> forever fixed; the expected nominal/real decomposition changes endogenously.</p>
+<p>This closed-form solution is <em>not</em> a proof of determinacy in an infinite-horizon rational-expectations economy. The terminal exercise eliminates the forward-looking roots by assumption. A complete multi-period model solves the expectation system and imposes suitable boundary and monetary/fiscal conditions.</p>
+<h2 id="7-demand-shocks-fiscal-disturbances-and-imperfect-pass-through">7. Demand shocks, fiscal disturbances and imperfect pass-through</h2>
+<p>In a more realistic specification, household preferences can introduce an autonomous demand disturbance, government purchases change private consumption’s share of total output, and credit spreads create a wedge between policy rates and rates paid by borrowers. If a policy announcement lowers the short rate while bank lending spreads rise, the effective intertemporal price for constrained households may not fall at all. A model with investment also requires a capital Euler equation and adjustment costs; GDP and consumption gaps need not move identically.</p>
+<p><strong>Policy-design exercise.</strong> Suppose the nominal policy rate falls one percentage point, but expected inflation also falls one point, with the natural rate unchanged. The approximate real-rate gap is unchanged; the simple IS equation by itself predicts no direct substitution effect. Explain how an adverse economic-information signal could still lower demand through expected future income. This is a counterexample to the slogan “lower rates always stimulate.”</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/euler-equation/"><span class="related-tag">RELATED CONCEPT</span><strong>Euler equation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/new-keynesian-phillips/"><span class="related-tag">RELATED CONCEPT</span><strong>New Keynesian Phillips curve</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/taylor-principle/"><span class="related-tag">RELATED CONCEPT</span><strong>The Taylor principle</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/forward-guidance/"><span class="related-tag">RELATED CONCEPT</span><strong>Forward guidance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2026/"><span class="related-tag">NOBEL YEAR · 2026</span><strong>Microeconomic foundations of macroeconomic stabilisation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1995/"><span class="related-tag">NOBEL YEAR · 1995</span><strong>Rational expectations and macroeconomic policy</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-objects-timing-and-assumptions" class="toc-level-2">1. Objects, timing and assumptions</a><a href="#2-derivation-from-the-consumption-euler-equation" class="toc-level-2">2. Derivation from the consumption Euler equation</a><a href="#3-worked-two-period-example" class="toc-level-2">3. Worked two-period example</a><a href="#4-what-an-empirical-test-would-require" class="toc-level-2">4. What an empirical test would require</a><a href="#5-misconceptions-extensions-and-source-map" class="toc-level-2">5. Misconceptions, extensions and source map</a><a href="#6-solving-a-joint-policy-and-demand-equilibrium" class="toc-level-2">6. Solving a joint policy-and-demand equilibrium</a><a href="#7-demand-shocks-fiscal-disturbances-and-imperfect-pass-through" class="toc-level-2">7. Demand shocks, fiscal disturbances and imperfect pass-through</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

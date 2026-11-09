@@ -1,0 +1,547 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="How to correct selected samples and model choices among alternatives">
+  <title>2000 Nobel Economics | Microeconometrics: selection and discrete choice</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/random-utility/">Random utility</a><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a><a class="sidebar-related" href="/concepts/bootstrap-inference/">Bootstrap inference</a><a class="sidebar-related" href="/concepts/doubly-robust-estimation/">Doubly robust estimation</a><a class="sidebar-related" href="/concepts/heteroskedasticity-robust-inference/">Heteroskedasticity-robust inference</a><a class="sidebar-related" href="/concepts/human-capital/">Human capital</a><a class="sidebar-related" href="/concepts/instrumental-variables/">Instrumental variables</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>2000</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 2000</div><h1>Microeconometrics: selection and discrete choice</h1><p class="article-deck">How to correct selected samples and model choices among alternatives</p><p class="article-authors">James J. Heckman · Daniel L. McFadden</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 38 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-two-very-different-gaps-in-conventional-regression">1. The two very different gaps in conventional regression</a><a href="#2-what-economists-already-knew-and-what-the-laureates-changed">2. What economists already knew, and what the laureates changed</a><a href="#3-the-heckman-selection-model-built-from-first-principles">3. The Heckman selection model, built from first principles</a><a href="#4-worked-selection-problem-why-the-observed-mean-is-distorted">4. Worked selection problem: why the observed mean is distorted</a><a href="#5-selection-is-not-the-same-as-censoring-truncation-or-treatment-assignment">5. Selection is not the same as censoring, truncation or treatment assignment</a><a href="#6-what-heckmans-work-enabled-in-practice">6. What Heckman&#39;s work enabled in practice</a><a href="#7-critiques-and-extensions-of-the-selection-correction">7. Critiques and extensions of the selection correction</a><a href="#8-mcfaddens-random-utility-model">8. McFadden&#39;s random utility model</a><a href="#9-worked-conditional-logit-model-three-transport-options">9. Worked conditional-logit model: three transport options</a><a href="#10-independence-of-irrelevant-alternatives-useful-restriction-dangerous-shortcut">10. Independence of irrelevant alternatives: useful restriction, dangerous shortcut</a><a href="#11-mixed-logit-heterogeneous-tastes-and-flexible-substitution">11. Mixed logit: heterogeneous tastes and flexible substitution</a><a href="#12-from-fitted-probabilities-to-credible-policy-evaluation">12. From fitted probabilities to credible policy evaluation</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Award:</strong> The 2000 economics prize recognized <strong>James J. Heckman</strong> “for his development of theory and methods for analyzing selective samples” and <strong>Daniel L. McFadden</strong> “for his development of theory and methods for analyzing discrete choice.” <a href="https://www.nobelprize.org/prizes/economic-sciences/2000/summary/" target="_blank" rel="noopener noreferrer">Nobel 2000 summary</a> · <a href="https://www.nber.org/news/james-j-heckman-and-daniel-l-mcfadden-won-2000-nobel-prize-advancing-statistical-analysis-microdata" target="_blank" rel="noopener noreferrer">NBER on the prize</a>.</p>
+<p><strong>Central insight:</strong> Economic data are generated by people’s decisions as well as by the quantities we observe. A wage appears in a wage dataset because someone works and is observed; a bus trip appears because someone chose the bus over a car or train. Ignoring the process that generated the observation can produce badly misleading relationships. Heckman and McFadden supplied different mathematical toolkits for analyzing those processes.</p>
+<p><strong>Reading path:</strong> §§1–2 explain the underlying data problem; §§3–7 derive Heckman’s model; §§8–12 derive McFadden’s random-utility and discrete-choice models; §13 contrasts the methods and their later extensions; §14 contains solved problems; §15 contains an original-paper bibliography. All display equations are in standalone double-dollar LaTeX fences blocks.</p>
+<h2 id="1-the-two-very-different-gaps-in-conventional-regression">1. The two very different gaps in conventional regression</h2>
+<p>Imagine a researcher studying the wage advantage associated with education. A dataset contains hourly wages for employed adults but no observed market wage for adults who did not work during the survey period. If employment depends on expected wages, health, care obligations or unmeasured motivation, the wage data are <strong>not</strong> a random draw from everyone whose potential wage we care about. A regression among workers may reflect selection into work as well as the wage-generating relationship. Heckman offered a way to represent that missing observation mechanism explicitly.</p>
+<p>Now imagine a transport planner forecasting what happens when a new rail line opens. Travelers do not choose a continuously varying “amount of transport mode.” They choose one alternative among car, bus, rail or walking, subject to availability, costs, time, and unobserved preferences. A linear regression of a numeric travel-mode label does not respect the discrete nature of the decision. McFadden’s random-utility model connects the economic idea of utility-maximizing choice to well-defined probabilities for alternatives.</p>
+<p>These are distinct problems. Heckman’s <strong>sample-selection</strong> work asks what an outcome would look like in a population whose observed outcomes have been selectively revealed. McFadden’s <strong>discrete-choice</strong> work asks how characteristics, incentives and heterogeneous tastes determine the probability that an individual chooses each available option. Both changed microeconometrics, but neither is a universal algorithm for recovering causal effects from observational data.</p>
+<h3 id="11-why-just-add-controls-can-fail">1.1 Why “just add controls” can fail</h3>
+<p>Suppose high-ability workers are more likely to be employed and earn higher wages. Education may also increase employment, meaning the worker-only sample has an unusual joint distribution of schooling and ability. Conditioning on observed age, gender and location does not necessarily remove the influence of unobserved ability. The conditional mean of the regression error <strong>within the selected sample</strong> can differ from zero:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[\varepsilon_i\mid X_i,D_i=1]\ne0.
+\]</div>
+<p>Ordinary least squares relies on an orthogonality requirement with the regressors in its estimating sample. The statement above describes a specific way it can fail. The point is not that every worker-only wage regression is biased; it is that the selection rule may create an omitted conditional-mean term that a correctly specified model has to address.</p>
+<p>In a choice model, the problem is different. Even after controlling for observed fare and travel time, the traveler has unobserved idiosyncratic factors: a broken car, a preference for privacy or the discomfort of transfers. The economist needs a distribution for these shocks to translate utility comparisons into probabilities. That distribution imposes <strong>behavioral restrictions</strong> on substitution patterns. No amount of adding a constant to a linear regression automatically produces a coherent choice-probability system.</p>
+<h2 id="2-what-economists-already-knew-and-what-the-laureates-changed">2. What economists already knew, and what the laureates changed</h2>
+<p>OLS was well established by 2000, as were binary response models and earlier work on limited-dependent variables. Heckman did not invent the fact that samples can be unrepresentative. His achievement was to show how a widely encountered selection problem could be framed as a <strong>specification error</strong> under transparent assumptions and addressed through an estimable correction term; his work helped create a larger literature on policy evaluation, labor supply, and selection into treatment. His 1979 <em>Econometrica</em> paper built on a 1977 working paper and related earlier research in labor supply. <a href="https://www.nber.org/papers/w0172" target="_blank" rel="noopener noreferrer">NBER working-paper record</a> · <a href="https://doi.org/10.2307/1912352" target="_blank" rel="noopener noreferrer">1979 DOI</a>.</p>
+<p>McFadden did not invent the concept that utility influences choice. He developed a tractable econometric connection between <strong>random utility</strong> and probabilities for multiple qualitative alternatives, allowing researchers to estimate how choice probabilities respond to prices, attributes, and characteristics. His conditional-logit work grew out of transportation research, including an early Berkeley manuscript and the chapter in <em>Frontiers in Econometrics</em>. <a href="https://escholarship.org/uc/item/61s3q2xr" target="_blank" rel="noopener noreferrer">Berkeley archival record</a> · <a href="https://eml.berkeley.edu/~mcfadden/iatbr00.html" target="_blank" rel="noopener noreferrer">McFadden’s retrospective</a>.</p>
+<p>A useful historical precision: the Berkeley working paper is dated <strong>1972</strong>; the chapter is commonly cited as <strong>1974</strong> in the Zarembka-edited volume, though some archived listings and drafts use 1973. The reading list specifies which version each link points to. This is not a methodological disagreement—just a bibliographic distinction that a reliable research library should preserve.</p>
+<h3 id="21-outcomes-selection-indicators-and-choice-labels">2.1 Outcomes, selection indicators and choice labels</h3>
+<p>For the selection problem, <span class="math-inline">\(Y_i^*\)</span> is the latent or potential outcome (such as the hourly wage the person would command), while <span class="math-inline">\(D_i=1\)</span> indicates that it is observed. We see <span class="math-inline">\(Y_i=Y_i^*\)</span> when <span class="math-inline">\(D_i=1\)</span> and see no wage observation otherwise. For the choice problem, a traveler considers a set <span class="math-inline">\(\mathcal J_i\)</span> and picks <span class="math-inline">\(J_i\in\mathcal J_i\)</span>; we observe the chosen label and the attributes of available alternatives. These setups invite different likelihood functions and different identifying assumptions.</p>
+<p>A researcher must not equate an <em>unobserved wage</em> with a wage of zero. Nor should they treat a nonchosen car route as having an observed utility of zero: utility is latent, the choice is observed. This elementary distinction becomes crucial in the formal derivations below.</p>
+<h2 id="3-the-heckman-selection-model-built-from-first-principles">3. The Heckman selection model, built from first principles</h2>
+<p>Let an offered-wage outcome obey</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y_i^*=X_i&#x27;\beta+u_i.
+\]</div>
+<p>It is observed only if an individual chooses or is able to participate. Introduce a latent participation index</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+D_i^*=Z_i&#x27;\gamma+v_i,\qquad
+D_i=\mathbf1(D_i^*&gt;0).
+\]</div>
+<p><span class="math-inline">\(X_i\)</span> contains determinants of wages; <span class="math-inline">\(Z_i\)</span> contains determinants of participation and may include some of the same variables. Assume the disturbances are jointly normal, with <span class="math-inline">\(v_i\)</span> normalized to variance one:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\begin{pmatrix}u_i\\v_i\end{pmatrix}\Bigm|X_i,Z_i\sim
+N\left(\begin{pmatrix}0\\0\end{pmatrix},
+\begin{pmatrix}\sigma_u^2&amp;\rho\sigma_u\\\rho\sigma_u&amp;1\end{pmatrix}\right).
+\]</div>
+<p>The <strong>joint normality</strong> and conditional independence assumptions are strong; they are not innocuous mathematical decoration. <span class="math-inline">\(\rho\)</span> captures correlation between unobservables affecting wages and participation. If <span class="math-inline">\(\rho=0\)</span>, selection on the disturbance in this model disappears, though selection on observed <span class="math-inline">\(X_i,Z_i\)</span> may remain important for descriptive extrapolation.</p>
+<h3 id="31-step-one-why-participation-generates-a-conditional-error-mean">3.1 Step one: why participation generates a conditional error mean</h3>
+<p>A standard bivariate-normal property allows the outcome disturbance to be decomposed as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u_i=\rho\sigma_u v_i+\sigma_u\sqrt{1-\rho^2}\,e_i,
+\qquad e_i\sim N(0,1),\quad e_i\perp v_i.
+\]</div>
+<p>A person is selected when <span class="math-inline">\(v_i&gt;-Z_i&#x27;\gamma\)</span>. Set <span class="math-inline">\(a_i=Z_i&#x27;\gamma\)</span>. A standard-normal variable truncated below <span class="math-inline">\(-a_i\)</span> has conditional mean</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[v_i\mid v_i&gt;-a_i]=\frac{\varphi(a_i)}{\Phi(a_i)}
+\equiv\lambda(a_i),
+\]</div>
+<p>where <span class="math-inline">\(\varphi\)</span> and <span class="math-inline">\(\Phi\)</span> are the normal density and distribution functions. The ratio <span class="math-inline">\(\lambda\)</span> is the <strong>inverse Mills ratio</strong> for this selection convention. Taking conditional expectations of the error decomposition yields</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[u_i\mid D_i=1,X_i,Z_i]=\rho\sigma_u\lambda(Z_i&#x27;\gamma).
+\]</div>
+<p>Hence the observed outcome equation is not simply <span class="math-inline">\(X_i&#x27;\beta\)</span> plus mean-zero noise. It is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y_i\mid D_i=1,X_i,Z_i]=X_i&#x27;\beta+\rho\sigma_u\lambda(Z_i&#x27;\gamma).
+\]</div>
+<p>This is the core insight of Heckman’s classical correction. The missing conditional-mean term depends on the selection process. Omitting it can bias regression coefficients when it is correlated with included regressors.</p>
+<h3 id="32-deriving-the-truncated-normal-identity">3.2 Deriving the truncated-normal identity</h3>
+<p>The result above can be checked rather than memorized. For <span class="math-inline">\(V\sim N(0,1)\)</span> and threshold $t$,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[V\mid V&gt;t]
+=\frac{\int_t^\infty v\varphi(v)\,dv}{1-\Phi(t)}.
+\]</div>
+<p>Because <span class="math-inline">\(\varphi&#x27;(v)=-v\varphi(v)\)</span>, the numerator is <span class="math-inline">\(\varphi(t)\)</span>. With <span class="math-inline">\(t=-a\)</span> and normal symmetry, <span class="math-inline">\(\varphi(-a)=\varphi(a)\)</span> and <span class="math-inline">\(1-\Phi(-a)=\Phi(a)\)</span>, so the expression reduces to <span class="math-inline">\(\varphi(a)/\Phi(a)\)</span>. This calculus step makes clear exactly where the correction term comes from. It is not a magical data-cleaning coefficient; it follows from a specified probability law and a known threshold selection rule.</p>
+<p>The conditional variance can also differ across selection propensities. For a standard normal selected above <span class="math-inline">\(-a\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Var}(v\mid v&gt;-a)=1-a\lambda(a)-\lambda(a)^2.
+\]</div>
+<p>The selection correction therefore changes more than the conditional mean. It can induce heteroskedasticity in the selected outcome equation, influencing how standard errors and efficient estimators should be constructed.</p>
+<h3 id="33-the-two-step-estimator-and-why-its-standard-errors-differ">3.3 The two-step estimator and why its standard errors differ</h3>
+<p><strong>First stage:</strong> Estimate <span class="math-inline">\(\gamma\)</span> by probit using the whole sample with observed <span class="math-inline">\(D_i\)</span> and <span class="math-inline">\(Z_i\)</span>, because</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(D_i=1\mid Z_i)=\Phi(Z_i&#x27;\gamma).
+\]</div>
+<p>For each selected observation compute <span class="math-inline">\(\widehat\lambda_i=\varphi(Z_i&#x27;\widehat\gamma)/\Phi(Z_i&#x27;\widehat\gamma)\)</span>. <strong>Second stage:</strong> Regress the observed <span class="math-inline">\(Y_i\)</span> among <span class="math-inline">\(D_i=1\)</span> units on <span class="math-inline">\(X_i\)</span> and <span class="math-inline">\(\widehat\lambda_i\)</span>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y_i=X_i&#x27;\beta+\delta\widehat\lambda_i+\eta_i,
+\qquad \delta=\rho\sigma_u.
+\]</div>
+<p>Under appropriate conditions the two-stage procedure estimates the structural outcome coefficients. But <span class="math-inline">\(\widehat\lambda_i\)</span> is a <strong>generated regressor</strong> estimated from the same data, and the residual variance depends on selection. Treating second-stage OLS standard errors as if the inverse Mills ratio were a fixed, known regressor is generally incorrect. One needs appropriately derived asymptotic variance formulas or valid resampling methods consistent with the design. The 1979 paper explicitly analyzed the estimator’s asymptotic distribution; this was part of the achievement, not an afterthought.</p>
+<h3 id="34-why-an-exclusion-restriction-is-so-valuable">3.4 Why an exclusion restriction is so valuable</h3>
+<p>Ideally <span class="math-inline">\(Z_i\)</span> contains at least one variable affecting participation but <strong>not directly affecting the outcome conditional on <span class="math-inline">\(X_i\)</span></strong>. This creates independent movement in the selection probability that helps distinguish <span class="math-inline">\(\beta\)</span> from the correction term. For example, a credible participation shifter might affect the cost of searching for work without itself changing the market wage offer; whether any actual variable satisfies that claim is an empirical and institutional question, not something the formula guarantees.</p>
+<p>If <span class="math-inline">\(Z_i\)</span> contains precisely the same regressors as <span class="math-inline">\(X_i\)</span>, functional-form nonlinearity can provide theoretical identification in a parametric normal model. That identification can be weak in finite samples and highly sensitive to misspecification. A convenient variable is not automatically a valid exclusion. Care obligations, for instance, might affect both work participation and wage opportunities through job choice or experience. Claims of causal interpretation should defend that possibility.</p>
+<h2 id="4-worked-selection-problem-why-the-observed-mean-is-distorted">4. Worked selection problem: why the observed mean is distorted</h2>
+<p>Consider a group whose unselected conditional offered wage is <span class="math-inline">\(20\)</span> per hour. Let <span class="math-inline">\(\sigma_u=5\)</span>, <span class="math-inline">\(\rho=0.6\)</span>, and the participation index be <span class="math-inline">\(a=0\)</span>. Since <span class="math-inline">\(\Phi(0)=0.5\)</span> and <span class="math-inline">\(\varphi(0)=1/\sqrt{2\pi}\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\lambda(0)=\sqrt{2/\pi}\approx0.797885.
+\]</div>
+<p>The expected wage <strong>among selected workers</strong>, under the model, is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid D=1]=20+(0.6)(5)(0.797885)
+=\$22.393655\text{/hour}.
+\]</div>
+<p>A naive worker-only mean around <span class="math-inline">\(22.39\)</span> would overstate this group’s mean offered wage by about $2.39 under the hypothetical assumptions. The inference does not follow from observing a <span class="math-inline">\(22.39\)</span> mean alone: it follows only if the specified selection mechanism and its parameters are justified. Reversing <span class="math-inline">\(\rho\)</span> to <span class="math-inline">\(-0.6\)</span> would instead give about <span class="math-inline">\(17.61\)</span>, illustrating how negative selection can reverse the sign of the distortion.</p>
+<h3 id="41-selection-severity-depends-on-participation-propensity">4.1 Selection severity depends on participation propensity</h3>
+<p>For high participation propensity <span class="math-inline">\(a=1\)</span>, <span class="math-inline">\(\Phi(1)\approx0.841345\)</span> and <span class="math-inline">\(\varphi(1)\approx0.241971\)</span>, giving <span class="math-inline">\(\lambda(1)\approx0.287600\)</span>. At <span class="math-inline">\(a=-1\)</span>, <span class="math-inline">\(\Phi(-1)\approx0.158655\)</span> and <span class="math-inline">\(\lambda(-1)\approx1.525135\)</span>. With <span class="math-inline">\(\rho\sigma_u=3\)</span>, the selection components are approximately <span class="math-inline">\(0.863\)</span> and <span class="math-inline">\(4.575\)</span> dollars per hour, respectively. Under positive selection, a small group of workers selected from a low-participation population is unusually positively sorted on the unobserved component.</p>
+<p>This is a model-implied conditional pattern, not a claim that a country with low female employment must have a specific wage bias. Different groups can have different wage equations, selective migration, occupational sorting and other institutional features. The simple example isolates the normal-selection mechanism.</p>
+<h3 id="42-omitted-variable-bias-interpretation">4.2 Omitted-variable-bias interpretation</h3>
+<p>Let the selected-sample outcome be <span class="math-inline">\(Y_i=X_i&#x27;\beta+\delta\lambda_i+\eta_i\)</span>, with <span class="math-inline">\(E[\eta_i\mid X_i,Z_i,D_i=1]=0\)</span>. If one regresses $Y$ on $X$ alone, the probability limit of the coefficient can generally be written schematically as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{plim}\widehat\beta_{\text{naive}}
+=\beta+\delta\big(E[XX&#x27;\mid D=1]\big)^{-1}
+E[X\lambda\mid D=1],
+\]</div>
+<p>under the usual regularity and full-rank assumptions, with $X$ including any intercept and the expectations taken among selected observations. The second term is not necessarily zero. A selected-sample regression can be biased even when the wage equation was correctly specified in the full population because the selection-generated term was omitted.</p>
+<p>A particularly important subtlety is <strong>collider bias</strong>. Conditioning on a decision $D$ affected by both a treatment-related variable and an unobserved outcome determinant can create association among causes even if none existed in the full population. Graphical causal models express a related idea. Heckman’s original correction is a specific parametric solution to a selection mechanism, not a general-purpose cure for every collider or missing-data structure.</p>
+<h2 id="5-selection-is-not-the-same-as-censoring-truncation-or-treatment-assignment">5. Selection is not the same as censoring, truncation or treatment assignment</h2>
+<p>These terms often get mixed together in textbooks. <strong>Sample selection:</strong> we observe a wage only for those who work. <strong>Censoring:</strong> an underlying value exists but the recorded variable is capped or bottom-coded—for instance, all earnings below a threshold are recorded at that threshold. <strong>Truncation:</strong> observations outside a range do not enter the data at all. <strong>Treatment assignment:</strong> some people receive a program, and we want to compare potential outcomes under treatment and non-treatment. The same project can contain several of these problems, but they imply different likelihoods and identifying assumptions.</p>
+<p>If <span class="math-inline">\(Y_i^*\)</span> is censored below zero, observing <span class="math-inline">\(Y_i=\max(0,Y_i^*)\)</span> may motivate a Tobit-type model under its assumptions; that is not automatically the same as observing no wage at all for nonworkers. If a dataset excludes everyone below an income cutoff, standard population moments can be distorted by truncation even if there is no separately observed participation indicator. For a program-evaluation problem, outcomes under both treatment states are never simultaneously observed for a person, and selection into treatment may involve gains from treatment as well as levels of untreated outcomes.</p>
+<h3 id="51-roy-sorting-and-heterogeneous-gains">5.1 Roy sorting and heterogeneous gains</h3>
+<p>A related line of research asks why people choose occupations, schooling or programs when gains vary. Let <span class="math-inline">\(Y_{1i}\)</span> and <span class="math-inline">\(Y_{0i}\)</span> be potential outcomes under participation and nonparticipation, with individual gain <span class="math-inline">\(\tau_i=Y_{1i}-Y_{0i}\)</span>. If individuals participate partly because they expect unusually large <span class="math-inline">\(\tau_i\)</span>, the treatment effect among participants need not equal the population mean:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATT=E[\tau_i\mid D_i=1],\qquad ATE=E[\tau_i].
+\]</div>
+<p>A selection correction for a missing wage is not automatically an estimator of either effect. The underlying research lineage includes the Roy model and subsequent work on marginal treatment effects and policy-relevant treatment parameters. See the <a href="/years/2021/">2021 chapter</a> for modern IV and LATE identification, which answers a different question under different assumptions.</p>
+<h3 id="52-full-information-likelihood-as-an-alternative">5.2 Full-information likelihood as an alternative</h3>
+<p>Under the bivariate normal model, researchers can jointly estimate the participation and outcome equations by maximum likelihood rather than using the two-step correction. If <span class="math-inline">\(e_i=(Y_i-X_i&#x27;\beta)/\sigma_u\)</span>, the joint density contribution for a selected observation can be expressed as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+L_i(D_i=1,Y_i)=\frac1{\sigma_u}\varphi(e_i)
+\Phi\!\left(\frac{Z_i&#x27;\gamma+\rho e_i}{\sqrt{1-\rho^2}}\right).
+\]</div>
+<p>For a nonselected person, the contribution is <span class="math-inline">\(P(D_i=0)=\Phi(-Z_i&#x27;\gamma)\)</span>. The sample log likelihood sums <span class="math-inline">\(\log L_i\)</span> over selected and nonselected observations, where the latter do not contribute any observed wage density. Full-information likelihood can be more efficient if the joint model is correctly specified, but it also exposes the estimate to misspecification across the entire assumed distribution.</p>
+<h3 id="53-diagnostics-and-failure-modes">5.3 Diagnostics and failure modes</h3>
+<p>Practical diagnostics include inspecting participation rates by covariates, checking whether selected and unselected groups overlap in $Z$, assessing the first-stage probit’s support, and evaluating whether the correction term is nearly collinear with $X$. One should report the substantive justification for exclusions, consider alternative functional forms and compare with estimators relying on weaker assumptions where feasible. A large coefficient on the Mills ratio is <strong>not</strong> a universal test that selection has been causally solved. Conversely, a statistically insignificant estimate does not prove selection was absent; the design may have low power or weak variation.</p>
+<p>Sensitivity analysis can be more informative than a single corrected estimate. For example, showing how the wage-return estimate changes as one allows various correlations between unobservable wage and participation determinants makes the interpretation more transparent. Robustness is not established merely because two specifications give close results; both might rest on the same invalid exclusion or on an implausible normality assumption.</p>
+<h2 id="6-what-heckmans-work-enabled-in-practice">6. What Heckman’s work enabled in practice</h2>
+<p>Research on labor-market participation, offered wages and hours of work was a natural early setting. Other applications have included nonrandom survey response, selective adoption of new technologies, insurance participation and the interpretation of measurements available only for some individuals. The value is not that every application should use a two-step Heckman estimator. It is that the <strong>observation rule becomes part of the model</strong> and cannot be assumed irrelevant merely because it is inconvenient to observe.</p>
+<h3 id="61-labor-supply-and-participation">6.1 Labor supply and participation</h3>
+<p>A worker chooses whether to enter employment based partly on the reward to work relative to alternatives such as home production, care obligations, leisure and means-tested benefits. The offer wage may be unobserved for nonparticipants. If the wage determinants and participation determinants share an unobserved component, fitting wages only among workers can confound wage differences with selection. Under the model in §3, the correction term recovers the effect of this sorting if its assumptions hold. However, employment may also influence later experience and wage offers; a static selection equation does not automatically capture dynamic feedback.</p>
+<p>Consider schooling as a determinant of both wages and employment. If more educated people are likely to work and high latent productivity also promotes employment, workers with low schooling might be more selectively drawn from high-productivity individuals. A naive schooling coefficient could then be smaller than the full-population relationship; in a different institutional setting the sign could reverse. This is why neither the <strong>sign</strong> nor the <strong>size</strong> of selection bias is universal. Economic narratives must connect observed correlations to the precise selection mechanism.</p>
+<h3 id="62-policy-programs-and-evaluation">6.2 Policy programs and evaluation</h3>
+<p>Suppose a job-training program attracts people with strong expectations of benefiting. Observing high earnings among its graduates says little about the earnings they would have achieved without training. A model of participation can be helpful, but even a correctly estimated participation equation may not identify heterogeneous treatment gains. Experimental assignment, credible instruments, difference-in-differences and other designs address counterfactual outcomes under additional assumptions. The 2019 and 2021 Nobel chapters develop these alternatives in depth. Heckman’s body of research contributed to policy evaluation well beyond the specific normal-selection formula; the prize citation emphasizes selection methods.</p>
+<h3 id="63-medical-and-financial-selection-data">6.3 Medical and financial selection data</h3>
+<p>Imagine a hospital dataset that contains long-run outcomes only for patients who return for follow-up. If returning depends on unobserved symptoms, comparing returnees can misrepresent the outcomes of all patients. Or consider loan performance observed only for people granted credit. The rejected applicants’ repayment under a hypothetical loan is not observed. Both examples involve outcome observation rules, but eligibility, risk selection and causal policy questions can differ. One should not insert an inverse Mills ratio without modeling which variable is observed, which mechanism selects it and whether the identifying exclusion is credible.</p>
+<h2 id="7-critiques-and-extensions-of-the-selection-correction">7. Critiques and extensions of the selection correction</h2>
+<p>The normality assumption is both a strength and a weakness. It yields an analytically tractable correction, but departures can change the relevant conditional expectation. If errors are skewed, heteroskedastic or jointly distributed in an unexpected way, a normal-ratio correction need not remove the bias. <strong>Identification by functional form alone</strong> is particularly exposed, because the functional form supplies the separation that an excluded selection shifter would otherwise help deliver. Researchers have developed semiparametric and nonparametric selection models, partial-identification bounds, panel methods and sensitivity analyses to reduce dependence on particular assumptions.</p>
+<p>A prominent methodological review by <strong>Patrick Puhani</strong>, <em>The Heckman Correction for Sample Selection and Its Critique</em> (2000), compares two-step, maximum-likelihood and simpler alternatives under different Monte Carlo settings. The review cautions that collinearity and the maintained model matter for estimator performance. It does not conclude that the original correction is intrinsically wrong. Its lesson is that a known estimator should be used as one method with an explicit sampling model, not as a ritual appended to every wage regression. <a href="https://doi.org/10.1111/1467-6419.00104" target="_blank" rel="noopener noreferrer">Journal article and DOI</a>.</p>
+<h3 id="71-what-is-observed-and-who-is-missing">7.1 What is observed and who is missing?</h3>
+<p>Good empirical reporting starts with a table of observation rates. How many people are eligible for observation? What fraction has a recorded outcome? Does selection vary across key variables? Is the target parameter a mean among employed workers, a hypothetical offered wage for all adults, an effect of education for those who would work anyway, or a policy effect for a newly induced participant group? The same dataset cannot answer all these questions without new assumptions.</p>
+<p>For example, the mean wage <strong>among employed people</strong> may be directly estimable from a representative sample of employed people. It is not “biased” merely because nonworkers have no wage, if the question is explicitly about current employees. Selection bias arises when the target is a different population parameter—such as the wage-offer relationship for all eligible people—and selection into observed wages makes the worker-only estimate unrepresentative of that target. This estimand distinction is an essential safeguard against overclaiming.</p>
+<h2 id="8-mcfaddens-random-utility-model">8. McFadden’s random utility model</h2>
+<p>For individual $i$ and alternative <span class="math-inline">\(j\in\mathcal J_i\)</span>, write latent utility as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_{ij}=V_{ij}+\varepsilon_{ij},\qquad
+V_{ij}=x_{ij}&#x27;\beta.
+\]</div>
+<p><span class="math-inline">\(V_{ij}\)</span> is the systematic component, possibly involving the option’s price, expected time, amenities and characteristics of the individual. <span class="math-inline">\(\varepsilon_{ij}\)</span> gathers determinants unobserved by the econometrician. The person selects the utility-maximizing alternative:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+J_i=\arg\max_{j\in\mathcal J_i} U_{ij}.
+\]</div>
+<p>The event <span class="math-inline">\(J_i=j\)</span> means <strong>every</strong> competing utility is no greater than <span class="math-inline">\(U_{ij}\)</span>. To obtain probabilities, the researcher must assume or estimate a joint distribution for the unobserved utility components. The conditional multinomial logit follows when errors are independent, identically distributed <strong>type-I extreme value</strong> with a common scale. At unit scale their cumulative distribution function is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+F(\varepsilon)=\exp[-\exp(-\varepsilon)].
+\]</div>
+<p>This particular distribution gives an elegant closed-form expression. That tractability is why the model became influential, but the resulting substitution restrictions matter just as much as the convenience.</p>
+<h3 id="81-deriving-the-multinomial-logit-choice-probability">8.1 Deriving the multinomial-logit choice probability</h3>
+<p>For the unit-scale extreme-value errors, one can integrate over the potential winning alternative’s shock. The probability that alternative $j$ has the greatest utility is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_{ij}
+=\int_{-\infty}^{\infty}
+\prod_{k\ne j}F\big(\varepsilon+V_{ij}-V_{ik}\big)
+\,f(\varepsilon)\,d\varepsilon.
+\]</div>
+<p>Use the extreme-value forms <span class="math-inline">\(F(e)=\exp[-\exp(-e)]\)</span> and <span class="math-inline">\(f(e)=\exp(-e)F(e)\)</span>. After collecting the exponential terms and substituting <span class="math-inline">\(t=\exp(-\varepsilon)\)</span>, the integral reduces to</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_{ij}=\frac{\exp(V_{ij})}{\sum_{k\in\mathcal J_i}\exp(V_{ik})}.
+\]</div>
+<p>The probabilities are positive and sum to one, and higher <span class="math-inline">\(V_{ij}\)</span> raises <span class="math-inline">\(P_{ij}\)</span> holding other utilities constant. <strong>They do not mean the analyst has observed any individual’s utility</strong>: utilities remain latent and can be rescaled or shifted under appropriate normalizations without changing observed choice probabilities. The model is an economic interpretation of a set of statistical probabilities, not direct access to feelings.</p>
+<h3 id="82-what-the-model-estimates">8.2 What the model estimates</h3>
+<p>Suppose <span class="math-inline">\(V_{i,\mathrm{bus}}=\alpha_{\mathrm{bus}}+\beta_t t_{i,\mathrm{bus}}+\beta_c c_{i,\mathrm{bus}}\)</span> and similarly for car. We expect <span class="math-inline">\(\beta_t&lt;0\)</span> when time is undesirable and <span class="math-inline">\(\beta_c&lt;0\)</span> when money cost is undesirable, holding other factors constant. The coefficients are estimated from observed choices and option attributes. Importantly, variation in an individual’s <strong>choice set</strong> may matter: if a bus does not serve their neighborhood it should not be included as an available alternative. Treating unavailable options as merely not chosen would misstate the model.</p>
+<p>Variables that are constant across all alternatives for an individual cancel out of the logit formula unless they are interacted with alternative indicators or attributes. The reason is that adding the same constant <span class="math-inline">\(a_i\)</span> to every <span class="math-inline">\(V_{ij}\)</span> multiplies numerator and denominator by <span class="math-inline">\(\exp(a_i)\)</span> and leaves each probability unchanged. This is an <strong>identification restriction</strong>, not evidence that income or demographic characteristics never affect transport choices.</p>
+<h2 id="9-worked-conditional-logit-model-three-transport-options">9. Worked conditional-logit model: three transport options</h2>
+<p>Consider a fictitious commuter with systematic utilities</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V_{\mathrm{car}}=0,\qquad V_{\mathrm{bus}}=\ln 2,\qquad V_{\mathrm{rail}}=\ln 3.
+\]</div>
+<p>The exponential scores are <span class="math-inline">\(1,2,3\)</span> and the sum is $6$. Hence</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(\mathrm{car})=\tfrac16,\quad
+P(\mathrm{bus})=\tfrac26=\tfrac13,\quad
+P(\mathrm{rail})=\tfrac36=\tfrac12.
+\]</div>
+<p>Among 600 independent, otherwise identical commuters, expected mode counts are 100 car, 200 bus and 300 rail. These are <strong>expectations</strong>, not guaranteed totals. If bus travel becomes less attractive by <span class="math-inline">\(\ln 2\)</span> utility units, its score falls from 2 to 1. The new denominator is <span class="math-inline">\(1+1+3=5\)</span> and the shares become <span class="math-inline">\(0.2\)</span>, <span class="math-inline">\(0.2\)</span> and <span class="math-inline">\(0.6\)</span>. This counterfactual relies on the assumption that the systematic utility coefficients, alternative availability and shock distribution remain stable after the policy change.</p>
+<h3 id="91-own-and-cross-effects-of-an-attribute">9.1 Own- and cross-effects of an attribute</h3>
+<p>For any attribute <span class="math-inline">\(x_{ijr}\)</span> appearing in <span class="math-inline">\(V_{ij}=\cdots+\beta_r x_{ijr}\)</span> and only in alternative $j$'s systematic utility, differentiating the softmax gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial P_{ij}}{\partial x_{ijr}}=\beta_r P_{ij}(1-P_{ij}),
+\]</div>
+<p>while for <span class="math-inline">\(k\ne j\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial P_{ik}}{\partial x_{ijr}}=-\beta_r P_{ik}P_{ij}.
+\]</div>
+<p>If <span class="math-inline">\(\beta_r&lt;0\)</span> is a fare coefficient, increasing alternative $j$'s fare reduces its own share and increases every competitor’s share. The <strong>relative</strong> probability changes in a particularly restrictive way: in standard MNL, the cross-effects are proportional to competitor shares. This is useful for tractable forecasting but can be wrong when products form close-substitute groups.</p>
+<h3 id="92-willingness-to-pay-and-the-scale-normalization">9.2 Willingness to pay and the scale normalization</h3>
+<p>With constant marginal utility of money in a quasi-linear specification, <span class="math-inline">\(V_{ij}=\widetilde V_{ij}-\alpha c_{ij}\)</span> where <span class="math-inline">\(\alpha&gt;0\)</span>, the marginal willingness to pay for a one-unit improvement in attribute $x$ is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+WTP_x=\frac{\beta_x}{\alpha}
+\]</div>
+<p>when <span class="math-inline">\(\beta_x\)</span> measures the utility gain of that improvement. Equivalently, if the estimated cost coefficient is <span class="math-inline">\(\beta_c=-\alpha\)</span>, the tradeoff can be written <span class="math-inline">\(-\beta_x/\beta_c\)</span>. This is a <strong>model-implied tradeoff</strong>, not a literal cash payment. It can be unreliable if costs are endogenous, marginal utility of income varies greatly, the change is outside the observed range, or the utility specification is misspecified.</p>
+<h3 id="93-expected-consumer-surplus-the-logsum-result">9.3 Expected consumer surplus: the logsum result</h3>
+<p>Under the specific i.i.d. extreme-value, quasi-linear utility and stable marginal-income-utility assumptions, the expected maximum random utility has a logsum form, up to a constant that cancels in differences. A policy from $0$ to $1$ has the compensating-surplus approximation</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta CS_i=\frac1\alpha\left[
+\ln\sum_j\exp(V_{ij}^{1})-
+\ln\sum_j\exp(V_{ij}^{0})\right].
+\]</div>
+<p>In the three-option example, reducing bus utility by <span class="math-inline">\(\ln2\)</span> changes the logsum from <span class="math-inline">\(\ln 6\)</span> to <span class="math-inline">\(\ln5\)</span>. If <span class="math-inline">\(\alpha=0.2\)</span> utility units per dollar, the model implies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta CS=\frac{\ln(5)-\ln(6)}{0.2}
+\approx-\$0.911608.
+\]</div>
+<p>This is a model-based expected welfare change for the stipulated preferences, not a survey finding about real commuters. Fare revenue, congestion, emissions and redistribution can matter in a fuller social appraisal. An alternative random-utility structure or changing marginal utility of income would require revisiting the formula.</p>
+<h2 id="10-independence-of-irrelevant-alternatives-useful-restriction-dangerous-shortcut">10. Independence of irrelevant alternatives: useful restriction, dangerous shortcut</h2>
+<p>The ratio of any two MNL choice probabilities is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{P_{ij}}{P_{ik}}=\exp(V_{ij}-V_{ik}).
+\]</div>
+<p>The right-hand side does not depend on attributes of any <strong>third</strong> available alternative. This is the <strong>independence of irrelevant alternatives (IIA)</strong> property. It is sometimes harmless, for example when alternatives have sufficiently independent unobserved characteristics. It becomes problematic when products are close substitutes because of factors not adequately captured by the observed $V$.</p>
+<h3 id="101-red-bus-blue-bus-and-the-false-rise-in-bus-demand">10.1 Red bus, blue bus, and the false rise in bus demand</h3>
+<p>Suppose the only initial options are car and a single bus, with <span class="math-inline">\(V_{\mathrm{car}}=0\)</span> and <span class="math-inline">\(V_{\mathrm{bus}}=\ln2\)</span>. The model predicts a bus share of <span class="math-inline">\(2/3\)</span>. A transport company adds an essentially identical service named “blue bus,” leaving the old bus as “red bus,” and the analyst treats both as independent alternatives, each with the same <span class="math-inline">\(V=\ln2\)</span>. Now the predicted shares are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(\mathrm{car})=\frac1{1+2+2}=0.2,
+\quad P(\mathrm{red})=P(\mathrm{blue})=0.4.
+\]</div>
+<p>Total bus share jumps from <span class="math-inline">\(2/3\)</span> to <span class="math-inline">\(4/5\)</span> solely because a duplicate was added. This is often implausible: one expects most riders of the new blue bus to switch from red bus, not disproportionately from car. The lesson is not that McFadden’s model is a failure. It is that <strong>independence of unobserved utilities is an empirically contestable restriction</strong>. Actual alternatives must be represented with appropriate error correlation and taste heterogeneity when necessary.</p>
+<h3 id="102-nested-logit-and-grouped-substitution">10.2 Nested logit and grouped substitution</h3>
+<p>One extension is to place red and blue buses in a transit nest and car in another nest. A stylized nested-logit setup may write the conditional probability within nest $g$ as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(j\mid g)=\frac{\exp(V_j/\lambda_g)}{\sum_{k\in g}\exp(V_k/\lambda_g)},
+\]</div>
+<p>with an inclusive value <span class="math-inline">\(I_g=\ln\sum_{k\in g}\exp(V_k/\lambda_g)\)</span> and nest selection probabilities proportional to <span class="math-inline">\(\exp(W_g+\lambda_g I_g)\)</span> under the appropriate generalized-extreme-value normalization. The parameter <span class="math-inline">\(\lambda_g\)</span>, usually constrained to a theory-consistent range, permits correlated unobserved utility components within the nest. The full model’s exact normalization and utility definitions matter; one cannot insert an arbitrary nest probability and assume it is consistent with random utility maximization.</p>
+<p>Nested logit is especially useful when natural groups exist, such as transit versus private travel, or brands within product categories. It still imposes structure. If an individual sees rail as closer to car than to bus in some circumstances, a fixed universal tree may be inaccurate. Cross-nested and more flexible models are possible, at greater data and computational cost.</p>
+<h2 id="11-mixed-logit-heterogeneous-tastes-and-flexible-substitution">11. Mixed logit: heterogeneous tastes and flexible substitution</h2>
+<p>In a <strong>mixed logit</strong> model, some utility coefficients vary across people. Let <span class="math-inline">\(\beta_i\)</span> be drawn from a distribution with parameter <span class="math-inline">\(\theta\)</span>. Conditional on <span class="math-inline">\(\beta_i\)</span>, choices can follow logit; integrating over heterogeneous coefficients gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_{ij}(\theta)=\int
+\frac{\exp(x_{ij}&#x27;\beta)}{\sum_{k\in\mathcal J_i}\exp(x_{ik}&#x27;\beta)}
+\,f(\beta\mid\theta)\,d\beta.
+\]</div>
+<p>McFadden and Kenneth Train’s 2000 paper developed a particularly influential account of mixed multinomial logit and its approximation properties. <a href="https://doi.org/10.1002/1099-1255(200009/10)15:5%3C447::AID-JAE570%3E3.0.CO;2-1" target="_blank" rel="noopener noreferrer">McFadden–Train (2000) article</a>. The model is powerful because different travelers can have genuinely different sensitivities to travel time, comfort and cost; those preferences can generate more realistic patterns of substitution.</p>
+<h3 id="111-simple-two-type-mixing-example">11.1 Simple two-type mixing example</h3>
+<p>Suppose 50 percent of commuters strongly prefer rail, with conditional rail-choice probability <span class="math-inline">\(0.8\)</span>, while 50 percent weakly prefer it, with conditional probability <span class="math-inline">\(0.3\)</span>. The population probability of rail is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(\mathrm{rail})=0.5(0.8)+0.5(0.3)=0.55.
+\]</div>
+<p>If a rail improvement raises the strong type’s conditional probability to <span class="math-inline">\(0.9\)</span> and the weak type’s to <span class="math-inline">\(0.4\)</span>, the population probability becomes <span class="math-inline">\(0.65\)</span>. This is the arithmetic of integrating heterogeneous preferences. The percentages here are invented, not estimates from McFadden and Train’s vehicle-demand application. In continuous models the integral may require numerical approximation using simulated draws.</p>
+<h3 id="112-estimation-by-simulated-likelihood">11.2 Estimation by simulated likelihood</h3>
+<p>When the integral lacks a closed form, draw $R$ independent or quasi-random coefficient vectors <span class="math-inline">\(\beta^{(r)}\)</span> from the proposed mixing distribution and approximate</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat P_{ij}(\theta)
+=\frac1R\sum_{r=1}^{R}
+\frac{\exp(x_{ij}&#x27;\beta^{(r)})}{\sum_k\exp(x_{ik}&#x27;\beta^{(r)})}.
+\]</div>
+<p>The econometrician then chooses <span class="math-inline">\(\theta\)</span> to make the observed choices sufficiently likely, accounting for simulation error. More flexible modeling typically requires larger datasets, informative attribute variation and careful numerical checking. A random-coefficient distribution is not automatically identified merely because computer software returns a parameter estimate.</p>
+<h3 id="113-why-later-extensions-do-not-erase-the-original-achievement">11.3 Why later extensions do not erase the original achievement</h3>
+<p>Mixed logit, latent-class logit, generalized extreme-value systems, modern structural demand models and machine-learning choice prediction all benefit from the idea that economic choices should be linked to a coherent model of individual alternatives and unobserved differences. But the modern methods need not preserve every original assumption. A machine-learning classifier may predict mode shares with high accuracy yet not reveal stable willingness to pay or policy-invariant welfare parameters. Prediction and structural interpretation are related but different targets.</p>
+<h2 id="12-from-fitted-probabilities-to-credible-policy-evaluation">12. From fitted probabilities to credible policy evaluation</h2>
+<p>A discrete-choice model can be used to simulate consumer responses to changes in fares, tolls, travel times, product attributes or eligibility. But the resulting counterfactual inherits every assumption used to estimate the model. A low forecast error on held-out survey data does not prove that a policy never observed in the training sample will be accurately predicted. New congestion, service reliability, learning, network effects and firms’ pricing responses may change the choice environment. The analyst must specify which variables can change, which parameters are treated as stable and what equilibrium effects are deliberately omitted.</p>
+<h3 id="121-endogenous-prices-and-observational-comparisons">12.1 Endogenous prices and observational comparisons</h3>
+<p>Suppose a city charges higher tolls on roads with the worst congestion. A naive regression might find that more expensive roads have more travelers. Concluding that a toll <em>causes</em> additional driving would confuse the road’s unobserved attractiveness and congested demand with the toll’s causal effect. A structural choice model also suffers if price is correlated with unobserved utility. The softmax formula does not itself remove price endogeneity. Analysts may need valid instruments, experimental changes, natural experiments or an explicit equilibrium model of pricing and traffic.</p>
+<p>The same issue arises in product choice. Popular products may command higher prices because they offer unmeasured quality. If the model treats price as exogenous and omits that quality, the estimated price coefficient can have the wrong magnitude or sign. An estimator with more parameters is not an identification strategy. There must be a credible source of variation capable of distinguishing price from unobserved demand shocks.</p>
+<h3 id="122-choice-does-not-reveal-every-dimension-of-welfare">12.2 Choice does not reveal every dimension of welfare</h3>
+<p>Observed choice is informative about preferences under the maintained model, but people also face limited information, constraints and mistakes. A resident may choose a slow bus because they cannot afford a car; the choice does not prove the bus provides higher overall well-being. A passenger may use a route they believe is safe because they were not informed about a hazard. McFadden’s random-utility framework organizes a valuable class of positive models; translating estimated preferences into normative welfare claims requires additional assumptions about information, agency and the relevant choice set. This connects to <a href="/years/1998/">1998 welfare and capabilities</a> and <a href="/years/2017/">2017 behavioral economics</a>.</p>
+<h3 id="123-models-of-choices-and-models-of-outcome-observation-can-interact">12.3 Models of choices and models of outcome observation can interact</h3>
+<p>Imagine a transportation survey that observes commute mode only for people who completed an online questionnaire. If responding depends on unobserved travel preferences, a logit fitted on responders may misdescribe the target population. Likewise, a study of hospital choices may only include people who used medical services, raising the question of who did not seek care. A selection model and a choice model address <strong>different stages</strong>. A realistic application might model selection into observation, entry into the market and choice conditional on entering, perhaps with correlated errors.</p>
+<p>Yet combining models increases complexity and the burden of identification. If only a small fraction of the population responds, adding elaborate latent structures may fit the data without determining what nonresponders would have done. It can be better to report partial identification or sensitivity ranges than a highly precise-looking counterfactual that rests on unchecked assumptions.</p>
+<h3 id="124-how-microeconometrics-evolved-after-2000">12.4 How microeconometrics evolved after 2000</h3>
+<p>Later work extended the analysis of heterogeneous treatment effects, instruments, nonparametric selection, random coefficients, panel discrete choice, structural demand and machine learning. Some developments stem directly from Heckman or McFadden and their collaborators; others arose in parallel research traditions. The coherent intellectual connection is a commitment to modeling <strong>how observations arise</strong>, rather than treating a dataset as a transparent snapshot of an unselected population. This approach also explains why causal identification often requires more than flexible regression.</p>
+<h2 id="13-a-comparison-checklist-choose-the-question-before-the-estimator">13. A comparison checklist: choose the question before the estimator</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Primary concern</th>
+<th>Typical modeling strategy</th>
+<th>Most important warning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What is the wage-offer equation for an eligible population?</td>
+<td>Wages observed only if working</td>
+<td>Selection equation plus outcome model</td>
+<td>Exclusion and joint-error assumptions</td>
+</tr>
+<tr>
+<td>What is the wage equation among existing workers?</td>
+<td>Conditional descriptive population</td>
+<td>Representative worker data, regression</td>
+<td>No extrapolation to all eligible adults without assumptions</td>
+</tr>
+<tr>
+<td>How will travelers split among bus, car and rail?</td>
+<td>Discrete alternatives</td>
+<td>Random utility, logit or extensions</td>
+<td>Choice set, substitution restrictions, endogenous fares</td>
+</tr>
+<tr>
+<td>What is the causal effect of a new transit service?</td>
+<td>Counterfactual policy</td>
+<td>Credible exogenous variation, structural model</td>
+<td>Stable parameters and interference/network effects</td>
+</tr>
+<tr>
+<td>Does training increase wages for those who take it?</td>
+<td>Selective treatment and heterogeneous gains</td>
+<td>Experiment, IV, selection or structural design</td>
+<td>Define ATE, ATT or local effect carefully</td>
+</tr>
+<tr>
+<td>How does an employer’s loan-screening rule affect repayments?</td>
+<td>Repayment only observed for approved applicants</td>
+<td>Selection modeling, bounds or data with exogenous variation</td>
+<td>Unobserved outcomes for rejected applicants</td>
+</tr>
+</tbody>
+</table>
+<p>The table is a decision aid rather than a prescription. It makes explicit that two economists studying the same dataset may have distinct estimands and therefore need different methods. Methodological sophistication should follow the question, not lead it.</p>
+<h3 id="131-interpreting-a-significant-coefficient-correctly">13.1 Interpreting a significant coefficient correctly</h3>
+<p>A coefficient on a Mills ratio can indicate correlation between participation unobservables and outcome unobservables under the specified normal model, but it is not direct evidence that the corrected outcome coefficient has a causal interpretation. A fare coefficient in logit measures an association consistent with a utility model under assumptions; it may not identify the effect of a new congestion toll if tolls respond to demand shocks. Statistical significance addresses sampling uncertainty conditional on the model. It is not a substitute for studying selection, omitted variables and policy invariance.</p>
+<h3 id="132-data-requirements-reproducibility-and-model-auditing">13.2 Data requirements, reproducibility and model auditing</h3>
+<p>A credible selection analysis documents how $D$ was constructed, how many observations have missing $Y$, which predictors appear in $X$ and $Z$, which variables are excluded from the outcome equation and why, and how standard errors account for the generated correction. A credible choice analysis documents which alternatives were available to each person, the units of cost and time attributes, the normalization of utility, the assumed error structure, and the fit of predicted choice shares. Both should report missing-data treatment, sensitivity, and conditions under which estimated relationships might change after a policy intervention.</p>
+<p>A reproducible research repository should include code to build the analysis sample, verify observations and choice sets, estimate the models and compare alternatives. This teaching library has only the algebra and numeric check scripts; it does <strong>not</strong> reproduce the empirical estimates in the laureates’ original papers. That distinction matters for academic integrity.</p>
+<h2 id="14-worked-exercises-with-complete-solutions">14. Worked exercises with complete solutions</h2>
+<p>All numbers are hypothetical and selected for transparency. The corresponding code-based numerical checks are in <code>scripts/check_deep_revisions_v14.py</code>.</p>
+<h3 id="exercise-1-calculate-the-inverse-mills-ratio">Exercise 1. Calculate the inverse Mills ratio</h3>
+<p><strong>Question.</strong> Suppose the selection index is <span class="math-inline">\(a=0\)</span>, <span class="math-inline">\(\sigma_u=4\)</span>, <span class="math-inline">\(\rho=0.5\)</span> and the unselected conditional wage is <span class="math-inline">\(18\)</span>. Find selection probability, inverse Mills ratio, and expected observed wage.</p>
+<p><strong>Solution.</strong> At <span class="math-inline">\(a=0\)</span>, <span class="math-inline">\(\Phi(0)=1/2\)</span> and <span class="math-inline">\(\lambda(0)=\sqrt{2/\pi}\approx0.797885\)</span>. With <span class="math-inline">\(\rho\sigma_u=2\)</span>,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid D=1]=18+2(0.797885)\approx19.595769.
+\]</div>
+<p>Exactly half the population is selected under the assumed probit index. The mean uplift arises from positive disturbance correlation, not a true rise in each person’s offered wage.</p>
+<h3 id="exercise-2-reverse-the-sorting-direction">Exercise 2. Reverse the sorting direction</h3>
+<p><strong>Question.</strong> Keep Exercise 1 but change <span class="math-inline">\(\rho\)</span> to <span class="math-inline">\(-0.5\)</span>.</p>
+<p><strong>Solution.</strong> The selection probability is unchanged because <span class="math-inline">\(\rho\)</span> does not enter the marginal probit participation probability. But <span class="math-inline">\(\rho\sigma_u=-2\)</span>, yielding</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid D=1]=18-2(0.797885)\approx16.404231.
+\]</div>
+<p>Among selected workers the unobserved wage component is now negative on average. The calculation demonstrates that the sign of bias cannot be guessed from the mere presence of selection.</p>
+<h3 id="exercise-3-participation-rates-and-selective-means">Exercise 3. Participation rates and selective means</h3>
+<p><strong>Question.</strong> Under <span class="math-inline">\(\rho\sigma_u=3\)</span> and unselected wage conditional mean <span class="math-inline">\(20\)</span>, compare index <span class="math-inline">\(a=1\)</span> with <span class="math-inline">\(a=-1\)</span>.</p>
+<p><strong>Solution.</strong> <span class="math-inline">\(\Phi(1)\approx0.841345\)</span> and <span class="math-inline">\(\Phi(-1)\approx0.158655\)</span>. The two inverse Mills ratios are about <span class="math-inline">\(0.287600\)</span> and <span class="math-inline">\(1.525135\)</span>. Thus</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid D=1,a=1]\approx20+3(0.287600)=20.8628,
+\]</div>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y\mid D=1,a=-1]\approx20+3(1.525135)=24.5754.
+\]</div>
+<p>The less-selected group has a larger positive selection term, holding the underlying conditional wage mean artificially fixed. In an applied comparison, different covariates or wage-offer structures might also change the baseline.</p>
+<h3 id="exercise-4-what-goes-wrong-without-a-credible-exclusion">Exercise 4. What goes wrong without a credible exclusion?</h3>
+<p><strong>Question.</strong> A researcher uses local childcare availability to predict employment participation while excluding it from the wage equation. Explain a route by which this could fail as an instrument-like exclusion.</p>
+<p><strong>Solution.</strong> Childcare can affect wages directly through hours availability, job type, accumulated experience, schedule flexibility or bargaining power, even conditional on the included $X$ variables. If it changes the wage offer or hours-adjusted earnings, it should not be excluded from the wage equation without further justification. A statistically strong first-stage predictor need not provide credible identifying variation. The researcher needs institutional evidence, alternative restrictions and sensitivity analysis.</p>
+<h3 id="exercise-5-three-way-logit-probabilities">Exercise 5. Three-way logit probabilities</h3>
+<p><strong>Question.</strong> A commuter’s systematic utilities are <span class="math-inline">\(V_A=0\)</span>, <span class="math-inline">\(V_B=\ln3\)</span>, <span class="math-inline">\(V_C=\ln6\)</span>. Find the choice probabilities and expected counts among 1,000 identical individuals.</p>
+<p><strong>Solution.</strong> Exponential scores are <span class="math-inline">\(1,3,6\)</span>, summing to 10:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P_A=0.1,\qquad P_B=0.3,\qquad P_C=0.6.
+\]</div>
+<p>Expected counts are 100, 300 and 600. The actual realized counts are random; independence across people is an extra assumption if calculating their binomial or multinomial sampling variances.</p>
+<h3 id="exercise-6-own-and-cross-effects-of-fares">Exercise 6. Own- and cross-effects of fares</h3>
+<p><strong>Question.</strong> In the three-mode example from §9, the bus probability is <span class="math-inline">\(1/3\)</span>, car <span class="math-inline">\(1/6\)</span> and rail <span class="math-inline">\(1/2\)</span>. Suppose a one-dollar bus fare increase lowers bus systematic utility by <span class="math-inline">\(0.2\)</span> units. Calculate the derivatives of bus and rail shares with respect to bus fare at the starting point.</p>
+<p><strong>Solution.</strong> Set <span class="math-inline">\(\beta_c=-0.2\)</span>. For bus,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial P_B}{\partial c_B}
+=-0.2\left(\frac13\right)\left(\frac23\right)
+=-\frac{2}{45}\approx-0.044444.
+\]</div>
+<p>For rail,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial P_R}{\partial c_B}
+=-(-0.2)\left(\frac12\right)\left(\frac13\right)
+=\frac1{30}\approx0.033333.
+\]</div>
+<p>The car share derivative is <span class="math-inline">\(0.2(1/6)(1/3)\approx0.011111\)</span>, so all derivatives sum to zero as they must. These are local derivatives per dollar, not exact large-change predictions.</p>
+<h3 id="exercise-7-red-busblue-bus-distortion">Exercise 7. Red-bus/blue-bus distortion</h3>
+<p><strong>Question.</strong> Initially car has score 1 and bus score 2. Find the bus share. Now split bus into identical independent red and blue alternatives of score 2 each. Find total bus share and interpret.</p>
+<p><strong>Solution.</strong> Initially the bus share is <span class="math-inline">\(2/(1+2)=2/3\)</span>. After relabeling, predicted combined bus share is <span class="math-inline">\((2+2)/(1+2+2)=4/5\)</span>. The unrealistic gain reveals the i.i.d. error assumption’s restrictive substitution pattern if identical alternatives are not correlated appropriately. The model has not observed new aggregate demand evidence; it mechanically changes its choice set.</p>
+<h3 id="exercise-8-model-implied-willingness-to-pay">Exercise 8. Model-implied willingness to pay</h3>
+<p><strong>Question.</strong> A safety feature increases utility by <span class="math-inline">\(0.6\)</span> units. The marginal disutility of a one-dollar fare increase is <span class="math-inline">\(0.15\)</span> units. What is the local implied willingness to pay, assuming the quasi-linear interpretation holds?</p>
+<p><strong>Solution.</strong> <span class="math-inline">\(WTP=0.6/0.15=\\)</span>4$. This is an implicit tradeoff in the estimated utility index; its welfare interpretation requires reliable attribute measurement, identification, and consistent income-utility assumptions.</p>
+<h3 id="exercise-9-consumer-surplus-logsum">Exercise 9. Consumer surplus logsum</h3>
+<p><strong>Question.</strong> The set of exponential option scores changes from <span class="math-inline">\((1,2,3)\)</span> to <span class="math-inline">\((1,1,3)\)</span> and <span class="math-inline">\(\alpha=0.2\)</span> utility units per dollar. Find expected model-implied compensating surplus.</p>
+<p><strong>Solution.</strong> The initial score sum is 6, the final is 5. Therefore</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta CS=\frac{\ln5-\ln6}{0.2}
+\approx-\$0.911608.
+\]</div>
+<p>The loss is negative; it does not measure the entire social cost of the policy, which may also have revenue, congestion, environmental and distributional impacts.</p>
+<h3 id="exercise-10-mixed-logit-as-a-weighted-average">Exercise 10. Mixed logit as a weighted average</h3>
+<p><strong>Question.</strong> Sixty percent of travelers have a probability of choosing rail equal to 0.75, while 40 percent have probability 0.25. What is the aggregate probability?</p>
+<p><strong>Solution.</strong> The law of total probability gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(\mathrm{rail})=0.6(0.75)+0.4(0.25)=0.45+0.10=0.55.
+\]</div>
+<p>In a mixed-logit model these conditional probabilities would arise from type-specific utilities or coefficient draws. Averaging across types is essential; computing logit at average coefficients generally gives a different answer because the logit mapping is nonlinear.</p>
+<h3 id="exercise-11-prediction-is-not-causal-identification">Exercise 11. Prediction is not causal identification</h3>
+<p><strong>Question.</strong> A prediction model shows that riders facing a $5 toll are more likely to drive than those facing a $2 toll. Is the effect of increasing a toll by $3$ identified?</p>
+<p><strong>Solution.</strong> Not necessarily. Roads with higher tolls may differ in reliability, speed or unobserved quality. The selection of prices and the selection of routes may be jointly determined. A structural model with defensible instruments, a randomized price change or a credible natural experiment would be needed to isolate the price effect. Predictive association alone is insufficient.</p>
+<h3 id="exercise-12-decide-which-tool-addresses-the-research-question">Exercise 12. Decide which tool addresses the research question</h3>
+<p><strong>Question.</strong> A health researcher observes hospital choice only for people who sought treatment. The researcher wants the population share that would use each hospital under a new payment policy. Is logit alone enough?</p>
+<p><strong>Solution.</strong> Not necessarily. A logit among users can model choices conditional on entering care, but the target share for the entire population depends on treatment-seeking and possibly survey response. The researcher must model or otherwise identify selection into care and the policy’s effects on entry as well as hospital choice. Correlated unobservables between entry and choice can matter. Combining models is possible but needs sufficient data and credible restrictions.</p>
+<h2 id="15-original-research-lectures-and-extensions">15. Original research, lectures and extensions</h2>
+<p>The list prioritizes <strong>source identity and reading access</strong> over link volume. An accessible repository manuscript may differ from the final published version. No copyrighted paper has been copied into this package.</p>
+<ol>
+<li><strong>Royal Swedish Academy / NobelPrize.org (2000), <a href="https://www.nobelprize.org/prizes/economic-sciences/2000/summary/" target="_blank" rel="noopener noreferrer">official award summary</a>.</strong> The authoritative distinction between the two laureates’ separate citations.</li>
+<li><strong>Heckman (1977), <a href="https://www.nber.org/papers/w0172" target="_blank" rel="noopener noreferrer"><em>Sample Selection Bias As a Specification Error</em></a>, NBER Working Paper 0172.</strong> Original working-paper precursor, with stated application to labor supply. NBER record provides reading/download routes.</li>
+<li><strong>Heckman (1979), <a href="https://doi.org/10.2307/1912352" target="_blank" rel="noopener noreferrer"><em>Sample Selection Bias as a Specification Error</em></a>, <em>Econometrica</em> 47(1), 153–161.</strong> Published derivation of the estimator and its asymptotic theory; publisher access may be restricted.</li>
+<li><strong>McFadden (1972), <a href="https://escholarship.org/uc/item/61s3q2xr" target="_blank" rel="noopener noreferrer"><em>Conditional Logit Analysis of Qualitative Choice Behavior</em>, Berkeley working-paper version</a>.</strong> University of California eScholarship archive; the circulated draft predates the commonly cited book chapter.</li>
+<li><strong>McFadden (1974, bibliographic volume year), <a href="https://eml.berkeley.edu/reprints/mcfadden/zarembka.pdf" target="_blank" rel="noopener noreferrer"><em>Conditional Logit Analysis of Qualitative Choice Behavior</em></a>, in P. Zarembka (ed.), <em>Frontiers in Econometrics</em>, pp. 105–142.</strong> McFadden’s academic page provides the reading link; note the archived listing’s differing year labels.</li>
+<li><strong>McFadden (2001), <a href="https://doi.org/10.1257/aer.91.3.351" target="_blank" rel="noopener noreferrer"><em>Economic Choices</em></a>, <em>American Economic Review</em> 91(3), 351–378.</strong> Nobel lecture published in the AER; retrospective overview of the economic analysis of discrete choice and its application.</li>
+<li><strong>McFadden &amp; Train (2000), <a href="https://doi.org/10.1002/1099-1255(200009/10)15:5%3C447::AID-JAE570%3E3.0.CO;2-1" target="_blank" rel="noopener noreferrer"><em>Mixed MNL Models for Discrete Response</em></a>, <em>Journal of Applied Econometrics</em> 15, 447–470.</strong> Source for mixed-logit extension and approximation results.</li>
+<li><strong>Puhani (2000), <a href="https://doi.org/10.1111/1467-6419.00104" target="_blank" rel="noopener noreferrer"><em>The Heckman Correction for Sample Selection and Its Critique</em></a>, <em>Journal of Economic Surveys</em> 14(1), 53–68.</strong> Methodological review of competing estimators and collinearity problems.</li>
+<li><strong>Kenneth Train, <a href="https://eml.berkeley.edu/books/choice2.html" target="_blank" rel="noopener noreferrer"><em>Discrete Choice Methods with Simulation</em></a>.</strong> Later graduate-level textbook on choice methods, simulation and advanced models; use publisher or author’s legal reading route.</li>
+<li><strong>NBER, <a href="https://www.nber.org/news/james-j-heckman-and-daniel-l-mcfadden-won-2000-nobel-prize-advancing-statistical-analysis-microdata" target="_blank" rel="noopener noreferrer">2000 Nobel laureates research overview</a>.</strong> Accessible summary of the prize scope; not a substitute for reading the original papers.</li>
+<li><strong>Google Scholar, <a href="https://scholar.google.com/scholar?q=James+Heckman+sample+selection+bias+1979" target="_blank" rel="noopener noreferrer">Heckman sample-selection research</a>.</strong> Finding subsequent replications and methodological debates.</li>
+<li><strong>Google Scholar, <a href="https://scholar.google.com/scholar?q=Daniel+McFadden+conditional+logit+transportation+random+utility" target="_blank" rel="noopener noreferrer">McFadden random utility and travel demand</a>.</strong> Finding later structural demand and travel-choice applications.</li>
+</ol>
+<p><strong>Related chapters:</strong> <a href="/years/1995/">1995 Lucas critique</a> · <a href="/years/1998/">1998 welfare</a> · <a href="/years/2001/">2001 information asymmetry</a> · <a href="/years/2015/">2015 household data</a> · <a href="/years/2019/">2019 randomized experiments</a> · <a href="/years/2021/">2021 potential outcomes and LATE</a> · <a href="/years/2023/">2023 labor-force history</a>.</p>
+<p><strong>Key terms:</strong> <a href="/concepts/inverse-mills-ratio/">inverse Mills ratio</a> · <a href="/concepts/random-utility/">random utility</a> · <a href="/concepts/independence-of-irrelevant-alternatives/">independence of irrelevant alternatives</a> · <a href="/concepts/maximum-likelihood/">maximum likelihood</a> · <a href="/concepts/causal-inference/">causal inference</a>.</p>
+<h3 id="ten-things-to-remember">Ten things to remember</h3>
+<ol>
+<li><strong>The observed sample is the outcome of a selection process.</strong></li>
+<li><strong>Missing potential wages are not zero wages.</strong></li>
+<li><strong>Classical Heckman selection correction requires substantive distribution and selection assumptions.</strong></li>
+<li><strong>The inverse Mills ratio arises from conditioning a joint normal disturbance on participation.</strong></li>
+<li><strong>A justified exclusion restriction can be more valuable than functional-form identification alone.</strong></li>
+<li><strong>Standard errors must account for the estimation of the selection correction.</strong></li>
+<li><strong>Multinomial logit connects utility-maximizing choice to positive probabilities summing to one.</strong></li>
+<li><strong>IIA creates a testable but sometimes unrealistic pattern of substitution.</strong></li>
+<li><strong>Nested and mixed logit relax different restrictions but require more data and assumptions.</strong></li>
+<li><strong>Neither selecting an estimator nor forecasting choices establishes causality without a credible design.</strong></li>
+</ol>
+<p><strong>Remaining scholarly tasks:</strong> expert verification of the full Heckman asymptotic variance derivation; extension to formally identified semiparametric selection estimators; empirical reproduction of a transport demand study using real choice-set data; a full comparison of nested-logit normalization conventions; and independent inspection of every publisher-version citation. All numerical examples are checked in <code>scripts/check_deep_revisions_v14.py</code>, but automated arithmetic cannot certify economic identification or empirical validity.</p>
+<h2 id="16-teaching-synthesis-three-different-claims-about-a-model">16. Teaching synthesis: three different claims about a model</h2>
+<p>It is useful to keep <strong>mathematical validity</strong>, <strong>empirical adequacy</strong>, and <strong>causal interpretation</strong> in separate compartments. Under joint normal disturbances and a correctly specified participation threshold, the inverse Mills expression for the selected conditional mean follows mathematically. That does not establish that actual wage-offer and employment disturbances are jointly normal, or that an exclusion restriction is empirically justified. Similarly, under independent extreme-value choice shocks, the conditional-logit probability formula follows mathematically. That does not establish that identical bus routes have independent unobserved desirability, or that a fare coefficient is causal when tolls react to traffic.</p>
+<p>A mathematically elegant estimator can be a poor representation of a particular dataset. A model that closely predicts an existing distribution may forecast a new intervention badly if the institutional context changes. A statistically significant coefficient can be precisely estimated yet wrongly attributed to the cause of interest. These are not arguments against formal econometrics; they are reasons to attach formal models to explicit economic mechanisms, research design, and transparent diagnostics.</p>
+<p>The original transportation setting illustrates this productive combination. Travel-mode choice has tangible alternatives and measurable attributes such as time, price, accessibility and transfers. That makes it an appealing laboratory for random-utility models. Yet users can have correlated tastes across modes; only some alternatives are available to each traveler; and new routes may change congestion and where people live. A realistic application therefore needs careful sampling, availability coding, and policy assumptions beyond the logit formula. The most valuable contribution of McFadden’s framework is that these issues can be formulated and investigated rather than concealed in an unspecified regression disturbance.</p>
+<p>The comparable lesson from Heckman is that nonresponse and nonparticipation are economic phenomena. A researcher trying to learn about everyone cannot simply assume that the people who appear in the dataset have the same unobserved determinants as those absent. The correction makes the resulting assumption testable only to the extent the observed data and exclusion restrictions permit. Better data, natural experiments, and alternative estimation approaches can be necessary, rather than optional embellishments.</p>
+<p>The pairing of the two laureates is therefore particularly instructive: one modeled <strong>who enters an observed outcome sample</strong>, the other modeled <strong>which alternative an individual chooses</strong>. Both expanded what could be learned from microdata and made the process generating the data central to modern empirical economics. That is the durable foundation on which subsequent selection models, discrete-choice demand systems and causal-evaluation methods have built.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/random-utility/"><span class="related-tag">RELATED CONCEPT</span><strong>Random utility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/causal-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Causal inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bootstrap-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Bootstrap inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/doubly-robust-estimation/"><span class="related-tag">RELATED CONCEPT</span><strong>Doubly robust estimation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/heteroskedasticity-robust-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Heteroskedasticity-robust inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/human-capital/"><span class="related-tag">RELATED CONCEPT</span><strong>Human capital</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-two-very-different-gaps-in-conventional-regression" class="toc-level-2">1. The two very different gaps in conventional regression</a><a href="#11-why-just-add-controls-can-fail" class="toc-level-3">1.1 Why “just add controls” can fail</a><a href="#2-what-economists-already-knew-and-what-the-laureates-changed" class="toc-level-2">2. What economists already knew, and what the laureates changed</a><a href="#21-outcomes-selection-indicators-and-choice-labels" class="toc-level-3">2.1 Outcomes, selection indicators and choice labels</a><a href="#3-the-heckman-selection-model-built-from-first-principles" class="toc-level-2">3. The Heckman selection model, built from first principles</a><a href="#31-step-one-why-participation-generates-a-conditional-error-mean" class="toc-level-3">3.1 Step one: why participation generates a conditional error mean</a><a href="#32-deriving-the-truncated-normal-identity" class="toc-level-3">3.2 Deriving the truncated-normal identity</a><a href="#33-the-two-step-estimator-and-why-its-standard-errors-differ" class="toc-level-3">3.3 The two-step estimator and why its standard errors differ</a><a href="#34-why-an-exclusion-restriction-is-so-valuable" class="toc-level-3">3.4 Why an exclusion restriction is so valuable</a><a href="#4-worked-selection-problem-why-the-observed-mean-is-distorted" class="toc-level-2">4. Worked selection problem: why the observed mean is distorted</a><a href="#41-selection-severity-depends-on-participation-propensity" class="toc-level-3">4.1 Selection severity depends on participation propensity</a><a href="#42-omitted-variable-bias-interpretation" class="toc-level-3">4.2 Omitted-variable-bias interpretation</a><a href="#5-selection-is-not-the-same-as-censoring-truncation-or-treatment-assignment" class="toc-level-2">5. Selection is not the same as censoring, truncation or treatment assignment</a><a href="#51-roy-sorting-and-heterogeneous-gains" class="toc-level-3">5.1 Roy sorting and heterogeneous gains</a><a href="#52-full-information-likelihood-as-an-alternative" class="toc-level-3">5.2 Full-information likelihood as an alternative</a><a href="#53-diagnostics-and-failure-modes" class="toc-level-3">5.3 Diagnostics and failure modes</a><a href="#6-what-heckmans-work-enabled-in-practice" class="toc-level-2">6. What Heckman&#39;s work enabled in practice</a><a href="#61-labor-supply-and-participation" class="toc-level-3">6.1 Labor supply and participation</a><a href="#62-policy-programs-and-evaluation" class="toc-level-3">6.2 Policy programs and evaluation</a><a href="#63-medical-and-financial-selection-data" class="toc-level-3">6.3 Medical and financial selection data</a><a href="#7-critiques-and-extensions-of-the-selection-correction" class="toc-level-2">7. Critiques and extensions of the selection correction</a><a href="#71-what-is-observed-and-who-is-missing" class="toc-level-3">7.1 What is observed and who is missing?</a><a href="#8-mcfaddens-random-utility-model" class="toc-level-2">8. McFadden&#39;s random utility model</a><a href="#81-deriving-the-multinomial-logit-choice-probability" class="toc-level-3">8.1 Deriving the multinomial-logit choice probability</a><a href="#82-what-the-model-estimates" class="toc-level-3">8.2 What the model estimates</a><a href="#9-worked-conditional-logit-model-three-transport-options" class="toc-level-2">9. Worked conditional-logit model: three transport options</a><a href="#91-own-and-cross-effects-of-an-attribute" class="toc-level-3">9.1 Own- and cross-effects of an attribute</a><a href="#92-willingness-to-pay-and-the-scale-normalization" class="toc-level-3">9.2 Willingness to pay and the scale normalization</a><a href="#93-expected-consumer-surplus-the-logsum-result" class="toc-level-3">9.3 Expected consumer surplus: the logsum result</a><a href="#10-independence-of-irrelevant-alternatives-useful-restriction-dangerous-shortcut" class="toc-level-2">10. Independence of irrelevant alternatives: useful restriction, dangerous shortcut</a><a href="#101-red-bus-blue-bus-and-the-false-rise-in-bus-demand" class="toc-level-3">10.1 Red bus, blue bus, and the false rise in bus demand</a><a href="#102-nested-logit-and-grouped-substitution" class="toc-level-3">10.2 Nested logit and grouped substitution</a><a href="#11-mixed-logit-heterogeneous-tastes-and-flexible-substitution" class="toc-level-2">11. Mixed logit: heterogeneous tastes and flexible substitution</a><a href="#111-simple-two-type-mixing-example" class="toc-level-3">11.1 Simple two-type mixing example</a><a href="#112-estimation-by-simulated-likelihood" class="toc-level-3">11.2 Estimation by simulated likelihood</a><a href="#113-why-later-extensions-do-not-erase-the-original-achievement" class="toc-level-3">11.3 Why later extensions do not erase the original achievement</a><a href="#12-from-fitted-probabilities-to-credible-policy-evaluation" class="toc-level-2">12. From fitted probabilities to credible policy evaluation</a><a href="#121-endogenous-prices-and-observational-comparisons" class="toc-level-3">12.1 Endogenous prices and observational comparisons</a><a href="#122-choice-does-not-reveal-every-dimension-of-welfare" class="toc-level-3">12.2 Choice does not reveal every dimension of welfare</a><a href="#123-models-of-choices-and-models-of-outcome-observation-can-interact" class="toc-level-3">12.3 Models of choices and models of outcome observation can interact</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

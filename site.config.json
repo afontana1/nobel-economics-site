@@ -1,0 +1,8 @@
+{
+  "siteName": "Nobel Economics",
+  "description": "A free, searchable encyclopedia of Nobel economics research and concepts",
+  "contentDirectory": "content",
+  "outputDirectory": "dist",
+  "hosting": "GitHub Pages",
+  "defaultBase": "/"
+}

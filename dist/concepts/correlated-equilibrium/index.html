@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A correlated equilibrium (CE) is a joint distribution of actions under which no player benefits by ignoring a privately received recommendation, conditional on…">
+  <title>Correlated equilibrium | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/common-knowledge/">Common knowledge</a><a class="sidebar-related" href="/years/2005/">2005 Nobel chapter</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Correlated equilibrium</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Correlated equilibrium: obedience and common recommendations</h1><p class="article-deck">A correlated equilibrium (CE) is a joint distribution of actions under which no player benefits by ignoring a privately received recommendation, conditional on…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definition-and-strategic-setting">Definition and strategic setting</a><a href="#obedience-inequalities-and-derivation">Obedience inequalities and derivation</a><a href="#solved-example-1-a-symmetric-coordination-game">Solved example 1: a symmetric coordination game</a><a href="#solved-example-2-when-correlation-changes-attainable-coordination">Solved example 2: when correlation changes attainable coordination</a><a href="#counterexample-and-implementation-limits">Counterexample and implementation limits</a><a href="#welfare-computation-and-uses">Welfare, computation and uses</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#reading-the-mediators-information-correctly">Reading the mediator&#39;s information correctly</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definition-and-strategic-setting">Definition and strategic setting</h2>
+<p>A <strong>correlated equilibrium</strong> (CE) is a joint distribution of actions under which no player benefits by ignoring a privately received recommendation, conditional on that recommendation, if all other players follow theirs. A mediator draws an action profile from an agreed distribution and privately recommends one action to each participant. Recommendations may be correlated even when each participant is individually rational. The mediator need not enforce actions or transfer money; obedience is sustained by payoffs and information. Robert Aumann introduced correlated random strategies in 1974 and elaborated the Bayesian-rationality connection in 1987. See the <a href="/years/2005/">2005 Nobel chapter</a> and <a href="/concepts/common-knowledge/">common knowledge</a>.</p>
+<p>This concept extends Nash equilibrium: independent mixing in Nash is a special case of a product-distribution CE, but CE allows dependencies across recommendations. A recommendation device is not necessarily a human planner; a traffic-signal system, rotating schedule or common physical randomizer can generate relevant information. Whether real agents observe, understand and trust such a signal is an institutional question beyond the formal definition.</p>
+<h2 id="obedience-inequalities-and-derivation">Obedience inequalities and derivation</h2>
+<p>Let finite players <span class="math-inline">\(i=1,\ldots,n\)</span> choose <span class="math-inline">\(a_i\in A_i\)</span>, with utility <span class="math-inline">\(u_i(a_i,a_{-i})\)</span>. A mediator draws $a$ from distribution <span class="math-inline">\(\mu\)</span> and sends player $i$ only <span class="math-inline">\(a_i\)</span>. If <span class="math-inline">\(\mu_i(a_i)&gt;0\)</span>, Bayesian updating gives the posterior probability of opponents’ recommendations</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+P(a_{-i}\mid a_i)=\frac{\mu(a_i,a_{-i})}{\sum_{b_{-i}}\mu(a_i,b_{-i})}.
+\]</div>
+<p>Comparing the payoff from following <span class="math-inline">\(a_i\)</span> with deviating to <span class="math-inline">\(a_i&#x27;\)</span> and multiplying by the nonnegative marginal probability yields the linear obedience condition</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sum_{a_{-i}}\mu(a_i,a_{-i})\big[u_i(a_i,a_{-i})-u_i(a_i&#x27;,a_{-i})\big]\ge 0
+\quad\text{for all }i,a_i,a_i&#x27;.
+\]</div>
+<p>Together with <span class="math-inline">\(\mu(a)\ge0\)</span> and <span class="math-inline">\(\sum_a\mu(a)=1\)</span>, these define a convex polytope. This makes a finite-game CE computable through linear programming, in contrast with nonlinear constraints that often describe Nash distributions. The inequality is unconditional in notation but embodies a <strong>conditional</strong> incentive check; a deviation is allowed to depend on the received recommendation.</p>
+<h2 id="solved-example-1-a-symmetric-coordination-game">Solved example 1: a symmetric coordination game</h2>
+<p>Two players choose $A$ or $B$; each gets 2 for <span class="math-inline">\((A,A)\)</span>, 1 for <span class="math-inline">\((B,B)\)</span> and 0 for mismatches. Suppose the signal recommends <span class="math-inline">\((A,A)\)</span> with probability <span class="math-inline">\(1/2\)</span> and <span class="math-inline">\((B,B)\)</span> with probability <span class="math-inline">\(1/2\)</span>. Given $A$, the other player receives $A$ with probability 1; obedience earns 2 versus 0 by deviating. Given $B$, obedience earns 1 versus 0. The same calculations apply symmetrically. Thus the lottery is a correlated equilibrium. It is also a <em>mixture over two pure Nash equilibria</em>. The example is useful for understanding the obedience test but does not demonstrate that correlation expands the set beyond Nash lotteries.</p>
+<h2 id="solved-example-2-when-correlation-changes-attainable-coordination">Solved example 2: when correlation changes attainable coordination</h2>
+<p>Consider the game of chicken with actions $S$ (straight) and $Y$ (yield). Payoffs are <span class="math-inline">\((0,0)\)</span> after <span class="math-inline">\((S,S)\)</span>, <span class="math-inline">\((3,1)\)</span> after <span class="math-inline">\((S,Y)\)</span>, <span class="math-inline">\((1,3)\)</span> after <span class="math-inline">\((Y,S)\)</span> and <span class="math-inline">\((2,2)\)</span> after <span class="math-inline">\((Y,Y)\)</span>. Choose <span class="math-inline">\(\mu(S,Y)=1/3\)</span>, <span class="math-inline">\(\mu(Y,S)=1/3\)</span>, <span class="math-inline">\(\mu(Y,Y)=1/3\)</span>, and <span class="math-inline">\(\mu(S,S)=0\)</span>. For player 1, the recommendation $S$ occurs only with opponent $Y$, so following earns 3 instead of 2. Given $Y$, the opponent is equally likely $S$ or $Y$: obeying yields <span class="math-inline">\((1+2)/2=1.5\)</span>, whereas deviating to $S$ yields <span class="math-inline">\((0+3)/2=1.5\)</span>. Player 2’s inequalities are identical. The distribution therefore satisfies every obedience condition and produces expected payoff <span class="math-inline">\((2,2)\)</span>. Compare independent mixed behavior: the mixed Nash with each playing $S$ with probability <span class="math-inline">\(1/2\)</span> gives expected payoff 1.5 each. The mediator achieves improved symmetric expected utility without forcing anyone to comply.</p>
+<p>The <span class="math-inline">\((S,Y)\)</span> and <span class="math-inline">\((Y,S)\)</span> outcomes themselves are pure Nash equilibria, giving asymmetric benefits; their equal lottery yields payoff 2 each as well. The correlated distribution here is analytically distinct from the equal lottery because it also assigns positive mass to <span class="math-inline">\((Y,Y)\)</span>; the point is to demonstrate feasible obeyed recommendations, not to claim an unambiguous welfare superiority over <strong>every</strong> Nash lottery.</p>
+<h2 id="counterexample-and-implementation-limits">Counterexample and implementation limits</h2>
+<p>Not every distribution with desirable welfare is CE. In the same game, a device that always recommends <span class="math-inline">\((Y,Y)\)</span> gives each player 2, yet a unilateral switch to $S$ while the other yields raises the deviator’s payoff to 3. Hence the distribution fails obedience. A system of public recommendations may also change the information structure: if every player sees the entire recommended action profile, the deviations differ from those under private signals. The standard CE inequalities cannot automatically be applied to that distinct protocol.</p>
+<p>There may be no trusted recommendation device, the device may be manipulable, and the payoff matrix may not be common knowledge. Repeated play can generate empirical correlation for reasons unrelated to obedience. Data on action frequencies alone cannot establish CE without estimating payoffs and the information available at decision time. Bayesian persuasion or communication-equilibrium models add different commitment and signaling possibilities.</p>
+<h2 id="welfare-computation-and-uses">Welfare, computation and uses</h2>
+<p>A designer might maximize expected total payoff subject to CE constraints. This is a linear program with one probability variable per action profile and many deviation inequalities. In large games enumeration becomes expensive, and agents may care about privacy, procedural fairness or selection of a stable equilibrium. Fairness is not encoded in obedience, nor does expected-surplus maximization protect each participant against rare losses. Correlation can coordinate traffic capacity, decentralized scheduling, capacity sharing and repeated market interactions, but an actual mechanism must be checked against incentives to manipulate recommendations and against legal restrictions on collusion.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1016/0304-4068(74)90037-8" target="_blank" rel="noopener noreferrer">Aumann (1974), <em>Subjectivity and Correlation in Randomized Strategies</em></a>: correlation in strategic randomization.</li>
+<li><a href="https://ideas.repec.org/a/ecm/emetrp/v55y1987i1p1-18.html" target="_blank" rel="noopener noreferrer">Aumann (1987), <em>Correlated Equilibrium as an Expression of Bayesian Rationality</em></a>: Bayesian rationale for CE.</li>
+<li><a href="https://mitpress.mit.edu/9780262081733/a-general-theory-of-equilibrium-selection-in-games/" target="_blank" rel="noopener noreferrer">Harsanyi and Selten (1988), <em>A General Theory of Equilibrium Selection in Games</em></a>: separate equilibrium-selection research, not the source of these toy calculations.</li>
+</ul>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> In the coordination game, set <span class="math-inline">\(\mu(A,A)=1\)</span>. Is it CE? <strong>Solution:</strong> Yes; $A$ is a best response to $A$ for either player.</p>
+<p><strong>Exercise 2.</strong> In the chicken example, suppose the device always recommends <span class="math-inline">\((Y,Y)\)</span>. Is it CE? <strong>Solution:</strong> No. Either player’s gain from deviating to $S$ is <span class="math-inline">\(3-2=1\)</span>.</p>
+<p><strong>Exercise 3.</strong> Why can an obedience inequality be checked without dividing by <span class="math-inline">\(\mu_i(a_i)\)</span>? <strong>Solution:</strong> Multiplication by the positive marginal probability preserves the sign; when the recommendation has zero probability, the inequality is vacuous.</p>
+<h2 id="reading-the-mediators-information-correctly">Reading the mediator’s information correctly</h2>
+<p>The common-recommendation description makes the obedience check particularly transparent: a player conditions on what they actually observe, not on the underlying random draw. Suppose a signal device records a recommended action for each person but sends only the recipient’s own entry. The joint distribution may be statistically correlated, yet nobody necessarily knows the opponent’s exact recommendation. Revealing the whole draw would change the strategic problem. A public signal might still implement a distribution if each player has no incentive to deviate at every publicly revealed profile, but that is a stronger ex-post obedience test than the private correlated-equilibrium inequalities.</p>
+<p>Information about the mediator’s trustworthiness matters too. If players believe signals are occasionally altered or the advertised probabilities are false, the posterior used in the obedience equation changes. The theorem does not prescribe that an institution should collect sensitive personal information to manufacture correlation. A no-data public randomizer may be sufficient in some settings; other settings require privacy-preserving conditional recommendations. These are separate implementation questions.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Unreviewed teaching manuscript, revision v5.1.</strong> All payoffs and distributions are synthetic, and the source articles are credited for concepts rather than for these numerical tables.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/common-knowledge/"><span class="related-tag">RELATED CONCEPT</span><strong>Common knowledge</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2005/"><span class="related-tag">NOBEL YEAR · 2005</span><strong>Conflict and cooperation through game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definition-and-strategic-setting" class="toc-level-2">Definition and strategic setting</a><a href="#obedience-inequalities-and-derivation" class="toc-level-2">Obedience inequalities and derivation</a><a href="#solved-example-1-a-symmetric-coordination-game" class="toc-level-2">Solved example 1: a symmetric coordination game</a><a href="#solved-example-2-when-correlation-changes-attainable-coordination" class="toc-level-2">Solved example 2: when correlation changes attainable coordination</a><a href="#counterexample-and-implementation-limits" class="toc-level-2">Counterexample and implementation limits</a><a href="#welfare-computation-and-uses" class="toc-level-2">Welfare, computation and uses</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#reading-the-mediators-information-correctly" class="toc-level-2">Reading the mediator&#39;s information correctly</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Pooling and mismatch, not an assertion of universally optimal cash buffers is the central scope of this article. The concept should be read as a conditional…">
+  <title>Liquidity transformation | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/bank-run/">Bank runs</a><a class="sidebar-related" href="/concepts/deposit-insurance/">Deposit insurance</a><a class="sidebar-related" href="/concepts/credit-crunch/">Credit crunches</a><a class="sidebar-related" href="/concepts/delegated-monitoring/">Delegated monitoring</a><a class="sidebar-related" href="/years/2022/">2022 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Liquidity transformation</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Liquidity transformation: maturity, risk sharing and funding fragility</h1><p class="article-deck">Pooling and mismatch, not an assertion of universally optimal cash buffers is the central scope of this article. The concept should be read as a conditional…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-origins-and-domain">1. Definition, origins and domain</a><a href="#2-the-basic-pooling-technology">2. The basic pooling technology</a><a href="#3-reserve-holding-is-an-economic-choice">3. Reserve holding is an economic choice</a><a href="#4-solved-examples">4. Solved examples</a><a href="#5-boundaries-and-alternative-mechanisms">5. Boundaries and alternative mechanisms</a><a href="#6-empirical-identification-interpretation-and-application">6. Empirical identification, interpretation and application</a><a href="#7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</a><a href="#8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-origins-and-domain">1. Definition, origins and domain</h2>
+<p><strong>Pooling and mismatch, not an assertion of universally optimal cash buffers</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
+<p>Liquidity transformation allows households to hold claims redeemable earlier than the underlying projects mature. Its benefit comes from pooling idiosyncratic liquidity needs; its fragility comes from mismatched maturities and liquidation values. Diamond–Dybvig provide the classic risk-sharing logic. The term must be distinguished from <strong>credit transformation</strong> (bearing borrower default risk), <strong>denomination transformation</strong>, and interbank payment services. A bank may perform all simultaneously, but each has a different policy instrument.</p>
+<h2 id="2-the-basic-pooling-technology">2. The basic pooling technology</h2>
+<p>Assume 100 depositors each contribute one unit. A known fraction <span class="math-inline">\(\lambda=0.20\)</span> genuinely needs consumption at date one. An early-consumption resource kept as cash pays one unit; investment held until date two pays <span class="math-inline">\(R=1.5\)</span> and yields only <span class="math-inline">\(q=0.7\)</span> if liquidated early. A planner able to observe liquidity types could invest 80 for late consumers and reserve 20 for early consumers. The feasible consumption pair then is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\lambda c_1 = 20,\quad (1-\lambda)c_2 = R\cdot80,
+\quad c_1=1,\quad c_2=1.5.
+\]</div>
+<p>The feasibility frontier with no early liquidation is <span class="math-inline">\(\lambda c_1+(1-\lambda)c_2/R=1\)</span>. With logarithmic expected utility <span class="math-inline">\(\lambda\log c_1+(1-\lambda)\log c_2\)</span> and no additional type differences, the first-order conditions yield <span class="math-inline">\(1/c_1=R/c_2\)</span>, or <span class="math-inline">\(c_2=Rc_1\)</span> and therefore <span class="math-inline">\(c_1=1\)</span>, <span class="math-inline">\(c_2=R\)</span>. The allocation is efficient in this simplified setting, but does <strong>not</strong> imply that all risk-sharing equilibria replicate these numbers. With other curvature, types, and privately observed needs, optimal early insurance may move funds toward early consumers.</p>
+<p>If instead <span class="math-inline">\(\lambda\)</span> suddenly rises from 0.20 to 0.30, paying all early claimants one requires 30 cash units. The bank can meet the extra ten by selling <span class="math-inline">\(10/0.7\approx14.286\)</span> long units, leaving 65.714 late units. Late resources become about <span class="math-inline">\(98.571\)</span> instead of <span class="math-inline">\(120\)</span>, spread over 70 late depositors: <span class="math-inline">\(c_2\approx1.408\)</span>. This calculation holds the repayment contract and technology fixed; an optimal contract could react differently, and unexpected demand can be endogenous to fears.</p>
+<h2 id="3-reserve-holding-is-an-economic-choice">3. Reserve holding is an economic choice</h2>
+<p>Excess reserves protect against a withdrawal shock but give up the incremental late return <span class="math-inline">\(R-1=0.5\)</span>. In an elementary expected-cost version, choose liquid reserves $H$ to balance carrying cost <span class="math-inline">\(kH\)</span> against an expected shortage loss <span class="math-inline">\(a\mathbb E[(W-H)_+]\)</span>, where $W$ is cash withdrawals, $k$ is per-unit opportunity cost and $a$ is shortage loss per uncovered unit. For continuous withdrawal distribution $F$, the first-order condition at an interior optimum is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+k=a\Pr(W&gt;H),\qquad F(H)=1-k/a.
+\]</div>
+<p>For $W$ uniform on <span class="math-inline">\([10,30]\)</span>, <span class="math-inline">\(k=0.2\)</span>, <span class="math-inline">\(a=1\)</span>, we get <span class="math-inline">\(H=26\)</span>. This <strong>newsvendor-style reserve model</strong> is an original teaching extension, not a result asserted as the literal Diamond–Dybvig contract solution. It clarifies why optimal liquidity depends on the tail of withdrawals rather than their average alone.</p>
+<h2 id="4-solved-examples">4. Solved examples</h2>
+<p><strong>Example A — a cash-buffer trade-off.</strong> With $W$ uniform from 10 to 30 and reserve <span class="math-inline">\(H=26\)</span>, the shortage probability is <span class="math-inline">\(\Pr(W&gt;26)=4/20=0.2\)</span>, equal to <span class="math-inline">\(k/a\)</span>. Using only the mean withdrawal 20 would expose the bank to a shortage in half of withdrawal realizations.</p>
+<p><strong>Example B — the maturity mismatch.</strong> A bank with 25 reserves and 75 long assets owes 100 on demand. The maximum immediate cash at a 60% fire-sale price is <span class="math-inline">\(25+0.6(75)=70\)</span>. At maturity, if long assets yield 1.5, gross assets would be <span class="math-inline">\(25+1.5(75)=137.5\)</span> before any liability-service costs. Different dates matter: the bank can have high eventual output and insufficient immediate settlement cash.</p>
+<h2 id="5-boundaries-and-alternative-mechanisms">5. Boundaries and alternative mechanisms</h2>
+<p>Long assets are not automatically sound assets. Fire-sale losses may reflect genuine information about expected borrower defaults, and depositors may withdraw in response to insolvency. Uninsured wholesale funding may mature in hours, while insured household deposits may be stickier. A bank’s position can look liquid on an unconsolidated basis while derivatives, encumbered collateral or committed credit lines consume usable assets. Liquidity coverage rules can mitigate some risks but also shift risky transformation to less supervised intermediaries. In general equilibrium, all banks cannot sell the same supposedly liquid assets at unchanged prices during stress.</p>
+<h2 id="6-empirical-identification-interpretation-and-application">6. Empirical identification, interpretation and application</h2>
+<p>Empirical assessment requires contractual maturity, market liquidity, pledged collateral, cash-flow projections, deposit concentration and stress withdrawal rates. Backtests should compare predicted against realized flows and mark fire-sale prices realistically. A lower mismatch ratio is not proof of better welfare if it also reduces funding to productive long projects. Welfare accounting must include consumers’ access to payment liquidity, borrower investment and public support costs. The planner optimum is conditional on known types and technology; it is not a universal reserve ratio.</p>
+<p><strong>Welfare and distribution.</strong> Distinguish a bank with assets genuinely earning a maturity premium from one taking unpriced credit or currency risk. A reserve policy changes both the probability of meeting payments and the expected resources available for late consumers; evaluating only either margin gives an incomplete welfare comparison. A model’s private equilibrium and its social optimum can disagree because the model reallocates risks, creates spillovers or depends on incomplete contracts. Claims about real-world regulation require evidence on who bears losses, whose incentives change and whether unmodeled institutions respond.</p>
+<p><strong>Practical research checklist.</strong> State the precise estimand before looking at a time series or policy intervention: a depositor withdrawal response, a lender supply shift, a collateral-value sensitivity, a bank-manager effort response or a counterfactual welfare difference are not interchangeable. Report observation units, sample construction, contract maturity and measurement currency; explain how data distinguish borrower demand from lender supply and a correlation from a policy effect. Check preexisting trends, heterogeneous exposure, spillovers and changes in institutional rules. Where the available data do not identify a mechanism, present competing accounts rather than ranking them as if the problem were settled.</p>
+<h2 id="7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</h2>
+<p><strong>Exercise 1.</strong> Set <span class="math-inline">\(\lambda=0.25\)</span>, <span class="math-inline">\(R=1.4\)</span>, total endowment 100, and hold 25 liquid. <strong>Solution:</strong> <span class="math-inline">\(c_1=25/25=1\)</span>, <span class="math-inline">\(c_2=75(1.4)/75=1.4\)</span>.</p>
+<p><strong>Exercise 2.</strong> In the reserve-cost example set <span class="math-inline">\(k/a=0.5\)</span>. <strong>Solution:</strong> <span class="math-inline">\(F(H)=0.5\)</span> and <span class="math-inline">\(H=20\)</span>, the median of the uniform withdrawal distribution.</p>
+<p><strong>Exercise 3.</strong> Why is shifting all reserves into long bonds not an efficiency theorem? <strong>Solution:</strong> higher date-two payouts come at the cost of failing to serve true early consumers, possibly forcing costly liquidation or default. A time-preference comparison alone omits the liquidity constraint.</p>
+<h2 id="8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</h2>
+<ul>
+<li><strong>Main source and scope:</strong> <a href="https://doi.org/10.1086/261155" target="_blank" rel="noopener noreferrer">Diamond and Dybvig (1983), Bank Runs, Deposit Insurance, and Liquidity</a>. The bibliographic/publication record was checked. The source motivates the economic mechanism; the arithmetic in this article is invented for instruction unless explicitly stated otherwise.</li>
+<li><strong>Companion reading:</strong> <a href="https://knowledge.uchicago.edu/records/3sa4m-hvw53" target="_blank" rel="noopener noreferrer">Diamond and Dybvig (1983), institutional access copy</a>.</li>
+<li><strong>Nobel research connection:</strong> <a href="/years/2022/">Prize-year 2022 teaching manuscript</a>, which provides broader context and additional references; compare source attributions rather than assuming that every displayed equation originated in the Nobel paper.</li>
+<li><strong>Related concepts:</strong> <a href="/concepts/bank-run/">bank run</a>; <a href="/concepts/deposit-insurance/">deposit insurance</a>; <a href="/concepts/credit-crunch/">credit crunch</a>; <a href="/concepts/delegated-monitoring/">delegated monitoring</a>. These pages develop complementary assumptions or failure modes, not identical models.</li>
+</ul>
+<p><strong>Editorial and verification status (v4.6):</strong> Substantial first-pass teaching manuscript, not peer-reviewed. The source record, domain and selected numerical examples were checked; full derivations, translated historical claims, calibrations, empirical identification and generalizability have not been independently certified. The examples deliberately use hypothetical institutions, payoffs and parameter values and must not be interpreted as measured banking statistics. Publication references are offered for legitimate reading; copyrighted texts are not reproduced.
+r</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/bank-run/"><span class="related-tag">RELATED CONCEPT</span><strong>Bank runs</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/deposit-insurance/"><span class="related-tag">RELATED CONCEPT</span><strong>Deposit insurance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/credit-crunch/"><span class="related-tag">RELATED CONCEPT</span><strong>Credit crunches</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/delegated-monitoring/"><span class="related-tag">RELATED CONCEPT</span><strong>Delegated monitoring</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2022/"><span class="related-tag">NOBEL YEAR · 2022</span><strong>Banks and financial crises</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-origins-and-domain" class="toc-level-2">1. Definition, origins and domain</a><a href="#2-the-basic-pooling-technology" class="toc-level-2">2. The basic pooling technology</a><a href="#3-reserve-holding-is-an-economic-choice" class="toc-level-2">3. Reserve holding is an economic choice</a><a href="#4-solved-examples" class="toc-level-2">4. Solved examples</a><a href="#5-boundaries-and-alternative-mechanisms" class="toc-level-2">5. Boundaries and alternative mechanisms</a><a href="#6-empirical-identification-interpretation-and-application" class="toc-level-2">6. Empirical identification, interpretation and application</a><a href="#7-assessment-problems-with-worked-solutions" class="toc-level-2">7. Assessment problems with worked solutions</a><a href="#8-research-provenance-and-conceptual-links" class="toc-level-2">8. Research provenance and conceptual links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

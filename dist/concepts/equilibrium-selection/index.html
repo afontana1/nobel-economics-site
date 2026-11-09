@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A Nash equilibrium is a strategy profile in which no one can benefit from deviating alone. Many environments have several such profiles. Equilibrium selection…">
+  <title>Equilibrium selection | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/multiple-equilibria/">Multiple equilibria</a><a class="sidebar-related" href="/concepts/focal-points/">Focal points</a><a class="sidebar-related" href="/years/1994/">1994 Nobel chapter</a><a class="sidebar-related" href="/years/2005/">2005 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Equilibrium selection</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Equilibrium selection: payoff, risk and learning</h1><p class="article-deck">A Nash equilibrium is a strategy profile in which no one can benefit from deviating alone. Many environments have several such profiles. Equilibrium selection…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#why-selecting-among-equilibria-is-a-separate-problem">Why selecting among equilibria is a separate problem</a><a href="#a-two-player-coordination-model">A two-player coordination model</a><a href="#solved-example-1-risk-dominance-can-oppose-payoff-dominance">Solved example 1: risk dominance can oppose payoff dominance</a><a href="#solved-example-2-the-effect-of-an-institution">Solved example 2: the effect of an institution</a><a href="#three-selection-approaches-and-their-boundaries">Three selection approaches and their boundaries</a><a href="#counterexample-multiple-equilibria-do-not-imply-paralysis">Counterexample: multiple equilibria do not imply paralysis</a><a href="#measurement-and-research-design">Measurement and research design</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-and-solutions">Exercises and solutions</a><a href="#the-selection-claim-must-be-falsifiable">The selection claim must be falsifiable</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="why-selecting-among-equilibria-is-a-separate-problem">Why selecting among equilibria is a separate problem</h2>
+<p>A Nash equilibrium is a strategy profile in which no one can benefit from deviating alone. Many environments have several such profiles. <strong>Equilibrium selection</strong> studies what additional information or reasoning could predict which stable pattern emerges. A theory of selection may emphasize payoff dominance, risk dominance, focal meanings, historical path dependence, communication, adaptive learning or small strategic uncertainty. No single one of these criteria follows logically from the definition of Nash equilibrium. See <a href="/concepts/multiple-equilibria/">multiple equilibria</a>, <a href="/concepts/focal-points/">focal points</a>, and the <a href="/years/1994/">1994 chapter</a>.</p>
+<p>Harsanyi and Selten developed a systematic equilibrium-selection program, including payoff and risk considerations. Schelling highlighted how socially salient labels might coordinate expectations. Later work on global games and learning studies how small information differences or noisy best responses influence selection. These approaches make distinct assumptions and sometimes produce conflicting predictions. Treating ‘the equilibrium’ as a number without specifying the selection mechanism is particularly risky in bank runs, network adoption and standard-setting.</p>
+<h2 id="a-two-player-coordination-model">A two-player coordination model</h2>
+<p>Players choose $A$ or $B$, with identical payoffs to both: <span class="math-inline">\((A,A)\)</span> yields 4; <span class="math-inline">\((B,B)\)</span> yields 2; $A$ against $B$ gives the $A$-chooser <span class="math-inline">\(-2\)</span> and the $B$-chooser 0. In the transpose mismatch the analogous payoffs apply. Both <span class="math-inline">\((A,A)\)</span> and <span class="math-inline">\((B,B)\)</span> are strict pure Nash equilibria. If a player believes the other chooses $A$ with probability $p$, expected payoffs are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(A\mid p)=4p-2(1-p)=6p-2,\qquad U(B\mid p)=2(1-p).
+\]</div>
+<p>Thus $A$ is a best response if <span class="math-inline">\(6p-2\ge2-2p\)</span>, or <span class="math-inline">\(p\ge 1/2\)</span>. Both strategies have equal expected return at <span class="math-inline">\(p=1/2\)</span>. The mixed equilibrium has each choosing $A$ with probability <span class="math-inline">\(1/2\)</span>. Here $A$ is <strong>payoff dominant</strong>: both people receive more at <span class="math-inline">\((A,A)\)</span> than at <span class="math-inline">\((B,B)\)</span>. Yet a player uncertain about others’ moves need not choose it, because deviating to $A$ against $B$ causes a loss. The threshold, rather than the largest diagonal payoff alone, describes the strategic risk.</p>
+<h2 id="solved-example-1-risk-dominance-can-oppose-payoff-dominance">Solved example 1: risk dominance can oppose payoff dominance</h2>
+<p>Change only the mismatch penalty so choosing $A$ against $B$ yields <span class="math-inline">\(-8\)</span>, while choosing $B$ against $A$ still gives 0. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U(A\mid p)=4p-8(1-p)=12p-8,\qquad U(B\mid p)=2(1-p).
+\]</div>
+<p>The indifference probability becomes <span class="math-inline">\(12p-8=2-2p\)</span>, so <span class="math-inline">\(p=10/14=5/7\approx0.7143\)</span>. A decision maker who regards the opponent’s behavior as equally likely $A$ or $B$ chooses $B$, not $A$. The loss from mistakenly playing $A$ against $B$ is now especially severe. In this symmetric two-by-two coordination example, the larger basin of best-response attraction favors <span class="math-inline">\((B,B)\)</span>; it is risk dominant, even though <span class="math-inline">\((A,A)\)</span> remains payoff dominant. This is an illustration of a model-based criterion, not proof that a real industry will choose the inferior standard.</p>
+<h2 id="solved-example-2-the-effect-of-an-institution">Solved example 2: the effect of an institution</h2>
+<p>Suppose a credible public commitment means each player assigns probability <span class="math-inline">\(p=0.8\)</span> to the other choosing $A$ in the modified game. Expected payoff from $A$ is <span class="math-inline">\(12(0.8)-8=1.6\)</span>; from $B$ it is <span class="math-inline">\(2(0.2)=0.4\)</span>. Choosing $A$ is then optimal. If the announcement does not change beliefs and $p$ stays at <span class="math-inline">\(0.5\)</span>, choosing $B$ yields 1 and $A$ yields <span class="math-inline">\(-2\)</span>. The numerical difference makes clear that publicity is useful only insofar as it changes common expectations or actual incentives. A coordination campaign lacking a credible adoption mechanism may be irrelevant.</p>
+<h2 id="three-selection-approaches-and-their-boundaries">Three selection approaches and their boundaries</h2>
+<p><strong>Risk dominance</strong> asks which equilibrium is safer against strategic uncertainty under a specified loss comparison. It works cleanly in some two-by-two games but does not supply universal rankings for complicated games. <strong>Evolutionary or adaptive learning</strong> instead models how repeated updates, experimentation and occasional mistakes shift the distribution of play. Its predictions depend on revision frequency, population structure and transition probabilities. <strong>Refinement</strong> approaches such as subgame perfection and trembling-hand perfection discard equilibria that depend on noncredible threats or fragile zero-probability assumptions, but they rarely guarantee a single outcome in every coordination problem.</p>
+<p>A mechanism can also create a focal choice: default settings, public symbols, naming conventions and published protocols make one action easier to imagine as the shared solution. Focality is inherently contextual. If participants interpret a signal differently or face distributional conflicts, the same communication can intensify disagreement. A selection model must therefore specify beliefs, the channel through which those beliefs change, and whether the proposed equilibrium is still incentive compatible.</p>
+<h2 id="counterexample-multiple-equilibria-do-not-imply-paralysis">Counterexample: multiple equilibria do not imply paralysis</h2>
+<p>Two compatible technical standards may both be Nash equilibria, yet an industry can coordinate through backward compatibility, gradual migration or explicit contract. Conversely, a unique static equilibrium may be poor at predicting a rapidly changing system if beliefs adjust slowly, firms are financially constrained or payoffs are mismeasured. Selection is an empirical prediction problem, not a synonym for Nash-existence theory. No observable action data identify underlying beliefs without additional restrictions or elicitation.</p>
+<h2 id="measurement-and-research-design">Measurement and research design</h2>
+<p>Laboratory coordination games can randomize payoff matrices and communication rules, then measure which equilibrium emerges and how long convergence takes. Because observations are often repeated, researchers must separate learning from persistent player heterogeneity and experimental demand effects. Field work on platform adoption faces network externalities and changing participant composition. Early adoption may correlate with later dominance without a clean causal effect because product quality, sponsorship and regulation are confounded. Robustness across information treatments is essential before attributing selection to a focal cue.</p>
+<p>Distributionally, payoff dominance may still favor one group and burden another when payoffs are asymmetric. Risk-dominant arrangements can perpetuate inefficient lock-in. Policies aimed at coordinating agents should evaluate transitional costs, commitment credibility and potential holdouts, rather than simply selecting a preferred theoretical profile.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://mitpress.mit.edu/9780262081733/a-general-theory-of-equilibrium-selection-in-games/" target="_blank" rel="noopener noreferrer">Harsanyi and Selten (1988), <em>A General Theory of Equilibrium Selection in Games</em></a>: systematic equilibrium-selection program.</li>
+<li><a href="https://books.google.com/books?id=fkxixT_A7_UC" target="_blank" rel="noopener noreferrer">Schelling (1960), <em>The Strategy of Conflict</em></a>: social coordination and salient expectations.</li>
+<li><a href="https://doi.org/10.1073/pnas.0308738101" target="_blank" rel="noopener noreferrer">Holt and Roth (2004), <em>The Nash Equilibrium: A Perspective</em></a>: broader context on equilibrium prediction and laboratory results.</li>
+</ul>
+<h2 id="exercises-and-solutions">Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> In the initial game, compute the mixed indifference belief. <strong>Solution:</strong> <span class="math-inline">\(6p-2=2-2p\)</span> gives <span class="math-inline">\(p=1/2\)</span>.</p>
+<p><strong>Exercise 2.</strong> In the modified game, is <span class="math-inline">\((A,A)\)</span> still a Nash equilibrium? <strong>Solution:</strong> Yes: against opponent $A$, $A$ gives 4 versus $B$ giving 0.</p>
+<p><strong>Exercise 3.</strong> Why might the payoff-dominant equilibrium not be observed? <strong>Solution:</strong> Large off-diagonal losses, expectations, lack of common communication, or learning dynamics can favor another equilibrium; payoff ranking alone does not fix beliefs.</p>
+<h2 id="the-selection-claim-must-be-falsifiable">The selection claim must be falsifiable</h2>
+<p>When a researcher claims that a convention emerged because it was risk dominant, the claim needs a measurable prediction. One can elicit beliefs before players act, perturb the cost of mismatching, and compare how often the safer equilibrium is selected. The competing salience explanation predicts a different reaction when a label or public landmark changes but payoffs remain fixed. An experiment changing both the label and the mismatch payoff at once cannot separately identify the mechanisms. In organizations, managers may intentionally alter coordination risks by subsidizing experimentation, guaranteeing backward compatibility or committing to a common deadline. These interventions change the game and should not be confused with simply changing how its pre-existing equilibria are labeled.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Unreviewed teaching manuscript, revision v5.1.</strong> Matrices are teaching constructions; the values and threshold computations require no empirical calibration. Source literature is broader than the simplified risk-dominance illustration.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/multiple-equilibria/"><span class="related-tag">RELATED CONCEPT</span><strong>Multiple equilibria</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/focal-points/"><span class="related-tag">RELATED CONCEPT</span><strong>Focal points</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1994/"><span class="related-tag">NOBEL YEAR · 1994</span><strong>Equilibrium analysis in non-cooperative game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2005/"><span class="related-tag">NOBEL YEAR · 2005</span><strong>Conflict and cooperation through game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#why-selecting-among-equilibria-is-a-separate-problem" class="toc-level-2">Why selecting among equilibria is a separate problem</a><a href="#a-two-player-coordination-model" class="toc-level-2">A two-player coordination model</a><a href="#solved-example-1-risk-dominance-can-oppose-payoff-dominance" class="toc-level-2">Solved example 1: risk dominance can oppose payoff dominance</a><a href="#solved-example-2-the-effect-of-an-institution" class="toc-level-2">Solved example 2: the effect of an institution</a><a href="#three-selection-approaches-and-their-boundaries" class="toc-level-2">Three selection approaches and their boundaries</a><a href="#counterexample-multiple-equilibria-do-not-imply-paralysis" class="toc-level-2">Counterexample: multiple equilibria do not imply paralysis</a><a href="#measurement-and-research-design" class="toc-level-2">Measurement and research design</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-and-solutions" class="toc-level-2">Exercises and solutions</a><a href="#the-selection-claim-must-be-falsifiable" class="toc-level-2">The selection claim must be falsifiable</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

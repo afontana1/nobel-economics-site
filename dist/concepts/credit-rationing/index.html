@@ -1,0 +1,142 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Loan-market equilibrium with hidden information, not every cause of loan rejection is the central scope of this article. The concept should be read as a…">
+  <title>Credit rationing | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/adverse-selection/">Adverse selection</a><a class="sidebar-related" href="/concepts/moral-hazard/">Moral hazard</a><a class="sidebar-related" href="/concepts/credit-crunch/">Credit crunches</a><a class="sidebar-related" href="/concepts/delegated-monitoring/">Delegated monitoring</a><a class="sidebar-related" href="/years/2001/">2001 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Credit rationing</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Credit rationing: adverse selection, incentive effects and non-clearing rates</h1><p class="article-deck">Loan-market equilibrium with hidden information, not every cause of loan rejection is the central scope of this article. The concept should be read as a…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-origins-and-domain">1. Definition, origins and domain</a><a href="#2-why-a-loan-price-is-not-an-ordinary-price">2. Why a loan price is not an ordinary price</a><a href="#3-moral-hazard-versus-selection">3. Moral hazard versus selection</a><a href="#4-solved-examples">4. Solved examples</a><a href="#5-counterexamples-and-equilibrium-caution">5. Counterexamples and equilibrium caution</a><a href="#6-empirical-identification-interpretation-and-application">6. Empirical identification, interpretation and application</a><a href="#7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</a><a href="#8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-origins-and-domain">1. Definition, origins and domain</h2>
+<p><strong>Loan-market equilibrium with hidden information, not every cause of loan rejection</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
+<p>Credit rationing means some apparently willing borrowers cannot borrow at the going terms even though they might accept a higher quoted rate. In the Stiglitz–Weiss theory, higher interest charges can worsen the pool of borrowers or encourage risk taking, so the bank’s expected return need not rise with its loan rate. Do not confuse this with a bank refusing a loan because a borrower is obviously unable to repay, a legally binding lending ceiling, or a temporary lack of cash. Those also restrict lending but may have very different empirical predictions.</p>
+<h2 id="2-why-a-loan-price-is-not-an-ordinary-price">2. Why a loan price is not an ordinary price</h2>
+<p>A lender advances one unit at date zero and requires promised repayment <span class="math-inline">\(1+r\)</span> at date one. Let borrower project’s payoff be random $Y$. With limited liability, lender receipts are <span class="math-inline">\(\min(Y,1+r)\)</span> and borrower residual is <span class="math-inline">\(\max(Y-1-r,0)\)</span>. The bank’s expected gross receipts conditional on an applicant pool <span class="math-inline">\(a(r)\)</span> are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+B(r)=\mathbb{E}[\min(Y,1+r)\mid a(r)].
+\]</div>
+<p>Even holding the applicant pool fixed, receipts stop increasing once the repayment claim exceeds feasible successful cash flows. When <span class="math-inline">\(a(r)\)</span> changes with the rate, safer borrowers can leave and riskier types can remain. Differentiating the conditional expectation formally involves both the direct payment derivative and changes in type weights. Thus <span class="math-inline">\(B&#x27;(r)\)</span> can be negative; there is no unconditional theorem that a loan rate always clears credit demand.</p>
+<p>Construct two project types. Safe borrowers pay <span class="math-inline">\(1.1\)</span> for sure; risky borrowers pay <span class="math-inline">\(2.2\)</span> with probability <span class="math-inline">\(1/2\)</span> and zero otherwise. At promised repayment 1.1, the bank receives 1.1 from the safe type but only <span class="math-inline">\(0.5(1.1)=0.55\)</span> in expectation from the risky type. Thus even identical <em>expected project returns</em> need not create identical lender receipts. In fact safe project expected return is 1.1 and risky is 1.1; with limited liability the lender receives 0.55 from the risky type at rate 10%. If the promised repayment becomes 1.4, safe borrowers cannot repay 1.4, while risky borrowers pay <span class="math-inline">\(0.5(1.4)=0.7\)</span> in expectation. A lender might therefore refuse to expand lending at the higher rate. Specific participation and collateral constraints determine which type actually applies; the simple distribution alone does not pin down equilibrium selection.</p>
+<h2 id="3-moral-hazard-versus-selection">3. Moral hazard versus selection</h2>
+<p>There are two distinct channels. With <strong>selection</strong>, a higher rate changes which privately informed borrower types apply. With <strong>moral hazard</strong>, an accepted borrower alters project risk after receiving funds. In a binary success model, the borrower’s expected payoff from a risky action is <span class="math-inline">\(p_H(Y_H-1-r)\)</span> when the success payoff exceeds debt, whereas a safe action yields <span class="math-inline">\(p_L(Y_L-1-r)\)</span>. The borrower chooses the riskier action if the first expression exceeds the second. As the interest rate increases, the comparison changes because the high-upside project retains a larger equity option. The sign depends on the payoff structure; it must be calculated rather than assumed.</p>
+<p>Credit rationing can also arise from collateral constraints, lender equity scarcity, price controls or relationship-specific information. Observed rationing alone cannot identify which mechanism is active. Discriminatory lending and unequal access to information additionally raise distributional and legal questions beyond the benchmark model.</p>
+<h2 id="4-solved-examples">4. Solved examples</h2>
+<p><strong>Example A — equal project expectations, unequal debt recovery.</strong> Both a sure 1.1 project and a 50%-chance 2.2 project have expected gross output 1.1. At repayment demand 1.1 the bank receives 1.1 from the safe project versus 0.55 from the risky project. Expected total productivity is not the same as expected lender receipts.</p>
+<p><strong>Example B — a risky debt rate.</strong> For a project paying 2 with probability 0.7 and zero otherwise, expected receipts at promised repayment 1.2 equal <span class="math-inline">\(0.7(1.2)=0.84\)</span>. A lender funding one unit at a required gross return 1.05 rejects it absent collateral or subsidy, even if borrowers say they would accept a yet higher coupon.</p>
+<h2 id="5-counterexamples-and-equilibrium-caution">5. Counterexamples and equilibrium caution</h2>
+<p>If borrower quality is publicly observed and project effort contractible, competitive pricing can vary by risk type and this adverse-selection rationale disappears. If collateral fully secures a loan, increasing promised interest can have a more standard effect—although collateral itself changes opportunity costs and wealth distribution. A bank can still deny loans for balance-sheet or regulatory reasons. Nor does a declining bank return curve ensure <em>all</em> denied applicants are socially valuable: social surplus requires evaluating project outputs, funding costs and the borrower’s outside option, not their willingness to sign a debt contract.</p>
+<h2 id="6-empirical-identification-interpretation-and-application">6. Empirical identification, interpretation and application</h2>
+<p>Research needs rejected applications as well as originated loans. Studies of only granted credit condition on lender selection and can confuse default probabilities with approval policy. Useful variation includes credit-score cutoffs, lender funding shocks, collateral changes and exogenous policy eligibility; each design has specific exclusion and anticipation problems. The key discriminating evidence is whether raising loan terms worsens selected risk conditional on other borrower characteristics, and whether loan supply remains constrained when lender funding changes independently of local demand.</p>
+<p><strong>Welfare and distribution.</strong> Equilibrium rationing is an outcome under specified private information and contract terms, not proof that lending to every rejected applicant raises welfare. A loan made to a badly designed project can waste resources even when its entrepreneur is willing to pay a high contractual interest rate. A model’s private equilibrium and its social optimum can disagree because the model reallocates risks, creates spillovers or depends on incomplete contracts. Claims about real-world regulation require evidence on who bears losses, whose incentives change and whether unmodeled institutions respond.</p>
+<p><strong>Practical research checklist.</strong> State the precise estimand before looking at a time series or policy intervention: a depositor withdrawal response, a lender supply shift, a collateral-value sensitivity, a bank-manager effort response or a counterfactual welfare difference are not interchangeable. Report observation units, sample construction, contract maturity and measurement currency; explain how data distinguish borrower demand from lender supply and a correlation from a policy effect. Check preexisting trends, heterogeneous exposure, spillovers and changes in institutional rules. Where the available data do not identify a mechanism, present competing accounts rather than ranking them as if the problem were settled.</p>
+<h2 id="7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</h2>
+<p><strong>Exercise 1.</strong> A borrower succeeds with probability 0.8 and repays at most 1.3 if successful. At contractual repayment 1.1, what does the lender expect? <strong>Solution:</strong> <span class="math-inline">\(0.8(1.1)=0.88\)</span>.</p>
+<p><strong>Exercise 2.</strong> In the equal-output example raise the promised repayment to 1.4. What are lender receipts from the risky project? <strong>Solution:</strong> <span class="math-inline">\(0.5(1.4)=0.7\)</span>; the safe project cannot fully pay 1.4. Whether it borrows depends on its contract and enforcement terms.</p>
+<p><strong>Exercise 3.</strong> Does a randomized credit-line offer identify the rate that clears the whole market? <strong>Solution:</strong> not automatically; it identifies an effect for the offer design and eligible applicants, potentially at one price and selection margin.</p>
+<h2 id="8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</h2>
+<ul>
+<li><strong>Main source and scope:</strong> <a href="https://ideas.repec.org/a/aea/aecrev/v71y1981i3p393-410.html" target="_blank" rel="noopener noreferrer">Stiglitz and Weiss (1981), Credit Rationing in Markets with Imperfect Information</a>. The bibliographic/publication record was checked. The source motivates the economic mechanism; the arithmetic in this article is invented for instruction unless explicitly stated otherwise.</li>
+<li><strong>Companion reading:</strong> <a href="https://ideas.repec.org/a/aea/aecrev/v71y1981i3p393-410.html" target="_blank" rel="noopener noreferrer">Stiglitz and Weiss (1981), AER bibliographic listing</a>.</li>
+<li><strong>Nobel research connection:</strong> <a href="/years/2001/">Prize-year 2001 teaching manuscript</a>, which provides broader context and additional references; compare source attributions rather than assuming that every displayed equation originated in the Nobel paper.</li>
+<li><strong>Related concepts:</strong> <a href="/concepts/adverse-selection/">adverse selection</a>; <a href="/concepts/moral-hazard/">moral hazard</a>; <a href="/concepts/credit-crunch/">credit crunch</a>; <a href="/concepts/delegated-monitoring/">delegated monitoring</a>. These pages develop complementary assumptions or failure modes, not identical models.</li>
+</ul>
+<p><strong>Editorial and verification status (v4.6):</strong> Substantial first-pass teaching manuscript, not peer-reviewed. The source record, domain and selected numerical examples were checked; full derivations, translated historical claims, calibrations, empirical identification and generalizability have not been independently certified. The examples deliberately use hypothetical institutions, payoffs and parameter values and must not be interpreted as measured banking statistics. Publication references are offered for legitimate reading; copyrighted texts are not reproduced.
+r</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/adverse-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Adverse selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/moral-hazard/"><span class="related-tag">RELATED CONCEPT</span><strong>Moral hazard</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/credit-crunch/"><span class="related-tag">RELATED CONCEPT</span><strong>Credit crunches</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/delegated-monitoring/"><span class="related-tag">RELATED CONCEPT</span><strong>Delegated monitoring</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2001/"><span class="related-tag">NOBEL YEAR · 2001</span><strong>Markets with asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-origins-and-domain" class="toc-level-2">1. Definition, origins and domain</a><a href="#2-why-a-loan-price-is-not-an-ordinary-price" class="toc-level-2">2. Why a loan price is not an ordinary price</a><a href="#3-moral-hazard-versus-selection" class="toc-level-2">3. Moral hazard versus selection</a><a href="#4-solved-examples" class="toc-level-2">4. Solved examples</a><a href="#5-counterexamples-and-equilibrium-caution" class="toc-level-2">5. Counterexamples and equilibrium caution</a><a href="#6-empirical-identification-interpretation-and-application" class="toc-level-2">6. Empirical identification, interpretation and application</a><a href="#7-assessment-problems-with-worked-solutions" class="toc-level-2">7. Assessment problems with worked solutions</a><a href="#8-research-provenance-and-conceptual-links" class="toc-level-2">8. Research provenance and conceptual links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

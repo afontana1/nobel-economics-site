@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Consumption smoothing is a household&#39;s attempt to distribute spending across dates and states of the world in a way that reflects preferences and…">
+  <title>Consumption smoothing | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/euler-equation/">Euler equation</a><a class="sidebar-related" href="/concepts/liquidity-constraints/">Liquidity constraints</a><a class="sidebar-related" href="/concepts/rational-expectations/">Rational expectations</a><a class="sidebar-related" href="/concepts/forward-guidance/">Forward guidance</a><a class="sidebar-related" href="/years/2026/">2026 Nobel chapter</a><a class="sidebar-related" href="/years/1995/">1995 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Consumption smoothing</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Consumption smoothing: spend lifetime resources, not simply today&#39;s paycheck</h1><p class="article-deck">Definition. Consumption smoothing is a household&#39;s attempt to distribute spending across dates and states of the world in a way that reflects preferences and…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-the-distinction-matters">1. Why the distinction matters</a><a href="#2-model-and-interior-optimality">2. Model and interior optimality</a><a href="#3-worked-example-a-future-windfall">3. Worked example: a future windfall</a><a href="#4-empirical-tests-and-identification">4. Empirical tests and identification</a><a href="#5-common-errors-alternatives-and-further-learning">5. Common errors, alternatives and further learning</a><a href="#6-insurance-across-uncertain-states-smoothing-is-not-only-about-time">6. Insurance across uncertain states: smoothing is not only about time</a><a href="#7-a-researchers-falsification-checklist">7. A researcher’s falsification checklist</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Consumption smoothing is a household’s attempt to distribute spending across dates and states of the world in a way that reflects preferences and expected resources. It does <strong>not</strong> mean flat consumption for everyone or a presumption that borrowing is always possible. It is a behavioral optimization problem, not an accounting identity. Savings, borrowing, insurance, family transfers, and public programs can all affect feasible paths.</p>
+<h2 id="1-why-the-distinction-matters">1. Why the distinction matters</h2>
+<p>A wage arrives at discrete times, but housing, food, care, and leisure needs are persistent. An unconstrained household may save during a temporarily lucrative year and draw down assets during a temporary income shortfall. An unexpected lifelong salary increase is different: it expands resources across many dates. Economists therefore distinguish the response to a <strong>level of income</strong>, a <strong>change in income</strong>, and <strong>news about the present value of future income</strong>. This logic underlies permanent-income and life-cycle models, intertemporal public-finance analysis, and tests of fiscal transfers.</p>
+<p>The unit of analysis is important. A household may use durable goods or home equity even when its checking-account balance is small. Separately, a low-income household may hold positive housing wealth but face a binding liquidity constraint and respond strongly to a tax rebate. Aggregate consumption measures also include public consumption and sectors where purchases are lumpy, so a representative-agent path is not a direct description of every observed category.</p>
+<h2 id="2-model-and-interior-optimality">2. Model and interior optimality</h2>
+<p>A household chooses <span class="math-inline">\(c_t\)</span> to maximize <span class="math-inline">\(E_0\sum_{t=0}^{T}\beta^tu(c_t)\)</span> with <span class="math-inline">\(\beta\in(0,1]\)</span>, increasing concave utility, asset positions <span class="math-inline">\(b_t\)</span>, income <span class="math-inline">\(y_t\)</span>, and gross interest return <span class="math-inline">\(R_{t+1}\)</span>. Feasible consumption satisfies <span class="math-inline">\(c_t+b_{t+1}=y_t+R_tb_t\)</span>, a terminal condition, and possible borrowing restrictions. If trade between $t$ and <span class="math-inline">\(t+1\)</span> is unconstrained, moving one unit of resources across dates yields the first-order condition:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+u&#x27;(c_t)=\beta E_t[R_{t+1}u&#x27;(c_{t+1})].
+\]</div>
+<p>The expected marginal utility is inside the expectation. For <span class="math-inline">\(u(c)=\log c\)</span>, <span class="math-inline">\(u&#x27;(c)=1/c\)</span>; a certain return gives <span class="math-inline">\(1/c_t=\beta R E_t(1/c_{t+1})\)</span>. It generally <strong>does not</strong> imply <span class="math-inline">\(1/c_t=\beta R/[E_t c_{t+1}]\)</span> under uncertainty. With a binding credit constraint, a household cannot freely move spending from the future to the present, and the equality becomes an inequality in the direction <span class="math-inline">\(u&#x27;(c_t)\ge\beta E_t[R_{t+1}u&#x27;(c_{t+1})]\)</span>.</p>
+<p>Under certainty and <span class="math-inline">\(u(c)=\log c\)</span>, the Euler equation gives <span class="math-inline">\(c_{t+1}=\beta R c_t\)</span>. If <span class="math-inline">\(\beta R=1\)</span>, optimal spending is constant across dates <em>if the lifetime budget permits it</em>. A stable optimal path comes from the discount-adjusted return and utility curvature, not a rule that everyone ought to consume the same amount every year.</p>
+<h2 id="3-worked-example-a-future-windfall">3. Worked example: a future windfall</h2>
+<p>Suppose there are three periods, <span class="math-inline">\(R=1.05\)</span>, <span class="math-inline">\(\beta=1/R\)</span>, log utility, no bequest and no borrowing limit. Let <span class="math-inline">\(A=1+R^{-1}+R^{-2}\approx2.85941\)</span>. A surprise payment of <span class="math-inline">\(90\)</span> arriving at date 2 adds <span class="math-inline">\(90/R^2\approx81.63\)</span> in date-0 resources. Equal optimal consumption increases by:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta c_0=\Delta c_1=\Delta c_2=\frac{90/R^2}{1+R^{-1}+R^{-2}}\approx28.55.
+\]</div>
+<p>If the household was <em>already expecting</em> the $90 yesterday, nothing additional need happen when the payment arrives. If instead the windfall is announced today, current spending can change immediately. If this household cannot borrow before date 2, an unconstrained immediate increase of <span class="math-inline">\(28.55\)</span> may be infeasible. Notice also that the future payment’s nominal face value does not equal its present value.</p>
+<p><strong>Sensitivity.</strong> If the horizon lengthens while the windfall remains one-time, its impact is spread over more consumption dates. If the household receives <span class="math-inline">\(90\)</span> every period rather than once, spending can rise by <span class="math-inline">\(90\)</span> each period in the same benchmark. If the real interest rate increases, a distant payment is worth less at the present date. With uncertainty and convex marginal utility, precautionary saving can change the optimal allocation even if expected income is fixed.</p>
+<h2 id="4-empirical-tests-and-identification">4. Empirical tests and identification</h2>
+<p>A survey or administrative record showing that recipients spend part of a payment quickly does not, by itself, reject optimization. The key questions are whether the payment was anticipated; whether recipients were constrained; whether it changed expectations of future taxes or earnings; whether measurement covers services, durable goods and debt repayment; and whether recipients were selected into the program. Expenditure changes following randomly scheduled payments are informative about timing and heterogeneity, but the treatment may affect perceived risk or liquidity, not just wealth. Income changes due to job loss also simultaneously alter uncertainty and household time use.</p>
+<p>Hall’s 1978 work derived a strong <em>forecast-error</em> test under special preferences: predictable variables should not forecast the consumption innovation. His empirical abstract reports a qualification involving a stock-price index, so a claim of complete empirical confirmation is unwarranted. Later research documents excess sensitivity of spending to current resources; possible mechanisms include liquidity constraints, risk, habits, incomplete markets and information frictions.</p>
+<h2 id="5-common-errors-alternatives-and-further-learning">5. Common errors, alternatives and further learning</h2>
+<p>A high marginal propensity to consume out of a one-time transfer is not universally a mistake. Nor is a low propensity to consume proof of high wealth: a recipient may save to offset future obligations. A welfare improvement from smoothing cannot be inferred from a simple mean-variance calculation unless preferences and uncertainty are specified. The model requires a terminal condition: borrowing forever without repayment would make the optimization ill-posed. Interest rates must be inflation-adjusted when using real consumption.</p>
+<p><strong>Exercises.</strong> (a) Recalculate the $90 windfall if <span class="math-inline">\(R=1\)</span>: <span class="math-inline">\(\Delta c=30\)</span> per period. (b) A temporary $45 decline in date-1 income lowers present resources by <span class="math-inline">\(45/1.05\)</span>; the equally smoothed spending response is about <span class="math-inline">\(-14.99\)</span> per date. © Explain why the response may be more negative if the household is liquidity constrained: consumption can be tied directly to income at the loss date.</p>
+<p><strong>Research and provenance.</strong> Hall, “Stochastic Implications of the Life Cycle–Permanent Income Hypothesis” (1978), <a href="https://doi.org/10.1086/260724" target="_blank" rel="noopener noreferrer">publisher DOI</a>; Flavin, “Excess Sensitivity of Consumption to Current Income” (1981/1984), <a href="https://www.nber.org/papers/w1341" target="_blank" rel="noopener noreferrer">NBER research record</a>; the <a href="/years/2026/">2026 Hall–Woodford teaching chapter</a>. All numbers above are hypothetical; the original literature requires empirical testing and the derivation deserves independent editorial review.</p>
+<p><strong>Related concepts:</strong> <a href="/concepts/euler-equation/">Euler equation</a> · <a href="/concepts/liquidity-constraints/">Liquidity constraints</a> · <a href="/concepts/rational-expectations/">Rational expectations</a> · <a href="/concepts/forward-guidance/">Forward guidance</a>.</p>
+<h2 id="6-insurance-across-uncertain-states-smoothing-is-not-only-about-time">6. Insurance across uncertain states: smoothing is not only about time</h2>
+<p>Consumption may vary across <strong>states of the world</strong> even at the same date. Imagine two equally likely income outcomes next year, <span class="math-inline">\(y_H=140\)</span> and <span class="math-inline">\(y_L=60\)</span>, and suppose the household has no pre-existing assets. Without insurance or storage, its consumption is 140 in the high state and 60 in the low state. With log utility, expected next-year utility is <span class="math-inline">\((\log140+\log60)/2=\log\sqrt{8400}\approx\log91.65\)</span>. If an actuarially fair, fully enforceable state-contingent insurance contract equalizes resources, consumption becomes 100 in either state, raising expected utility to <span class="math-inline">\(\log100\)</span> while preserving expected resources at 100. The improvement comes from concavity of utility and transferability across states, not from changing expected earnings.</p>
+<p>Actual contracts are incomplete. A household cannot always insure against loss of a particular job, an expensive medical treatment or a local house-price shock. Benefits can depend on eligibility, documentation, employment history and moral-hazard considerations. Precautionary saving partly substitutes for insurance, but a liquid buffer does not insure against every persistent shock. Households facing identical expected incomes can therefore have different spending policies if they differ in risk, access to credit, dependents or beliefs.</p>
+<p><strong>Exercise: certainty equivalent.</strong> With log utility and the two income states above, find the certain amount delivering the same expected utility. Solve <span class="math-inline">\(\log CE=.5\log140+.5\log60\)</span>, so <span class="math-inline">\(CE=\sqrt{8400}\approx91.65\)</span>. The risk premium relative to expected income is <span class="math-inline">\(100-91.65=8.35\)</span>. This is not an insurance-market premium estimate; it is an expected-utility calculation under stated preferences and no outside wealth.</p>
+<h2 id="7-a-researchers-falsification-checklist">7. A researcher’s falsification checklist</h2>
+<p>A meaningful consumption-smoothing study should define consumption precisely (nondurables, total expenditures, consumption services, or bank-account outflows); separate known from unexpected income changes; and show how each is dated. A statistically significant response to a payment may reflect information about future taxes as well as liquidity. Compare households with high and low liquid assets <em>before</em> the payment; consider that they may also differ in job risk and marginal utility. If studying permanent shocks, document their persistence rather than labeling a single bonus a permanent income increase.</p>
+<p>A full welfare interpretation requires household utilities and insurance possibilities, not just average MPCs. Two policies can yield the same aggregate consumption increase yet produce different welfare outcomes if one helps constrained households smooth large risks while the other funds unconstrained saving. That is precisely why this concept belongs in a research library rather than a one-line definition.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/euler-equation/"><span class="related-tag">RELATED CONCEPT</span><strong>Euler equation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/liquidity-constraints/"><span class="related-tag">RELATED CONCEPT</span><strong>Liquidity constraints</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/rational-expectations/"><span class="related-tag">RELATED CONCEPT</span><strong>Rational expectations</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/forward-guidance/"><span class="related-tag">RELATED CONCEPT</span><strong>Forward guidance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2026/"><span class="related-tag">NOBEL YEAR · 2026</span><strong>Microeconomic foundations of macroeconomic stabilisation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1995/"><span class="related-tag">NOBEL YEAR · 1995</span><strong>Rational expectations and macroeconomic policy</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-why-the-distinction-matters" class="toc-level-2">1. Why the distinction matters</a><a href="#2-model-and-interior-optimality" class="toc-level-2">2. Model and interior optimality</a><a href="#3-worked-example-a-future-windfall" class="toc-level-2">3. Worked example: a future windfall</a><a href="#4-empirical-tests-and-identification" class="toc-level-2">4. Empirical tests and identification</a><a href="#5-common-errors-alternatives-and-further-learning" class="toc-level-2">5. Common errors, alternatives and further learning</a><a href="#6-insurance-across-uncertain-states-smoothing-is-not-only-about-time" class="toc-level-2">6. Insurance across uncertain states: smoothing is not only about time</a><a href="#7-a-researchers-falsification-checklist" class="toc-level-2">7. A researcher’s falsification checklist</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

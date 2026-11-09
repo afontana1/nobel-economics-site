@@ -1,0 +1,161 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="An insurance company may offer a menu that induces customers of different risks to select the intended policies. Competitive insurance equilibrium requires…">
+  <title>Competitive insurance under adverse selection | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/screening/">Screening</a><a class="sidebar-related" href="/concepts/adverse-selection/">Adverse selection</a><a class="sidebar-related" href="/concepts/incentive-compatibility/">Incentive compatibility</a><a class="sidebar-related" href="/concepts/moral-hazard/">Moral hazard</a><a class="sidebar-related" href="/concepts/principal-agent/">Principal–agent contracts</a><a class="sidebar-related" href="/years/2001/">2001 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Competitive insurance under adverse selection</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Competitive insurance under adverse selection</h1><p class="article-deck">An insurance company may offer a menu that induces customers of different risks to select the intended policies. Competitive insurance equilibrium requires…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-incentive-compatibility-is-not-equilibrium">1. Why incentive compatibility is not equilibrium</a><a href="#2-two-type-setup">2. Two-type setup</a><a href="#3-first-worked-example-a-separating-menu">3. First worked example: a separating menu</a><a href="#4-second-worked-example-a-pooling-policy-vulnerable-to-entry">4. Second worked example: a pooling policy vulnerable to entry</a><a href="#5-why-nonexistence-is-possible">5. Why nonexistence is possible</a><a href="#6-data-and-empirical-identification">6. Data and empirical identification</a><a href="#7-worked-exercises">7. Worked exercises</a><a href="#8-sources-connections-and-limits">8. Sources, connections and limits</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-why-incentive-compatibility-is-not-equilibrium">1. Why incentive compatibility is not equilibrium</h2>
+<p>An insurance company may offer a menu that induces customers of different risks to select the intended policies. <strong>Competitive insurance equilibrium</strong> requires more: no other insurer can introduce a contract or menu yielding positive expected profit given the contracts that customers would choose and the market’s rules. Rothschild and Stiglitz (1976) showed that asymmetric information can produce separating contracts, but that the plausible separating allocation need not always withstand entry; indeed the classical model can lack any pure-strategy competitive equilibrium under some parameter values.</p>
+<p>This is a market-organization result, not a claim that adverse selection inevitably eliminates all insurance. Equilibrium existence depends on risk distributions, outside options, feasible contracts and timing (including whether firms may withdraw policies after deviations). It is wrong to treat “both types like their assigned policies” as a complete equilibrium proof.</p>
+<h2 id="2-two-type-setup">2. Two-type setup</h2>
+<p>A consumer has wealth $W$, faces a loss $L$, and has privately known risk <span class="math-inline">\(q\in\{q_L,q_H\}\)</span>, where <span class="math-inline">\(0&lt;q_L&lt;q_H&lt;1\)</span>. A contract charges premium $P$ and pays indemnity $I$ after loss. With strictly increasing, concave utility $u$, expected utility is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_q(P,I)=(1-q)u(W-P)+q\,u(W-L+I-P).
+\]</div>
+<p>The insurer’s expected profit is <span class="math-inline">\(\pi_q=P-qI\)</span> when it covers a known type. An actuarially fair zero-profit contract satisfies <span class="math-inline">\(P=qI\)</span>. Full insurance means <span class="math-inline">\(I=L\)</span>, leaving identical wealth <span class="math-inline">\(W-P\)</span> in both states. With strictly risk-averse consumers and known types, full insurance at a fair premium is attractive; adverse selection changes feasible cross-type offers.</p>
+<p>A proposed separating menu <span class="math-inline">\((P_L,I_L)\)</span>, <span class="math-inline">\((P_H,I_H)\)</span> must satisfy <strong>incentive compatibility</strong>:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_{q_L}(P_L,I_L)\geq U_{q_L}(P_H,I_H),
+\quad U_{q_H}(P_H,I_H)\geq U_{q_H}(P_L,I_L),
+\]</div>
+<p>as well as participation relative to no insurance. The classical separating candidate often gives the high-risk type full insurance at its actuarially fair cost while restricting low-risk coverage to discourage high-risk imitation. The low-risk restriction is an information distortion, not evidence of a preference for inadequate protection.</p>
+<h2 id="3-first-worked-example-a-separating-menu">3. First worked example: a separating menu</h2>
+<p>Take <span class="math-inline">\(W=200\)</span>, <span class="math-inline">\(L=100\)</span>, <span class="math-inline">\(q_L=.10\)</span>, <span class="math-inline">\(q_H=.40\)</span> and <span class="math-inline">\(u(w)=\log w\)</span>. The high-risk fair full-insurance policy is <span class="math-inline">\((P_H,I_H)=(40,100)\)</span>; consumption is 160 in both states and its utility is <span class="math-inline">\(\log160\approx5.07517\)</span>.</p>
+<p>Consider a partial low-risk policy <span class="math-inline">\((P_L,I_L)=(1.5,15)\)</span>. Its expected profit on the low type is <span class="math-inline">\(1.5-.1(15)=0\)</span>. The high-risk type’s utility from pretending to be low risk is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+.6\log(198.5)+.4\log(113.5)\approx5.067,
+\]</div>
+<p>less than <span class="math-inline">\(\log160\)</span>. High-risk customers therefore prefer their own policy. Low-risk consumers obtain</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+.9\log(198.5)+.1\log(113.5)\approx5.2348,
+\]</div>
+<p>which exceeds <span class="math-inline">\(\log160\)</span>; they do not mimic high-risk customers. Each type also prefers its policy to remaining uninsured: for low risk the uninsured utility is <span class="math-inline">\(.9\log200+.1\log100\approx5.2290\)</span>; for high risk it is <span class="math-inline">\(.6\log200+.4\log100\approx5.0211\)</span>.</p>
+<p>Thus the illustrative menu is <strong>incentive compatible, individually rational and zero profit by type</strong>. It is <em>not</em> thereby proven to be a Rothschild–Stiglitz equilibrium. The low-risk indemnity 15 is chosen for pedagogy rather than derived as the competition-optimal separating boundary; the equilibrium would require testing every feasible profitable entrant deviation.</p>
+<h2 id="4-second-worked-example-a-pooling-policy-vulnerable-to-entry">4. Second worked example: a pooling policy vulnerable to entry</h2>
+<p>Suppose half of customers are low risk and half high risk, so the average loss probability is <span class="math-inline">\(.25\)</span>. A pooled full-insurance contract at premium 25 offers wealth 175 in either state, utility <span class="math-inline">\(\log175\approx5.16479\)</span>, and zero <strong>average</strong> profit if the original 50–50 population is retained.</p>
+<p>Now an entrant offers partial insurance <span class="math-inline">\((P,I)=(2.5,15)\)</span>. Low-risk utility becomes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+.9\log197.5+.1\log112.5\approx5.22946
+&gt;\log175.
+\]</div>
+<p>High-risk utility from the entrant becomes <span class="math-inline">\(.6\log197.5+.4\log112.5\approx5.06062&lt;\log175\)</span>. Thus only low risks switch, and the entrant makes profit <span class="math-inline">\(2.5-.1(15)=1\)</span> on each. The former pooled insurer is left with high-risk customers at a premium calibrated to the <em>original</em> pool and cannot break even. This is <strong>cream-skimming</strong>, a concrete reason why zero expected profit in a proposed pool is not sufficient for equilibrium.</p>
+<p>The numerical logic depends on log utility, feasible partial policies and an entrant able to target types through self-selection. It does not prove that all pooling policies or all competitive-insurance models fail: withdrawal rules and equilibrium concepts matter.</p>
+<h2 id="5-why-nonexistence-is-possible">5. Why nonexistence is possible</h2>
+<p>In the standard one-period competitive-offer game, an insurer cannot sustain a contract making losses; and an entrant can attract any group whose expected premiums exceed claims. A pooling contract can be undermined by policies disproportionately attractive to low-risk clients. Conversely, in some parameter configurations a menu of separating contracts leaves enough gain from a strategically chosen pooling offer that an entrant can attract both types profitably. If every candidate faces some profitable deviation, no pure-strategy equilibrium exists. The conclusion is parameter- and game-dependent: it is not a general failure of rational choice or of all insurance markets.</p>
+<p>Different refinements—allowing incumbent policy withdrawal, renegotiation, search frictions, insurer capital requirements, mandated coverage or explicit risk adjustment—change predicted prices and coverage. A government subsidy can increase coverage but does not automatically remove incentives to sort customers. Risk-rating regulations and guaranteed issue rules affect both equity and selection, and analysis needs a full incidence model.</p>
+<h2 id="6-data-and-empirical-identification">6. Data and empirical identification</h2>
+<p>To investigate adverse selection, researchers want variation in plan generosity, claims risk, prices and choice opportunities, ideally with exogenous premiums or menu changes. Merely observing that buyers of comprehensive insurance have high claims does not establish adverse selection; risk aversion, moral hazard, patient needs or favorable selection can confound the comparison. An identification strategy might use regulatory changes, randomized menu experiments or credible instrumental variables, with explicit exclusion restrictions.</p>
+<p>A full welfare analysis requires information on health risk, risk aversion, liquidity constraints, insurer costs, distributional transfers and the non-insurance outside option. The theoretical equations describe types under maintained assumptions, not empirical estimates for real households.</p>
+<h2 id="7-worked-exercises">7. Worked exercises</h2>
+<p><strong>Exercise A.</strong> With <span class="math-inline">\(q_L=.1\)</span>, <span class="math-inline">\(I_L=15\)</span>, and <span class="math-inline">\(P_L=1.5\)</span>, find insurer profit per low-risk customer. <strong>Solution:</strong> <span class="math-inline">\(1.5-(.1)(15)=0\)</span>.</p>
+<p><strong>Exercise B.</strong> Under a 50–50 type mixture, what is the break-even full-insurance premium? <strong>Solution:</strong> average loss probability <span class="math-inline">\(.5(.1)+.5(.4)=.25\)</span>; premium <span class="math-inline">\(.25(100)=25\)</span>.</p>
+<p><strong>Exercise C.</strong> Compute an entrant’s low-risk profit when <span class="math-inline">\(P=2.5\)</span> and <span class="math-inline">\(I=15\)</span>. <strong>Solution:</strong> <span class="math-inline">\(2.5-1.5=1\)</span>. The higher-risk type would cost <span class="math-inline">\(2.5-.4(15)=-3.5\)</span> if it bought the policy, hence self-selection matters.</p>
+<p><strong>Exercise D.</strong> Does the separating menu in Section 3 establish competitive equilibrium? <strong>Solution:</strong> no. It verifies individual rationality, cross-type selection and zero profit, but does not show that every potential entrant contract is unprofitable.</p>
+<h2 id="8-sources-connections-and-limits">8. Sources, connections and limits</h2>
+<ul>
+<li><strong>Primary:</strong> <a href="https://doi.org/10.2307/1885326" target="_blank" rel="noopener noreferrer">Rothschild and Stiglitz (1976), <em>Equilibrium in Competitive Insurance Markets</em></a>, <em>Quarterly Journal of Economics</em> 90(4): 629–649. Publisher record and accessible article opening checked.</li>
+<li><strong>Related selection models:</strong> <a href="https://doi.org/10.2307/1879431" target="_blank" rel="noopener noreferrer">Akerlof (1970), <em>The Market for “Lemons”</em></a>; a model of adverse selection that is different from the insurer competition game.</li>
+<li><strong>Related mechanism concept:</strong> <a href="/concepts/screening/">Screening</a> uses menus and incentive constraints; competitive entry adds another set of constraints.</li>
+</ul>
+<p>Cross-links: <a href="/concepts/adverse-selection/">adverse selection</a>, <a href="/concepts/screening/">screening</a>, <a href="/concepts/incentive-compatibility/">incentive compatibility</a>, <a href="/concepts/moral-hazard/">moral hazard</a>, <a href="/concepts/principal-agent/">principal–agent</a>, and the <a href="/years/2001/">2001 Nobel chapter</a>. All numerical cases are synthetic. The full nonexistence theorem, exact original game form and empirical studies need expert cross-check and replication. <strong>Editorial status: substantial teaching revision, unreviewed.</strong></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/screening/"><span class="related-tag">RELATED CONCEPT</span><strong>Screening</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/adverse-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Adverse selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/incentive-compatibility/"><span class="related-tag">RELATED CONCEPT</span><strong>Incentive compatibility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/moral-hazard/"><span class="related-tag">RELATED CONCEPT</span><strong>Moral hazard</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2001/"><span class="related-tag">NOBEL YEAR · 2001</span><strong>Markets with asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-why-incentive-compatibility-is-not-equilibrium" class="toc-level-2">1. Why incentive compatibility is not equilibrium</a><a href="#2-two-type-setup" class="toc-level-2">2. Two-type setup</a><a href="#3-first-worked-example-a-separating-menu" class="toc-level-2">3. First worked example: a separating menu</a><a href="#4-second-worked-example-a-pooling-policy-vulnerable-to-entry" class="toc-level-2">4. Second worked example: a pooling policy vulnerable to entry</a><a href="#5-why-nonexistence-is-possible" class="toc-level-2">5. Why nonexistence is possible</a><a href="#6-data-and-empirical-identification" class="toc-level-2">6. Data and empirical identification</a><a href="#7-worked-exercises" class="toc-level-2">7. Worked exercises</a><a href="#8-sources-connections-and-limits" class="toc-level-2">8. Sources, connections and limits</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

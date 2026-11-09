@@ -1,0 +1,149 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Increasing returns to scale in production mean that multiplying all relevant variable inputs by a common factor raises feasible output by more than that factor…">
+  <title>Increasing returns | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/natural-monopoly-access/">Natural-monopoly access</a><a class="sidebar-related" href="/concepts/market-power/">Market power</a><a class="sidebar-related" href="/concepts/monopolistic-competition/">Monopolistic competition</a><a class="sidebar-related" href="/concepts/intra-industry-trade/">Intra-industry trade</a><a class="sidebar-related" href="/concepts/love-of-variety/">Love of variety</a><a class="sidebar-related" href="/years/2008/">2008 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Increasing returns</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Increasing returns: technology, scale economies and market structure</h1><p class="article-deck">Increasing returns to scale in production mean that multiplying all relevant variable inputs by a common factor raises feasible output by more than that factor…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definitions-that-must-not-be-conflated">Definitions that must not be conflated</a><a href="#a-production-function-definition">A production-function definition</a><a href="#a-fixed-cost-illustration-and-the-cost-benchmark">A fixed-cost illustration and the cost benchmark</a><a href="#solved-example-1-spreading-fixed-cost">Solved example 1: spreading fixed cost</a><a href="#solved-example-2-one-plant-versus-two-plants">Solved example 2: one plant versus two plants</a><a href="#internal-returns-and-international-trade">Internal returns and international trade</a><a href="#counterexamples-and-welfare-risks">Counterexamples and welfare risks</a><a href="#evidence-and-methodology">Evidence and methodology</a><a href="#sources-and-further-reading">Sources and further reading</a><a href="#assessment-with-worked-solutions">Assessment with worked solutions</a><a href="#editorial-boundary">Editorial boundary</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definitions-that-must-not-be-conflated">Definitions that must not be conflated</h2>
+<p>Increasing returns to scale in production mean that multiplying <strong>all relevant variable inputs</strong> by a common factor raises feasible output by more than that factor over a specified range. Economies of scale in cost mean that average cost falls as output increases. They are connected in many models but not identical in every environment: input prices, fixed operating requirements, congestion, capacity, learning and product mix determine whether the two concepts align. External economies of scale arise when one firm’s cost falls as the industry or locality expands, whereas internal economies accrue within a particular firm.</p>
+<p>Classical trade models emphasized differences in productivity and factor endowments. Krugman’s 1979 and 1980 research showed how internal increasing returns, imperfect competition and differentiated goods can generate gains from exchange even when countries are otherwise similar. The concept also matters for market organization and agglomeration, but an observed large firm is not by itself evidence of an increasing-returns technology.</p>
+<h2 id="a-production-function-definition">A production-function definition</h2>
+<p>For a technology <span class="math-inline">\(Y=f(K,L)\)</span> with capital $K$ and labor $L$, local returns to scale can be explored by comparing <span class="math-inline">\(f(tK,tL)\)</span> with <span class="math-inline">\(t f(K,L)\)</span> for <span class="math-inline">\(t&gt;1\)</span>. For a Cobb–Douglas example,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+Y=AK^{\alpha}L^{\beta},\qquad
+f(tK,tL)=t^{\alpha+\beta}f(K,L).
+\]</div>
+<p>If <span class="math-inline">\(\alpha+\beta&gt;1\)</span>, output expands more than proportionally when both inputs are scaled. At <span class="math-inline">\(\alpha+\beta=1\)</span> returns are constant and below one they are decreasing. This calculation assumes the production function accurately represents the chosen range. A high observed production elasticity may reflect selection, factor-quality variation, unmeasured capital or market power rather than a literal technological law.</p>
+<h2 id="a-fixed-cost-illustration-and-the-cost-benchmark">A fixed-cost illustration and the cost benchmark</h2>
+<p>A different, tractable model has cost <span class="math-inline">\(C(q)=F+cq\)</span> for <span class="math-inline">\(q&gt;0\)</span>, with <span class="math-inline">\(F,c&gt;0\)</span>. Marginal cost is <span class="math-inline">\(MC=c\)</span> and average cost is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+AC(q)=\frac{F}{q}+c,\qquad \frac{dAC}{dq}=-\frac{F}{q^2}&lt;0.
+\]</div>
+<p>Thus average cost declines while a fixed setup expense is spread across more output. If producing at two separate plants requires paying $F$ twice, a single plant that can serve the full output at the same marginal cost saves one fixed cost. The economic advantage depends on its capacity, geography, transport cost and reliability constraints. A highly concentrated plant may be cheaper to operate but create supply-chain vulnerabilities.</p>
+<h2 id="solved-example-1-spreading-fixed-cost">Solved example 1: spreading fixed cost</h2>
+<p>Take constructed <span class="math-inline">\(F=100\)</span> and <span class="math-inline">\(c=5\)</span>. At <span class="math-inline">\(q=10\)</span>, total cost is <span class="math-inline">\(150\)</span> and average cost is <span class="math-inline">\(15\)</span>. At <span class="math-inline">\(q=20\)</span>, total cost is <span class="math-inline">\(200\)</span> and average cost is <span class="math-inline">\(10\)</span>. Scaling output by two increases cost by only <span class="math-inline">\(200/150=4/3\)</span>, not by two, because the original setup is used more intensively. This demonstrates scale economies across these two quantities, not a claim that all productive inputs can be scaled freely or that a real firm can double production without new equipment.</p>
+<h2 id="solved-example-2-one-plant-versus-two-plants">Solved example 2: one plant versus two plants</h2>
+<p>Suppose each of two independent plants would produce ten units using the same cost function. Total separate cost is <span class="math-inline">\(2(100+5\cdot10)=300\)</span>. One plant producing 20 units costs <span class="math-inline">\(100+5\cdot20=200\)</span>, a saving of <span class="math-inline">\(100\)</span>. If serving the second location adds <span class="math-inline">\(120\)</span> in transportation or congestion expense, the single-plant alternative costs <span class="math-inline">\(320\)</span> and is no longer cheaper. Cost subadditivity must therefore be evaluated using the full production-and-delivery technology, not just factory accounting.</p>
+<h2 id="internal-returns-and-international-trade">Internal returns and international trade</h2>
+<p>Internal economies can create a cost advantage to specializing in a subset of varieties. If two countries integrate their markets, firms may produce at larger scale while consumers gain access to foreign varieties. A standard monopolistic-competition model gives each firm a markup to finance fixed costs and generates trade in different brands even when comparative advantage is absent. The result requires sufficient openness, manageable trade costs, demand for variety and a stable equilibrium with viable entry. It does not mean every small country will specialize beneficially, nor that production concentration is equally valuable when transport and environmental costs are high.</p>
+<p>External economies instead create location or industry spillovers: supplier networks, pooled labor skills and shared knowledge can lower many firms’ costs. When the source is external, an individual firm may face a price-taking environment even though aggregate production has increasing returns. Path dependence and spatial concentration may then be important, but coordination failures and policy tradeoffs differ from those for a single fixed-cost bottleneck.</p>
+<h2 id="counterexamples-and-welfare-risks">Counterexamples and welfare risks</h2>
+<p>Scale economies can disappear when production exceeds optimal plant capacity, distribution becomes expensive, managerial attention is strained or capital must be renewed. If all inputs double while output merely doubles, technology is constant returns, even if one accounting line classified as overhead remains fixed in the short run. A firm may possess high markups because entry is prohibited rather than because costs fall with scale. Conversely, open competition between differentiated products can persist despite fixed costs and positive markups.</p>
+<p>Scale effects create a tradeoff between productive efficiency and pricing power. A single provider can minimize cost yet restrict output; splitting infrastructure can sacrifice productive scale but improve resilience or competition. Network access regulation and wholesale tariffs may separate the monopoly production stage from retail rivalry. See <a href="/concepts/natural-monopoly-access/">natural monopoly access</a>, <a href="/concepts/market-power/">market power</a>, and <a href="/concepts/monopolistic-competition/">monopolistic competition</a>.</p>
+<h2 id="evidence-and-methodology">Evidence and methodology</h2>
+<p>Researchers estimate cost curves using plant-level quantity, input prices, fixed and variable expenditures, capital vintage and plant utilization. Output and productivity are endogenous: better firms grow, and demand shocks change measured utilization. Separating scale economies from learning-by-doing, technological change, product quality and price discrimination requires explicit identification. Multi-product producers need cost allocation methods that do not simply assume every product shares the same fixed-cost pool. Cross-country evidence should consider exchange rates, logistics, tariffs and whether firms choose which markets to serve.</p>
+<p>The resulting welfare questions are distributional as well as aggregate. Larger markets may offer consumers cheaper goods while local producers and workers bear adjustment costs. Industrial policies intended to nurture scale economies can encourage protected inefficiency when support is indefinite or selection is politically distorted. Empirical evaluation should distinguish long-run productivity gains from transfers, rent seeking and short-run plant closures.</p>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li><a href="https://doi.org/10.1016/0022-1996(79)90017-5" target="_blank" rel="noopener noreferrer">Krugman (1979), <em>Increasing Returns, Monopolistic Competition, and International Trade</em></a>: trade with scale economies and product differentiation.</li>
+<li><a href="https://ideas.repec.org/a/aea/aecrev/v70y1980i5p950-59.html" target="_blank" rel="noopener noreferrer">Krugman (1980), <em>Scale Economies, Product Differentiation, and the Pattern of Trade</em></a>: additional mechanisms for trade patterns.</li>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/lecture/" target="_blank" rel="noopener noreferrer">2008 Nobel lecture</a>: award-linked research context; not a substitute for checking the formal articles.</li>
+</ul>
+<p>For applications, follow <a href="/concepts/intra-industry-trade/">intra-industry trade</a>, <a href="/concepts/love-of-variety/">love of variety</a>, and the <a href="/years/2008/">2008 research chapter</a>.</p>
+<h2 id="assessment-with-worked-solutions">Assessment with worked solutions</h2>
+<p><strong>Exercise 1.</strong> For <span class="math-inline">\(Y=K^{0.7}L^{0.5}\)</span>, what is the factor when both inputs double? <strong>Solution:</strong> <span class="math-inline">\(2^{1.2}\approx2.297\)</span>, exceeding two, so this specified production function has increasing returns to scale.</p>
+<p><strong>Exercise 2.</strong> With <span class="math-inline">\(F=80\)</span>, <span class="math-inline">\(c=4\)</span>, compute average cost at <span class="math-inline">\(q=20\)</span> and <span class="math-inline">\(q=40\)</span>. <strong>Solution:</strong> <span class="math-inline">\(AC(20)=8\)</span> and <span class="math-inline">\(AC(40)=6\)</span>.</p>
+<p><strong>Exercise 3.</strong> Does one existing supplier automatically imply natural monopoly? <strong>Solution:</strong> no. Entry may be blocked by regulation or conduct; cost subadditivity must be evaluated over relevant output and delivery alternatives.</p>
+<h2 id="editorial-boundary">Editorial boundary</h2>
+<p>The calculations are constructed and <strong>not peer-reviewed</strong>. Production-function elasticities, distinctions among plant and sector returns, and cited original proofs require expert review. No real-world case for tariffs, subsidies or concentration follows from fixed-cost arithmetic alone.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/natural-monopoly-access/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural-monopoly access</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/market-power/"><span class="related-tag">RELATED CONCEPT</span><strong>Market power</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/monopolistic-competition/"><span class="related-tag">RELATED CONCEPT</span><strong>Monopolistic competition</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/intra-industry-trade/"><span class="related-tag">RELATED CONCEPT</span><strong>Intra-industry trade</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2008/"><span class="related-tag">NOBEL YEAR · 2008</span><strong>Trade patterns and location of economic activity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definitions-that-must-not-be-conflated" class="toc-level-2">Definitions that must not be conflated</a><a href="#a-production-function-definition" class="toc-level-2">A production-function definition</a><a href="#a-fixed-cost-illustration-and-the-cost-benchmark" class="toc-level-2">A fixed-cost illustration and the cost benchmark</a><a href="#solved-example-1-spreading-fixed-cost" class="toc-level-2">Solved example 1: spreading fixed cost</a><a href="#solved-example-2-one-plant-versus-two-plants" class="toc-level-2">Solved example 2: one plant versus two plants</a><a href="#internal-returns-and-international-trade" class="toc-level-2">Internal returns and international trade</a><a href="#counterexamples-and-welfare-risks" class="toc-level-2">Counterexamples and welfare risks</a><a href="#evidence-and-methodology" class="toc-level-2">Evidence and methodology</a><a href="#sources-and-further-reading" class="toc-level-2">Sources and further reading</a><a href="#assessment-with-worked-solutions" class="toc-level-2">Assessment with worked solutions</a><a href="#editorial-boundary" class="toc-level-2">Editorial boundary</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

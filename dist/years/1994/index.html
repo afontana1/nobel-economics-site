@@ -1,0 +1,497 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Nash equilibrium and refinements for imperfect information">
+  <title>1994 Nobel Economics | Equilibrium analysis in non-cooperative game theory</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="years">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" aria-current="page">Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" >Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/game-theory/">Game theory</a><a class="sidebar-related" href="/concepts/nash-equilibrium/">Nash equilibrium</a><a class="sidebar-related" href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a><a class="sidebar-related" href="/concepts/common-knowledge/">Common knowledge</a><a class="sidebar-related" href="/concepts/correlated-equilibrium/">Correlated equilibrium</a><a class="sidebar-related" href="/concepts/equilibrium-selection/">Equilibrium selection</a><a class="sidebar-related" href="/concepts/focal-points/">Focal points</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/years/">Nobel years</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>1994</span></nav>
+    <header class="article-header"><div class="article-kicker">NOBEL ECONOMIC SCIENCES · 1994</div><h1>Equilibrium analysis in non-cooperative game theory</h1><p class="article-deck">Nash equilibrium and refinements for imperfect information</p><p class="article-authors">John C. Harsanyi · John F. Nash Jr. · Reinhard Selten</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 38 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#learning-objectives-and-map">Learning objectives and map</a><a href="#1-before-the-breakthroughs-from-isolated-choice-to-interdependent-choice">1. Before the breakthroughs: from isolated choice to interdependent choice</a><a href="#2-defining-a-finite-normal-form-game">2. Defining a finite normal-form game</a><a href="#3-mixed-strategies-and-nashs-existence-theorem">3. Mixed strategies and Nash&#39;s existence theorem</a><a href="#4-strategic-prediction-in-actual-markets-cournot-and-bertrand">4. Strategic prediction in actual markets: Cournot and Bertrand</a><a href="#5-harsanyi-the-strategic-problem-when-players-know-different-things">5. Harsanyi: the strategic problem when players know different things</a><a href="#6-selten-the-difference-between-nash-consistency-and-credible-behavior">6. Selten: the difference between Nash consistency and credible behavior</a><a href="#7-trembling-hand-perfection-robustness-to-small-mistakes">7. Trembling-hand perfection: robustness to small mistakes</a><a href="#8-nash-bayesian-nash-subgame-perfection-and-trembling-hands-compared">8. Nash, Bayesian Nash, subgame perfection and trembling hands compared</a><a href="#9-how-game-theory-is-used-and-what-it-replaced">9. How game theory is used — and what it replaced</a><a href="#10-evidence-laboratory-results-field-observations-and-limits">10. Evidence: laboratory results, field observations and limits</a><a href="#11-unresolved-methodological-questions">11. Unresolved methodological questions</a><a href="#12-extended-solved-problem-set">12. Extended solved problem set</a><a href="#13-research-genealogy-and-later-developments">13. Research genealogy and later developments</a><a href="#14-annotated-primary-scholarship-and-reading-route">14. Annotated primary scholarship and reading route</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Prize motivation:</strong> “for their pioneering analysis of equilibria in the theory of non-cooperative games.” <a href="https://www.nobelprize.org/prizes/economic-sciences/1994/summary/" target="_blank" rel="noopener noreferrer">Official Nobel award</a>. This is a teaching manuscript, <strong>not independently academically reviewed</strong>; numerical problems are constructed for instruction unless expressly attributed to published work. Equilibrium mathematics is not evidence that the modeled behavior actually occurred.</p>
+<p><strong>The question:</strong> How can an economist explain an outcome when no participant chooses in isolation? A business sets prices while anticipating rivals, a potential entrant weighs retaliation, and a bidder decides how much to offer while knowing that the other bidders have information she lacks. The 1994 laureates did not produce one universal prediction. They supplied three intellectual tools: <strong>Nash</strong> formulated and proved the existence of a broad class of mutually consistent strategic choices; <strong>Harsanyi</strong> made strategic uncertainty about hidden information analyzable; and <strong>Selten</strong> distinguished self-consistent plans from plans containing incredible threats or fragile off-path behavior.</p>
+<h2 id="learning-objectives-and-map">Learning objectives and map</h2>
+<p>A reader should leave able to (1) write a game in normal or extensive form; (2) locate pure and mixed Nash equilibria, including cases with several equilibria; (3) understand why existence differs from uniqueness and learning; (4) transform incomplete information into Bayesian type-contingent strategies; (5) calculate a Bayesian equilibrium under transparent assumptions; (6) distinguish Nash, subgame-perfect and trembling-hand perfect equilibria; (7) apply the tools to competition, investment, bargaining and auctions; (8) recognize what evidence can and cannot test. Follow the connections to <a href="/concepts/game-theory/">game theory</a>, <a href="/concepts/nash-equilibrium/">Nash equilibrium</a>, <a href="/concepts/bayesian-nash-equilibrium/">Bayesian Nash equilibrium</a>, <a href="/concepts/subgame-perfect-equilibrium/">subgame perfection</a>, <a href="/years/1996/">1996 auctions</a>, <a href="/years/2007/">2007 mechanism design</a> and <a href="/years/2020/">2020 auction design</a>.</p>
+<h2 id="1-before-the-breakthroughs-from-isolated-choice-to-interdependent-choice">1. Before the breakthroughs: from isolated choice to interdependent choice</h2>
+<p>Ordinary consumer theory asks how someone selects the best affordable bundle given prices and income. Ordinary profit maximization chooses output given market conditions. In a strategic situation the conditions themselves depend on other decision makers. If Firm A cuts its price, Firm B might follow; if a country invests in defense, the rival might respond; if an employer offers a wage, applicants decide whether to accept. Optimizing against a fixed environment does not describe these reactions.</p>
+<p>The predecessors mattered. Cournot’s nineteenth-century duopoly already combined mutual best responses. Von Neumann’s minimax theorem supplied powerful results for zero-sum games, and von Neumann and Morgenstern established a general mathematical language in <em>Theory of Games and Economic Behavior</em> (1944). Economic and military applications nevertheless needed a concept applicable to <strong>general-sum</strong> interactions, where everyone can gain or everyone can lose. Nash’s achievement was not inventing the idea of strategic interdependence. It was defining a general solution concept for noncooperative games and showing that finite games have at least one equilibrium when randomization is allowed <a href="https://doi.org/10.1073/pnas.36.1.48" target="_blank" rel="noopener noreferrer">Nash 1950</a> and <a href="https://doi.org/10.2307/1969529" target="_blank" rel="noopener noreferrer">Nash 1951</a>.</p>
+<p>A <em>noncooperative</em> game is not necessarily unfriendly. It means enforceable coalition-wide agreements are not built into the formal rules; cooperation may arise precisely because each player has an incentive to honor it. The rules describe players, available actions, information, timing, payoffs and the mapping from actions to outcomes. If a model omits an important enforcement institution, its predicted outcome can be wrong even when the solution concept is used flawlessly.</p>
+<p>There are three separable questions. <strong>Description:</strong> What actions and payoffs are available? <strong>Prediction:</strong> Which choices are mutually consistent? <strong>Evaluation:</strong> Is the resulting allocation desirable by some welfare criterion? Nash, Harsanyi and Selten primarily developed the second step. Economists need all three steps and should not equate equilibrium with social efficiency, morality, uniqueness or empirical likelihood.</p>
+<h2 id="2-defining-a-finite-normal-form-game">2. Defining a finite normal-form game</h2>
+<p>A normal-form game specifies a finite set of players, each player’s pure-strategy set and a payoff function. Write a game as</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+G=(N,(S_i)_{i\in N},(u_i)_{i\in N}),\quad
+u_i:S_1\times\cdots\times S_n\to\mathbb R.
+\]</div>
+<p>Here <span class="math-inline">\(N=\{1,\ldots,n\}\)</span>, <span class="math-inline">\(S_i\)</span> contains feasible complete strategies and <span class="math-inline">\(u_i\)</span> assigns utility to every joint strategy. When players choose simultaneously, a pure strategy is one action. In a sequential game, a pure strategy is a <strong>complete contingent plan</strong>, including what to do at decision points that may never be reached. Keeping this distinction is essential for Selten’s contribution.</p>
+<p>A pure-strategy profile <span class="math-inline">\(s^*=(s_1^*,\ldots,s_n^*)\)</span> is a Nash equilibrium if no single player can profit from changing their action while others keep theirs fixed:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ u_i(s_i^*,s_{-i}^*)\ge u_i(s_i,s_{-i}^*)
+ \quad\text{for all }i\in N,\ s_i\in S_i.
+\]</div>
+<p>Equivalently, all chosen strategies belong to their best-response sets:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ s_i^*\in BR_i(s_{-i}^*),\qquad
+ BR_i(s_{-i})=\arg\max_{s_i\in S_i}u_i(s_i,s_{-i}).
+\]</div>
+<p><em>Unilateral</em> is doing work here. If two firms could jointly coordinate their actions they might both improve, yet a Nash equilibrium need not be stable against coordinated deviations. Coalition stability and enforceable contracts are different models. Likewise, a stable profile can be inefficient because each player ignores an externality imposed on others.</p>
+<h3 id="worked-example-1-the-prisoners-dilemma-and-a-welfare-gap">Worked example 1: the prisoners’ dilemma and a welfare gap</h3>
+<p>Suppose two firms choose a costly environmentally friendly process © or continue using the cheap, polluting process (D). Assume the illustrative payoff matrix below describes profits after private costs but <strong>excludes environmental damage</strong>. Entries are payoffs to (Firm A, Firm B).</p>
+<table>
+<thead>
+<tr>
+<th>A’s action / B’s action</th>
+<th style="text-align:right">C</th>
+<th style="text-align:right">D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>C</strong></td>
+<td style="text-align:right">(3,3)</td>
+<td style="text-align:right">(0,5)</td>
+</tr>
+<tr>
+<td><strong>D</strong></td>
+<td style="text-align:right">(5,0)</td>
+<td style="text-align:right">(1,1)</td>
+</tr>
+</tbody>
+</table>
+<p>Given C by B, A earns 5 from D rather than 3 from C. Given D by B, A earns 1 from D rather than 0 from C. Thus D strictly dominates C for A and symmetrically for B. The unique Nash equilibrium is (D,D), with private-payoff sum 2, while (C,C) yields 6. <strong>The payoff gap is 4 units</strong>, but neither outcome is necessarily the complete social optimum because damages and any outside benefits are excluded from this matrix.</p>
+<p>A regulator could change payoffs through an enforceable emissions standard or tax. If adopting C raised each player’s payoff relative to D in both opponent contingencies, the strategic prediction would change. A different game yields a different equilibrium. That is why game theory can inform policy but cannot pronounce a policy outcome from the word “incentives” alone.</p>
+<h3 id="worked-example-2-coordination-and-multiple-equilibria">Worked example 2: coordination and multiple equilibria</h3>
+<p>Two suppliers can adopt a shared technology A or a rival standard B. If both coordinate on A they each earn 4; if both choose B they each earn 3; if they choose different standards each earns 0.</p>
+<table>
+<thead>
+<tr>
+<th>Supplier 1 / Supplier 2</th>
+<th style="text-align:right">A</th>
+<th style="text-align:right">B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong></td>
+<td style="text-align:right">(4,4)</td>
+<td style="text-align:right">(0,0)</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td style="text-align:right">(0,0)</td>
+<td style="text-align:right">(3,3)</td>
+</tr>
+</tbody>
+</table>
+<p>Both (A,A) and (B,B) are Nash equilibria. A is Pareto-superior, but a firm expecting the rival to choose B prefers B. This illustrates the <a href="/concepts/equilibrium-selection/">equilibrium-selection problem</a>. The existence of (A,A) proves neither that firms will discover it nor that a policymaker can select it costlessly. Historical accidents, communication, focal points, network effects or contracts may select a convention. Economists model selection separately rather than quietly assuming the better equilibrium must prevail.</p>
+<h2 id="3-mixed-strategies-and-nashs-existence-theorem">3. Mixed strategies and Nash’s existence theorem</h2>
+<p>Some finite games have no pure equilibrium. A player’s unpredictability can be a rational response to an opponent who would exploit any deterministic pattern. A mixed strategy <span class="math-inline">\(\sigma_i\)</span> is a probability distribution over <span class="math-inline">\(S_i\)</span>. Expected payoffs are multilinear in players’ mixing probabilities:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_i(\sigma_1,\ldots,\sigma_n)
+=\sum_{s\in S_1\times\cdots\times S_n}
+ \Bigl(\prod_{j=1}^{n}\sigma_j(s_j)\Bigr)u_i(s).
+\]</div>
+<p>Mixed strategies are not always random draws by people consciously tossing coins. They can characterize a population mix, uncertainty in opponents’ forecasts, or deliberately randomized defense. Those interpretations have different empirical content.</p>
+<h3 id="worked-example-3-matching-pennies-from-indifference">Worked example 3: matching pennies from indifference</h3>
+<p>Player 1 wins +1 when actions match, loses −1 when they differ; Player 2 gets the negative. Let player 1 choose Heads with probability $p$ and player 2 choose Heads with probability $q$. Against $q$, player 1’s expected payoffs from the two pure choices are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+U_1(H\mid q)=q-(1-q)=2q-1,\qquad
+U_1(T\mid q)=(1-q)-q=1-2q.
+\]</div>
+<p>Player 1 is willing to mix only if both pure actions yield equal payoffs, requiring <span class="math-inline">\(q=1/2\)</span>. By symmetry, player 2 mixes only if <span class="math-inline">\(p=1/2\)</span>. Hence the equilibrium is <span class="math-inline">\((p,q)=(1/2,1/2)\)</span> and the expected game value is zero. If either player used a predictable pure strategy, the other could change their action profitably.</p>
+<p>A useful computational rule: to find the opponent’s equilibrium mixing probability, set <strong>your</strong> payoffs from the pure strategies you actually mix between equal. But do not blindly set all actions equal: strategies assigned zero probability need only have payoffs <strong>no higher</strong> than those in the chosen support.</p>
+<h3 id="worked-example-4-a-mixed-strategy-in-an-asymmetric-inspection-game">Worked example 4: a mixed strategy in an asymmetric inspection game</h3>
+<p>A taxpayer chooses Evade (E) or Comply ©. An auditor chooses Inspect (I) or Not Inspect (N). Suppose taxpayer payoffs and auditor payoffs are represented by the following invented zero-sum simplification, where the number is the taxpayer’s payoff and the auditor’s is its negative:</p>
+<table>
+<thead>
+<tr>
+<th>Taxpayer / Auditor</th>
+<th style="text-align:right">Inspect</th>
+<th style="text-align:right">Not inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Evade</strong></td>
+<td style="text-align:right">−4</td>
+<td style="text-align:right">+3</td>
+</tr>
+<tr>
+<td><strong>Comply</strong></td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table>
+<p>Let $q$ be the probability of inspection. Taxpayer indifference requires</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+(-4)q+3(1-q)=0\quad\Rightarrow\quad q=\frac37.
+\]</div>
+<p>Let $p$ be the probability of evasion. The auditor is indifferent between I and N when the taxpayer’s expected payoff under I equals that under N:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+-4p=3p\quad\Rightarrow\quad p=0.
+\]</div>
+<p>That algebra <strong>does not produce an interior equilibrium</strong>: in this zero-sum specification, the auditor weakly prefers inspection whenever there is evasion, so pure compliance equilibria may arise depending on off-path inspection. This is a deliberate diagnostic: the usual “equate two payoffs” procedure can fail to find an interior solution when the model has degenerate incentives. A more realistic audit model gives the auditor a cost of inspection and a benefit from detected evasion. Consider instead auditor payoffs of +2 when inspecting evasion, −1 when inspecting compliance, −2 when not inspecting evasion, and 0 when not inspecting compliance, while retaining the taxpayer payoffs above. The auditor’s expected payoff from I is <span class="math-inline">\(2p-1(1-p)=3p-1\)</span>, and from N is <span class="math-inline">\(-2p\)</span>. Equality implies <span class="math-inline">\(p=1/5\)</span>. With <span class="math-inline">\(q=3/7\)</span> from the taxpayer’s indifference, <span class="math-inline">\((p,q)=(1/5,3/7)\)</span> is an interior mixed equilibrium. This is not a prediction of actual compliance rates; behavioral norms, tax law and enforcement technology are omitted.</p>
+<h3 id="what-nashs-proof-actually-guarantees">What Nash’s proof actually guarantees</h3>
+<p>For a finite game, each mixed-strategy set is a nonempty, compact, convex simplex. A player’s expected payoff is continuous and affine in their own mixture when opponents’ mixtures are fixed. Their best-response correspondence is nonempty, convex-valued and upper hemicontinuous. Taking the product of all best-response correspondences gives a mapping from a compact convex product of simplices into itself satisfying Kakutani’s fixed-point conditions. A fixed point is a profile of mutual best responses and therefore a Nash equilibrium:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sigma^*\in BR(\sigma^*),\qquad
+ BR(\sigma)=\prod_{i\in N}BR_i(\sigma_{-i}).
+\]</div>
+<p>This is a proof sketch, not a full topological proof. For the detailed original argument see <a href="https://doi.org/10.1073/pnas.36.1.48" target="_blank" rel="noopener noreferrer">Nash’s 1950 PNAS article</a>. It does <strong>not</strong> imply equilibrium uniqueness, robustness to mistakes, ease of computation, convergence under learning or accuracy for the specific real-world game an analyst has chosen.</p>
+<h2 id="4-strategic-prediction-in-actual-markets-cournot-and-bertrand">4. Strategic prediction in actual markets: Cournot and Bertrand</h2>
+<p>A duopoly is useful because it connects an abstract fixed point to economic quantities and prices. Consider two symmetric firms with linear inverse demand <span class="math-inline">\(P(Q)=a-bQ\)</span>, total quantity <span class="math-inline">\(Q=q_1+q_2\)</span>, constant marginal cost $c$ and no fixed cost. Assume <span class="math-inline">\(a&gt;c\)</span>, <span class="math-inline">\(b&gt;0\)</span>, <span class="math-inline">\(q_i\ge0\)</span>, and simultaneous quantity choice.</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_i(q_i,q_j)=[a-b(q_i+q_j)-c]q_i.
+\]</div>
+<p>For an interior optimum, firm $i$ chooses quantity satisfying the first-order condition</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac{\partial\pi_i}{\partial q_i}
+=a-c-2bq_i-bq_j=0
+\quad\Rightarrow\quad
+BR_i(q_j)=\max\left\{0,\frac{a-c-bq_j}{2b}\right\}.
+\]</div>
+<p>At a symmetric equilibrium <span class="math-inline">\(q_1=q_2=q^*\)</span>, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+q^*=\frac{a-c}{3b},\qquad
+Q^*=\frac{2(a-c)}{3b},\qquad
+P^*=\frac{a+2c}{3}.
+\]</div>
+<p>For the invented parameters <span class="math-inline">\(a=100\)</span>, <span class="math-inline">\(b=1\)</span>, <span class="math-inline">\(c=20\)</span>, each firm produces <span class="math-inline">\(80/3\)</span>, total quantity is <span class="math-inline">\(160/3\)</span>, and price is <span class="math-inline">\(140/3\approx46.67\)</span>. Each firm’s profit is <span class="math-inline">\((80/3)(80/3)=6400/9\approx711.11\)</span>. Under the same linear demand, the competitive benchmark <span class="math-inline">\(P=c\)</span> would have <span class="math-inline">\(Q=80\)</span>, while a single-profit-maximizing monopolist would have <span class="math-inline">\(Q=40\)</span>, <span class="math-inline">\(P=60\)</span>. Thus the strategic model places total output between monopoly and perfect competition under these assumptions.</p>
+<p>Now <strong>change only the strategic variable</strong>. If otherwise identical firms choose prices simultaneously, sell identical goods, can fulfill all demand at marginal cost and can undercut rivals by arbitrarily small amounts, a different Bertrand model predicts <span class="math-inline">\(P=c\)</span>. It would be wrong to treat the Cournot price of <span class="math-inline">\(46.67\)</span> as an inescapable fact about “two firms.” Capacity limits, product differentiation, timing and repeated contact can change predictions again. Nash’s concept remains useful precisely because it makes the relevant environment explicit.</p>
+<h2 id="5-harsanyi-the-strategic-problem-when-players-know-different-things">5. Harsanyi: the strategic problem when players know different things</h2>
+<p>Suppose a bank negotiates with a borrower but does not know the borrower’s project quality; a seller negotiates with a customer but does not know willingness to pay; a country cannot tell whether another country’s security threat is real or bluff. Complete-information analysis would unrealistically assume every payoff parameter is common knowledge. Simply assigning a single average payoff conceals the central economic issue: an opponent’s action can reveal or strategically hide information.</p>
+<p>Harsanyi’s 1967–68 trilogy, <em>Games with Incomplete Information Played by “Bayesian” Players</em>, supplied a way to embed this uncertainty in a game that can be analyzed using Nash-style reasoning. A fictitious <strong>Nature</strong> draws a vector of payoff-relevant variables or private types according to a specified prior. Each player sees some information about the draw, but not necessarily the full realization. Strategies therefore prescribe actions <strong>conditional on a player’s information</strong>. The game is Bayesian because players optimize expected payoffs using beliefs about unobserved types, not because all people literally calculate posterior probabilities.</p>
+<p>For a finite Bayesian game, let <span class="math-inline">\(T_i\)</span> be player $i$'s possible types, <span class="math-inline">\(t_i\)</span> their privately observed type, <span class="math-inline">\(\mu(t)\)</span> a prior distribution over type profiles and <span class="math-inline">\(u_i(a_i,a_{-i},t)\)</span> the type-dependent payoff. A type-contingent strategy <span class="math-inline">\(s_i:T_i\to A_i\)</span> is a Bayesian Nash equilibrium if each type maximizes expected utility conditional on its information:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ s_i^*(t_i)\in\arg\max_{a_i\in A_i}
+ \sum_{t_{-i}\in T_{-i}}
+ \mu(t_{-i}\mid t_i)
+ u_i\bigl(a_i,s_{-i}^*(t_{-i}),t_i,t_{-i}\bigr).
+\]</div>
+<p>The conditioning matters. If my type tells me something about your type, I must use <span class="math-inline">\(\mu(t_{-i}\mid t_i)\)</span>, not unconditionally treat your type distribution as independent. Harsanyi’s formulation makes the <strong>information assumptions</strong> explicit; an analyst should not claim the theory proved that real agents share an identical prior or that all beliefs are calibrated.</p>
+<h3 id="the-transformation-slowly">The transformation, slowly</h3>
+<ol>
+<li>List the strategic actors, the actions each can take and the payoffs for every combination of types and actions.</li>
+<li>Specify which uncertain variables Nature draws, the probability distribution and what each participant observes. Not knowing the opponent’s type is different from not knowing the game rules.</li>
+<li>Give each player a complete contingent plan: the action they would take for <strong>each</strong> type they might have, even though only one type is realized.</li>
+<li>Compute the expected payoff for each type conditional on the information that type observes.</li>
+<li>Check mutual best-response inequalities for every realized type with positive probability. Off-path types with zero probability require additional treatment; one must not divide by zero or invent a posterior.</li>
+</ol>
+<p>A two-type bidder who chooses “low bid if low type, high bid if high type” specifies one strategy function, not two separate players. The distinction becomes important for both equilibrium existence and mechanism design: the same participant faces different incentive constraints in different information states.</p>
+<h3 id="worked-example-5-a-signaling-problem-with-a-hidden-quality-type">Worked example 5: a signaling problem with a hidden quality type</h3>
+<p>Consider a simplified market in which a seller is either high-quality (H) or low-quality (L), with prior probabilities <span class="math-inline">\(P(H)=0.3\)</span>, <span class="math-inline">\(P(L)=0.7\)</span>. Each type chooses whether to obtain an independently verifiable certification. Certification costs H only $1$ and L $5$; certified H produces buyer value <span class="math-inline">\(10\)</span>, certified L buyer value $4$, and no certification leaves quality unknown. Assume competitive buyers observe certification and pay the expected value of the item; normalize the physical production costs to zero.</p>
+<p>Suppose buyers believe that <em>only high-quality sellers certify</em>. Then a certified seller receives <span class="math-inline">\(10\)</span> and an uncertified one receives $4$. High quality prefers certification if <span class="math-inline">\(10-1\ge4\)</span>, true. Low quality prefers not certifying if <span class="math-inline">\(4\ge10-5\)</span>, <strong>false</strong> (<span class="math-inline">\(4&lt;5\)</span>). Therefore this proposed separating equilibrium fails: L would mimic H and make a net gain of $1$. The example shows why one must test incentive compatibility rather than merely assert “a signal is credible because it is costly.”</p>
+<p>If instead certification costs L $7$, the conditions become</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ 10-1\ge4\quad\text{(H wants to certify)},
+ \qquad 4\ge10-7\quad\text{(L does not mimic)}.
+\]</div>
+<p>Both hold, so the choices satisfy these incentive checks. But an economic <em>equilibrium</em> also needs beliefs and buyer pricing to be consistent with equilibrium behavior, and treatment of deviations the model permits. The separating calculation does not show that certifications are socially valuable; resources are consumed producing a signal instead of improving the underlying item. Connect this to <a href="/years/2001/">2001 signaling and screening</a>.</p>
+<h3 id="worked-example-6-the-first-price-bidding-equilibrium-derived-for-n-bidders">Worked example 6: the first-price bidding equilibrium derived for $n$ bidders</h3>
+<p>The relationship to <a href="/years/2020/">2020</a> is most direct in auctions. Suppose <span class="math-inline">\(n\ge2\)</span> risk-neutral bidders have independent private valuations <span class="math-inline">\(v_i\)</span> uniformly distributed on <span class="math-inline">\([0,1]\)</span>. Each knows only their own <span class="math-inline">\(v_i\)</span>. The high bid wins a first-price sealed-bid auction, ties being negligible in a continuous symmetric equilibrium. We conjecture that every competitor follows a strictly increasing differentiable bid function <span class="math-inline">\(b(v)\)</span>. If a bidder of type $v$ deviates to the bid corresponding to rival type $z$, they win when all <span class="math-inline">\(n-1\)</span> rivals have values below $z$; that event has probability <span class="math-inline">\(z^{n-1}\)</span>. Their expected payoff is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Pi(v,z)=(v-b(z))z^{n-1}.
+\]</div>
+<p>In a symmetric equilibrium a type $v$ prefers to mimic <span class="math-inline">\(z=v\)</span>. Differentiate with respect to the type being mimicked:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\left.\frac{\partial\Pi(v,z)}{\partial z}\right|_{z=v}
+=-b&#x27;(v)v^{n-1}+(n-1)(v-b(v))v^{n-2}=0.
+\]</div>
+<p>For <span class="math-inline">\(v&gt;0\)</span>, rearrange and multiply by an integrating factor:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ b&#x27;(v)+\frac{n-1}{v}b(v)=n-1,
+ \qquad
+ \frac{d}{dv}\bigl[v^{n-1}b(v)\bigr]=(n-1)v^{n-1}.
+\]</div>
+<p>Integrating from zero with <span class="math-inline">\(b(0)=0\)</span> gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ b(v)=\frac{n-1}{n}v.
+\]</div>
+<p>A sufficient global check is useful. Given the candidate <span class="math-inline">\(b(z)=(n-1)z/n\)</span>, the deviation payoff becomes <span class="math-inline">\(\Pi(v,z)=v z^{n-1}-(n-1)z^n/n\)</span>. Its derivative is <span class="math-inline">\((n-1)z^{n-2}(v-z)\)</span>, which is positive below $v$ and negative above $v$. Thus <span class="math-inline">\(z=v\)</span> is a global maximizer within the feasible range; bidding above the maximum competing bid yields no better payoff. For two bidders, <span class="math-inline">\(b(v)=v/2\)</span>. For five, <span class="math-inline">\(b(v)=4v/5\)</span>. The result illustrates how competition changes bid shading. It does <strong>not</strong> apply unchanged to common values, correlated types, risk aversion, reserve prices or asymmetric bidders.</p>
+<p>As a calculation, a bidder with <span class="math-inline">\(v=0.8\)</span> facing <span class="math-inline">\(n=5\)</span> bidders offers <span class="math-inline">\(0.64\)</span>, wins with probability <span class="math-inline">\(0.8^4=0.4096\)</span>, and gets expected surplus <span class="math-inline">\((0.8-0.64)\times0.4096=0.065536\)</span>. Their probability of winning falls as competition rises for fixed value, even as the bid as a share of value rises. Both effects are part of the equilibrium.</p>
+<h3 id="a-two-type-bayesian-entry-game">A two-type Bayesian entry game</h3>
+<p>A potential entrant faces an incumbent with unknown marginal cost. The incumbent is Strong with probability <span class="math-inline">\(0.4\)</span> and Weak with probability <span class="math-inline">\(0.6\)</span>. Entering yields entrant payoff +4 if the incumbent is weak and −3 if strong; staying Out gives zero. Suppose the incumbent’s payoffs make it optimal to fight for a strong type and accommodate for a weak type. Before obtaining more information, the entrant’s expected payoff from Enter is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbb E[\pi_E\mid Enter]=0.4(-3)+0.6(4)=1.2&gt;0.
+\]</div>
+<p>Entry is the entrant’s best response given the stated type-contingent incumbent plan. If a public test changes the posterior probability of Strong to <span class="math-inline">\(0.7\)</span>, expected entry payoff becomes <span class="math-inline">\(0.7(-3)+0.3(4)=-0.9\)</span>, and Out becomes optimal. The example is static and assumes incumbent behavior after entry is given by its type; to obtain a complete sequential Bayesian equilibrium one must include the actual actions after entry, their information sets, and appropriate beliefs. That refinement takes us to Selten.</p>
+<h3 id="why-a-common-prior-is-a-substantial-assumption">Why a common prior is a substantial assumption</h3>
+<p>The Bayesian approach often starts with a common joint prior and lets different observed signals generate different posterior beliefs. This is a transparent and mathematically convenient discipline. It is not necessarily an accurate psychological account of financial traders, politicians or business executives. Real people may have genuinely different priors, disagree about the model, communicate strategically, or face ambiguity not captured by a known distribution. Those departures motivate robust games, ambiguity-sensitive choice and global-game approaches. Harsanyi’s original work itself discussed the consistency assumptions behind a common distribution; do not reduce it to the false claim that “everyone must know all probabilities.”</p>
+<h2 id="6-selten-the-difference-between-nash-consistency-and-credible-behavior">6. Selten: the difference between Nash consistency and credible behavior</h2>
+<p>The normal form asks whether a player would change their <strong>entire plan</strong> given opponents’ entire plans. In a sequential game, an action can be prescribed at an information set that never occurs. A profile may be Nash because the off-path prescription never affects the outcome, even if executing it would be irrational. In other words, Nash equilibrium can permit <strong>empty threats</strong>.</p>
+<p>Selten’s 1965 research introduced the refinement subsequently known as <strong>subgame-perfect equilibrium</strong> in the context of an oligopoly model. The requirement is simple to state: a strategy profile must form a Nash equilibrium in <strong>every proper subgame</strong> as well as the entire game. A subgame begins at a decision node that is a singleton information set and must include all successors without cutting through an information set. This last condition is essential: an analyst cannot invent a subgame at a node where the actor does not know that node was reached.</p>
+<h3 id="worked-example-7-entry-deterrence-as-an-extensive-form-game">Worked example 7: entry deterrence as an extensive-form game</h3>
+<p>A challenger chooses Out or Enter. If it stays Out, payoffs are (entrant 0, incumbent 2). If Enter, the incumbent chooses Fight, producing (entrant −1, incumbent −1), or Accommodate, producing (entrant 2, incumbent 1). The incumbent must specify a contingent choice even if entry does not occur.</p>
+<p>Normal-form strategy profiles include <span class="math-inline">\((Out,Fight)\)</span> and <span class="math-inline">\((Enter,Accommodate)\)</span>. The first is a Nash equilibrium: facing Fight, the entrant prefers Out (0 rather than −1); if entry never occurs, the incumbent’s unrealized choice affects no payoff. Yet Fight is not optimal <strong>after entry</strong>, because Accommodate pays the incumbent 1 rather than −1. Backward induction therefore yields the unique subgame-perfect equilibrium <span class="math-inline">\((Enter,Accommodate)\)</span>.</p>
+<p>The economic lesson is not that every entry threat is a bluff. A firm may make fighting credible by first acquiring capacity, signing a commitment contract or establishing a reputation. Those moves change payoffs or information, and therefore change the game. Selten’s refinement tells us to model the commitment device instead of treating a cheap verbal threat as self-enforcing.</p>
+<h3 id="worked-example-8-sequential-bargaining-and-backward-induction">Worked example 8: sequential bargaining and backward induction</h3>
+<p>A buyer and seller negotiate over a surplus of $100 across two periods. In period 1 the seller makes a take-it-or-leave-it offer, $x$ to buyer and <span class="math-inline">\(100-x\)</span> to seller. If the buyer rejects, then in period 2 the buyer can propose a split $y$ to seller and <span class="math-inline">\(100-y\)</span> to buyer. Suppose both discount the second-period payoff by <span class="math-inline">\(\delta=0.8\)</span>, and let the accepting party be indifferent at exactly its continuation value. In period 2 the buyer can offer the seller <span class="math-inline">\(y=0\)</span>, which is accepted under that convention, leaving the buyer <span class="math-inline">\(100\)</span>. From period 1 the buyer’s rejection value is <span class="math-inline">\(0.8(100)=80\)</span>. Therefore the seller can offer the buyer <span class="math-inline">\(x=80\)</span> and retain <span class="math-inline">\(20\)</span> in period 1. If both sides have positive outside options or period-2 bargaining power differs, the numbers change. What matters is the backward logic: current choices are constrained by credible future alternatives.</p>
+<p>This simple two-period exercise should not be confused with Rubinstein’s infinite-horizon alternating-offers bargaining model, where impatience and alternating proposals produce a different stationary division. Nor does it attribute this illustrative model to Selten. It is pedagogical preparation for the definition of subgame perfection.</p>
+<h2 id="7-trembling-hand-perfection-robustness-to-small-mistakes">7. Trembling-hand perfection: robustness to small mistakes</h2>
+<p>Backward induction does not completely solve equilibrium selection. Some games have no proper subgames beyond the whole game; some Nash equilibria rest on strategies that are optimal only because another player supposedly chooses an action with exactly zero probability. Selten’s 1975 paper developed <strong>trembling-hand perfect equilibrium</strong>, a robustness refinement. Imagine every pure strategy is played with at least a very small probability. An equilibrium should be approachable by fully mixed strategy profiles against which each player’s intended equilibrium strategy remains a best response. Precise definitions concern sequences of completely mixed perturbations converging to the equilibrium; they are more restrictive than simply saying “people occasionally make mistakes.” <a href="https://doi.org/10.1007/BF01766400" target="_blank" rel="noopener noreferrer">Selten 1975</a>.</p>
+<p>A useful diagnostic concerns a weakly dominated plan. If a strategy performs no better than another under any opponent action and is strictly worse in some contingency, it generally cannot survive trembling-hand perfection in a finite normal-form game. Once the opponent assigns small positive probability to the contingency where it is strictly worse, the weakly dominated action becomes strictly inferior.</p>
+<h3 id="worked-example-9-a-weakly-dominated-nash-equilibrium">Worked example 9: a weakly dominated Nash equilibrium</h3>
+<p>Player 1 chooses U or D; Player 2 chooses L or R. Payoffs are</p>
+<table>
+<thead>
+<tr>
+<th>Player 1 / Player 2</th>
+<th style="text-align:right">L</th>
+<th style="text-align:right">R</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>U</strong></td>
+<td style="text-align:right">(2,2)</td>
+<td style="text-align:right">(0,0)</td>
+</tr>
+<tr>
+<td><strong>D</strong></td>
+<td style="text-align:right">(2,1)</td>
+<td style="text-align:right">(1,1)</td>
+</tr>
+</tbody>
+</table>
+<p>The profile <span class="math-inline">\((U,L)\)</span> is a Nash equilibrium: given L, player 1 is indifferent between U and D (both pay 2); given U, player 2 prefers L to R. But <strong>D weakly dominates U</strong> for player 1: D ties when Player 2 chooses L and is better when Player 2 chooses R. In any fully mixed perturbation where R occurs with positive probability, D is strictly better than U. Consequently <span class="math-inline">\((U,L)\)</span> fails trembling-hand perfection. The pure profile <span class="math-inline">\((D,L)\)</span> is a Nash equilibrium too (given D, player 2 is indifferent between L and R); unlike <span class="math-inline">\((U,L)\)</span>, it can be supported as a trembling-hand perfect equilibrium for an appropriate sequence of perturbations. This example isolates weak dominance; applications to large dynamic games require care about strategies and information sets.</p>
+<p>Trembling-hand perfection is not always a credible behavioral or empirical description. Which errors are likely? Are mistakes independent? Could an error reveal information about the actor’s type rather than just random noise? Different refinements — sequential equilibrium, perfect Bayesian equilibrium, proper equilibrium, risk dominance — answer related but distinct questions. Do not claim Selten’s refinement removes all ambiguity. It often leaves multiple equilibria, and the chosen refinement should suit the game being modeled.</p>
+<h2 id="8-nash-bayesian-nash-subgame-perfection-and-trembling-hands-compared">8. Nash, Bayesian Nash, subgame perfection and trembling hands compared</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Central test</th>
+<th>Major gain</th>
+<th>Important limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nash equilibrium</td>
+<td>No profitable unilateral deviation from the complete strategy profile</td>
+<td>General language for strategic consistency</td>
+<td>Off-path behavior may be incredible; multiplicity</td>
+</tr>
+<tr>
+<td>Bayesian Nash</td>
+<td>Each privately informed type optimizes expected payoff given conditional beliefs</td>
+<td>Strategic decisions under private information</td>
+<td>Results depend on information and prior specification</td>
+</tr>
+<tr>
+<td>Subgame-perfect equilibrium</td>
+<td>Nash equilibrium in every subgame</td>
+<td>Rules out many empty threats</td>
+<td>Some information-set games lack informative proper subgames</td>
+</tr>
+<tr>
+<td>Trembling-hand perfection</td>
+<td>Optimality in limits of completely mixed perturbations</td>
+<td>Rules out certain fragile Nash equilibria</td>
+<td>Sensitivity to perturbation and game representation</td>
+</tr>
+</tbody>
+</table>
+<p>These are not substitutes for observed data. A merger model may compute a Nash equilibrium in prices, a spectrum auction may compute Bayesian bidding strategies, and a negotiating model may use subgame perfection. Model validation must still examine costs, demand, bidder heterogeneity, institutions, beliefs and observed adaptation.</p>
+<h2 id="9-how-game-theory-is-used-and-what-it-replaced">9. How game theory is used — and what it replaced</h2>
+<p>Before game theory became a common tool of applied economics, analysts often discussed rivalry by supposing a single seller had monopoly power or by assuming each small firm took prices as given. Those remain valuable benchmarks. The theoretical breakthrough created intermediate models of <strong>few-player environments</strong> in which neither benchmark works. In concentrated industries, the demand facing one firm depends on what others choose. In bargaining, an offer’s value depends on whether the counterparty can credibly walk away. In auctions, winning is simultaneously an allocation event and an informative signal. The choice of institutional rules helps determine incentives.</p>
+<p><strong>Competition policy.</strong> Applied models of differentiated-product Bertrand competition use demand estimates, marginal-cost estimates and a Nash pricing condition. In a logit demand model, for example, a firm’s optimal markup depends on the derivative of its own and related products’ demand with respect to price. A merger can change ownership of competing products and internalize cross-product effects, raising modeled incentives to increase prices. Such models need credible demand estimation and an assessment of entry, supply responses, efficiencies, product changes, and institutional context. A finding that a Nash equilibrium exists does not establish the sign or size of actual post-merger price effects; the data and specification do that work.</p>
+<p><strong>Regulatory commitment.</strong> If a regulator promises low future taxes on infrastructure, investors may initially expand capacity. Once the investment is sunk, the regulator may prefer high taxes. Investors anticipating this temptation may invest too little. The policy issue is <em>time consistency</em> and commitment, linked to <a href="/years/2004/">2004 Kydland and Prescott</a>, <a href="/years/2016/">2016 incomplete contracts</a> and <a href="/years/2024/">2024 political institutions</a>. A repeated or institutional game asks how laws, reputations and enforcement arrangements make a promise credible.</p>
+<p><strong>Negotiation and diplomacy.</strong> In bargaining, strategic threats may be credible because refusing an offer genuinely protects future gains, or they may be empty because executing them would harm the threatening party. Analysis can clarify why two parties fail to agree despite mutual gains: private information, commitment, conflicting outside options, and difficulty dividing the surplus can all matter. Game theory does not supply a moral recommendation about conflict or assume that participants want to maximize the particular payoffs an economist wrote down.</p>
+<p><strong>Platform rules and mechanism design.</strong> Algorithms for matching students and schools, selecting advertising bids or arranging kidney exchanges depend on incentive rules. Nash-style equilibrium analysis clarifies how users will manipulate or respond to those rules. The 1994 prize is therefore conceptually upstream of <a href="/years/1996/">1996 auctions and asymmetric information</a>, <a href="/years/2007/">2007 mechanism design</a>, <a href="/years/2012/">2012 matching markets</a> and <a href="/years/2020/">2020 auction engineering</a>.</p>
+<p><strong>Biology and social behavior.</strong> Evolutionary game theory uses fitness-related payoffs and population frequencies to study which behaviors can survive. A population need not contain conscious optimizers. The analogy is useful but not complete: evolutionary stability, Nash equilibrium and experimental behavior are related mathematical objects, not identical definitions.</p>
+<h2 id="10-evidence-laboratory-results-field-observations-and-limits">10. Evidence: laboratory results, field observations and limits</h2>
+<p>Formal theory predicts what follows from a specified incentive and information environment. Whether people implement the modeled equilibrium is a separate scientific question. Experimental game theory can randomize payoffs, information or repeated interaction; field data may allow structural models or quasi-experimental comparisons. Each has strengths and weaknesses.</p>
+<p>In laboratory games, researchers commonly observe cooperation in one-shot public-goods and prisoners’-dilemma environments even where a narrow monetary-payoff game predicts defection. They may observe offers in ultimatum bargaining that exceed the smallest strictly positive amount a pure self-interest model predicts, and refusals of low offers that cannot be justified by money alone. These patterns motivated richer preference specifications that include reciprocity, fairness, identity or bounded reasoning. <strong>The appropriate response is not to declare Nash’s theorem disproved.</strong> A theorem about optimization under specified payoffs is not contradicted when real participants care about social outcomes not represented in the model. But those observations are genuine problems for a researcher’s decision to use purely selfish monetary preferences as an empirical account.</p>
+<p>In coordination games, multiple equilibria often make point predictions weak. Initial conventions, labels, communication, information structure and strategic risk can determine which equilibrium emerges. A social convention can persist even when a different convention yields more aggregate benefit. Some game-theoretic work therefore models learning, histories, population dynamics or higher-order beliefs: what I believe you believe I believe, and so on. Global-games models show how small information differences can sometimes select a unique outcome from an otherwise multiple-equilibrium environment. Their selection result is conditional, not universal.</p>
+<p>In field oligopoly studies, the same observed price can be generated by different combinations of cost, demand, market power and strategic assumptions. Researchers cannot infer a unique game from one price observation. Credible analysis may require instruments for costs, market-level variation, revealed bids or responses to exogenous shocks. Firms may interact repeatedly and face competition law; a one-shot prisoners’ dilemma is a thought experiment, not a substitute for industrial evidence.</p>
+<p>Auctions provide unusually well-defined data on rules, bids, participants and allocations. Yet even auctions raise complications: submitted bids may be strategic rather than direct reports of values; private costs and information are unobserved; participation is selected; and bidders learn across rounds. It is easier to test a well-defined auction model than the broad claim that people are “strategic,” but it remains difficult to establish an auction’s causal welfare effect without a counterfactual. The <a href="/years/2020/">2020 chapter</a> makes this distinction concrete.</p>
+<p>Two particularly influential empirical research streams should be separated in the history of ideas: (1) laboratory tests of Nash and its refinements, frequently contrasting selfish-payoff and behavioral models, and (2) structural estimation of strategic games, which imposes equilibrium restrictions on observed choices to infer unobserved primitives. Later econometric research on multiple equilibria and incomplete models was partly motivated by the failure of equilibrium conditions alone to pin down a unique distribution of outcomes. See <a href="/years/2000/">2000 econometric identification</a> and <a href="/years/2021/">2021 causal inference</a> for complementary tools.</p>
+<h2 id="11-unresolved-methodological-questions">11. Unresolved methodological questions</h2>
+<p><strong>What counts as an adequate payoff model?</strong> The utility function may include money, risk, reputation, fairness, altruism, psychological costs or commitment. A model fitted with sufficiently flexible preferences can rationalize many behaviors, but flexibility can undermine testability. Good research states the restrictions being tested and compares them with alternative theories.</p>
+<p><strong>Which equilibrium will people find?</strong> Nash proves the existence of fixed points, not a mechanism that moves actual behavior toward them. Fictitious play and best-response dynamics may converge in some games and cycle or fail in others. Computation can be challenging even when existence is assured. Analysts should not treat a numerical solver’s convergence as historical evidence that firms behaved similarly.</p>
+<p><strong>How should beliefs be measured?</strong> Bayesian Nash uses beliefs, often common-prior conditional distributions. Field researchers generally cannot observe them directly. Surveys, repeated decisions, bids, disclosures and experimental elicitation give partial evidence. The assumption that observed actions reflect common-prior rationality should be considered a maintained hypothesis, not a measured fact.</p>
+<p><strong>Which refinement is appropriate?</strong> Backward induction is persuasive in many small, perfect-information games. But in games with private information, surprises may reveal unknown types or a change in circumstances. Sequential equilibrium and related concepts connect actions to beliefs at information sets. Trembling-hand perfection chooses robustness to small-probability mistakes; it need not pick the equilibrium that participants perceive as least risky or fairest.</p>
+<p><strong>Does efficiency follow from equilibrium?</strong> Not generally. In the prisoner’s dilemma the sum of payoffs can be larger at an unstable profile. In coordination games the inferior convention can persist. In auctions, strategic bidding can generate allocative inefficiency when objects are complements or bidders have information advantages. Policy design must specify welfare weights, information, administrative costs and other constraints rather than equating the highest bid or highest equilibrium profit with social benefit.</p>
+<h2 id="12-extended-solved-problem-set">12. Extended solved problem set</h2>
+<p>The following questions are original teaching exercises. Numerical answers reflect the hypothetical parameters and are not published estimates. They are intended to be reproducible with pencil, spreadsheet or a short program.</p>
+<h3 id="exercise-1-identifying-best-responses-in-a-22-game">Exercise 1 — Identifying best responses in a 2×2 game</h3>
+<p>Player A chooses Top or Bottom; B chooses Left or Right. Payoffs are (3,2) at Top–Left, (0,0) at Top–Right, (1,1) at Bottom–Left, and (2,3) at Bottom–Right. Find all pure Nash equilibria.</p>
+<p><strong>Solution.</strong> Against Left, A chooses Top (3&gt;1); against Right, A chooses Bottom (2&gt;0). Against Top, B chooses Left (2&gt;0); against Bottom, B chooses Right (3&gt;1). Therefore Top–Left and Bottom–Right are the two pure Nash equilibria. Neither player has a strictly dominant action. A’s preferred equilibrium differs from B’s, making coordination and bargaining central to predicting which convention arises.</p>
+<h3 id="exercise-2-mixed-equilibrium-in-the-same-game">Exercise 2 — Mixed equilibrium in the same game</h3>
+<p>Let A play Top with probability $p$, B play Left with probability $q$. Compute an interior mixed equilibrium, if it exists.</p>
+<p><strong>Solution.</strong> A’s expected payoff from Top is <span class="math-inline">\(3q\)</span>, from Bottom it is <span class="math-inline">\(1q+2(1-q)=2-q\)</span>. Indifference requires <span class="math-inline">\(3q=2-q\)</span>, so <span class="math-inline">\(q=1/2\)</span>. B’s payoff from Left is <span class="math-inline">\(2p+1(1-p)=1+p\)</span>; from Right it is <span class="math-inline">\(0p+3(1-p)=3-3p\)</span>. Equality gives <span class="math-inline">\(1+p=3-3p\)</span>, so <span class="math-inline">\(p=1/2\)</span>. The mixed equilibrium gives neither player a way to gain by unilaterally switching their mixture. Its existence does not eliminate the two pure equilibria from Exercise 1.</p>
+<h3 id="exercise-3-cournot-equilibrium-with-three-firms">Exercise 3 — Cournot equilibrium with three firms</h3>
+<p>For $n$ identical Cournot firms with demand <span class="math-inline">\(P=a-bQ\)</span> and cost <span class="math-inline">\(cq_i\)</span>, derive equilibrium output and price. Then evaluate at <span class="math-inline">\(n=3\)</span>, <span class="math-inline">\(a=100\)</span>, <span class="math-inline">\(b=1\)</span>, <span class="math-inline">\(c=20\)</span>.</p>
+<p><strong>Solution.</strong> Firm $i$'s first-order condition is <span class="math-inline">\(a-c-bQ_{-i}-2bq_i=0\)</span>. At symmetry, <span class="math-inline">\(Q_{-i}=(n-1)q_i\)</span>, so <span class="math-inline">\(q_i=(a-c)/(b(n+1))\)</span>. Hence <span class="math-inline">\(Q=n(a-c)/(b(n+1))\)</span> and <span class="math-inline">\(P=(a+nc)/(n+1)\)</span>. For <span class="math-inline">\(n=3\)</span>, each firm makes <span class="math-inline">\(20\)</span>, total output is <span class="math-inline">\(60\)</span>, and price is <span class="math-inline">\(40\)</span>. A single firm’s profit is <span class="math-inline">\((40-20)20=400\)</span>. The model assumes equal constant marginal costs, simultaneous quantities and no binding capacities.</p>
+<h3 id="exercise-4-a-common-prior-update">Exercise 4 — A common-prior update</h3>
+<p>Two types of competitor are equally likely. A signal is positive with probability <span class="math-inline">\(0.9\)</span> if the competitor is aggressive and <span class="math-inline">\(0.3\)</span> if passive. Find <span class="math-inline">\(P(aggressive\mid positive)\)</span>.</p>
+<p><strong>Solution.</strong> The posterior is <span class="math-inline">\(0.9(0.5)/(0.9(0.5)+0.3(0.5))=0.75\)</span>. A strategy conditioned on this signal should use the posterior rather than the 0.5 prior. One positive signal is not a proof the competitor is aggressive.</p>
+<h3 id="exercise-5-bayesian-entry-threshold">Exercise 5 — Bayesian entry threshold</h3>
+<p>In the entry model above, Enter pays +4 against Weak and −3 against Strong. Let $p$ denote the probability of Strong. Find when entry is optimal, ignoring indifference conventions.</p>
+<p><strong>Solution.</strong> Expected payoff is <span class="math-inline">\((1-p)4+p(-3)=4-7p\)</span>. Enter is strictly preferable when <span class="math-inline">\(p&lt;4/7\approx0.57143\)</span>. Out is preferable when <span class="math-inline">\(p&gt;4/7\)</span>. At the threshold the entrant is indifferent. An informative announcement that shifts $p$ can change entry without changing the underlying production technology.</p>
+<h3 id="exercise-6-first-price-auction-and-bidder-count">Exercise 6 — First-price auction and bidder count</h3>
+<p>Use the symmetric independent-private-values model with values uniform on <span class="math-inline">\([0,1]\)</span>. A bidder’s value is <span class="math-inline">\(v=0.6\)</span>. Compare optimal bids with two and four bidders.</p>
+<p><strong>Solution.</strong> With two, <span class="math-inline">\(b(v)=v/2=0.3\)</span> and winning probability is <span class="math-inline">\(v=0.6\)</span>; expected surplus is <span class="math-inline">\((0.6-0.3)0.6=0.18\)</span>. With four, <span class="math-inline">\(b(v)=3v/4=0.45\)</span> and winning probability is <span class="math-inline">\(v^3=0.216\)</span>; expected surplus is <span class="math-inline">\((0.6-0.45)0.216=0.0324\)</span>. More competition raises the bid conditional on value but reduces expected surplus for this bidder, given the model’s type distribution.</p>
+<h3 id="exercise-7-an-incorrect-auction-proof">Exercise 7 — An incorrect auction proof</h3>
+<p>A student argues: “Everyone should bid their private value in a first-price auction because underbidding might lose the item.” Diagnose the error.</p>
+<p><strong>Solution.</strong> The payment is <strong>the winner’s own bid</strong>. Bidding exactly value produces zero profit if one wins, while a suitably shaded bid can win with positive margin. The bidder trades off surplus conditional on winning against probability of winning. Truthful bidding has a dominant-strategy justification under a standard <em>second-price</em> independent-private-values auction, not a first-price one. See <a href="/years/1996/">1996</a> for the Vickrey design and <a href="/years/2020/">2020</a> for common-value complications.</p>
+<h3 id="exercise-8-sequential-entry-and-a-sunk-commitment">Exercise 8 — Sequential entry and a sunk commitment</h3>
+<p>Return to the entry game, but suppose the incumbent can invest beforehand so that Fighting after entry yields incumbent payoff +2 rather than −1, with accommodation still paying +1. Analyze the entrant’s response if investment is observed and credible, ignoring the investment cost for the moment.</p>
+<p><strong>Solution.</strong> After observing investment, the incumbent would choose Fight (+2&gt;+1). The entrant forecasts −1 upon entering and prefers Out (0). Investment can deter entry because it changes continuation incentives, not because the incumbent merely announces it will fight. Whether investment is <em>worth undertaking</em> requires subtracting its cost and checking the incumbent’s alternatives before the entrant chooses. Credible deterrence is not free.</p>
+<h3 id="exercise-9-weak-dominance-and-trembling-hands">Exercise 9 — Weak dominance and trembling hands</h3>
+<p>In the table from Worked Example 9, explain why an arbitrarily small chance of R invalidates U as player 1’s best response.</p>
+<p><strong>Solution.</strong> If Player 2 chooses R with probability <span class="math-inline">\(\varepsilon&gt;0\)</span>, then <span class="math-inline">\(E[u_1(U)]=2(1-\varepsilon)\)</span> while <span class="math-inline">\(E[u_1(D)]=2(1-\varepsilon)+1\varepsilon\)</span>. The difference is <span class="math-inline">\(\varepsilon&gt;0\)</span>, so U is not optimal for any fully mixed opponent strategy. The apparent equilibrium survives only by assigning literally zero probability to the contingency where D is superior.</p>
+<h3 id="exercise-10-distinguishing-equilibrium-and-welfare">Exercise 10 — Distinguishing equilibrium and welfare</h3>
+<p>In the prisoners’ dilemma, introduce an environmental damage of 5 units when both defect, damage of 2 units when exactly one defects, and zero when both cooperate. Treat damages as additional social costs, not included in the firms’ private payoffs. Compute the social payoff at each symmetric outcome.</p>
+<p><strong>Solution.</strong> At (C,C), total private payoff 6 minus zero damage gives 6. At (D,D), total private payoff 2 minus 5 gives −3. At mismatched choices, total private payoff 5 minus 2 gives 3. The private Nash equilibrium remains (D,D) without a policy changing firms’ incentives, while (C,C) maximizes the constructed social objective among these four outcomes. This illustrates the difference between privately stable and socially preferred outcomes.</p>
+<h3 id="exercise-11-interpret-an-equilibrium-estimate">Exercise 11 — Interpret an equilibrium estimate</h3>
+<p>An industrial economist estimates a demand system and solves a differentiated-price Nash model. The predicted merger price increase is 4%. Can the analyst report that the merger <em>caused</em> a 4% increase?</p>
+<p><strong>Solution.</strong> No. It is a counterfactual <strong>model prediction conditional on demand, costs, ownership changes and equilibrium selection</strong>. A causal historical claim would require actual post-merger evidence and a defensible counterfactual, or a successful external validation design. A numerical equilibrium is not a randomized experiment. The same caution applies to a forecast of bids or bargaining outcomes.</p>
+<h3 id="exercise-12-what-information-changes-the-game">Exercise 12 — What information changes the game?</h3>
+<p>Imagine the seller knows a bidder’s private quality parameter but announces it publicly before an auction. Does this merely alter strategy, or does it alter the game being played?</p>
+<p><strong>Solution.</strong> Information is part of the game description. Disclosing a parameter changes the players’ information sets, posteriors and possibly their feasible conditioning strategies. Even if physical valuations are unchanged, the Bayesian game changes. The effect on revenue, allocative efficiency or participation requires an auction model specifying bidders’ preferences and signal correlation; it is not signed by the 1994 prize alone.</p>
+<h2 id="13-research-genealogy-and-later-developments">13. Research genealogy and later developments</h2>
+<p>Nash’s fixed-point solution concept became a building block of industrial organization, international relations, evolutionary biology, bargaining and mechanism design. Harsanyi’s information transformation made it possible to analyze strategic trade under uncertainty and developed the language used in <a href="/concepts/adverse-selection/">adverse selection</a>, auctions and contractual screening. Selten’s equilibrium refinements shaped the treatment of entry deterrence, reputation and sequential bargaining. Later work extended the program toward repeated games, reputation under small probabilities of irrational types, sequential equilibrium (Kreps and Wilson), perfect Bayesian equilibrium, global games, correlated equilibrium (Aumann), evolutionary stability, learning in games, algorithmic game theory and empirical equilibrium estimation. Several contributors to those later areas received separate Nobel prizes; the later techniques should not be credited solely to the 1994 laureates.</p>
+<p>One can trace the pathway through this collection: <a href="/years/1994/">1994 strategic foundations</a> → <a href="/years/1996/">1996 Vickrey and Mirrlees on incentives</a> → <a href="/years/2001/">2001 information asymmetry</a> → <a href="/years/2005/">2005 repeated games and conflict</a> → <a href="/years/2007/">2007 mechanism design</a> → <a href="/years/2012/">2012 matching</a> → <a href="/years/2014/">2014 regulation</a> → <a href="/years/2016/">2016 contracts</a> → <a href="/years/2020/">2020 interdependent-value auctions</a>. The arrows mean conceptual dependence or important interaction, not that each later prize is a direct citation of one precise earlier paper.</p>
+<h2 id="14-annotated-primary-scholarship-and-reading-route">14. Annotated primary scholarship and reading route</h2>
+<p>These are links to legal publisher, institutional, Nobel or open academic records. A DOI link may not include a free full-text download; readers should use institutional holdings or authorized versions. The explanatory models in this chapter are ours unless a source is identified.</p>
+<ol>
+<li><strong>Nash (1950), “Equilibrium Points in N-Person Games,”</strong> <em>PNAS</em> 36:48–49. <a href="https://doi.org/10.1073/pnas.36.1.48" target="_blank" rel="noopener noreferrer">Open journal article</a>. Core finite-game existence argument, best-response fixed point and scope of Nash equilibrium.</li>
+<li><strong>Nash (1951), “Non-Cooperative Games,”</strong> <em>Annals of Mathematics</em> 54:286–295. <a href="https://doi.org/10.2307/1969529" target="_blank" rel="noopener noreferrer">DOI/publisher</a>. A more developed original treatment of noncooperative equilibrium.</li>
+<li><strong>Harsanyi (1967), “Games with Incomplete Information Played by ‘Bayesian’ Players, Part I,”</strong> <em>Management Science</em> 14:159–182. <a href="https://doi.org/10.1287/mnsc.14.3.159" target="_blank" rel="noopener noreferrer">Publisher/DOI</a>. Nature, types, priors and the Bayesian transformation.</li>
+<li><strong>Harsanyi (1968), Part II: “Bayesian Equilibrium Points,”</strong> <em>Management Science</em> 14:320–334. <a href="https://doi.org/10.1287/mnsc.14.5.320" target="_blank" rel="noopener noreferrer">Publisher</a>. Bayesian equilibria as equilibria of the transformed game.</li>
+<li><strong>Harsanyi (1968), Part III: “The Basic Probability Distribution of the Game,”</strong> <em>Management Science</em> 14:486–502. <a href="https://doi.org/10.1287/mnsc.14.7.486" target="_blank" rel="noopener noreferrer">Publisher</a>. Consistency and underlying prior structure.</li>
+<li><strong>Selten (1965), “Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit,”</strong> Part I and Part II, <em>Zeitschrift für die gesamte Staatswissenschaft</em>. <a href="https://www.econ.uni-bonn.de/bonneconlab/en/selten" target="_blank" rel="noopener noreferrer">University of Bonn bibliography</a>. Historical origin of subgame-perfection reasoning in a dynamic oligopoly model.</li>
+<li><strong>Selten (1975), “Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games,”</strong> <em>International Journal of Game Theory</em> 4:25–55. <a href="https://doi.org/10.1007/BF01766400" target="_blank" rel="noopener noreferrer">DOI</a>. The original trembling-hand refinement.</li>
+<li><strong>Holt and Roth (2004), “The Nash Equilibrium: A Perspective,”</strong> <em>PNAS</em> 101:3999–4002. <a href="https://doi.org/10.1073/pnas.0308738101" target="_blank" rel="noopener noreferrer">Open review</a>. Clear historical discussion and boundaries of the equilibrium concept.</li>
+<li><strong>Royal Swedish Academy / NobelPrize.org, 1994 award records.</strong> <a href="https://www.nobelprize.org/prizes/economic-sciences/1994/summary/" target="_blank" rel="noopener noreferrer">Laureates and prize motivation</a>. Official attribution, useful as the initial reading.</li>
+<li><strong>Google Scholar discovery</strong> for <a href="https://scholar.google.com/scholar?q=John+Nash+1950+equilibrium+points+in+n-person+games" target="_blank" rel="noopener noreferrer">Nash equilibrium</a>, <a href="https://scholar.google.com/scholar?q=Harsanyi+1967+games+with+incomplete+information+Bayesian+players" target="_blank" rel="noopener noreferrer">Harsanyi information games</a>, and <a href="https://scholar.google.com/scholar?q=Selten+1975+reexamination+of+the+perfectness+concept" target="_blank" rel="noopener noreferrer">Selten perfection</a>. Scholar pages are discovery tools, not an endorsement of every result they show.</li>
+</ol>
+<h2 id="editorial-status-and-open-checks">Editorial status and open checks</h2>
+<p><strong>This is a deep-revision teaching manuscript, not independently academically reviewed and not publication-ready.</strong> The mathematical examples were independently recalculated in selected cases; the full topology of Nash’s proof, the original historical terminology in Selten’s 1965 papers, and detailed claims from every cited primary paper still require source-by-source expert review. The empirical section describes research directions, not a replication or systematic review. Further development should include a fully diagrammed extensive form, a sequential-equilibrium example with beliefs at non-singleton information sets, the computability and equilibrium-selection literature, primary experimental datasets, and treatment of incomplete-information repeated games. Readers should distinguish the laureates’ original results from the chapter’s constructed examples and later researchers’ contributions.</p>
+<h2 id="15-advanced-extension-repeated-games-patience-and-self-enforcing-cooperation">15. Advanced extension: repeated games, patience and self-enforcing cooperation</h2>
+<p>The one-shot prisoners’ dilemma seems to predict permanent defection, but many economic relationships are ongoing. An airline negotiates future routes with a supplier; competing firms repeatedly choose output; neighbors share an irrigation system across seasons. The opportunity to reward cooperation or punish opportunism in the future can change incentives even when no enforceable contract exists. This is one reason game theory’s <strong>noncooperative</strong> framework can explain sustained cooperation. It does not require altruism to be part of the payoff function, although altruism may matter in reality. This connection leads directly to <a href="/years/2005/">2005 repeated games</a> and <a href="/years/2009/">2009 commons governance</a>.</p>
+<p>Consider an infinitely repeated prisoners’ dilemma where each period has the earlier payoffs: mutual cooperation earns 3 per player, unilateral defection earns 5 to the defector, and mutual defection earns 1. Suppose each player discounts future payoff by <span class="math-inline">\(\delta\in(0,1)\)</span> and both can observe previous choices. A <em>grim-trigger</em> strategy cooperates initially, continues cooperating as long as both have cooperated, and defects forever after any deviation. Can mutual grim trigger be a subgame-perfect equilibrium? A player who complies on the cooperative path receives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ V_C=3+3\delta+3\delta^2+\cdots=\frac{3}{1-\delta}.
+\]</div>
+<p>A one-time deviation earns 5 today and then 1 each period after retaliation:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ V_D=5+\delta+\delta^2+\cdots
+ =5+\frac{\delta}{1-\delta}.
+\]</div>
+<p>Cooperation is individually rational on the intended path if</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\frac3{1-\delta}\ge5+\frac\delta{1-\delta}
+\quad\Longleftrightarrow\quad
+\delta\ge\frac12.
+\]</div>
+<p>For <span class="math-inline">\(\delta=0.8\)</span>, cooperation gives <span class="math-inline">\(3/0.2=15\)</span>, while a deviation gives <span class="math-inline">\(5+0.8/0.2=9\)</span>; patience supports cooperation. For <span class="math-inline">\(\delta=0.3\)</span>, cooperation gives about <span class="math-inline">\(4.286\)</span> and deviation gives about <span class="math-inline">\(5.429\)</span>; the promised future punishment is insufficient. To complete the subgame-perfect argument, check the punishment phase: once both play Defect forever, either player’s best response to the other continually defecting is also Defect under the stage-game payoffs. Thus the threat is credible in this model. The <em>one-deviation principle</em> applies to discounted repeated games with appropriate assumptions and is the formal idea underlying this verification.</p>
+<p>Several limitations matter. If firms cannot observe whether a low price reflects cheating or a common demand shock, mistaken punishment may destroy cooperation. If a price agreement is prohibited by competition law, the welfare and legal assessment changes. If the game has a commonly known finite horizon and the one-shot dilemma has a unique Nash equilibrium, backward induction can lead to defection in the final round and then in previous rounds. With reputation, imperfect monitoring, uncertain horizons or type uncertainty, more complicated behavior may arise. The calculation <span class="math-inline">\(\delta\ge1/2\)</span> is not a universal collusion threshold; it belongs to the <strong>specific invented payoff matrix, monitoring regime and punishment strategy</strong>.</p>
+<h3 id="exercise-13-recompute-the-patience-threshold">Exercise 13 — Recompute the patience threshold</h3>
+<p>Suppose mutual cooperation earns 4, deviation against a cooperator earns 7 and mutual defection earns 2. Under infinitely repeated grim trigger, what discount factor supports cooperation?</p>
+<p><strong>Solution.</strong> Cooperating yields <span class="math-inline">\(4/(1-\delta)\)</span>, while deviating yields <span class="math-inline">\(7+2\delta/(1-\delta)\)</span>. Multiply by <span class="math-inline">\(1-\delta\)</span> to obtain <span class="math-inline">\(4\ge7-5\delta\)</span>, hence <span class="math-inline">\(\delta\ge3/5=0.6\)</span>. Again, this only establishes that a particular cooperative strategy profile passes the incentive test; one must check credibility of the punishment path and any modeled monitoring issues.</p>
+<h3 id="exercise-14-what-does-a-unique-equilibrium-prove">Exercise 14 — What does a unique equilibrium prove?</h3>
+<p>Suppose a structural oligopoly model has one computed Nash equilibrium for every observed market. Does this guarantee that the model is correctly specified or that policymakers know the firms’ preferences?</p>
+<p><strong>Solution.</strong> No. Uniqueness is a mathematical property of the chosen game. A wrong demand system, missing capacity constraint, incorrect information assumption or omitted regulatory obligation can still generate a unique predicted equilibrium. Identification, out-of-sample evidence, sensitivity analysis and institutional knowledge determine whether it is empirically credible. Nash’s theorem ensures existence for finite games with mixed strategies, not the accuracy of a particular applied specification.</p>
+<h2 id="16-final-synthesis-what-the-1994-laureates-changed">16. Final synthesis: what the 1994 laureates changed</h2>
+<p>The intellectual step from “people optimize” to “people optimize while anticipating one another” transformed economics. Nash’s equilibrium concept made mutual best response a general mathematical object. Harsanyi permitted the relevant strategies to depend on privately observed types and rational conditional beliefs. Selten demonstrated why an optimal-looking complete plan may rely on behavior no one would actually wish to carry out at a later point. Together these ideas provided a scaffold for studying contracts, oligopoly, auctions, negotiations, institutions and policy commitment. Their most enduring value is not a prediction that all strategic actors are perfectly rational; it is a disciplined way of making strategic assumptions visible, deriving consequences and identifying what new evidence would challenge a specific model.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/game-theory/"><span class="related-tag">RELATED CONCEPT</span><strong>Game theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/bayesian-nash-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Bayesian Nash equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/common-knowledge/"><span class="related-tag">RELATED CONCEPT</span><strong>Common knowledge</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/correlated-equilibrium/"><span class="related-tag">RELATED CONCEPT</span><strong>Correlated equilibrium</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/equilibrium-selection/"><span class="related-tag">RELATED CONCEPT</span><strong>Equilibrium selection</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#learning-objectives-and-map" class="toc-level-2">Learning objectives and map</a><a href="#1-before-the-breakthroughs-from-isolated-choice-to-interdependent-choice" class="toc-level-2">1. Before the breakthroughs: from isolated choice to interdependent choice</a><a href="#2-defining-a-finite-normal-form-game" class="toc-level-2">2. Defining a finite normal-form game</a><a href="#worked-example-1-the-prisoners-dilemma-and-a-welfare-gap" class="toc-level-3">Worked example 1: the prisoners&#39; dilemma and a welfare gap</a><a href="#worked-example-2-coordination-and-multiple-equilibria" class="toc-level-3">Worked example 2: coordination and multiple equilibria</a><a href="#3-mixed-strategies-and-nashs-existence-theorem" class="toc-level-2">3. Mixed strategies and Nash&#39;s existence theorem</a><a href="#worked-example-3-matching-pennies-from-indifference" class="toc-level-3">Worked example 3: matching pennies from indifference</a><a href="#worked-example-4-a-mixed-strategy-in-an-asymmetric-inspection-game" class="toc-level-3">Worked example 4: a mixed strategy in an asymmetric inspection game</a><a href="#what-nashs-proof-actually-guarantees" class="toc-level-3">What Nash&#39;s proof actually guarantees</a><a href="#4-strategic-prediction-in-actual-markets-cournot-and-bertrand" class="toc-level-2">4. Strategic prediction in actual markets: Cournot and Bertrand</a><a href="#5-harsanyi-the-strategic-problem-when-players-know-different-things" class="toc-level-2">5. Harsanyi: the strategic problem when players know different things</a><a href="#the-transformation-slowly" class="toc-level-3">The transformation, slowly</a><a href="#worked-example-5-a-signaling-problem-with-a-hidden-quality-type" class="toc-level-3">Worked example 5: a signaling problem with a hidden quality type</a><a href="#worked-example-6-the-first-price-bidding-equilibrium-derived-for-n-bidders" class="toc-level-3">Worked example 6: the first-price bidding equilibrium derived for n bidders</a><a href="#a-two-type-bayesian-entry-game" class="toc-level-3">A two-type Bayesian entry game</a><a href="#why-a-common-prior-is-a-substantial-assumption" class="toc-level-3">Why a common prior is a substantial assumption</a><a href="#6-selten-the-difference-between-nash-consistency-and-credible-behavior" class="toc-level-2">6. Selten: the difference between Nash consistency and credible behavior</a><a href="#worked-example-7-entry-deterrence-as-an-extensive-form-game" class="toc-level-3">Worked example 7: entry deterrence as an extensive-form game</a><a href="#worked-example-8-sequential-bargaining-and-backward-induction" class="toc-level-3">Worked example 8: sequential bargaining and backward induction</a><a href="#7-trembling-hand-perfection-robustness-to-small-mistakes" class="toc-level-2">7. Trembling-hand perfection: robustness to small mistakes</a><a href="#worked-example-9-a-weakly-dominated-nash-equilibrium" class="toc-level-3">Worked example 9: a weakly dominated Nash equilibrium</a><a href="#8-nash-bayesian-nash-subgame-perfection-and-trembling-hands-compared" class="toc-level-2">8. Nash, Bayesian Nash, subgame perfection and trembling hands compared</a><a href="#9-how-game-theory-is-used-and-what-it-replaced" class="toc-level-2">9. How game theory is used — and what it replaced</a><a href="#10-evidence-laboratory-results-field-observations-and-limits" class="toc-level-2">10. Evidence: laboratory results, field observations and limits</a><a href="#11-unresolved-methodological-questions" class="toc-level-2">11. Unresolved methodological questions</a><a href="#12-extended-solved-problem-set" class="toc-level-2">12. Extended solved problem set</a><a href="#exercise-1-identifying-best-responses-in-a-22-game" class="toc-level-3">Exercise 1 — Identifying best responses in a 2×2 game</a><a href="#exercise-2-mixed-equilibrium-in-the-same-game" class="toc-level-3">Exercise 2 — Mixed equilibrium in the same game</a><a href="#exercise-3-cournot-equilibrium-with-three-firms" class="toc-level-3">Exercise 3 — Cournot equilibrium with three firms</a><a href="#exercise-4-a-common-prior-update" class="toc-level-3">Exercise 4 — A common-prior update</a><a href="#exercise-5-bayesian-entry-threshold" class="toc-level-3">Exercise 5 — Bayesian entry threshold</a><a href="#exercise-6-first-price-auction-and-bidder-count" class="toc-level-3">Exercise 6 — First-price auction and bidder count</a><a href="#exercise-7-an-incorrect-auction-proof" class="toc-level-3">Exercise 7 — An incorrect auction proof</a><a href="#exercise-8-sequential-entry-and-a-sunk-commitment" class="toc-level-3">Exercise 8 — Sequential entry and a sunk commitment</a><a href="#exercise-9-weak-dominance-and-trembling-hands" class="toc-level-3">Exercise 9 — Weak dominance and trembling hands</a><a href="#exercise-10-distinguishing-equilibrium-and-welfare" class="toc-level-3">Exercise 10 — Distinguishing equilibrium and welfare</a><a href="#exercise-11-interpret-an-equilibrium-estimate" class="toc-level-3">Exercise 11 — Interpret an equilibrium estimate</a><a href="#exercise-12-what-information-changes-the-game" class="toc-level-3">Exercise 12 — What information changes the game?</a><a href="#13-research-genealogy-and-later-developments" class="toc-level-2">13. Research genealogy and later developments</a><a href="#14-annotated-primary-scholarship-and-reading-route" class="toc-level-2">14. Annotated primary scholarship and reading route</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

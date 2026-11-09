@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition and question. An autoregressive conditional heteroskedasticity (ARCH) model describes the conditional dispersion of an innovation given information…">
+  <title>ARCH models | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/arch-lm-test/">ARCH-LM tests</a><a class="sidebar-related" href="/concepts/garch-model/">GARCH</a><a class="sidebar-related" href="/concepts/volatility-clustering/">Volatility clustering</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>ARCH models</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>ARCH models: conditional heteroskedasticity, inference and economic risk</h1><p class="article-deck">Definition and question. An autoregressive conditional heteroskedasticity (ARCH) model describes the conditional dispersion of an innovation given information…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-information-timing-and-a-model-that-actually-implies-volatility-clustering">1. Information, timing and a model that actually implies volatility clustering</a><a href="#2-a-first-fully-worked-forecast">2. A first fully worked forecast</a><a href="#3-likelihood-and-identification">3. Likelihood and identification</a><a href="#4-failure-cases-and-applied-interpretation">4. Failure cases and applied interpretation</a><a href="#5-assessment-problems-with-solutions">5. Assessment problems with solutions</a><a href="#further-derivation-conditional-likelihood-tails-and-the-persistence-diagnostic">Further derivation: conditional likelihood, tails and the persistence diagnostic</a><a href="#original-research-links-and-open-checks">Original research, links and open checks</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition and question.</strong> An autoregressive conditional heteroskedasticity (ARCH) model describes the conditional dispersion of an innovation given information available before it occurs. It does not assert that a large change today <em>causes</em> tomorrow’s financial crisis. The distinction between conditional variance and unconditional variance matters: a series can have an unchanging long-run variance but large, predictable fluctuations in its one-step uncertainty. Engle (1982) introduced this framework when studying the changing uncertainty surrounding United Kingdom inflation. Conditional mean and conditional variance are separate components of a forecasting model.</p>
+<h2 id="1-information-timing-and-a-model-that-actually-implies-volatility-clustering">1. Information, timing and a model that actually implies volatility clustering</h2>
+<p>Write a return or an inflation surprise as <span class="math-inline">\(y_t=m_t+\epsilon_t\)</span>, where <span class="math-inline">\(m_t=E[y_t\mid\mathcal F_{t-1}]\)</span> and the information set <span class="math-inline">\(\mathcal F_{t-1}\)</span> contains observations through <span class="math-inline">\(t-1\)</span>. Set <span class="math-inline">\(\epsilon_t=\sqrt{h_t}z_t\)</span> with <span class="math-inline">\(E[z_t\mid\mathcal F_{t-1}]=0\)</span> and <span class="math-inline">\(E[z_t^2\mid\mathcal F_{t-1}]=1\)</span>. Under ARCH(1),</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+h_t=\omega+\alpha\epsilon_{t-1}^2,\qquad \omega&gt;0,\quad 0\leq\alpha&lt;1.
+\]</div>
+<p>These restrictions ensure positive conditional variance and a finite unconditional second moment under the usual strictly stationary solution and regular innovation assumptions. Taking unconditional expectations gives <span class="math-inline">\(E[\epsilon_t^2]=E[h_t]=\omega+\alpha E[\epsilon_{t-1}^2]\)</span>. If the moments exist and are time invariant, then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\operatorname{Var}(\epsilon_t)=\frac{\omega}{1-\alpha}.
+\]</div>
+<p>Yet <span class="math-inline">\(E[\epsilon_t\epsilon_{t-k}]=0\)</span> for positive lags when the conditional mean is zero, so a correlogram of returns can look like white noise while squared returns reveal dependence. Squaring the conditional shock equation and rearranging yields <span class="math-inline">\(\epsilon_t^2=\omega+\alpha\epsilon_{t-1}^2+u_t\)</span>, where <span class="math-inline">\(u_t=\epsilon_t^2-h_t\)</span> is a martingale difference. This is an autoregressive structure for squared surprises, not for signed surprises. A shock’s <em>sign</em> plays no special role in the symmetric ARCH specification; negative financial news can require an asymmetric extension.</p>
+<h2 id="2-a-first-fully-worked-forecast">2. A first fully worked forecast</h2>
+<p>Take a <strong>synthetic</strong> inflation innovation series with <span class="math-inline">\(\omega=0.4\)</span> variance units, <span class="math-inline">\(\alpha=0.6\)</span>, and yesterday’s fitted residual <span class="math-inline">\(\epsilon_{t-1}=2\)</span>. Then <span class="math-inline">\(h_t=0.4+0.6(4)=2.8\)</span> and conditional standard deviation <span class="math-inline">\(\sqrt{2.8}=1.6733\)</span>. Had yesterday’s residual been $0$, the forecast would have been <span class="math-inline">\(0.4\)</span> instead. The long-run variance implied by the model is <span class="math-inline">\(0.4/(1-0.6)=1\)</span>. The conditional forecast can greatly exceed the unconditional benchmark after a large surprise without a permanent increase in risk.</p>
+<p>One additional step illustrates forecast uncertainty. The conditional expectation of the next squared innovation equals today’s variance forecast. Hence, before seeing today’s realization,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E_t[h_{t+1}]=\omega+\alpha h_t=0.4+0.6(2.8)=2.08.
+\]</div>
+<p>The two-step conditional variance forecast is thus 2.08, not <span class="math-inline">\(0.4+0.6\epsilon_t^2\)</span>, because <span class="math-inline">\(\epsilon_t\)</span> has not happened at forecast origin <span class="math-inline">\(t-1\)</span>. Repeating produces <span class="math-inline">\(E_{t-1}[h_{t+k}]=1+0.6^{k-1}(2.8-1)\)</span> for <span class="math-inline">\(k\geq1\)</span>. Confusing the available-information date creates look-ahead bias even if the algebra is correct.</p>
+<h2 id="3-likelihood-and-identification">3. Likelihood and identification</h2>
+<p>Under a maintained conditionally Gaussian innovation density, the contribution to the log likelihood is <span class="math-inline">\(-\tfrac12\{\log(2\pi)+\log h_t+\epsilon_t^2/h_t\}\)</span>. The sample estimator maximizes its sum, jointly or conditionally on the chosen mean specification. A Gaussian quasi-maximum-likelihood procedure can be informative even when innovations are not normally distributed, but consistency, covariance estimation and finite-moment requirements need explicit checking. Returns with large tails can make ordinary Gaussian standard errors unreliable; a conditional Student-$t$ law or robust covariance can be considered as modeling alternatives. Parameter constraints should be imposed during optimization and reported, not silently repaired afterward.</p>
+<p><strong>Second worked case: detecting remaining dependence.</strong> Suppose a fitted model has standardized residuals <span class="math-inline">\(\widehat z_t=\widehat\epsilon_t/\sqrt{\widehat h_t}\)</span>. If signed residual autocorrelation has vanished but <span class="math-inline">\(\widehat z_t^2\)</span> still has substantial lag-one correlation, the conditional mean may be adequate while the variance dynamics remain misspecified. The right response is to inspect variance diagnostics and competing specifications, not to declare that the series has been made independent. A low training error alone does not establish a useful variance forecast.</p>
+<h2 id="4-failure-cases-and-applied-interpretation">4. Failure cases and applied interpretation</h2>
+<p>A constant conditional variance is nested by <span class="math-inline">\(\alpha=0\)</span>; tests at that boundary may require care. An outlier produced by a data-entry mistake is not an economic volatility cluster; neither does an ARCH coefficient demonstrate a causal news channel. Changing market hours, corporate actions, stale prices, structural breaks, irregularly spaced observations and microstructure noise can create deceptively persistent squared residuals. At high frequency, the measurement equation itself may matter as much as the ARCH recursion. The model should not be extrapolated to severe crises without out-of-sample tail validation.</p>
+<p>An informative research design specifies the sampling interval, whether returns are adjusted, the mean-model residuals, the treatment of missing observations, estimation window, distributional assumption, and objective loss. Compare rolling one-step variance forecasts against realized squared innovations or a less noisy volatility proxy, and evaluate with a loss such as QLIKE when appropriate. Document the forecast timestamp: contemporaneous re-estimation with future returns invalidates the exercise.</p>
+<h2 id="5-assessment-problems-with-solutions">5. Assessment problems with solutions</h2>
+<p><strong>Problem A.</strong> For <span class="math-inline">\(\omega=0.2\)</span>, <span class="math-inline">\(\alpha=0.5\)</span>, and last residual <span class="math-inline">\(-3\)</span>, calculate next variance, unconditional variance and next forecast standard deviation. <strong>Solution:</strong> <span class="math-inline">\(h=0.2+0.5(9)=4.7\)</span>; unconditional variance <span class="math-inline">\(0.2/(1-0.5)=0.4\)</span>; standard deviation <span class="math-inline">\(\sqrt{4.7}\approx2.168\)</span>. The negative sign does not alter the ARCH(1) response.</p>
+<p><strong>Problem B.</strong> Two equal-magnitude past shocks have opposite signs. Can ARCH(1) predict different variances? <strong>Solution:</strong> No, both enter as squares. An asymmetric news-impact specification can allow different forecasts, but its coefficient restrictions and empirical fit must be examined separately.</p>
+<p><strong>Problem C.</strong> After fitting a correct conditional-mean equation, the squared standardized residuals still have strong autocorrelation. Does this refute the mean estimate? <strong>Solution:</strong> Not necessarily. It is direct evidence against the proposed variance process or innovation distribution, rather than automatic evidence of a biased conditional mean.</p>
+<h2 id="further-derivation-conditional-likelihood-tails-and-the-persistence-diagnostic">Further derivation: conditional likelihood, tails and the persistence diagnostic</h2>
+<p>An ARCH likelihood is conditional on the initial shock or on an explicit model for its initial distribution. This apparently small choice matters most when samples are short or estimated persistence is extreme. For a Gaussian candidate with innovation <span class="math-inline">\(\epsilon_t\)</span> and conditional variance <span class="math-inline">\(h_t\)</span>, maximizing the log likelihood gives a different weighting of observations from ordinary least squares of squared residuals: the term <span class="math-inline">\(\epsilon_t^2/h_t\)</span> penalizes surprises relative to the fitted conditional scale, while <span class="math-inline">\(\log h_t\)</span> penalizes forecasts that are uniformly too large. Neither term can be omitted from a legitimate likelihood criterion.</p>
+<p>For a still simpler <strong>synthetic</strong> ARCH(1) with <span class="math-inline">\(\omega=0.5\)</span>, <span class="math-inline">\(\alpha=0.25\)</span>, a squared previous innovation of 16 produces <span class="math-inline">\(h_t=4.5\)</span>, whereas a squared previous innovation of 1 produces <span class="math-inline">\(h_t=0.75\)</span>. The ratio of conditional standard deviations is <span class="math-inline">\(\sqrt{4.5/0.75}=\sqrt6\approx2.449\)</span>, not the ratio of conditional variances 6. This distinction matters when converting the model to quantiles, margin requirements or option-pricing inputs.</p>
+<p>A model can also match the serial pattern in squared residuals but miss their marginal tails. Conditional variance <span class="math-inline">\(h_t\)</span> controls only the second moment if it exists. For standardized Gaussian innovations, <span class="math-inline">\(E[z_t^4]=3\)</span>; under a Student-$t$ candidate with suitable degrees of freedom, the fourth moment differs or may fail to exist. A volatility-risk report must document whether the standardized innovation distribution is estimated, imposed, or validated, and whether interval coverage remains calibrated after extreme days. A useful second-stage exercise is to fit separate symmetric and asymmetric models using the same training data and compare rolling losses, not just their in-sample information criteria.</p>
+<h2 id="original-research-links-and-open-checks">Original research, links and open checks</h2>
+<p>Engle’s original <a href="https://doi.org/10.2307/1912773" target="_blank" rel="noopener noreferrer">1982 Econometrica article</a> introduced conditional heteroskedasticity and the associated LM testing idea; Bollerslev’s <a href="https://doi.org/10.1016/0304-4076(86)90063-1" target="_blank" rel="noopener noreferrer">1986 generalization</a> adds lagged conditional variance. See <a href="/concepts/arch-lm-test/">ARCH-LM testing</a>, <a href="/concepts/garch-model/">GARCH dynamics</a>, <a href="/concepts/volatility-clustering/">volatility clustering</a>, and the <a href="/years/2003/">2003 prize chapter</a>. The calculations above are invented teaching numbers, not replications of the U.K. inflation study. A researcher would still need to verify likelihood regularity, reproduce the original sample, distinguish volatility forecasts from policy-causal claims, and seek an independent technical review.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/arch-lm-test/"><span class="related-tag">RELATED CONCEPT</span><strong>ARCH-LM tests</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/garch-model/"><span class="related-tag">RELATED CONCEPT</span><strong>GARCH</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/volatility-clustering/"><span class="related-tag">RELATED CONCEPT</span><strong>Volatility clustering</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-information-timing-and-a-model-that-actually-implies-volatility-clustering" class="toc-level-2">1. Information, timing and a model that actually implies volatility clustering</a><a href="#2-a-first-fully-worked-forecast" class="toc-level-2">2. A first fully worked forecast</a><a href="#3-likelihood-and-identification" class="toc-level-2">3. Likelihood and identification</a><a href="#4-failure-cases-and-applied-interpretation" class="toc-level-2">4. Failure cases and applied interpretation</a><a href="#5-assessment-problems-with-solutions" class="toc-level-2">5. Assessment problems with solutions</a><a href="#further-derivation-conditional-likelihood-tails-and-the-persistence-diagnostic" class="toc-level-2">Further derivation: conditional likelihood, tails and the persistence diagnostic</a><a href="#original-research-links-and-open-checks" class="toc-level-2">Original research, links and open checks</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

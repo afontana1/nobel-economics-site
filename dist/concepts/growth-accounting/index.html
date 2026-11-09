@@ -1,0 +1,149 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Growth accounting decomposes measured output growth into portions associated with measured growth of factor inputs and a remaining term interpreted as growth…">
+  <title>Growth accounting | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/stock-of-knowledge/">Stock of knowledge</a><a class="sidebar-related" href="/concepts/solow-residual/">Solow residual</a><a class="sidebar-related" href="/years/2004/">2004 Nobel chapter</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Growth accounting</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Growth accounting: input contributions and productivity residuals</h1><p class="article-deck">Growth accounting decomposes measured output growth into portions associated with measured growth of factor inputs and a remaining term interpreted as growth…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definition-and-analytical-purpose">Definition and analytical purpose</a><a href="#deriving-the-cobbdouglas-decomposition">Deriving the Cobb–Douglas decomposition</a><a href="#solved-example-1-a-positive-productivity-remainder">Solved example 1: a positive productivity remainder</a><a href="#solved-example-2-a-smaller-residual-and-a-negative-case">Solved example 2: a smaller residual and a negative case</a><a href="#beyond-physical-labor-counts">Beyond physical labor counts</a><a href="#counterexample-utilization-masquerades-as-technological-progress">Counterexample: utilization masquerades as technological progress</a><a href="#identification-inference-and-policy">Identification, inference and policy</a><a href="#research-sources-and-claim-boundaries">Research sources and claim boundaries</a><a href="#exercises-with-full-explanations">Exercises with full explanations</a><a href="#editorial-provenance">Editorial provenance</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definition-and-analytical-purpose">Definition and analytical purpose</h2>
+<p><strong>Growth accounting</strong> decomposes measured output growth into portions associated with measured growth of factor inputs and a remaining term interpreted as growth in total factor productivity (TFP) under explicit production assumptions. It is primarily an <strong>accounting decomposition</strong>, not a causal experiment. A large TFP residual need not mean that scientific inventions alone caused an economy to grow. Input quality, unmeasured capital, market power, utilization, sector composition and statistical revisions can all appear in the residual.</p>
+<p>Solow’s 1957 analysis popularized an empirical decomposition using aggregate production functions and factor shares. Subsequent national-accounting systems and productivity researchers developed more elaborate measurement methods. The 1987 Nobel Prize (outside this library’s 1992–2026 chapter range) discusses the long-run growth contribution, the <a href="/years/2004/">2004 chapter</a> connects productivity movements to macroeconomic modeling, and the <a href="/years/2018/">2018 chapter</a> discusses the economics of innovation. The broader <a href="/concepts/stock-of-knowledge/">stock of knowledge</a> concept is distinct from statistical productivity. The closely related <a href="/concepts/solow-residual/">Solow residual</a> is the calculated remainder, whereas growth accounting is the broader method of defining and allocating measured contributions.</p>
+<h2 id="deriving-the-cobbdouglas-decomposition">Deriving the Cobb–Douglas decomposition</h2>
+<p>Assume a differentiable production relation <span class="math-inline">\(Y=A K^\alpha L^{1-\alpha}\)</span> with <span class="math-inline">\(Y,K,L,A&gt;0\)</span> and a constant elasticity parameter <span class="math-inline">\(0&lt;\alpha&lt;1\)</span>. Here $K$ should represent services from capital and $L$ effective labor input for a defensible application; simple physical stocks and worker counts are approximations. Taking logarithms,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\ln Y=\ln A+\alpha\ln K+(1-\alpha)\ln L.
+\]</div>
+<p>Differentiate with respect to time to obtain the exact continuous-time identity under this functional specification:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ g_Y=g_A+\alpha g_K+(1-\alpha)g_L.
+\]</div>
+<p>Rearrange to calculate the unobserved residual:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ g_A=g_Y-\alpha g_K-(1-\alpha)g_L.
+\]</div>
+<p>The coefficients correspond to factor-output elasticities in the Cobb–Douglas production function. Under competitive factor pricing, constant returns and particular accounting conventions, observed factor income shares can proxy those elasticities. Without those conditions, mechanically substituting national income shares into a technological decomposition may be misleading. For a flexible production form, the more general Divisia-style formula weights time-varying factor growth rates by suitable elasticities; discrete indices often average factor shares across adjacent years.</p>
+<h2 id="solved-example-1-a-positive-productivity-remainder">Solved example 1: a positive productivity remainder</h2>
+<p>Suppose output grows 3% per year, capital services grow 4%, effective labor grows 1%, and the capital elasticity is <span class="math-inline">\(\alpha=0.30\)</span>. The capital contribution is <span class="math-inline">\(0.30\times4=1.2\)</span> percentage points. The labor contribution is <span class="math-inline">\(0.70\times1=0.7\)</span> points. The computed productivity contribution is <span class="math-inline">\(3-1.2-0.7=1.1\)</span> percentage points. These are growth-rate contributions, not shares of a fixed pie of inventions. If reported growth rates are ordinary discrete percentages, the arithmetic approximates a log-change calculation; for precision, a researcher should use consistent log growth and index-number formulas.</p>
+<h2 id="solved-example-2-a-smaller-residual-and-a-negative-case">Solved example 2: a smaller residual and a negative case</h2>
+<p>Let output growth be 2%, capital input growth 1%, labor input growth 2%, and <span class="math-inline">\(\alpha=0.40\)</span>. Then input contributions are 0.4 and 1.2 points, leaving <span class="math-inline">\(g_A=2-0.4-1.2=0.4\)</span> points. Alternatively, if output grows only 1% while capital and labor grow 3% and 2%, respectively, the same weights imply <span class="math-inline">\(g_A=1-1.2-1.2=-1.4\)</span> percentage points. A negative residual is possible even while all measured inputs and output rise. It may represent a genuine adverse efficiency shock, lower capacity utilization, mismeasured factor services, or a combination.</p>
+<h2 id="beyond-physical-labor-counts">Beyond physical labor counts</h2>
+<p>Measured hours are generally a better labor quantity than payroll headcount, but changes in education, training, experience and worker composition also matter. A labor-quality adjustment can prevent improved human capital from being misclassified as unexplained TFP. Capital services weight assets by the flow of productive services they provide rather than adding machine acquisition prices without adjustment. Software, research, organizational capital, inventories, land and energy inputs require careful treatment; omitted factors can enlarge the residual.</p>
+<p>At the economy-wide level, comparing industries creates another issue: aggregate output may rise because labor moves from low-productivity to high-productivity sectors even if within-industry technologies are unchanged. Reallocation can be an important source of growth, but its measurement must be made explicit. Using firm revenue instead of physical quantities also mixes technological productivity with output prices, demand shocks and markups.</p>
+<h2 id="counterexample-utilization-masquerades-as-technological-progress">Counterexample: utilization masquerades as technological progress</h2>
+<p>Imagine a factory with unchanged machines and unchanged worker hours. During a temporary demand surge, previously idle machines run at higher intensity and recorded output rises 8%. A simple growth-accounting decomposition with unchanged capital and labor measures the full 8% as a productivity residual. Yet no new machine design or organizational technique may have been invented. A more refined study would measure utilization and overtime intensity or model them explicitly. The example shows why calling all residual growth ‘technology’ is not justified.</p>
+<p>Likewise, a statistical agency may capitalize software expenses that previously counted as intermediate costs. Measured capital, investment and output can change because of a classification revision, not a sudden technical discovery. Vintage consistency, price deflators and chain-weighted aggregation are central to credible longitudinal comparisons.</p>
+<h2 id="identification-inference-and-policy">Identification, inference and policy</h2>
+<p>Growth accounting can describe the proximate sources of measured growth and identify questions for further research. It cannot alone establish that education policy caused labor-quality growth or that tax reform caused TFP improvement. Policy interventions are often endogenous to economic conditions. A causal claim requires an additional design—such as credible variation in treatment, structural identification, or careful historical evidence—and checks of anticipation and confounding.</p>
+<p>Distribution matters because factor shares may change over time and because productivity gains need not be passed proportionately to workers. A high residual can coexist with stagnant real wages for some occupations or declining employment in particular industries. Technological diffusion, managerial practices, market power and access to capital can all mediate how measured productivity translates into well-being. Sustainable welfare also depends on environmental damages omitted from market output.</p>
+<h2 id="research-sources-and-claim-boundaries">Research sources and claim boundaries</h2>
+<ul>
+<li><a href="https://www.jstor.org/stable/1926047" target="_blank" rel="noopener noreferrer">Solow (1957), <em>Technical Change and the Aggregate Production Function</em></a>: foundational growth-accounting decomposition and aggregate production issues.</li>
+<li><a href="https://doi.org/10.2307/1884513" target="_blank" rel="noopener noreferrer">Solow (1956), <em>A Contribution to the Theory of Economic Growth</em></a>: the accumulation framework, distinct from a causal decomposition of data.</li>
+<li><a href="https://doi.org/10.1162/003355399555954" target="_blank" rel="noopener noreferrer">Hall and Jones (1999), <em>Why Do Some Countries Produce So Much More Output per Worker Than Others?</em></a>: cross-country development accounting and the challenge of interpreting productivity differences.</li>
+</ul>
+<h2 id="exercises-with-full-explanations">Exercises with full explanations</h2>
+<p><strong>Exercise 1.</strong> Compute <span class="math-inline">\(g_A\)</span> given <span class="math-inline">\(g_Y=4\%\)</span>, <span class="math-inline">\(g_K=6\%\)</span>, <span class="math-inline">\(g_L=2\%\)</span> and <span class="math-inline">\(\alpha=0.25\)</span>. <strong>Solution:</strong> <span class="math-inline">\(4-0.25(6)-0.75(2)=4-1.5-1.5=1\)</span> percentage point.</p>
+<p><strong>Exercise 2.</strong> Capital share rises from 0.25 to 0.35. Is a fixed 0.25 weight necessarily appropriate for all subsequent years? <strong>Solution:</strong> no; changing elasticities or factor shares may require time-varying weights, and shares must be checked against market-power assumptions.</p>
+<p><strong>Exercise 3.</strong> Could a residual improvement arise without new inventions? <strong>Solution:</strong> yes; better utilization, reallocation, management, human-capital measurement or altered price deflators can all affect the calculated remainder.</p>
+<h2 id="editorial-provenance">Editorial provenance</h2>
+<p>This is an <strong>unreviewed teaching manuscript</strong>. All growth rates are invented, and the arithmetic is an accounting illustration; empirical attribution requires validated data, index methods and independent causal analysis.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/stock-of-knowledge/"><span class="related-tag">RELATED CONCEPT</span><strong>Stock of knowledge</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/solow-residual/"><span class="related-tag">RELATED CONCEPT</span><strong>Solow residual</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2004/"><span class="related-tag">NOBEL YEAR · 2004</span><strong>Dynamic macroeconomics, consistency and business cycles</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definition-and-analytical-purpose" class="toc-level-2">Definition and analytical purpose</a><a href="#deriving-the-cobbdouglas-decomposition" class="toc-level-2">Deriving the Cobb–Douglas decomposition</a><a href="#solved-example-1-a-positive-productivity-remainder" class="toc-level-2">Solved example 1: a positive productivity remainder</a><a href="#solved-example-2-a-smaller-residual-and-a-negative-case" class="toc-level-2">Solved example 2: a smaller residual and a negative case</a><a href="#beyond-physical-labor-counts" class="toc-level-2">Beyond physical labor counts</a><a href="#counterexample-utilization-masquerades-as-technological-progress" class="toc-level-2">Counterexample: utilization masquerades as technological progress</a><a href="#identification-inference-and-policy" class="toc-level-2">Identification, inference and policy</a><a href="#research-sources-and-claim-boundaries" class="toc-level-2">Research sources and claim boundaries</a><a href="#exercises-with-full-explanations" class="toc-level-2">Exercises with full explanations</a><a href="#editorial-provenance" class="toc-level-2">Editorial provenance</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

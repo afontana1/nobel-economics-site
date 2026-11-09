@@ -1,0 +1,154 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Disinflation is a fall in the rate of price inflation; it is not necessarily deflation, which is a fall in the price level. The sacrifice ratio summarizes the…">
+  <title>Disinflation and the sacrifice ratio | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/phillips-curve-acceleration/">Phillips-curve acceleration and adaptive expectations</a><a class="sidebar-related" href="/concepts/natural-rate-unemployment/">Natural-rate unemployment, matching frictions and inflation</a><a class="sidebar-related" href="/concepts/inflation-bias/">Inflation bias, discretion and credible commitment</a><a class="sidebar-related" href="/concepts/policy-commitment/">Policy commitment</a><a class="sidebar-related" href="/years/2006/">2006 Nobel chapter</a><a class="sidebar-related" href="/years/2004/">2004 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Disinflation and the sacrifice ratio</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Disinflation and the sacrifice ratio</h1><p class="article-deck">Disinflation is a fall in the rate of price inflation; it is not necessarily deflation, which is a fall in the price level. The sacrifice ratio summarizes the…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-units-and-policy-question">1. Definition, units and policy question</a><a href="#2-a-stylized-phillips-curve-mechanism">2. A stylized Phillips-curve mechanism</a><a href="#3-why-an-episode-ratio-is-not-automatically-causal">3. Why an episode ratio is not automatically causal</a><a href="#4-timing-expectations-and-credibility">4. Timing, expectations and credibility</a><a href="#5-two-worked-episode-comparisons">5. Two worked episode comparisons</a><a href="#6-welfare-distribution-and-robustness">6. Welfare, distribution and robustness</a><a href="#7-exercises-and-solutions">7. Exercises and solutions</a><a href="#8-intertemporal-valuation-and-measurement-uncertainty">8. Intertemporal valuation and measurement uncertainty</a><a href="#9-research-route-and-related-concepts">9. Research route and related concepts</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-units-and-policy-question">1. Definition, units and policy question</h2>
+<p><strong>Disinflation</strong> is a fall in the rate of price inflation; it is not necessarily deflation, which is a fall in the price level. The <strong>sacrifice ratio</strong> summarizes the cumulative shortfall of actual output from a specified baseline relative to a reduction in trend inflation. It is a descriptive episode statistic unless a research design identifies the causal contribution of disinflationary policy. The numerator depends on an unobservable counterfactual output path and the denominator on the chosen inflation trend and episode dates.</p>
+<p>For output gaps <span class="math-inline">\(g_t=100(Y_t-Y_t^*)/Y_t^*\)</span> in percentage points relative to potential output <span class="math-inline">\(Y_t^*\)</span>, a common discrete approximation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+SR=\frac{-\sum_{t=t_0}^{t_1}g_t\Delta t}{\pi_{before}-\pi_{after}},
+\]</div>
+<p>for a positive fall in inflation, where <span class="math-inline">\(\Delta t\)</span> is measured in years. If two years have output gaps of <span class="math-inline">\(-3\%\)</span> and <span class="math-inline">\(-2\%\)</span>, and permanent trend inflation falls by 1 point, then <span class="math-inline">\(SR=(3+2)/1=5\)</span> <strong>percentage-point-years of output gap per percentage point of disinflation</strong>. If quarterly gaps are used, each quarter contributes one-fourth as many year-equivalent units. Mixing monthly inflation changes with annual gap sums produces a misleading statistic.</p>
+<h2 id="2-a-stylized-phillips-curve-mechanism">2. A stylized Phillips-curve mechanism</h2>
+<p>In a simplified expectations-augmented model,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_t=\pi_t^e+\kappa x_t+s_t,\quad\kappa&gt;0,
+\]</div>
+<p>where <span class="math-inline">\(x_t\)</span> is output relative to potential. If expectations are entirely backward-looking, <span class="math-inline">\(\pi_t^e=\pi_{t-1}\)</span>, and cost shocks vanish, then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_t-\pi_{t-1}=\kappa x_t.
+\]</div>
+<p>Summing through a disinflation yields <span class="math-inline">\(\pi_{after}-\pi_{before}=\kappa\sum_t x_t\)</span>. Thus <span class="math-inline">\(-\sum_t x_t/(\pi_{before}-\pi_{after})=1/\kappa\)</span> (with periods treated as unit intervals). This prediction relies on fixed <span class="math-inline">\(\kappa\)</span>, no shocks, a correctly measured gap and backward-looking expectations. Credible announcements that directly change expected inflation, wage indexation shifts or supply improvements can alter the output cost.</p>
+<p>For <span class="math-inline">\(\kappa=.25\)</span>, the simple model gives an output-gap sacrifice of four point-periods per inflation point. If inflation must fall 2 points and no other shocks matter, the sum of output gaps must equal <span class="math-inline">\(-8\)</span>. The policy can distribute that shortfall over time, but the linear model does not tell whether a fast disinflation has lower welfare cost or changes participation, default risk and investment.</p>
+<h2 id="3-why-an-episode-ratio-is-not-automatically-causal">3. Why an episode ratio is not automatically causal</h2>
+<p>A central bank may raise rates in response to rising inflation expectations before inflation falls; other shocks simultaneously affect output. A recession caused by a banking crisis may produce disinflation as a byproduct. Conversely, a favorable energy-price shock may reduce inflation with little output loss. Summing the observed gap during an episode cannot separate these forces. Identification may rely on narrative monetary policy actions, external instruments, announcement surprises or a structural model, each with exclusion and timing assumptions.</p>
+<p>Potential output is not measured directly. Filters that use the full sample may revise the baseline after a recession, reducing measured gaps retrospectively. Hysteresis can make lost output persistent; a temporary-gap sum may understate long-run costs. Inflation statistics also change with commodity prices, measurement revisions and headline/core definitions. The denominator should correspond to the sustained reduction relevant to the research question, not simply the lowest one-month inflation print.</p>
+<h2 id="4-timing-expectations-and-credibility">4. Timing, expectations and credibility</h2>
+<p>Suppose nominal wage contracts are fixed for one year. A surprise tightening can reduce demand before wage growth responds, increasing unemployment and creating an output gap. If the central bank commits credibly to a future lower inflation path and contracts can be adjusted, expected inflation may fall sooner. But the claim that credibility makes disinflation costless requires strong assumptions about adjustment, information and market clearing. Real wage rigidities, financial leverage and sectoral reallocation may make costs persistent even with rational expectations.</p>
+<p>A typical debate contrasts abrupt and gradual disinflation. Laurence Ball’s 1994 study of OECD episodes reports associations between sacrifice ratios, disinflation speed and wage-setting flexibility in its sample. This does not imply one speed is globally optimal: selection, sample era, policy frameworks and measurement choices matter. No historical episode numbers are claimed here beyond the linked study’s bibliographic summary.</p>
+<h2 id="5-two-worked-episode-comparisons">5. Two worked episode comparisons</h2>
+<p><strong>Episode A: yearly data.</strong> Inflation falls from 7% trend to 4% trend over three years; annual output gaps are <span class="math-inline">\(-2\%,-4\%,-3\%\)</span>. The cumulative shortfall is <span class="math-inline">\(2+4+3=9\)</span> point-years and <span class="math-inline">\(SR=9/3=3\)</span>. If the baseline potential-output path was overestimated by 1 point in each year, corrected gaps are <span class="math-inline">\(-1,-3,-2\)</span> and <span class="math-inline">\(SR=6/3=2\)</span>. Baseline estimation alone changes the result substantially.</p>
+<p><strong>Episode B: quarterly timing.</strong> Inflation declines from 5% to 3%; quarterly gaps are <span class="math-inline">\(-2,-4,-4,-2\%\)</span>. The year-equivalent cumulative shortfall is <span class="math-inline">\((2+4+4+2)/4=3\)</span> point-years, so <span class="math-inline">\(SR=3/2=1.5\)</span>. Omitting quarter weighting would incorrectly give 6.</p>
+<p>A policy comparison between A and B would additionally require comparable potential-output estimates, inflation definitions, initial conditions, fiscal policy, expectations and shocks. Lower sacrifice ratios are not necessarily lower welfare losses if the distribution of job loss, defaults and persistent output effects differs.</p>
+<h2 id="6-welfare-distribution-and-robustness">6. Welfare, distribution and robustness</h2>
+<p>A single ratio cannot tell us who pays the cost. Unemployment losses are concentrated among displaced workers and vulnerable firms; inflation reduction benefits depend on nominal assets, wages, tax systems, and credibility. An optimal disinflation policy balances the expected welfare benefit of lower inflation against transition costs and the chance of financial distress. Different welfare weights can rank the same episode ratios differently.</p>
+<p>Robust reporting should include confidence bands or sensitivity ranges over trend-inflation definitions, start/end dates, potential output, price shocks, discounting of delayed costs, and policy-shock identification. Researchers should disclose whether gaps represent annual averages, quarterly output shortfalls, or discounted losses relative to a full counterfactual growth path.</p>
+<h2 id="7-exercises-and-solutions">7. Exercises and solutions</h2>
+<p><strong>A. Basic ratio.</strong> Two annual gaps are <span class="math-inline">\(-1\)</span> and <span class="math-inline">\(-3\)</span> and inflation falls by 2 points. <strong>Solution:</strong> <span class="math-inline">\(SR=(1+3)/2=2\)</span> point-years per inflation point.</p>
+<p><strong>B. Quarterly units.</strong> Four quarterly gaps are all <span class="math-inline">\(-4\)</span> and inflation falls 2 points. <strong>Solution:</strong> numerator <span class="math-inline">\((4\times4)/4=4\)</span> point-years, so ratio 2, not 8.</p>
+<p><strong>C. Phillips benchmark.</strong> With <span class="math-inline">\(\kappa=.2\)</span>, backward-looking expectations and no shocks, what is the stylized gap sacrifice per inflation point? <strong>Solution:</strong> <span class="math-inline">\(1/.2=5\)</span> point-periods.</p>
+<p><strong>D. Identification.</strong> Inflation falls after global energy prices collapse while domestic output rises. Is a negative measured sacrifice ratio evidence monetary policy generates free disinflation? <strong>Solution:</strong> Not without separating energy shocks and other changes from the causal policy effect.</p>
+<h2 id="8-intertemporal-valuation-and-measurement-uncertainty">8. Intertemporal valuation and measurement uncertainty</h2>
+<p>Two disinflations can have the same unweighted cumulative output gap but different time paths. Let losses be <span class="math-inline">\(L_1=4,L_2=0\)</span> in one episode and <span class="math-inline">\(L_1=0,L_2=4\)</span> in another, in output-gap point-years, with inflation falling two points in each. The traditional sacrifice ratio is 2 for both. A discounted loss measure with factor <span class="math-inline">\(\beta=.9\)</span> and period-0 valuation gives <span class="math-inline">\(L^{PV}=L_1+\beta L_2\)</span>: the first path costs 4, the second 3.6, and their discounted ratios are 2 and 1.8. Such welfare weighting requires an explicit discount factor and is not the conventional published episode statistic.</p>
+<p>A more serious problem occurs when a recession destroys capital or labor-market attachment and potential output itself falls. The typical gap integral treats potential output as a baseline, but its statistical estimate may revise downward after the recession. A true counterfactual loss should compare actual output to the path that would have prevailed <em>without the particular policy intervention</em>, which is not necessarily the output-gap model’s potential-output series.</p>
+<p>Researchers should present both a transparent descriptive ratio and, separately, any claimed causal effect with its instrument, identifying assumptions and uncertainty. Short episodes, regime transitions and coincident fiscal changes demand especially cautious causal language.</p>
+<h2 id="9-research-route-and-related-concepts">9. Research route and related concepts</h2>
+<ul>
+<li><a href="https://www.nber.org/books-and-chapters/monetary-policy/what-determines-sacrifice-ratio" target="_blank" rel="noopener noreferrer">Ball (1994), <em>What Determines the Sacrifice Ratio?</em></a>: empirical episode estimates, their determinants and inference limits; institutional record checked.</li>
+<li><a href="https://doi.org/10.2307/2552025" target="_blank" rel="noopener noreferrer">Phelps (1967)</a>: inflation expectations and unemployment trade-offs.</li>
+<li><a href="https://www.nber.org/books-and-chapters/inflation-causes-and-effects/ends-four-big-inflations" target="_blank" rel="noopener noreferrer">Sargent (1982), <em>The Ends of Four Big Inflations</em></a>: changing policy regimes and inflation stabilization; not a source for the fabricated episode values.</li>
+</ul>
+<p>See <a href="/concepts/phillips-curve-acceleration/">Phillips acceleration</a>, <a href="/concepts/natural-rate-unemployment/">natural unemployment</a>, <a href="/concepts/inflation-bias/">inflation bias</a>, <a href="/concepts/policy-commitment/">policy commitment</a>, and the <a href="/years/2006/">2006 Nobel chapter</a>. No original episodes, potential-output series or causal estimates have been replicated here. <strong>Status: substantive teaching revision, unreviewed.</strong></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/phillips-curve-acceleration/"><span class="related-tag">RELATED CONCEPT</span><strong>Phillips-curve acceleration and adaptive expectations</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-rate-unemployment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural-rate unemployment, matching frictions and inflation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/inflation-bias/"><span class="related-tag">RELATED CONCEPT</span><strong>Inflation bias, discretion and credible commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/policy-commitment/"><span class="related-tag">RELATED CONCEPT</span><strong>Policy commitment</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2006/"><span class="related-tag">NOBEL YEAR · 2006</span><strong>Intertemporal tradeoffs in macroeconomic policy</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2004/"><span class="related-tag">NOBEL YEAR · 2004</span><strong>Dynamic macroeconomics, consistency and business cycles</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-units-and-policy-question" class="toc-level-2">1. Definition, units and policy question</a><a href="#2-a-stylized-phillips-curve-mechanism" class="toc-level-2">2. A stylized Phillips-curve mechanism</a><a href="#3-why-an-episode-ratio-is-not-automatically-causal" class="toc-level-2">3. Why an episode ratio is not automatically causal</a><a href="#4-timing-expectations-and-credibility" class="toc-level-2">4. Timing, expectations and credibility</a><a href="#5-two-worked-episode-comparisons" class="toc-level-2">5. Two worked episode comparisons</a><a href="#6-welfare-distribution-and-robustness" class="toc-level-2">6. Welfare, distribution and robustness</a><a href="#7-exercises-and-solutions" class="toc-level-2">7. Exercises and solutions</a><a href="#8-intertemporal-valuation-and-measurement-uncertainty" class="toc-level-2">8. Intertemporal valuation and measurement uncertainty</a><a href="#9-research-route-and-related-concepts" class="toc-level-2">9. Research route and related concepts</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

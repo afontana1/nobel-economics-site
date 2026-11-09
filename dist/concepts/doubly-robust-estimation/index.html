@@ -1,0 +1,139 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. A doubly robust estimating equation can consistently estimate certain parameters if either of two designated nuisance models is correctly…">
+  <title>Doubly robust estimation | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/inverse-probability-weighting/">Inverse-probability weighting</a><a class="sidebar-related" href="/concepts/semiparametric-estimation/">Semiparametric estimation</a><a class="sidebar-related" href="/concepts/cross-fitting-orthogonal-scores/">Cross-fitting and orthogonal scores</a><a class="sidebar-related" href="/concepts/external-validity/">External validity, transportability, and scaling economic evidence</a><a class="sidebar-related" href="/years/2019/">2019 Nobel chapter</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Doubly robust estimation</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Doubly robust estimation: two nuisance models, one target</h1><p class="article-deck">Definition. A doubly robust estimating equation can consistently estimate certain parameters if either of two designated nuisance models is correctly…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-average-treatment-effect-and-its-assumptions">1. The average treatment effect and its assumptions</a><a href="#2-derive-the-two-routes-to-consistency">2. Derive the two routes to consistency</a><a href="#3-a-small-constructed-arithmetic-example">3. A small constructed arithmetic example</a><a href="#4-implementation-and-diagnostics">4. Implementation and diagnostics</a><a href="#5-solved-assessment-and-boundaries">5. Solved assessment and boundaries</a><a href="#original-research-and-related-material">Original research and related material</a><a href="#6-the-product-of-errors-intuition">6. The product-of-errors intuition</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> A doubly robust estimating equation can consistently estimate certain parameters if <strong>either</strong> of two designated nuisance models is correctly specified, subject to causal identification, positivity, and regularity assumptions. For average treatment effects under conditional exchangeability, the two models are the treatment propensity and the conditional outcome regressions. The word <em>doubly</em> does not mean robustness to unmeasured confounding, interference, instrument invalidity, or two jointly misspecified nuisances.</p>
+<h2 id="1-the-average-treatment-effect-and-its-assumptions">1. The average treatment effect and its assumptions</h2>
+<p>For binary treatment $D$, outcome $Y$, and pretreatment covariates $X$, define <span class="math-inline">\(e(X)=P(D=1\mid X)\)</span> and <span class="math-inline">\(m_d(X)=E[Y\mid D=d,X]\)</span>. Under consistency, positivity <span class="math-inline">\(0&lt;e(X)&lt;1\)</span>, no interference, and conditional exchangeability <span class="math-inline">\(\{Y(0),Y(1)\}\perp D\mid X\)</span>, the ATE is <span class="math-inline">\(\tau=E[m_1(X)-m_0(X)]\)</span>. The augmented inverse-probability-weighted (AIPW) score is:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\psi(W;\eta)=m_1(X)-m_0(X)+\frac{D}{e(X)}\{Y-m_1(X)\}-\frac{1-D}{1-e(X)}\{Y-m_0(X)\}.
+\]</div>
+<p>The estimator averages this score across observations, with estimated nuisance models. Outcome regression contributes the counterfactual mean contrast; weighted residuals correct systematic errors in those models if the propensity score is correct.</p>
+<h2 id="2-derive-the-two-routes-to-consistency">2. Derive the two routes to consistency</h2>
+<p>First suppose the outcome regressions are correct, <span class="math-inline">\(m_d(X)=E[Y\mid D=d,X]\)</span>. Conditional on $X$ and <span class="math-inline">\(D=d\)</span>, each residual has mean zero. Thus the two residual contributions vanish in expectation <em>even if a working propensity model differs from the true one</em>, provided its denominators are well behaved and conditional expectation calculations are valid. The expected score becomes <span class="math-inline">\(E[m_1-m_0]=\tau\)</span>.</p>
+<p>Conversely, suppose <span class="math-inline">\(e(X)\)</span> is the true propensity but the working regressions <span class="math-inline">\(\widetilde m_d\)</span> may be wrong. Conditional on $X$:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E\left[\frac{D}{e(X)}\{Y-\widetilde m_1(X)\}\mid X\right]=m_1(X)-\widetilde m_1(X),
+\]</div>
+<p>and the analogous control term equals <span class="math-inline">\(m_0(X)-\widetilde m_0(X)\)</span>. Substitution cancels the incorrect working regressions, again leaving <span class="math-inline">\(m_1(X)-m_0(X)\)</span>. This is the <em>double robustness</em> property at the population moment level. It says nothing about uncertainty if nuisance estimates are unstable, sample overlap is poor, or variance estimation ignores their estimation.</p>
+<h2 id="3-a-small-constructed-arithmetic-example">3. A small constructed arithmetic example</h2>
+<p>Suppose one treated unit has <span class="math-inline">\(Y=10\)</span>, working <span class="math-inline">\(m_1=8\)</span>, <span class="math-inline">\(m_0=5\)</span>, and propensity <span class="math-inline">\(.5\)</span>. Its score is <span class="math-inline">\(8-5+(10-8)/.5=7\)</span>. A control unit has <span class="math-inline">\(Y=4\)</span>, same working means and propensity: score <span class="math-inline">\(8-5-(4-5)/.5=5\)</span>. Their unweighted two-unit AIPW estimate is <span class="math-inline">\((7+5)/2=6\)</span>. The bare working regression contrast is 3, so residual augmentation matters. These two observations are synthetic; this calculation demonstrates the algebra, not consistency or reliable small-sample inference.</p>
+<p>For a second constructed set with propensity <span class="math-inline">\(.8\)</span> and a treated observation residual <span class="math-inline">\(Y-m_1=2\)</span>, the treated residual adjustment is <span class="math-inline">\(2/.8=2.5\)</span>. If propensity drops to <span class="math-inline">\(.05\)</span>, the adjustment becomes 40, showing the variance instability possible near positivity violations. Doubly robust does not mean numerically stable under near-zero probabilities.</p>
+<h2 id="4-implementation-and-diagnostics">4. Implementation and diagnostics</h2>
+<p>Estimate propensity and outcome regressions with only appropriate pretreatment covariates. Plot propensity overlap, mark observations with near-zero weights, and report trimming rules and how trimming changes the estimand. If high-dimensional flexible models are used, employ justified cross-fitting and an orthogonal-score variance calculation. Compare simple outcome regression, IPW, and AIPW estimates, but do not take agreement as proof of unconfoundedness. Examine calibration of propensity predictions and outcome residuals in substantively meaningful groups. Report uncertainty at the assignment or sampling cluster level when appropriate.</p>
+<p>Some authors also develop doubly robust estimators for missing outcomes, longitudinal treatments, and marginal structural models. Each has its own data structure and identification conditions. The treatment-effect AIPW score here should not be copied mechanically into dynamic regimes with time-varying confounders affected by past treatment.</p>
+<h2 id="5-solved-assessment-and-boundaries">5. Solved assessment and boundaries</h2>
+<p><strong>Exercise A.</strong> Given a treated unit with <span class="math-inline">\(m_1=12\)</span>, <span class="math-inline">\(m_0=7\)</span>, <span class="math-inline">\(Y=15\)</span>, and <span class="math-inline">\(e=.6\)</span>, its score is <span class="math-inline">\(5+3/.6=10\)</span>. <strong>Exercise B.</strong> For a control unit with the same predictions, <span class="math-inline">\(Y=9\)</span>, and <span class="math-inline">\(e=.6\)</span>, its score is <span class="math-inline">\(5-(9-7)/.4=0\)</span>. <strong>Exercise C.</strong> If both outcome and propensity models omit a confounder, what guarantees consistency? None; the two-model result does not rescue jointly invalid nuisances. <strong>Exercise D.</strong> Explain why <span class="math-inline">\(e(X)=1\)</span> for some target subgroup breaks positivity: its control potential outcome cannot be compared from observations in that subgroup without extrapolation assumptions.</p>
+<p><strong>Failure case:</strong> A policy program targets the sickest households using an unmeasured clinical severity score, and the analyst fits flexible regressions on recorded income and age. Neither flexible propensity nor outcome models solve unmeasured severity confounding. AIPW can be precisely wrong.</p>
+<h2 id="original-research-and-related-material">Original research and related material</h2>
+<p>Bang and Robins (2005), <a href="https://doi.org/10.1111/j.1541-0420.2005.00377.x" target="_blank" rel="noopener noreferrer">doubly robust estimation in missing data and causal inference</a>; Robins, Rotnitzky and Zhao (1994), <a href="https://doi.org/10.1080/01621459.1994.10476818" target="_blank" rel="noopener noreferrer">weighted and augmented incomplete-data estimating equations</a>. See <a href="/concepts/inverse-probability-weighting/">inverse-probability weighting</a>, <a href="/concepts/semiparametric-estimation/">semiparametric estimation</a>, <a href="/concepts/cross-fitting-orthogonal-scores/">cross-fitting and orthogonal scores</a>, <a href="/concepts/external-validity/">external validity</a>, and <a href="/years/2019/">2019 experiments chapter</a>.</p>
+<p><strong>Provenance:</strong> calculations are hypothetical, not empirical findings. The score derivation is a teaching specialization; exact influence-function efficiency and finite-sample robustness conditions need scholarly review.</p>
+<h2 id="6-the-product-of-errors-intuition">6. The product-of-errors intuition</h2>
+<p>Double robustness can also be understood by expressing the population AIPW bias when both nuisance models are imperfect. Let <span class="math-inline">\(e_0\)</span> be the true propensity and <span class="math-inline">\(\widetilde e\)</span> a working propensity, with working outcome models <span class="math-inline">\(\widetilde m_d\)</span> and true means <span class="math-inline">\(m_{d0}\)</span>. A conditional calculation shows that the bias is built from products of propensity error and outcome-regression error, divided by propensity terms. If either nuisance error is zero everywhere, the product disappears. If both are modestly wrong, the remaining bias may be second order, but near-zero denominators can amplify even small errors.</p>
+<p>This gives a practical tradeoff: high-dimensional flexible models can improve one nuisance prediction while creating unstable extreme weights or overfitting. Cross-fitting and appropriate regularization can help with sampling bias, yet actual conditional exchangeability must still be justified by the study’s covariates and timing. Avoid weighting on variables measured after treatment unless the chosen longitudinal causal model explicitly handles them.</p>
+<p><strong>Synthetic bias illustration.</strong> Suppose an abstract bias remainder is proportional to <span class="math-inline">\(a b/e\)</span>, where the propensity error <span class="math-inline">\(a=.1\)</span>, outcome-model error <span class="math-inline">\(b=2\)</span>, and propensity is <span class="math-inline">\(.5\)</span>. The product term is <span class="math-inline">\(.4\)</span>; if propensity were <span class="math-inline">\(.05\)</span>, it becomes 4. The proportionality is intentionally schematic: an actual AIPW bias averages covariate-specific signed terms with their appropriate denominators. The exercise reveals why “robust” does not mean immunity to positivity problems.</p>
+<p>Diagnostic reports should show treatment propensity distributions for treated and control units separately and the influence of extreme observations on the augmented score. Report how results change under substantively reasonable overlap restrictions and explain the new target population if units are trimmed. One may use an outcome regression and propensity model with very different complexities; the method’s theory does not require the two models to share a functional form.</p>
+<p><strong>Further exercise (solved).</strong> A respondent with propensity <span class="math-inline">\(.02\)</span> and outcome residual $1$ contributes <span class="math-inline">\(1/.02=50\)</span> to the treated augmentation. Replacing the predicted outcome with a more accurate model reduces the residual and thus the extreme contribution, but no estimator can recover untreated potential outcomes for a subgroup that has literally zero chance of being untreated in the available data without extrapolation assumptions.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/inverse-probability-weighting/"><span class="related-tag">RELATED CONCEPT</span><strong>Inverse-probability weighting</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/semiparametric-estimation/"><span class="related-tag">RELATED CONCEPT</span><strong>Semiparametric estimation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cross-fitting-orthogonal-scores/"><span class="related-tag">RELATED CONCEPT</span><strong>Cross-fitting and orthogonal scores</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/external-validity/"><span class="related-tag">RELATED CONCEPT</span><strong>External validity, transportability, and scaling economic evidence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2019/"><span class="related-tag">NOBEL YEAR · 2019</span><strong>Experimental approaches to alleviating global poverty</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-average-treatment-effect-and-its-assumptions" class="toc-level-2">1. The average treatment effect and its assumptions</a><a href="#2-derive-the-two-routes-to-consistency" class="toc-level-2">2. Derive the two routes to consistency</a><a href="#3-a-small-constructed-arithmetic-example" class="toc-level-2">3. A small constructed arithmetic example</a><a href="#4-implementation-and-diagnostics" class="toc-level-2">4. Implementation and diagnostics</a><a href="#5-solved-assessment-and-boundaries" class="toc-level-2">5. Solved assessment and boundaries</a><a href="#original-research-and-related-material" class="toc-level-2">Original research and related material</a><a href="#6-the-product-of-errors-intuition" class="toc-level-2">6. The product-of-errors intuition</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Resource-stock dynamics describe how extraction, natural replenishment, investment and decay change economically valuable stocks over time. The…">
+  <title>Resource stock dynamics | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/common-pool-resources/">Common-pool resources</a><a class="sidebar-related" href="/concepts/climate-damage-functions/">Climate damage functions</a><a class="sidebar-related" href="/years/2009/">2009 Nobel chapter</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Resource stock dynamics</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Resource stock dynamics: extraction, scarcity rents and renewability</h1><p class="article-deck">Definition. Resource-stock dynamics describe how extraction, natural replenishment, investment and decay change economically valuable stocks over time. The…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-exhaustible-stocks-and-intertemporal-opportunity-cost">1. Exhaustible stocks and intertemporal opportunity cost</a><a href="#2-numerical-hotelling-experiment">2. Numerical Hotelling experiment</a><a href="#3-renewable-resources-and-biological-constraints">3. Renewable resources and biological constraints</a><a href="#4-shadow-values-and-optimal-control">4. Shadow values and optimal control</a><a href="#5-climate-energy-and-technological-substitution">5. Climate, energy and technological substitution</a><a href="#6-exercises-and-common-errors">6. Exercises and common errors</a><a href="#7-primary-sources-and-limits">7. Primary sources and limits</a><a href="#8-scarcity-risk-and-environmental-constraints">8. Scarcity, risk and environmental constraints</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Resource-stock dynamics describe how extraction, natural replenishment, investment and decay change economically valuable stocks over time. The economic problem depends on whether a resource is nonrenewable (finite exhaustible reserves), renewable (fisheries, forests, groundwater with replenishment), recyclable, or durable but degradable. The distinction matters for scarcity rents and sustainable use. A simple time-path formula is not a substitute for geology, ecology, discovery or institutions. See <a href="/concepts/common-pool-resources/">common-pool resources</a> and <a href="/years/2009/">the 2009 Nobel chapter</a>.</p>
+<h2 id="1-exhaustible-stocks-and-intertemporal-opportunity-cost">1. Exhaustible stocks and intertemporal opportunity cost</h2>
+<p>For an exhaustible deposit with remaining stock <span class="math-inline">\(S_t\)</span>, no discovery, and extraction <span class="math-inline">\(q_t\ge0\)</span>, accounting is <span class="math-inline">\(S_{t+1}=S_t-q_t\)</span> and <span class="math-inline">\(\sum_t q_t\le S_0\)</span>. Extracting one unit today removes an opportunity to extract it later. Under perfect foresight, competitive resource ownership, a constant market interest rate $r$, zero extraction costs and no stock effects, the in-situ scarcity rent obeys a Hotelling-style rule:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\dot\lambda_t=r\lambda_t,\qquad \lambda_t=\lambda_0e^{rt}.
+\]</div>
+<p>With constant marginal extraction cost $c$, competitive price is <span class="math-inline">\(p_t=c+\lambda_t\)</span> in this idealized setting. It is the <em>net price</em> or scarcity rent that grows at the interest rate, not generally the observed gross commodity price. Varying marginal costs, exploration, technological change, taxes, uncertainty, market power, backstop substitutes and environmental damages all change this relation. A rise in market price does not by itself demonstrate the Hotelling rule.</p>
+<h2 id="2-numerical-hotelling-experiment">2. Numerical Hotelling experiment</h2>
+<p>In an invented continuous-time problem, take constant extraction cost <span class="math-inline">\(c=20\)</span>, initial scarcity rent <span class="math-inline">\(\lambda_0=10\)</span>, and interest rate 5% a year. The initial gross price is 30. After ten years, the net rent is <span class="math-inline">\(10e^{.05(10)}\approx16.49\)</span> and the gross price is about 36.49, <em>if</em> all restrictive Hotelling assumptions continue to hold. One should not multiply the whole gross price 30 by <span class="math-inline">\(e^{.5}\)</span>; that would improperly treat extraction costs as scarcity rent. Also, this path does not alone determine how many units are extracted each year. For a quantity schedule, one needs demand, the initial stock, a transversality condition and potentially a terminal backstop price.</p>
+<p>If demand has a choke price or a substitute becomes available at a particular cost, resource extraction can cease before every physical unit is extracted. ‘Exhausted’ can mean economically uneconomic rather than geologically absent. Future technology can also change the size of economically recoverable reserves. Reserve accounting therefore has different meanings from measured total physical resource abundance.</p>
+<h2 id="3-renewable-resources-and-biological-constraints">3. Renewable resources and biological constraints</h2>
+<p>For a renewable stock with net growth <span class="math-inline">\(G(S_t)\)</span> and harvest <span class="math-inline">\(h_t\)</span>, the physical law is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+S_{t+1}=S_t+G(S_t)-h_t.
+\]</div>
+<p>An often-used textbook growth curve is <span class="math-inline">\(G(S)=rS(1-S/K)\)</span>, with intrinsic regeneration rate $r$ and carrying capacity $K$. Its maximum annual regeneration is <span class="math-inline">\(rK/4\)</span> at stock <span class="math-inline">\(K/2\)</span>, but a profit-maximizing managed fishery can optimally maintain a different stock depending on prices, harvesting costs and discounting. If harvesting becomes cheaper when stock is abundant, conserving a larger stock may lower future cost and support an economic optimum above the maximum-sustainable-yield biomass.</p>
+<p>In a synthetic numerical fishery, let <span class="math-inline">\(K=120\)</span>, <span class="math-inline">\(r=.1\)</span>, <span class="math-inline">\(S=60\)</span>. Growth is <span class="math-inline">\(.1(60)(.5)=3\)</span>. Harvest of 4 lowers the next stock to 59; harvest of 2 raises it to 61. Repeating the same harvest indefinitely requires recomputing regeneration at the new stock, not assuming three new fish are added at every possible stock. Below a critical biomass threshold, more complex ecological models can exhibit Allee effects or regime shifts that do not appear in the logistic equation.</p>
+<h2 id="4-shadow-values-and-optimal-control">4. Shadow values and optimal control</h2>
+<p>A social planner trading current catch against future stocks may write current net benefit <span class="math-inline">\(\pi(h,S)\)</span> and a discounted continuation value <span class="math-inline">\(V(S&#x27;)\)</span>. For discrete time, the interior current harvest choice satisfies <span class="math-inline">\(\pi_h(h_t,S_t)=\beta V_S(S_{t+1})\)</span> when <span class="math-inline">\(S_{t+1}=S_t+G(S_t)-h_t\)</span>. The right-hand side is the marginal future value of leaving a unit in the stock. If extraction damages others through habitat loss or water contamination, the condition must also include marginal external harm. If the planner accounts for ecosystem value of the standing stock, it belongs in the flow benefit and the value derivative.</p>
+<p>A privately competitive open-access extractor may ignore the effect on the shared future stock, so a governance institution, quota or tax is needed to address the wedge. Yet simply assigning a price to harvest does not guarantee biodiversity conservation if the damage function omits ecosystem thresholds. The <a href="/concepts/common-pool-resources/">common-pool resources</a> article details how access rules and enforcement can alter strategic behavior.</p>
+<h2 id="5-climate-energy-and-technological-substitution">5. Climate, energy and technological substitution</h2>
+<p>Fossil fuels are simultaneously exhaustible resources and sources of greenhouse-gas externalities. A carbon price changes the net return from extraction; the timing response depends on market expectations and can sometimes accelerate extraction before a future tax becomes effective. This ‘green paradox’ possibility is a conditional strategic response, not a universal prediction that future climate policy raises current emissions. In global energy markets, leakage, new reserves and clean substitutes complicate comparative statics.</p>
+<p>Technological learning can lower the cost of replacing fossil energy and shift the demand for the resource, changing optimal extraction paths. Resource-rich countries may depend on extraction revenues for public budgets, so transitions have distributional and fiscal consequences. Carbon-cycle dynamics and underground stock dynamics should never be combined as if they were the same stock: extracting fossil carbon reduces underground reserves while releasing emissions that may increase the atmospheric burden.</p>
+<h2 id="6-exercises-and-common-errors">6. Exercises and common errors</h2>
+<p><strong>A.</strong> In the Hotelling toy case, what is net scarcity rent after one year at 5% continuously compounded? <strong>Solution:</strong> <span class="math-inline">\(10e^{.05}\approx10.5127\)</span>, so gross price with constant cost 20 is 30.5127.</p>
+<p><strong>B.</strong> In the fishery, if <span class="math-inline">\(S=60\)</span> and annual harvest is 3, what is <span class="math-inline">\(S&#x27;\)</span>? <strong>Solution:</strong> <span class="math-inline">\(S&#x27;=60+3-3=60\)</span>. This is biological stock balance, not proof of optimal governance or welfare.</p>
+<p><strong>C.</strong> Oil’s market price unexpectedly falls even though reserves are limited. Has the scarcity theorem been disproved? <strong>Solution:</strong> no. The theorem assumes a fixed perfect-foresight economic environment; shocks to demand, technology or future expectations can shift the entire rent path.</p>
+<h2 id="7-primary-sources-and-limits">7. Primary sources and limits</h2>
+<p><a href="https://doi.org/10.1086/254195" target="_blank" rel="noopener noreferrer">Hotelling (1931)</a> analyzes exhaustible resource scarcity, with the rent-growth principle under restrictive assumptions. <a href="https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79" target="_blank" rel="noopener noreferrer">Ostrom (1990)</a> examines self-governed resource institutions, while <a href="https://doi.org/10.1073/pnas.1609244114" target="_blank" rel="noopener noreferrer">Nordhaus (2017)</a> values climate damages through a different atmospheric stock. The numerical examples are invented. Full optimal control proofs, biological calibration, reserve data and resource-policy incidence still require independent verification; see <a href="/concepts/climate-damage-functions/">climate damage functions</a> for a separate stock-to-welfare pathway.</p>
+<h2 id="8-scarcity-risk-and-environmental-constraints">8. Scarcity, risk and environmental constraints</h2>
+<p>The scarcity rent is the opportunity cost of using one unit of an exhaustible deposit now rather than leaving it for an alternative future use. In uncertain energy markets, a no-arbitrage condition for the rent generally includes risk adjustment and expectations rather than a deterministic equality to the safe interest rate. New discoveries can change the stock constraint, and extraction investment may take years. Extraction taxes, sovereign ownership, royalties and environmental regulation also introduce wedges between market price and marginal physical extraction cost.</p>
+<p>In a renewable resource, the ecological regeneration equation is only part of the state system. Harvest effort, pollution, habitat quality, population age structure, migration and climate conditions can alter growth and catchability. Maximizing sustainable biological yield may sacrifice substantial economic value if harvest costs are high at low stocks; maintaining larger stocks can yield greater long-run profits with fewer fishing days. The optimal <em>economically managed</em> stock need not coincide with <span class="math-inline">\(K/2\)</span>. Moreover, fishers can harvest below an aggregate quota while degrading habitats or catching vulnerable species. Economic policy design must therefore state both the stock objective and ecological constraints.</p>
+<p>Cumulative fossil-fuel extraction is not identical to cumulative atmospheric emissions if carbon capture, sequestration or leakage occurs. Environmental modeling needs separate state equations for underground resources and the atmosphere, with mass-balance checks across the two systems.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/common-pool-resources/"><span class="related-tag">RELATED CONCEPT</span><strong>Common-pool resources</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/climate-damage-functions/"><span class="related-tag">RELATED CONCEPT</span><strong>Climate damage functions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2009/"><span class="related-tag">NOBEL YEAR · 2009</span><strong>Economic governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-exhaustible-stocks-and-intertemporal-opportunity-cost" class="toc-level-2">1. Exhaustible stocks and intertemporal opportunity cost</a><a href="#2-numerical-hotelling-experiment" class="toc-level-2">2. Numerical Hotelling experiment</a><a href="#3-renewable-resources-and-biological-constraints" class="toc-level-2">3. Renewable resources and biological constraints</a><a href="#4-shadow-values-and-optimal-control" class="toc-level-2">4. Shadow values and optimal control</a><a href="#5-climate-energy-and-technological-substitution" class="toc-level-2">5. Climate, energy and technological substitution</a><a href="#6-exercises-and-common-errors" class="toc-level-2">6. Exercises and common errors</a><a href="#7-primary-sources-and-limits" class="toc-level-2">7. Primary sources and limits</a><a href="#8-scarcity-risk-and-environmental-constraints" class="toc-level-2">8. Scarcity, risk and environmental constraints</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

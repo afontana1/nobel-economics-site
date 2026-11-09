@@ -1,0 +1,136 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Core question. Markov transitions, stationary distribution and income-level distinction. This page presents a teaching reconstruction, not an empirical…">
+  <title>Inequality transitions | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/gini-coefficient/">Gini coefficient</a><a class="sidebar-related" href="/concepts/rank-rank-mobility/">Rank-rank mobility</a><a class="sidebar-related" href="/concepts/intergenerational-income-mobility/">Intergenerational income mobility</a><a class="sidebar-related" href="/concepts/poverty-gap-index/">Poverty gaps</a><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Inequality transitions</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Inequality transitions: distribution dynamics, mobility matrices and persistence</h1><p class="article-deck">Core question. Markov transitions, stationary distribution and income-level distinction. This page presents a teaching reconstruction, not an empirical…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#a-distribution-changes-through-flows-and-shocks">A distribution changes through flows and shocks</a><a href="#a-two-state-mobility-matrix">A two-state mobility matrix</a><a href="#transition-and-inequality-can-tell-different-stories">Transition and inequality can tell different stories</a><a href="#earnings-trajectories-wealth-and-composition">Earnings trajectories, wealth and composition</a><a href="#estimation-and-counterfactual-pitfalls">Estimation and counterfactual pitfalls</a><a href="#policy-mechanisms-and-ethical-evaluation">Policy mechanisms and ethical evaluation</a><a href="#solved-examples">Solved examples</a><a href="#research-boundaries">Research boundaries</a><a href="#further-applications-and-identification-safeguards">Further applications and identification safeguards</a><a href="#related-concepts-and-study-path">Related concepts and study path</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Core question.</strong> Markov transitions, stationary distribution and income-level distinction. This page presents a teaching reconstruction, not an empirical replication or an independently verified theorem.</p>
+<h2 id="a-distribution-changes-through-flows-and-shocks">A distribution changes through flows and shocks</h2>
+<p>A cross-sectional inequality measure records the dispersion of resources at one date. Inequality <em>dynamics</em> asks how that distribution evolves as people enter, leave, move between income groups, face shocks, or accumulate wealth. A high Gini index can coexist with either high or low individual mobility. Even stable top income shares may conceal complete turnover among the people who occupy the top. Conversely, a stable mobility matrix can coexist with growing gaps between the incomes attached to each rank. It is essential to distinguish time-series trends in inequality from panel measures of transitions by individuals and families.</p>
+<h2 id="a-two-state-mobility-matrix">A two-state mobility matrix</h2>
+<p>Let the current income class be lower L or higher H. A deliberately simple transition process is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ P=\begin{pmatrix}0.8&amp;0.2\\0.3&amp;0.7\end{pmatrix},
+\]</div>
+<p>where the entry in row $i$, column $j$ is <span class="math-inline">\(P(S_{t+1}=j\mid S_t=i)\)</span>. Each row sums to one. If <span class="math-inline">\(q_t\)</span> is the current share in H, next period’s high-class share is <span class="math-inline">\(q_{t+1}=0.2(1-q_t)+0.7q_t=0.2+0.5q_t\)</span>. A stationary share solves <span class="math-inline">\(q=0.2+0.5q\)</span>, hence <span class="math-inline">\(q^*=0.4\)</span> and the lower-class share is <span class="math-inline">\(0.6\)</span>. The convergence coefficient is <span class="math-inline">\(0.5\)</span>, so deviations of <span class="math-inline">\(q_t\)</span> from <span class="math-inline">\(0.4\)</span> halve each period. These are probabilities in an illustrative Markov chain, not estimated national mobility rates.</p>
+<h2 id="transition-and-inequality-can-tell-different-stories">Transition and inequality can tell different stories</h2>
+<p>The matrix above says nothing about the dollar incomes in L and H. Suppose L earns <span class="math-inline">\(20\)</span> and H earns <span class="math-inline">\(40\)</span>. At the stationary class shares the mean is <span class="math-inline">\(0.6(20)+0.4(40)=28\)</span>. If instead the top-class income rises to <span class="math-inline">\(80\)</span> but transition probabilities stay unchanged, the stationary high-class share remains <span class="math-inline">\(0.4\)</span>, yet income dispersion and mean income increase. Conversely, policy could increase upward transition probability while the within-class wage gap widens. A researcher should report at least the transition rates, income levels and the sampling period; one scalar mobility or inequality statistic cannot substitute for the joint distribution.</p>
+<h2 id="earnings-trajectories-wealth-and-composition">Earnings trajectories, wealth and composition</h2>
+<p>Income transitions may reflect age-earnings profiles, health shocks, job changes, retirement, family formation or reclassification at a percentile threshold. Wealth transitions often involve capital gains, inheritance, housing and leverage, not merely current wages. A cross-sectional top share can rise because capital returns at the top increase without any change in transitions between occupations. Changes in tax reporting can create artificial time-series breaks. Researchers should differentiate household income from equivalized disposable income and financial wealth from net worth. Piketty and Saez reconstructed historical top-income shares, not the particular two-state matrix developed here.</p>
+<h2 id="estimation-and-counterfactual-pitfalls">Estimation and counterfactual pitfalls</h2>
+<p>Panel surveys may lose mobile or low-income respondents at different rates; administrative files can omit informal work, nonfilers, and emigrants. Left and right censoring at poverty or top-coding thresholds change observed transitions. A Markov assumption says next state depends on the current state rather than the full history; this may fail when human capital or accumulated debt carries long memory. Structural simulations must separate estimated transitions from hypothetical changes under a tax, transfer or labor-market intervention. A regression of inequality on a policy date without a credible counterfactual does not establish a causal effect. The <a href="/concepts/gini-coefficient/">Gini</a> and <a href="/concepts/rank-rank-mobility/">rank mobility</a> articles are complementary.</p>
+<h2 id="policy-mechanisms-and-ethical-evaluation">Policy mechanisms and ethical evaluation</h2>
+<p>Progressive taxes, education, neighborhood access, employment insurance and antidiscrimination policy can affect both the distribution within a period and transitions across periods. Their effects may arrive at different horizons. A change that lowers inequality through temporary transfers may not change intergenerational mobility, while improved child education may change future rank probabilities without affecting this year’s Gini. Distributional weights and fiscal costs must be specified before selecting a preferred transition matrix. A stable distribution is not necessarily socially optimal; it might reflect durable exclusion, but it can also reflect predictable lifecycle composition. Causal interpretation requires finer data and design.</p>
+<h2 id="solved-examples">Solved examples</h2>
+<p><strong>Exercise 1.</strong> Verify the stationary high-income fraction. <strong>Solution:</strong> <span class="math-inline">\(q=.2+.5q\)</span> gives <span class="math-inline">\(q=.4\)</span>. <strong>Exercise 2.</strong> If <span class="math-inline">\(q_0=.8\)</span>, compute <span class="math-inline">\(q_1\)</span> and <span class="math-inline">\(q_2\)</span>. <strong>Solution:</strong> <span class="math-inline">\(q_1=.6\)</span>, <span class="math-inline">\(q_2=.5\)</span>, converging toward <span class="math-inline">\(.4\)</span>. <strong>Exercise 3.</strong> Does a doubling of high-group income change the transition matrix? <strong>Solution:</strong> not by definition; income levels and transitions are separately specified. <strong>Exercise 4.</strong> Can two economies with the same Gini have different mobility? <strong>Solution:</strong> yes; the Gini depends on a one-period distribution, not individual state transitions over time.</p>
+<h2 id="research-boundaries">Research boundaries</h2>
+<p><a href="https://doi.org/10.1162/00335530360535135" target="_blank" rel="noopener noreferrer">Piketty and Saez (2003)</a> is a foundational source on long-run top-income shares. The constructed Markov model here should not be misattributed to those historical data. Connections to <a href="/years/1998/">1998</a> and <a href="/years/2015/">2015</a> illuminate welfare implications, while <a href="/concepts/intergenerational-income-mobility/">intergenerational mobility</a> treats cross-generation persistence. Full empirical work would integrate repeated income measures with inflation adjustment, composition correction and uncertainty estimates.</p>
+<h2 id="further-applications-and-identification-safeguards">Further applications and identification safeguards</h2>
+<h3 id="extension-stationarity-is-not-equality">Extension: stationarity is not equality</h3>
+<p>The stationary calculation for the two-state process tells us the long-run proportions under unchanged transition probabilities; it does not establish that resources are distributed equally or optimally. The higher state could receive nearly all income while representing only forty percent of people. Conversely, a large number of people might cycle between equally paid occupations without meaningful welfare changes. A distributional analysis should therefore examine movement across levels, persistence of deprivation, long-run poverty and the duration of unemployment. A Markov chain can be enriched with age and education, but this increases the number of states and raises identification challenges for sparse panels. Long-run numerical forecasts are especially fragile when transition behavior changes with policy or economic crises.</p>
+<h3 id="extension-decomposition-and-empirical-design">Extension: decomposition and empirical design</h3>
+<p>An aggregate Gini can change because of within-group dispersion, shifting group sizes, or changing between-group gaps. Similarly, the top-income share may rise because high earners gain more labor income, wealth income increases, tax filing changes, or executive compensation patterns shift. These mechanisms imply different interventions. Researchers should repeat estimates using pre-tax and post-tax incomes, consistent households and individual units, with bootstrap uncertainty where appropriate. Comparing a transition matrix before and after a new benefit does not by itself establish the program’s effect; the business cycle and composition may also have changed. A controlled design or transparent structural model is needed for policy attribution. When showing a long-run forecast, state the assumption that transition probabilities remain fixed and explain why this may be implausible.</p>
+<h2 id="related-concepts-and-study-path">Related concepts and study path</h2>
+<p><a href="/concepts/gini-coefficient/">gini coefficient</a> · <a href="/concepts/rank-rank-mobility/">rank rank mobility</a> · <a href="/concepts/intergenerational-income-mobility/">intergenerational income mobility</a> · <a href="/concepts/poverty-gap-index/">poverty gap index</a> · <a href="/concepts/causal-inference/">causal inference</a></p>
+<p>See also the linked Nobel chapter manuscripts in the source discussion. Read the theoretical assumptions before applying a worked numerical result to policy.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/gini-coefficient/"><span class="related-tag">RELATED CONCEPT</span><strong>Gini coefficient</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/rank-rank-mobility/"><span class="related-tag">RELATED CONCEPT</span><strong>Rank-rank mobility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/intergenerational-income-mobility/"><span class="related-tag">RELATED CONCEPT</span><strong>Intergenerational income mobility</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/poverty-gap-index/"><span class="related-tag">RELATED CONCEPT</span><strong>Poverty gaps</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#a-distribution-changes-through-flows-and-shocks" class="toc-level-2">A distribution changes through flows and shocks</a><a href="#a-two-state-mobility-matrix" class="toc-level-2">A two-state mobility matrix</a><a href="#transition-and-inequality-can-tell-different-stories" class="toc-level-2">Transition and inequality can tell different stories</a><a href="#earnings-trajectories-wealth-and-composition" class="toc-level-2">Earnings trajectories, wealth and composition</a><a href="#estimation-and-counterfactual-pitfalls" class="toc-level-2">Estimation and counterfactual pitfalls</a><a href="#policy-mechanisms-and-ethical-evaluation" class="toc-level-2">Policy mechanisms and ethical evaluation</a><a href="#solved-examples" class="toc-level-2">Solved examples</a><a href="#research-boundaries" class="toc-level-2">Research boundaries</a><a href="#further-applications-and-identification-safeguards" class="toc-level-2">Further applications and identification safeguards</a><a href="#extension-stationarity-is-not-equality" class="toc-level-3">Extension: stationarity is not equality</a><a href="#extension-decomposition-and-empirical-design" class="toc-level-3">Extension: decomposition and empirical design</a><a href="#related-concepts-and-study-path" class="toc-level-2">Related concepts and study path</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,168 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. The mean–variance frontier describes portfolios with the smallest possible return variance for a specified expected return, given a particular set…">
+  <title>Mean–variance frontiers | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/capital-asset-pricing-model/">Capital asset pricing model</a><a class="sidebar-related" href="/concepts/portfolio-choice/">Portfolio choice</a><a class="sidebar-related" href="/concepts/factor-pricing/">Factor pricing</a><a class="sidebar-related" href="/concepts/risk-neutral-pricing/">Risk-neutral valuation</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Mean–variance frontiers</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Mean–variance frontiers: portfolio diversification and constrained efficiency</h1><p class="article-deck">Definition. The mean–variance frontier describes portfolios with the smallest possible return variance for a specified expected return, given a particular set…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-optimization-problem">1. The optimization problem</a><a href="#2-derive-diversification-in-a-two-asset-portfolio">2. Derive diversification in a two-asset portfolio</a><a href="#3-fully-worked-two-asset-example">3. Fully worked two-asset example</a><a href="#4-adding-a-risk-free-asset-and-the-tangency-portfolio">4. Adding a risk-free asset and the tangency portfolio</a><a href="#5-statistical-and-implementation-problems">5. Statistical and implementation problems</a><a href="#6-decomposing-risk-contributions">6. Decomposing risk contributions</a><a href="#7-exercises-and-solutions">7. Exercises and solutions</a><a href="#literature-and-links">Literature and links</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> The mean–variance frontier describes portfolios with the smallest possible return variance for a specified expected return, given a particular set of assets, expected returns, covariance matrix and trading constraints. Its <em>efficient upper branch</em> comprises portfolios for which no available alternative offers equal or higher expected return with lower variance. A mathematical frontier is only as economically meaningful as the estimates and investable opportunity set underlying it.</p>
+<h2 id="1-the-optimization-problem">1. The optimization problem</h2>
+<p>For $n$ risky assets, let $w$ be portfolio weights, <span class="math-inline">\(\mu\)</span> expected simple returns, and <span class="math-inline">\(\Sigma\)</span> their covariance matrix. A fully invested portfolio has <span class="math-inline">\(\mathbf1^\top w=1\)</span>. Its expected return and variance are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[R_p]=w^\top\mu,\qquad \operatorname{Var}(R_p)=w^\top\Sigma w.
+\]</div>
+<p>The target-return frontier solves</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\min_w\;w^\top\Sigma w
+\quad\text{subject to}\quad
+\mathbf1^\top w=1,\;w^\top\mu=\mu_*.
+\]</div>
+<p>Without short-sale constraints or leverage limits, the Lagrangian first-order condition implies <span class="math-inline">\(2\Sigma w=\lambda\mathbf1+\eta\mu\)</span>. For nonsingular <span class="math-inline">\(\Sigma\)</span>, the solution lies in the span of <span class="math-inline">\(\Sigma^{-1}\mathbf1\)</span> and <span class="math-inline">\(\Sigma^{-1}\mu\)</span>. This is why frontier portfolios can be generated from two efficient reference portfolios when the standard regularity conditions hold. With non-negativity limits <span class="math-inline">\(w_i\ge0\)</span>, the KKT conditions replace the unconstrained formula, and the frontier can have kinks.</p>
+<p>The <em>global minimum-variance</em> (GMV) portfolio drops the target mean constraint. For invertible covariance,</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w_{GMV}=\frac{\Sigma^{-1}\mathbf1}{\mathbf1^\top\Sigma^{-1}\mathbf1}.
+\]</div>
+<p>A portfolio on the lower branch of the hyperbola is mean–variance inefficient if there exists another portfolio with the same variance and higher expected return. Variance treats upside and downside deviations symmetrically; for skewed or fat-tailed payoffs, it may be a poor stand-alone description of investor risk.</p>
+<h2 id="2-derive-diversification-in-a-two-asset-portfolio">2. Derive diversification in a two-asset portfolio</h2>
+<p>Take assets $A$ and $B$ with standard deviations <span class="math-inline">\(\sigma_A,\sigma_B\)</span> and correlation <span class="math-inline">\(\rho\)</span>. A weight $w$ in $A$ and <span class="math-inline">\(1-w\)</span> in $B$ gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\sigma_p^2=w^2\sigma_A^2+(1-w)^2\sigma_B^2
++2w(1-w)\rho\sigma_A\sigma_B.
+\]</div>
+<p>Differentiate with respect to $w$, set the result to zero, and solve:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w_A^{GMV}=\frac{\sigma_B^2-\rho\sigma_A\sigma_B}
+{\sigma_A^2+\sigma_B^2-2\rho\sigma_A\sigma_B}.
+\]</div>
+<p>The denominator is the variance of <span class="math-inline">\(R_A-R_B\)</span>; it is positive unless their returns differ by a constant almost surely. Negative correlation improves diversification, but there is no guarantee that correlation remains stable in a crisis. If <span class="math-inline">\(w_A^{GMV}&lt;0\)</span> or <span class="math-inline">\(&gt;1\)</span>, an unrestricted solution involves shorting one asset; a long-only investor must respect the boundary.</p>
+<h2 id="3-fully-worked-two-asset-example">3. Fully worked two-asset example</h2>
+<p>Assume <strong>synthetic</strong> annual statistics: <span class="math-inline">\(E[R_A]=6\%\)</span>, <span class="math-inline">\(E[R_B]=10\%\)</span>, <span class="math-inline">\(\sigma_A=15\%\)</span>, <span class="math-inline">\(\sigma_B=25\%\)</span>, <span class="math-inline">\(\rho=0.20\)</span>. The covariance is <span class="math-inline">\(0.2(0.15)(0.25)=0.0075\)</span>, with variances 0.0225 and 0.0625. The GMV weight in $A$ is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w_A^{GMV}=\frac{0.0625-0.0075}{0.0225+0.0625-0.015}
+=\frac{0.055}{0.070}\simeq0.785714.
+\]</div>
+<p>Thus <span class="math-inline">\(w_B\simeq0.214286\)</span>. Expected return is approximately <span class="math-inline">\(0.785714(0.06)+0.214286(0.10)=6.85714\%\)</span>. Portfolio variance is <span class="math-inline">\(w_A^2(0.0225)+w_B^2(0.0625)+2w_Aw_B(0.0075)\simeq0.0192857\)</span>, so standard deviation is about 13.887%—less than the 15% volatility of asset A. This demonstrates diversification even though the new portfolio holds some of the more volatile asset B.</p>
+<p><strong>Different objective.</strong> An investor requiring expected return 9% faces the equation <span class="math-inline">\(0.06w+0.10(1-w)=0.09\)</span>, giving <span class="math-inline">\(w=0.25\)</span> in A and <span class="math-inline">\(0.75\)</span> in B. Its expected return is higher than the GMV portfolio’s, but its variance is also higher; that alone does not make it inefficient. Compare it with all feasible allocations at the <em>same target expected return</em>.</p>
+<h2 id="4-adding-a-risk-free-asset-and-the-tangency-portfolio">4. Adding a risk-free asset and the tangency portfolio</h2>
+<p>With unrestricted lending/borrowing at risk-free rate <span class="math-inline">\(r_f\)</span> and positive-definite covariance, the risky tangency portfolio (when defined) is proportional to</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+w_T\propto\Sigma^{-1}(\mu-r_f\mathbf1).
+\]</div>
+<p>Its weights are normalized to sum to one, provided the normalizing denominator is nonzero. Each investor can combine the tangency portfolio with the risk-free asset in a fraction that depends on risk tolerance. This is two-fund separation, which under additional equilibrium assumptions supports the <a href="/concepts/capital-asset-pricing-model/">CAPM</a>. The theory does <strong>not</strong> imply that every investor ought to borrow at the same rate or that the tangency allocation can be estimated precisely.</p>
+<p>If borrowing costs exceed lending returns, or short sales and leverage are constrained, there may be no single straight capital-allocation line spanning every investor’s optimum. Nontraded labor income, taxes, downside-risk preferences and background risks modify the efficient set. When mean estimates are noisy, optimizing <span class="math-inline">\(\Sigma^{-1}\mu\)</span> can produce extremely unstable and concentrated weights.</p>
+<h2 id="5-statistical-and-implementation-problems">5. Statistical and implementation problems</h2>
+<p>The main practical challenge is not solving a quadratic program; it is estimating its inputs. Sample means are far noisier than they look over short histories, covariance matrices become ill-conditioned when assets are highly correlated, and optimization magnifies estimation error. A one-percentage-point revision to an expected return can cause a very large change in unconstrained weights. Estimation-window choice, regime shifts, survivorship bias, stale prices and the omission of trading costs can produce a seemingly perfect but infeasible historical frontier.</p>
+<p>A credible empirical study distinguishes <em>ex ante</em> frontier optimization using only information then available from <em>ex post</em> performance computed later. Benchmark portfolios such as equal-weight or minimum-variance can be surprisingly hard to beat out of sample. Robust approaches may shrink estimates, penalize turnover or incorporate explicit constraint uncertainty; these are design choices, not implications of the original Markowitz theorem.</p>
+<h2 id="6-decomposing-risk-contributions">6. Decomposing risk contributions</h2>
+<p>The total variance of a portfolio can also be written as <span class="math-inline">\(\sigma_p^2=\sum_i w_i\operatorname{Cov}(R_i,R_p)\)</span>. Thus the contribution of asset $i$ to variance is <span class="math-inline">\(w_i\operatorname{Cov}(R_i,R_p)\)</span>, not simply its standalone variance times its weight. An asset can look risky by itself but reduce total portfolio risk if its covariance with the rest is low or negative. For an interior unconstrained global minimum-variance portfolio, first-order conditions equalize marginal variance contributions with respect to small reallocations that preserve the budget: otherwise shifting a little weight would reduce variance. With binding long-only or sector constraints, the corresponding KKT inequalities replace equality. This provides an operational diagnostic: inspect both marginal contribution and constraints rather than judging holdings solely by their own historical volatility. But estimated covariances can vary precisely when they matter most, so ex-post risk decomposition is not a stable prospective hedge guarantee.</p>
+<h2 id="7-exercises-and-solutions">7. Exercises and solutions</h2>
+<p><strong>Exercise 1.</strong> If two assets each have standard deviation 20% and correlation -1, what 50–50 portfolio volatility results? <strong>Solution:</strong> Variance is <span class="math-inline">\(0.25(0.04)+0.25(0.04)+2(0.5)(0.5)(-0.04)=0\)</span>. This is perfect cancellation under a fixed -1 correlation and matching variances, not a practical guarantee.</p>
+<p><strong>Exercise 2.</strong> For the synthetic A/B portfolio above, what weight in A gives 8% expected return? <strong>Solution:</strong> Solve <span class="math-inline">\(0.06w+0.10(1-w)=0.08\)</span>, so <span class="math-inline">\(w=0.5\)</span>. Variance is <span class="math-inline">\(0.25(0.0225)+0.25(0.0625)+0.5(0.0075)=0.025\)</span>, standard deviation <span class="math-inline">\(\sqrt{0.025}\simeq15.81\%\)</span>.</p>
+<p><strong>Exercise 3.</strong> Why is the GMV portfolio potentially more stable to expected-return estimation error than the tangency portfolio? <strong>Solution:</strong> GMV weights depend on the covariance matrix but not on the estimated mean vector. Covariance estimation still matters, yet one major source of input error has been excluded by design.</p>
+<h2 id="literature-and-links">Literature and links</h2>
+<ul>
+<li>Markowitz (1952), <a href="https://doi.org/10.1111/j.1540-6261.1952.tb01525.x" target="_blank" rel="noopener noreferrer"><em>Portfolio Selection</em></a>: foundational return-variance tradeoff.</li>
+<li>Sharpe (1964), <a href="https://doi.org/10.1111/j.1540-6261.1964.tb02865.x" target="_blank" rel="noopener noreferrer"><em>Capital Asset Prices</em></a>: equilibrium implications of portfolio separation.</li>
+<li>Merton (1971), <a href="https://doi.org/10.1016/0022-0531(71)90038-X" target="_blank" rel="noopener noreferrer"><em>Optimum Consumption and Portfolio Rules in a Continuous-Time Model</em></a>: dynamic portfolio choice beyond a single period.</li>
+</ul>
+<p>See <a href="/concepts/portfolio-choice/">portfolio choice</a>, <a href="/concepts/capital-asset-pricing-model/">CAPM</a>, <a href="/concepts/factor-pricing/">factor pricing</a>, <a href="/concepts/risk-neutral-pricing/">risk-neutral pricing</a>, and the <a href="/years/2013/">2013 Nobel chapter</a>. All market statistics are <strong>invented classroom parameters</strong>; none represents a historical efficient frontier or verified future investment opportunity.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/capital-asset-pricing-model/"><span class="related-tag">RELATED CONCEPT</span><strong>Capital asset pricing model</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/portfolio-choice/"><span class="related-tag">RELATED CONCEPT</span><strong>Portfolio choice</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/factor-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Factor pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/risk-neutral-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Risk-neutral valuation</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-optimization-problem" class="toc-level-2">1. The optimization problem</a><a href="#2-derive-diversification-in-a-two-asset-portfolio" class="toc-level-2">2. Derive diversification in a two-asset portfolio</a><a href="#3-fully-worked-two-asset-example" class="toc-level-2">3. Fully worked two-asset example</a><a href="#4-adding-a-risk-free-asset-and-the-tangency-portfolio" class="toc-level-2">4. Adding a risk-free asset and the tangency portfolio</a><a href="#5-statistical-and-implementation-problems" class="toc-level-2">5. Statistical and implementation problems</a><a href="#6-decomposing-risk-contributions" class="toc-level-2">6. Decomposing risk contributions</a><a href="#7-exercises-and-solutions" class="toc-level-2">7. Exercises and solutions</a><a href="#literature-and-links" class="toc-level-2">Literature and links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

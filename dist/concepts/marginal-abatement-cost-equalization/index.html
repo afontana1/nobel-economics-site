@@ -1,0 +1,139 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition and scope. Marginal abatement cost (MAC) is the additional real resource cost of reducing one more unit of emissions. For a given total…">
+  <title>Marginal abatement costs | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/carbon-pricing/">Carbon pricing</a><a class="sidebar-related" href="/concepts/negative-externalities/">Negative externalities</a><a class="sidebar-related" href="/concepts/dynamic-carbon-shadow-price/">Dynamic carbon shadow prices</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a><a class="sidebar-related" href="/years/2009/">2009 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Marginal abatement costs</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Marginal abatement costs: least-cost environmental targets</h1><p class="article-deck">Definition and scope. Marginal abatement cost (MAC) is the additional real resource cost of reducing one more unit of emissions. For a given total…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-constrained-derivation">1. Constrained derivation</a><a href="#2-fully-worked-two-firm-allocation">2. Fully worked two-firm allocation</a><a href="#3-from-cost-effectiveness-to-optimal-abatement">3. From cost effectiveness to optimal abatement</a><a href="#4-prices-quantities-and-uncertainty">4. Prices, quantities and uncertainty</a><a href="#5-environmental-heterogeneity-and-justice">5. Environmental heterogeneity and justice</a><a href="#6-exercises-with-solutions">6. Exercises with solutions</a><a href="#7-source-attribution-and-limits">7. Source attribution and limits</a><a href="#8-shadow-price-proof-with-capacity-limits-and-taxes">8. Shadow-price proof with capacity limits and taxes</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition and scope.</strong> Marginal abatement cost (MAC) is the additional real resource cost of reducing one more unit of emissions. For a <em>given</em> total emissions-reduction target, least-cost allocation requires equal MAC across active polluters when costs are convex, there are no binding firm-specific constraints, and each unit of the pollutant has the same environmental effect. This is a cost-effectiveness result—not an argument for choosing any particular stringency. See <a href="/concepts/carbon-pricing/">carbon pricing</a>, <a href="/concepts/negative-externalities/">negative externalities</a>, and the <a href="/years/2018/">2018 chapter</a>.</p>
+<h2 id="1-constrained-derivation">1. Constrained derivation</h2>
+<p>Let firm $i$ abate <span class="math-inline">\(a_i\geq0\)</span> tons at cost <span class="math-inline">\(C_i(a_i)\)</span>, with <span class="math-inline">\(C_i&#x27;&#x27;&gt;0\)</span>. Given required aggregate reductions $A$, solve</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\min_{a_i\ge0}\sum_i C_i(a_i)\quad\text{subject to}\quad\sum_i a_i\ge A.
+\]</div>
+<p>Write the Lagrangian <span class="math-inline">\(\mathcal L=\sum_i C_i(a_i)+\lambda(A-\sum_i a_i)\)</span>. An interior optimum satisfies <span class="math-inline">\(C_i&#x27;(a_i)=\lambda\)</span> for every firm and <span class="math-inline">\(\sum_i a_i=A\)</span>. If one firm has MAC 30 and another 10, moving a small reduction from the first to the second lowers aggregate cost while holding emissions constant. This argument fails at corner solutions, where a low-capacity abater may face a hard limit, and under heterogeneous location-specific damage, when one ton’s environmental benefit is not equivalent across sources.</p>
+<h2 id="2-fully-worked-two-firm-allocation">2. Fully worked two-firm allocation</h2>
+<p>In an invented example, let <span class="math-inline">\(C_1(a_1)=a_1^2\)</span> and <span class="math-inline">\(C_2(a_2)=2a_2^2\)</span> (currency units) and require <span class="math-inline">\(A=12\)</span> tons. The marginal costs are <span class="math-inline">\(2a_1\)</span> and <span class="math-inline">\(4a_2\)</span>. Therefore <span class="math-inline">\(2a_1=4a_2\)</span> and <span class="math-inline">\(a_1+a_2=12\)</span>, giving <span class="math-inline">\(a_1=8\)</span>, <span class="math-inline">\(a_2=4\)</span>, and <span class="math-inline">\(\lambda=16\)</span> per ton. Total cost equals <span class="math-inline">\(8^2+2(4^2)=96\)</span>.</p>
+<p>An equal-split requirement (<span class="math-inline">\(a_1=a_2=6\)</span>) costs <span class="math-inline">\(36+72=108\)</span>, so allowing inexpensive cross-firm substitution saves 12. A carbon emissions price of 16 makes each firm privately choose precisely those reductions if firms minimize real abatement costs plus payments for remaining emissions and can freely adjust. A tradable cap requiring 12 aggregate reductions can replicate this allocation in the idealized competitive setting. The quantity 12 is imposed by the regulator; cost equalization does not establish that 12 is socially optimal.</p>
+<h2 id="3-from-cost-effectiveness-to-optimal-abatement">3. From cost effectiveness to optimal abatement</h2>
+<p>The socially preferred total reduction must equate the marginal <em>benefit of abatement</em> with the marginal cost of achieving it. If damage avoided from aggregate abatement $A$ has benefit <span class="math-inline">\(B(A)\)</span>, the policymaker chooses <span class="math-inline">\(\max_A B(A)-C^*(A)\)</span>, where <span class="math-inline">\(C^*\)</span> is the minimum cost at each target. The envelope theorem gives <span class="math-inline">\(dC^*/dA=\lambda(A)\)</span>, so at an interior optimum <span class="math-inline">\(B&#x27;(A^*)=\lambda(A^*)\)</span>. The environmental benefit schedule may be highly uncertain, especially if it depends on climate thresholds or ecosystem services that are not traded.</p>
+<p>For the same two firms, an arbitrary constant marginal benefit <span class="math-inline">\(B&#x27;(A)=20\)</span> would imply <span class="math-inline">\(a_1=10\)</span> and <span class="math-inline">\(a_2=5\)</span> for <span class="math-inline">\(A^*=15\)</span>, provided there are no bounds. The resulting total cost is <span class="math-inline">\(100+50=150\)</span>, while the benefit is <span class="math-inline">\(20\times15=300\)</span>. Neither the optimal target nor the benefit numbers is an empirical claim: the purpose is to separate <strong>where</strong> abatement occurs from <strong>how much</strong> society should demand.</p>
+<h2 id="4-prices-quantities-and-uncertainty">4. Prices, quantities and uncertainty</h2>
+<p>Suppose actual costs differ from expected costs. A tax fixes an incentive price but lets emissions reductions vary; a cap fixes a quantity but lets the allowance price vary. <a href="https://doi.org/10.2307/2296698" target="_blank" rel="noopener noreferrer">Weitzman (1974)</a> established a framework comparing expected welfare losses using the relative slopes of marginal damages and abatement costs under uncertainty. It is incorrect to say taxes always dominate or that a cap always wins. A steep marginal-damage curve, especially near a safety threshold, can make quantity assurance valuable; steep marginal abatement costs and relatively flat marginal damages can favor a price instrument in a local approximation. Banking, price floors, collars, and dynamic adjustments complicate this benchmark.</p>
+<p>Market power in permit trading can prevent price-taking equalization. Transaction costs may keep high-cost firms from purchasing permits even when it would be mutually beneficial, and large installations can strategically withhold permits. Uncertain measurement can invalidate the simple first-order conditions: claimed reductions from an offset must be additional, persistent and not double-counted. A marginal private <em>compliance cost</em> is not necessarily the economy’s real resource cost if a policy relies on subsidies, rebates or transfers.</p>
+<h2 id="5-environmental-heterogeneity-and-justice">5. Environmental heterogeneity and justice</h2>
+<p>A pollutant that damages neighboring communities should often be weighted by local exposure or toxicity. A spatially explicit planner may solve <span class="math-inline">\(\min\sum C_i(a_i)\)</span> subject to a damage-weighted exposure reduction <span class="math-inline">\(\sum_i w_i a_i\ge X\)</span>. Then interior conditions become <span class="math-inline">\(C_i&#x27;(a_i)/w_i=\lambda\)</span>: <em>cost per unit of environmental benefit</em> is equalized, not cost per physical ton. The extra weights require scientific estimation and may themselves be uncertain. The environmental-justice implications cannot be read from total dollar efficiency alone; distributional safeguards or localized standards may be needed.</p>
+<p>Reported abatement costs also depend on baseline definitions, discounting, learning curves and whether indirect energy-market changes are included. A firm installing clean machinery may lower future costs through learning, making its short-run MAC higher than its long-run dynamic incremental cost. If a carbon-tax program returns revenue to emission-intensive producers conditional on output, a production subsidy may blunt output changes even while emissions intensity falls. These mechanisms require structural policy design, not just a common price.</p>
+<h2 id="6-exercises-with-solutions">6. Exercises with solutions</h2>
+<p><strong>A.</strong> The same firms must reduce <span class="math-inline">\(A=9\)</span> tons. <strong>Solution:</strong> <span class="math-inline">\(a_1=6,a_2=3\)</span>, <span class="math-inline">\(\lambda=12\)</span>, cost <span class="math-inline">\(36+18=54\)</span>. A 50–50 allocation would cost <span class="math-inline">\(4.5^2+2(4.5^2)=60.75\)</span>.</p>
+<p><strong>B.</strong> Firm 2 cannot abate more than two tons but <span class="math-inline">\(A=12\)</span>. <strong>Solution:</strong> impose <span class="math-inline">\(a_2=2,a_1=10\)</span>, total cost <span class="math-inline">\(100+8=108\)</span>. Equal MAC is not satisfied because the capacity constraint binds; claiming the allocation inefficient merely because MACs differ would ignore feasibility.</p>
+<p><strong>C.</strong> Local exposure weights are <span class="math-inline">\(w_1=2,w_2=1\)</span>. <strong>Solution:</strong> for equal exposure-adjusted benefits, compare <span class="math-inline">\(C_1&#x27;/2\)</span> with <span class="math-inline">\(C_2&#x27;/1\)</span>. Equality of unweighted MAC is not the least-cost condition for this modified problem.</p>
+<h2 id="7-source-attribution-and-limits">7. Source attribution and limits</h2>
+<p><a href="https://doi.org/10.2307/2296698" target="_blank" rel="noopener noreferrer">Weitzman (1974)</a> provides the canonical uncertain-cost instrument analysis. <a href="https://doi.org/10.1073/pnas.1609244114" target="_blank" rel="noopener noreferrer">Nordhaus (2017)</a> places carbon policy in a dynamic economy–climate system. This article’s linear/quadratic abatement schedules are invented pedagogy, not published cost curves. The derivation proves a conditional cost-minimization theorem, not the empirical superiority of a policy in any jurisdiction. See <a href="/concepts/dynamic-carbon-shadow-price/">dynamic carbon shadow price</a> for the time dimension and <a href="/concepts/carbon-pricing/">carbon pricing</a> for real-world instrument choices.</p>
+<h2 id="8-shadow-price-proof-with-capacity-limits-and-taxes">8. Shadow-price proof with capacity limits and taxes</h2>
+<p>When there are firm capacities <span class="math-inline">\(0\le a_i\le\bar a_i\)</span>, a constrained optimizer uses the Kuhn–Tucker conditions. Interior firms equalize <span class="math-inline">\(C_i&#x27;(a_i)=\lambda\)</span>; a firm at maximum feasible abatement can have <span class="math-inline">\(C_i&#x27;(\bar a_i)&lt;\lambda\)</span>, because it would profitably abate more if allowed. A firm kept at zero may have <span class="math-inline">\(C_i&#x27;(0)&gt;\lambda\)</span>, since even the first ton costs more than the common shadow value. The appropriate statement is therefore equality <strong>among unconstrained marginal abaters</strong> and inequality at binding boundaries, not universal equality in every actual market.</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+C_i&#x27;(a_i)-\lambda-\nu_i^{L}+\nu_i^{U}=0,
+\quad\nu_i^{L}a_i=0,\quad\nu_i^{U}(\bar a_i-a_i)=0.
+\]</div>
+<p>If a regulator subsidizes abatement rather than taxing emissions, the same first-order incentive can arise at a chosen payment rate, but total fiscal cost and strategic baseline manipulation differ. It matters whether the subsidy rewards <em>verified incremental reductions</em> or merely low emissions conditional on a self-reported baseline. Additionality, leakage and permanence are not algebraic details; they determine whether the credited unit achieves the environmental target. A program can equalize reported marginal compliance costs while failing to equalize genuine real-resource costs.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/carbon-pricing/"><span class="related-tag">RELATED CONCEPT</span><strong>Carbon pricing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/negative-externalities/"><span class="related-tag">RELATED CONCEPT</span><strong>Negative externalities</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/dynamic-carbon-shadow-price/"><span class="related-tag">RELATED CONCEPT</span><strong>Dynamic carbon shadow prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2009/"><span class="related-tag">NOBEL YEAR · 2009</span><strong>Economic governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-constrained-derivation" class="toc-level-2">1. Constrained derivation</a><a href="#2-fully-worked-two-firm-allocation" class="toc-level-2">2. Fully worked two-firm allocation</a><a href="#3-from-cost-effectiveness-to-optimal-abatement" class="toc-level-2">3. From cost effectiveness to optimal abatement</a><a href="#4-prices-quantities-and-uncertainty" class="toc-level-2">4. Prices, quantities and uncertainty</a><a href="#5-environmental-heterogeneity-and-justice" class="toc-level-2">5. Environmental heterogeneity and justice</a><a href="#6-exercises-with-solutions" class="toc-level-2">6. Exercises with solutions</a><a href="#7-source-attribution-and-limits" class="toc-level-2">7. Source attribution and limits</a><a href="#8-shadow-price-proof-with-capacity-limits-and-taxes" class="toc-level-2">8. Shadow-price proof with capacity limits and taxes</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

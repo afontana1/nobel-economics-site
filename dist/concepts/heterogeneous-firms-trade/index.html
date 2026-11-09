@@ -1,0 +1,147 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. Firms within the same sector differ in productivity, so entry into foreign markets is selective: some export, some only sell domestically, and the…">
+  <title>Heterogeneous-firms trade | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/iceberg-trade-costs/">Iceberg trade costs</a><a class="sidebar-related" href="/concepts/intra-industry-trade/">Intra-industry trade</a><a class="sidebar-related" href="/concepts/comparative-advantage/">Comparative advantage</a><a class="sidebar-related" href="/concepts/knowledge-spillovers/">Knowledge spillovers</a><a class="sidebar-related" href="/concepts/market-access/">Market access</a><a class="sidebar-related" href="/years/2008/">2008 Nobel chapter</a><a class="sidebar-related" href="/years/2025/">2025 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Heterogeneous-firms trade</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Heterogeneous-firms trade: selection, cutoffs and reallocation</h1><p class="article-deck">Definition. Firms within the same sector differ in productivity, so entry into foreign markets is selective: some export, some only sell domestically, and the…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-a-minimal-heterogeneous-producer-setup">1. A minimal heterogeneous-producer setup</a><a href="#2-an-export-threshold-derived-from-profits">2. An export threshold derived from profits</a><a href="#3-worked-selection-case">3. Worked selection case</a><a href="#4-aggregate-productivity-and-reallocation">4. Aggregate productivity and reallocation</a><a href="#5-general-equilibrium-and-causal-cautions">5. General-equilibrium and causal cautions</a><a href="#6-exercises-with-solutions">6. Exercises with solutions</a><a href="#7-primary-research-and-limitations">7. Primary research and limitations</a><a href="#8-additional-derivation-separating-productivity-from-market-size">8. Additional derivation: separating productivity from market size</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Firms within the same sector differ in productivity, so entry into foreign markets is selective: some export, some only sell domestically, and the least productive may exit. A fall in trade barriers can reallocate sales toward more productive producers and change average industry productivity even when no individual plant improves its technology. This mechanism should be distinguished from mechanical productivity gains caused by making exports easier. See <a href="/concepts/iceberg-trade-costs/">iceberg trade costs</a>, <a href="/concepts/intra-industry-trade/">intra-industry trade</a> and the <a href="/years/2008/">2008 chapter</a>.</p>
+<h2 id="1-a-minimal-heterogeneous-producer-setup">1. A minimal heterogeneous-producer setup</h2>
+<p>Let a firm with productivity <span class="math-inline">\(\varphi\)</span> need <span class="math-inline">\(1/\varphi\)</span> units of variable labor per unit of output, pay wage $w$, and face fixed production cost <span class="math-inline">\(f_D\)</span>. Under CES demand of elasticity <span class="math-inline">\(\sigma&gt;1\)</span> and monopolistic competition, the familiar constant markup is <span class="math-inline">\(\mu=\sigma/(\sigma-1)\)</span>. Domestic price follows</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+p_D(\varphi)=\frac{\sigma}{\sigma-1}\frac{w}{\varphi}.
+\]</div>
+<p>Within a fixed destination expenditure and price index, demand-generated revenue satisfies <span class="math-inline">\(r_D(\varphi)\propto\varphi^{\sigma-1}\)</span>. Constant markup implies variable profit <span class="math-inline">\(r_D/\sigma\)</span> and operating profit <span class="math-inline">\(\pi_D=r_D/\sigma-wf_D\)</span>. A firm exits if the discounted expectation of continuing is below its relevant cost of operating. The entry decision is not free simply because an exporter has positive operating profit; a Melitz-type equilibrium also specifies sunk entry costs, uncertainty about productivity draws, free-entry conditions, and continuing firm exit.</p>
+<h2 id="2-an-export-threshold-derived-from-profits">2. An export threshold derived from profits</h2>
+<p>Suppose serving foreign buyers requires iceberg factor <span class="math-inline">\(\tau\)</span> and fixed export labor <span class="math-inline">\(f_X\)</span>. With foreign demand held fixed, export revenue is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+r_X(\varphi)=B(\tau w/\varphi)^{1-\sigma},\qquad \pi_X(\varphi)=\frac{r_X(\varphi)}{\sigma}-wf_X.
+\]</div>
+<p>Here <span class="math-inline">\(B&gt;0\)</span> absorbs markup, destination income and the destination price index. Exporting requires <span class="math-inline">\(r_X(\varphi)\geq\sigma wf_X\)</span>. Solving for the threshold gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\varphi_X^{\sigma-1}=\frac{\sigma wf_X(\tau w)^{\sigma-1}}{B}.
+\]</div>
+<p>Therefore a lower variable trade cost tends to reduce the productivity threshold, <em>conditional on</em> <span class="math-inline">\(B,w,f_X\)</span> staying fixed. In general equilibrium, $B$ and wages are endogenous; the full comparative static can differ. The no-export corner and the export threshold are central distinctions between this model and representative-firm theories of international trade.</p>
+<h2 id="3-worked-selection-case">3. Worked selection case</h2>
+<p>Construct an industry with <span class="math-inline">\(\sigma=4\)</span>, an illustrative export revenue <span class="math-inline">\(r_X(1)=40\)</span> for a productivity-one firm, export fixed cost <span class="math-inline">\(wf_X=12\)</span>, and constant destination demand factors. A firm with <span class="math-inline">\(\varphi=1.5\)</span> earns <span class="math-inline">\(r_X(1.5)=40(1.5)^3=135\)</span>. Profits are</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\pi_X(1)=40/4-12=-2,\qquad\pi_X(1.5)=135/4-12=21.75.
+\]</div>
+<p>Thus only the high-productivity firm exports at these values. The break-even threshold is <span class="math-inline">\(\varphi_X=(48/40)^{1/3}\approx1.0627\)</span>. This is an export profitability comparison, not an equilibrium number of firms or a prediction about actual countries. A firm can also lose money domestically, and we have omitted an endogenous wage, entry mass and aggregate demand.</p>
+<p>What happens if <span class="math-inline">\(\tau\)</span> falls by 10%? Holding destination expenditure and the index fixed, revenue is multiplied by <span class="math-inline">\(0.9^{-3}=1.37174\)</span>. The former low-productivity nonexporter now receives <span class="math-inline">\(54.87\)</span> in revenue and earns <span class="math-inline">\(54.87/4-12\approx1.72\)</span> export operating profit; it enters the foreign market. More firms exporting can coexist with domestic exit if foreign competition lowers domestic market shares.</p>
+<h2 id="4-aggregate-productivity-and-reallocation">4. Aggregate productivity and reallocation</h2>
+<p>Suppose two plants have physical productivity levels 1 and 2, output shares 80% and 20%, respectively. Their output-share-weighted average is <span class="math-inline">\(1.2\)</span>. If the high-productivity plant gains share until the weights are 40% and 60%, the same weighted average becomes <span class="math-inline">\(1.6\)</span>. No plant changed its technology. Reallocation is not necessarily measured accurately by a simple output-weighted productivity index: prices and product quality can differ, and revenue productivity conflates markups with efficiency.</p>
+<p>An empirical decomposition must state the measurement concept and treatment of entry/exit. A rise in aggregate value added per worker may reflect capital deepening or shifts in sector composition rather than the selection channel alone. Lost firms have workers, inventories and debt that cannot instantaneously relocate. Transitional welfare is therefore not summarized by the new steady-state productivity average.</p>
+<h2 id="5-general-equilibrium-and-causal-cautions">5. General-equilibrium and causal cautions</h2>
+<p>A Melitz-style equilibrium typically generates gains from access to foreign varieties, changes in producer selection, and changes in aggregate price indexes. But one cannot read the size of aggregate gains directly from the export cutoff, because wage responses, resource costs of entry and consumer substitution matter. An environmental-intensive exporter may increase measured labor productivity while imposing unpriced local pollution costs. Exporters can appear more productive <em>before</em> exporting because of self-selection; an exporter wage premium does not prove exporting causally raised wages.</p>
+<p>Evidence needs pre-entry firm productivity, export costs that vary independently of unobserved demand, matched employment records, and an explicit accounting of firm survival. A policy can improve real consumption while creating concentrated local losses, so identifying gains from trade differs from designing compensation mechanisms. See <a href="/concepts/comparative-advantage/">comparative advantage</a>, <a href="/concepts/knowledge-spillovers/">knowledge spillovers</a>, and <a href="/concepts/market-access/">market access</a>.</p>
+<h2 id="6-exercises-with-solutions">6. Exercises with solutions</h2>
+<p><strong>A.</strong> Keep <span class="math-inline">\(\sigma=4\)</span> but raise <span class="math-inline">\(wf_X\)</span> from 12 to 16. <strong>Solution:</strong> required revenue rises from 48 to 64; the threshold becomes <span class="math-inline">\((64/40)^{1/3}\approx1.1696\)</span>. High-productivity firms still export, while some marginal exporters exit. This is partial equilibrium.</p>
+<p><strong>B.</strong> A producer with <span class="math-inline">\(r_X=80\)</span>, <span class="math-inline">\(\sigma=5\)</span> and export fixed cost 18 considers exporting. <strong>Solution:</strong> its operating surplus is <span class="math-inline">\(80/5-18=-2\)</span>; positive revenue does not suffice to make exporting profitable.</p>
+<p><strong>C.</strong> A dataset shows exporters are 30% larger. Does it identify productivity learning from exporting? <strong>Solution:</strong> no; larger, more productive firms may have selected into export markets. A design identifying learning must separate pre-export differences from subsequent causal changes and allow for survival bias.</p>
+<p><strong>D.</strong> A government grants every exporter a subsidy equal to fixed export cost. Will welfare certainly rise? <strong>Solution:</strong> no. It changes entry incentives and tax financing, potentially subsidizing low-value entry; welfare requires domestic market power, the terms of trade, learning externalities and fiscal costs.</p>
+<h2 id="7-primary-research-and-limitations">7. Primary research and limitations</h2>
+<p><a href="https://doi.org/10.1111/1468-0262.00467" target="_blank" rel="noopener noreferrer">Melitz (2003), <em>Econometrica</em></a> develops the canonical heterogeneous-firm trade model with entry and exit. <a href="https://doi.org/10.1086/653690" target="_blank" rel="noopener noreferrer">Atkeson and Burstein (2010)</a> show that micro firm adjustments need not determine aggregate innovation/welfare responses. <a href="https://www.jstor.org/stable/1805774" target="_blank" rel="noopener noreferrer">Krugman (1980)</a> is the benchmark representative-variety antecedent. These sourced records establish the research lineage, not original-model replication. See <a href="/concepts/economic-geography/">economic geography</a> and <a href="/years/2008/">the 2008 prize chapter</a>. <strong>Status:</strong> synthetic calculations checked; published quantitative results and full equilibrium proofs have not been independently reproduced.</p>
+<h2 id="8-additional-derivation-separating-productivity-from-market-size">8. Additional derivation: separating productivity from market size</h2>
+<p>Holding fixed cost <span class="math-inline">\(wf_X\)</span>, substitution elasticity <span class="math-inline">\(\sigma\)</span>, and factory production cost, <span class="math-inline">\(r_X(\varphi)\)</span> rises with both destination expenditure and productivity. A larger destination may lower the exporting cutoff <em>without</em> improving any manufacturer’s physical technology. If a policymaker then interprets the new exporters as “more efficient” because their sales have risen, the conclusion confuses selection with scale. Conversely, a productivity improvement can increase exports even if border friction is unchanged. To distinguish these cases empirically one needs either measured physical output and inputs or defensible instruments for the independent determinants of destination demand and technical efficiency.</p>
+<p>The simple revenue scaling in the worked example is conditional on the common CES price index and the markup. With heterogeneous markups or variable demand elasticity, the expression <span class="math-inline">\(r_X\propto\varphi^{\sigma-1}\)</span> need not hold. Likewise, plant-level revenue productivity can rise when a firm increases its price even if physical productivity falls. The case for technology diffusion should therefore rest on outcomes such as production quantity per input and credible mechanisms—training, process changes, supply-chain learning—rather than selection-adjusted exporter revenue alone. In a welfare calculation, fixed exporting resources and consumer gains from variety must be accounted for simultaneously.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/iceberg-trade-costs/"><span class="related-tag">RELATED CONCEPT</span><strong>Iceberg trade costs</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/intra-industry-trade/"><span class="related-tag">RELATED CONCEPT</span><strong>Intra-industry trade</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/comparative-advantage/"><span class="related-tag">RELATED CONCEPT</span><strong>Comparative advantage</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/knowledge-spillovers/"><span class="related-tag">RELATED CONCEPT</span><strong>Knowledge spillovers</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2008/"><span class="related-tag">NOBEL YEAR · 2008</span><strong>Trade patterns and location of economic activity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2025/"><span class="related-tag">NOBEL YEAR · 2025</span><strong>Innovation-driven economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-a-minimal-heterogeneous-producer-setup" class="toc-level-2">1. A minimal heterogeneous-producer setup</a><a href="#2-an-export-threshold-derived-from-profits" class="toc-level-2">2. An export threshold derived from profits</a><a href="#3-worked-selection-case" class="toc-level-2">3. Worked selection case</a><a href="#4-aggregate-productivity-and-reallocation" class="toc-level-2">4. Aggregate productivity and reallocation</a><a href="#5-general-equilibrium-and-causal-cautions" class="toc-level-2">5. General-equilibrium and causal cautions</a><a href="#6-exercises-with-solutions" class="toc-level-2">6. Exercises with solutions</a><a href="#7-primary-research-and-limitations" class="toc-level-2">7. Primary research and limitations</a><a href="#8-additional-derivation-separating-productivity-from-market-size" class="toc-level-2">8. Additional derivation: separating productivity from market size</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

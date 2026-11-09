@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition and distinction. Carbon emissions are a flow while atmospheric carbon concentration is a stock. The warming consequence of emitting an additional…">
+  <title>Carbon stock dynamics | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/social-cost-of-carbon/">Social cost of carbon</a><a class="sidebar-related" href="/concepts/integrated-assessment-models/">Integrated assessment models</a><a class="sidebar-related" href="/concepts/dynamic-carbon-shadow-price/">Dynamic carbon shadow prices</a><a class="sidebar-related" href="/years/2018/">2018 Nobel chapter</a><a class="sidebar-related" href="/years/2009/">2009 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Carbon stock dynamics</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Carbon stock dynamics: accumulation, residence and impulse responses</h1><p class="article-deck">Definition and distinction. Carbon emissions are a flow while atmospheric carbon concentration is a stock. The warming consequence of emitting an additional…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-stock-accounting-with-clear-units">1. Stock accounting with clear units</a><a href="#2-two-period-numerical-case">2. Two-period numerical case</a><a href="#3-multi-reservoir-extension">3. Multi-reservoir extension</a><a href="#4-carbon-budgets-and-net-zero-interpretation">4. Carbon budgets and net-zero interpretation</a><a href="#5-measurement-identification-and-uncertainty">5. Measurement, identification and uncertainty</a><a href="#6-exercises-and-failure-cases">6. Exercises and failure cases</a><a href="#7-research-references-and-status">7. Research references and status</a><a href="#8-a-simple-inverse-problem-and-identification-warning">8. A simple inverse problem and identification warning</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition and distinction.</strong> Carbon emissions are a <em>flow</em> while atmospheric carbon concentration is a <em>stock</em>. The warming consequence of emitting an additional ton depends on the carbon cycle, baseline accumulation, ocean and land uptake, and the ensuing radiative forcing. A one-box decay model provides useful mathematics but must not be confused with an empirically complete description of the climate system. See <a href="/concepts/social-cost-of-carbon/">social cost of carbon</a>, <a href="/concepts/integrated-assessment-models/">integrated assessment models</a>, and the <a href="/years/2018/">2018 Nobel chapter</a>.</p>
+<h2 id="1-stock-accounting-with-clear-units">1. Stock accounting with clear units</h2>
+<p>Let <span class="math-inline">\(M_t\)</span> be atmospheric carbon above a fixed preindustrial reference, measured in billion tonnes of <strong>carbon</strong> (GtC), and <span class="math-inline">\(E_t\)</span> the flow entering the atmospheric box in GtC per year. The simplest discrete equation is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+M_{t+1}=\rho M_t+E_t,\qquad 0\leq\rho\leq1.
+\]</div>
+<p>The coefficient <span class="math-inline">\(\rho\)</span> represents the fraction left in this modeled box between dates. This is <strong>not</strong> a universal yearly survival fraction for every CO2 molecule; natural carbon exchanges involve multiple reservoirs and feedbacks. If reported emissions are in tonnes of CO2 instead, divide by <span class="math-inline">\(44/12\)</span> to convert to tonnes of carbon before inserting them into a carbon-stock equation measured in carbon units. If a model includes a permanent or very long-lived atmospheric fraction, a single constant geometric decay term can misstate the long tail.</p>
+<p>Iterating gives <span class="math-inline">\(M_t=\rho^t M_0+\sum_{j=0}^{t-1}\rho^{t-1-j}E_j\)</span>. Each past emissions flow is weighted by its survival factor. This algebra clarifies why a decline in <em>annual</em> emissions can still be accompanied by a rising atmospheric concentration: the current addition may exceed removal. Under constant annual emissions <span class="math-inline">\(\bar E\)</span>, the special one-box steady state would be <span class="math-inline">\(\bar M=\bar E/(1-\rho)\)</span> for <span class="math-inline">\(\rho&lt;1\)</span>; the arithmetic is a mathematical property of the simplification, not an observation that real atmospheric CO2 must rapidly return to a fixed steady state.</p>
+<h2 id="2-two-period-numerical-case">2. Two-period numerical case</h2>
+<p>In an invented toy economy, let <span class="math-inline">\(M_0=100\)</span> GtC (a normalized excess stock), <span class="math-inline">\(\rho=0.8\)</span>, <span class="math-inline">\(E_0=30\)</span> GtC and <span class="math-inline">\(E_1=10\)</span> GtC. Then <span class="math-inline">\(M_1=0.8(100)+30=110\)</span> and <span class="math-inline">\(M_2=0.8(110)+10=98\)</span>. Thus emissions in the second year are positive even while the stock falls because modeled absorption of the existing stock exceeds the new addition. For a one-GtC pulse in <span class="math-inline">\(E_0\)</span> with all later flows unchanged, the change is <span class="math-inline">\(\Delta M_1=1\)</span> and <span class="math-inline">\(\Delta M_2=0.8\)</span> GtC. This impulse-response logic is the first input to an SCC calculation, not a direct estimate of future monetary damage.</p>
+<p>A stock may also interact with climate forcing through a logarithmic relationship such as <span class="math-inline">\(F_t=\kappa\log(C_t/C_0)\)</span>, with forcing in watts per square meter and concentrations in the same units in numerator and denominator. Because forcing is not temperature, and temperature is not damages, several transformations remain between the carbon stock and measured economic outcomes. Moving directly from one ton of emissions to a fixed dollar loss without these links hides crucial assumptions.</p>
+<h2 id="3-multi-reservoir-extension">3. Multi-reservoir extension</h2>
+<p>A more realistic small model uses a vector of stocks <span class="math-inline">\(\mathbf M_t\)</span> for atmosphere, upper ocean and deeper reservoirs. Its discrete form is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\mathbf M_{t+1}=A\mathbf M_t+\mathbf b E_t,
+\]</div>
+<p>where $A$ captures exchanges and <span class="math-inline">\(\mathbf b\)</span> the fraction of emissions entering each box. The eigenvalues of $A$ determine short- and long-lived modes. The full impulse response after $h$ periods is <span class="math-inline">\(A^{h-1}\mathbf b\)</span>, subject to the timing convention. Conservation of carbon across reservoirs demands careful accounting of transfers: a transfer from atmosphere to ocean is not a disappearance from the Earth system, though some stores can become effectively sequestered for policy horizons.</p>
+<p>A time-varying linear model may still be inaccurate under ocean saturation, ecosystem change and altered natural sinks. Fossil carbon and land-use carbon can have distinct reporting uncertainty. Earth-system models include nonlinear feedbacks; one linear impulse-response matrix is not a calibrated prediction over all warming levels.</p>
+<h2 id="4-carbon-budgets-and-net-zero-interpretation">4. Carbon budgets and net-zero interpretation</h2>
+<p>In stylized cumulative-emissions analyses, temperature may be approximated as proportional to cumulative CO2 emissions across specified ranges, while non-CO2 forcing, aerosol changes, carbon-cycle response, and post-zero-emissions temperature dynamics complicate the relation. Net-zero <strong>CO2 emissions</strong> means that anthropogenic CO2 additions are balanced by anthropogenic removals under an explicitly defined accounting boundary; it does not instantaneously return temperatures or atmospheric concentrations to a preindustrial level. Different gases require different stabilization paths and CO2-equivalence conventions.</p>
+<p>Carbon budgets should state an initial temperature benchmark, probability threshold, non-CO2 scenario, time period and treatment of negative emissions. A claim that a remaining budget is an exact physical constant ignores climate sensitivity, natural variability and uncertain sink responses. Leakage and double counting matter when corporate or national carbon accounting includes land-based sinks, traded offsets, or reforestation whose storage may be reversed by fire or future land clearing.</p>
+<h2 id="5-measurement-identification-and-uncertainty">5. Measurement, identification and uncertainty</h2>
+<p>Atmospheric CO2 concentration measurements constrain the realized stock path, but allocation among natural fluxes and anthropogenic sinks requires independent observations and models. Emissions inventories are built from activity data, fuel carbon content, land-use estimates and other data sources; measurement errors can be correlated across sectors. A carbon stock model fitted to a short window may reproduce recent concentrations while producing an erroneous century-scale pulse response.</p>
+<p>A credible calibration documents units, mass balance, horizon, parameters and sensitivity ranges. It should distinguish atmospheric fractions from residence times and from mean adjustment lifetimes. An observed yearly uptake rate cannot necessarily be extrapolated unchanged for hundreds of years. Comparing alternative climate models requires aligning the same emissions pulse and baseline scenario; otherwise the difference may be due to scenario rather than carbon-cycle dynamics.</p>
+<h2 id="6-exercises-and-failure-cases">6. Exercises and failure cases</h2>
+<p><strong>A.</strong> At <span class="math-inline">\(M_0=10\)</span>, <span class="math-inline">\(\rho=.9\)</span> and <span class="math-inline">\(E_0=3\)</span>, find <span class="math-inline">\(M_1\)</span>. <strong>Solution:</strong> <span class="math-inline">\(M_1=12\)</span>. If <span class="math-inline">\(E_1=1\)</span>, <span class="math-inline">\(M_2=.9(12)+1=11.8\)</span>.</p>
+<p><strong>B.</strong> One tonne of elemental carbon is oxidized completely to CO2. <strong>Solution:</strong> it corresponds to <span class="math-inline">\(44/12\approx3.667\)</span> tonnes of CO2. An SCC stated per tonne CO2 is not interchangeable with an SCC per tonne C.</p>
+<p><strong>C.</strong> A commentator claims atmospheric carbon must decline when annual emissions decline. <strong>Solution:</strong> false; the sign of <span class="math-inline">\(M_{t+1}-M_t=E_t-(1-\rho)M_t\)</span> depends on emissions <strong>minus</strong> modeled removal, not the change in the emissions flow.</p>
+<h2 id="7-research-references-and-status">7. Research references and status</h2>
+<p><a href="https://doi.org/10.1126/science.258.5086.1315" target="_blank" rel="noopener noreferrer">Nordhaus’s DICE introduction (1992)</a> links carbon accounting and economic optimization. <a href="https://doi.org/10.1073/pnas.1609244114" target="_blank" rel="noopener noreferrer">Nordhaus (2017)</a> describes a later DICE climate module. These bibliographic links support the modeling lineage, not the toy values <span class="math-inline">\(\rho=.8\)</span> or <span class="math-inline">\(M_0=100\)</span>. Rigorous physical calibration and emissions-inventory reproducibility require further source-specific work. The companion <a href="/concepts/dynamic-carbon-shadow-price/">dynamic carbon shadow-price</a> article turns the stock impulse response into a welfare valuation.</p>
+<h2 id="8-a-simple-inverse-problem-and-identification-warning">8. A simple inverse problem and identification warning</h2>
+<p>Suppose a researcher observes the atmospheric stock for two dates and estimates a retention coefficient by rearranging the one-box identity. Given error-free stock measurements and emissions converted to the same unit, the estimate is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\widehat\rho=\frac{M_{t+1}-E_t}{M_t},\qquad M_t\ne0.
+\]</div>
+<p>For the synthetic first period <span class="math-inline">\(M_0=100\)</span>, <span class="math-inline">\(E_0=30\)</span>, and <span class="math-inline">\(M_1=110\)</span>, this gives <span class="math-inline">\(\hat\rho=.8\)</span>. But in reality, observational errors, land-use fluxes, natural sinks and omitted reservoirs mean that the estimate is not a structural carbon-cycle constant. Fit over a short sample can be excellent even when long-run impulse responses are badly wrong. Annual air-to-sea exchange and geological sequestration occur on different horizons, and climate feedbacks can change uptake.</p>
+<p>This distinction also prevents a common statistical mistake: equating an atmospheric CO2 growth-rate slowdown with negative anthropogenic emissions. If emissions remain positive but reduced, concentrations can rise more slowly without falling. Even after net-zero anthropogenic CO2 is reached, the system’s future adjustment can depend on ocean heat uptake, land carbon feedbacks and continuing non-CO2 forcing. The toy stock equation is an accounting lesson, not a full attribution model.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/social-cost-of-carbon/"><span class="related-tag">RELATED CONCEPT</span><strong>Social cost of carbon</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/integrated-assessment-models/"><span class="related-tag">RELATED CONCEPT</span><strong>Integrated assessment models</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/dynamic-carbon-shadow-price/"><span class="related-tag">RELATED CONCEPT</span><strong>Dynamic carbon shadow prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2009/"><span class="related-tag">NOBEL YEAR · 2009</span><strong>Economic governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-stock-accounting-with-clear-units" class="toc-level-2">1. Stock accounting with clear units</a><a href="#2-two-period-numerical-case" class="toc-level-2">2. Two-period numerical case</a><a href="#3-multi-reservoir-extension" class="toc-level-2">3. Multi-reservoir extension</a><a href="#4-carbon-budgets-and-net-zero-interpretation" class="toc-level-2">4. Carbon budgets and net-zero interpretation</a><a href="#5-measurement-identification-and-uncertainty" class="toc-level-2">5. Measurement, identification and uncertainty</a><a href="#6-exercises-and-failure-cases" class="toc-level-2">6. Exercises and failure cases</a><a href="#7-research-references-and-status" class="toc-level-2">7. Research references and status</a><a href="#8-a-simple-inverse-problem-and-identification-warning" class="toc-level-2">8. A simple inverse problem and identification warning</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

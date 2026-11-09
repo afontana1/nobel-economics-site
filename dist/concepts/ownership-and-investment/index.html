@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Noncontractible investment and collateral, not the assertion that creditor ownership always wins is the central scope of this article. The concept should be…">
+  <title>Ownership, collateral and investment | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/asset-specificity/">Asset specificity, redeployability and governance</a><a class="sidebar-related" href="/concepts/credit-rationing/">Credit rationing</a><a class="sidebar-related" href="/concepts/financial-accelerator/">Financial accelerator</a><a class="sidebar-related" href="/concepts/incomplete-contracts/">Incomplete contracts</a><a class="sidebar-related" href="/years/2016/">2016 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Ownership, collateral and investment</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Ownership, collateral and investment: control rights in lending relationships</h1><p class="article-deck">Noncontractible investment and collateral, not the assertion that creditor ownership always wins is the central scope of this article. The concept should be…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-definition-origins-and-domain">1. Definition, origins and domain</a><a href="#2-a-stripped-down-hold-up-problem">2. A stripped-down hold-up problem</a><a href="#3-pledgeable-collateral-and-finance">3. Pledgeable collateral and finance</a><a href="#4-solved-examples">4. Solved examples</a><a href="#5-counterexamples-and-policy-boundaries">5. Counterexamples and policy boundaries</a><a href="#6-empirical-identification-interpretation-and-application">6. Empirical identification, interpretation and application</a><a href="#7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</a><a href="#8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-definition-origins-and-domain">1. Definition, origins and domain</h2>
+<p><strong>Noncontractible investment and collateral, not the assertion that creditor ownership always wins</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
+<p>When contracts cannot specify every future action, legal ownership and collateral affect which parties control assets after unanticipated events. Grossman and Hart (1986), Hart and Moore (1990), and Kiyotaki and Moore (1997) address related but distinct issues: residual control rights, asset ownership and collateral-constrained credit cycles. A borrower owning a valuable asset may pledge it to borrow more, but ownership can also redistribute bargaining power. Neither paper says that transferring every asset to lenders maximizes investment.</p>
+<h2 id="2-a-stripped-down-hold-up-problem">2. A stripped-down hold-up problem</h2>
+<p>Two parties, entrepreneur $E$ and investor $I$, must make noncontractible effort investments $x$ and $z$. Joint surplus is <span class="math-inline">\(S(x,z)=4x+3z\)</span>, with private costs <span class="math-inline">\(C_E=x^2/2\)</span> and <span class="math-inline">\(C_I=z^2/2\)</span>. If efforts could be contracted and financed, first-best choices solve <span class="math-inline">\(4-x=0\)</span> and <span class="math-inline">\(3-z=0\)</span>, so</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x^{\mathrm{FB}}=4,\qquad z^{\mathrm{FB}}=3,\qquad W^{\mathrm{FB}}=\frac{4^2}{2}+\frac{3^2}{2}=12.5.
+\]</div>
+<p>Suppose bargaining under a certain ownership allocation gives the entrepreneur share <span class="math-inline">\(\alpha\)</span> of marginal joint benefit and investor share <span class="math-inline">\(1-\alpha\)</span>. Their individual FOCs become <span class="math-inline">\(4\alpha-x=0\)</span> and <span class="math-inline">\(3(1-\alpha)-z=0\)</span>, giving</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+x(\alpha)=4\alpha,\qquad z(\alpha)=3(1-\alpha).
+\]</div>
+<p>For <span class="math-inline">\(\alpha=1/2\)</span>, efforts are <span class="math-inline">\(x=2\)</span> and <span class="math-inline">\(z=1.5\)</span>, yielding joint net welfare <span class="math-inline">\(4(2)+3(1.5)-2-1.125=9.375\)</span>. For <span class="math-inline">\(\alpha=0.8\)</span>, efforts are <span class="math-inline">\(3.2\)</span> and <span class="math-inline">\(0.6\)</span>, and welfare is <span class="math-inline">\(12.8+1.8-5.12-0.18=9.3\)</span>. Giving one side greater leverage can lower the other’s incentive. These shares are <strong>illustrative reduced-form bargaining parameters</strong>, not a literal equation of legal title with a universal Nash share. Ownership affects outside options and therefore feasible bargaining outcomes, which require a full model.</p>
+<h2 id="3-pledgeable-collateral-and-finance">3. Pledgeable collateral and finance</h2>
+<p>Suppose a borrower’s own funds are <span class="math-inline">\(n=20\)</span> and it wishes to invest <span class="math-inline">\(I=80\)</span>. Outside borrowing is at most a fraction <span class="math-inline">\(m=0.6\)</span> of the expected eligible resale value <span class="math-inline">\(qK\)</span> of pledged collateral. With <span class="math-inline">\(K=100,q=1\)</span>, debt capacity is <span class="math-inline">\(m q K=60\)</span>, just sufficient to cover the finance gap <span class="math-inline">\(I-n=60\)</span>. A fall in the asset price to <span class="math-inline">\(q=0.8\)</span> reduces debt capacity to <span class="math-inline">\(48\)</span>, and achievable investment financing falls to <span class="math-inline">\(n+48=68\)</span>. The project may shrink or fail to proceed despite unchanged expected marginal productivity. This reduced-form credit limit echoes the collateral amplification logic of Kiyotaki and Moore, but does not reproduce their dynamic equilibrium asset price.</p>
+<p>The distinction between <strong>pledgeability</strong> and productive value is essential: an asset can be valuable to the owner but legally or operationally hard to repossess. The creditor’s position is also affected by priority, bankruptcy costs and jurisdiction. Stronger security may support investment but can worsen lender incentives to monitor or reduce a borrower’s future bargaining power.</p>
+<h2 id="4-solved-examples">4. Solved examples</h2>
+<p><strong>Example A — ownership shares.</strong> At <span class="math-inline">\(\alpha=0.5\)</span>, <span class="math-inline">\(x=2,z=1.5\)</span>, joint welfare 9.375. At <span class="math-inline">\(\alpha=0.8\)</span>, <span class="math-inline">\(x=3.2,z=0.6\)</span>, joint welfare 9.3. The entrepreneur’s investment rises while the investor’s falls.</p>
+<p><strong>Example B — collateral price.</strong> With <span class="math-inline">\(K=100,m=0.6,n=20\)</span>, and <span class="math-inline">\(q=0.8\)</span>, available funds total <span class="math-inline">\(20+0.6(0.8)(100)=68\)</span>. The unmet financing requirement for an 80-unit project is 12.</p>
+<h2 id="5-counterexamples-and-policy-boundaries">5. Counterexamples and policy boundaries</h2>
+<p>If the investments and assets can be fully described and enforced in advance, an appropriately written contract can internalize both parties’ incentives without ownership as a missing-contract solution. If borrower’s collateral value is highly procyclical, allowing high leverage against a boom price can create dangerous feedback. Property titles alone do not guarantee credit access if banks cannot recover collateral efficiently or borrowers lack the resources to service debt. Formal rights may clash with customary land claims and redistribution goals. The effect on welfare must include investment, repossession, bargaining and externalities.</p>
+<h2 id="6-empirical-identification-interpretation-and-application">6. Empirical identification, interpretation and application</h2>
+<p>Empirical tests might exploit legal changes in secured transactions, collateral registries or court enforcement; compare affected assets with otherwise similar unsecured assets. The observed relation between collateral and loan availability may be selection: better borrowers own pledgeable assets. Evaluate lenders’ actual loss recovery, loan prices, default behavior, borrower investment and households displaced by enforcement. The historical sources develop theoretical incentive and collateral mechanisms, not a ready-made estimate of any specific reform’s effect.</p>
+<p><strong>Welfare and distribution.</strong> Ownership and secured-credit reforms can alter investment incentives on both sides of a relationship. The relevant counterfactual is not just the availability of a loan, but total welfare after enforcement, renegotiation, information production and distributional effects. A model’s private equilibrium and its social optimum can disagree because the model reallocates risks, creates spillovers or depends on incomplete contracts. Claims about real-world regulation require evidence on who bears losses, whose incentives change and whether unmodeled institutions respond.</p>
+<p><strong>Practical research checklist.</strong> State the precise estimand before looking at a time series or policy intervention: a depositor withdrawal response, a lender supply shift, a collateral-value sensitivity, a bank-manager effort response or a counterfactual welfare difference are not interchangeable. Report observation units, sample construction, contract maturity and measurement currency; explain how data distinguish borrower demand from lender supply and a correlation from a policy effect. Check preexisting trends, heterogeneous exposure, spillovers and changes in institutional rules. Where the available data do not identify a mechanism, present competing accounts rather than ranking them as if the problem were settled.</p>
+<h2 id="7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</h2>
+<p><strong>Exercise 1.</strong> At bargaining share <span class="math-inline">\(\alpha=0.25\)</span>, calculate efforts. <strong>Solution:</strong> <span class="math-inline">\(x=4(0.25)=1\)</span>, <span class="math-inline">\(z=3(0.75)=2.25\)</span>.</p>
+<p><strong>Exercise 2.</strong> With <span class="math-inline">\(n=15,m=0.5,K=120,q=1\)</span>, calculate maximum project finance. <strong>Solution:</strong> <span class="math-inline">\(15+0.5(120)=75\)</span>.</p>
+<p><strong>Exercise 3.</strong> Why isn’t perfect collateral automatically efficient? <strong>Solution:</strong> it changes control rights and screening incentives, and can intensify fire sales; social costs depend on bankruptcy rules and distribution, not just one loan’s recovery rate.</p>
+<h2 id="8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</h2>
+<ul>
+<li><strong>Main source and scope:</strong> <a href="https://doi.org/10.1086/261404" target="_blank" rel="noopener noreferrer">Grossman and Hart (1986), The Costs and Benefits of Ownership</a>. The bibliographic/publication record was checked. The source motivates the economic mechanism; the arithmetic in this article is invented for instruction unless explicitly stated otherwise.</li>
+<li><strong>Companion reading:</strong> <a href="https://doi.org/10.1086/262072" target="_blank" rel="noopener noreferrer">Kiyotaki and Moore (1997), credit cycles</a>.</li>
+<li><strong>Nobel research connection:</strong> <a href="/years/2016/">Prize-year 2016 teaching manuscript</a>, which provides broader context and additional references; compare source attributions rather than assuming that every displayed equation originated in the Nobel paper.</li>
+<li><strong>Related concepts:</strong> <a href="/concepts/asset-specificity/">asset specificity</a>; <a href="/concepts/credit-rationing/">credit rationing</a>; <a href="/concepts/financial-accelerator/">financial accelerator</a>; <a href="/concepts/incomplete-contracts/">incomplete contracts</a>. These pages develop complementary assumptions or failure modes, not identical models.</li>
+</ul>
+<p><strong>Editorial and verification status (v4.6):</strong> Substantial first-pass teaching manuscript, not peer-reviewed. The source record, domain and selected numerical examples were checked; full derivations, translated historical claims, calibrations, empirical identification and generalizability have not been independently certified. The examples deliberately use hypothetical institutions, payoffs and parameter values and must not be interpreted as measured banking statistics. Publication references are offered for legitimate reading; copyrighted texts are not reproduced.
+r</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/asset-specificity/"><span class="related-tag">RELATED CONCEPT</span><strong>Asset specificity, redeployability and governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/credit-rationing/"><span class="related-tag">RELATED CONCEPT</span><strong>Credit rationing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/financial-accelerator/"><span class="related-tag">RELATED CONCEPT</span><strong>Financial accelerator</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/incomplete-contracts/"><span class="related-tag">RELATED CONCEPT</span><strong>Incomplete contracts</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2016/"><span class="related-tag">NOBEL YEAR · 2016</span><strong>Contract theory</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-definition-origins-and-domain" class="toc-level-2">1. Definition, origins and domain</a><a href="#2-a-stripped-down-hold-up-problem" class="toc-level-2">2. A stripped-down hold-up problem</a><a href="#3-pledgeable-collateral-and-finance" class="toc-level-2">3. Pledgeable collateral and finance</a><a href="#4-solved-examples" class="toc-level-2">4. Solved examples</a><a href="#5-counterexamples-and-policy-boundaries" class="toc-level-2">5. Counterexamples and policy boundaries</a><a href="#6-empirical-identification-interpretation-and-application" class="toc-level-2">6. Empirical identification, interpretation and application</a><a href="#7-assessment-problems-with-worked-solutions" class="toc-level-2">7. Assessment problems with worked solutions</a><a href="#8-research-provenance-and-conceptual-links" class="toc-level-2">8. Research provenance and conceptual links</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

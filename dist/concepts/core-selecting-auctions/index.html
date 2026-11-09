@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A core-selecting package auction chooses an allocation and payments such that, relative to the submitted bids, a coalition of bidders together with the seller…">
+  <title>Core-selecting package auctions | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/vcg-mechanism/">VCG mechanism</a><a class="sidebar-related" href="/concepts/combinatorial-auctions/">Combinatorial auctions</a><a class="sidebar-related" href="/concepts/exposure-problem/">Exposure problem in simultaneous auctions</a><a class="sidebar-related" href="/concepts/revenue-equivalence/">Revenue equivalence</a><a class="sidebar-related" href="/concepts/budget-balance/">Budget balance in mechanisms</a><a class="sidebar-related" href="/years/2020/">2020 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Core-selecting package auctions</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Core-selecting package auctions: coalitions, VCG and prices</h1><p class="article-deck">A core-selecting package auction chooses an allocation and payments such that, relative to the submitted bids, a coalition of bidders together with the seller…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-question-when-can-winners-be-displaced-by-a-coalition">1. The question: when can winners be displaced by a coalition?</a><a href="#2-bid-environment-and-allocation">2. Bid environment and allocation</a><a href="#3-fully-solved-example-two-local-bidders-and-a-global-bidder">3. Fully solved example: two local bidders and a global bidder</a><a href="#4-a-second-example-substitutability-changes-the-picture">4. A second example: substitutability changes the picture</a><a href="#5-implementing-constraints-at-scale">5. Implementing constraints at scale</a><a href="#6-incentives-and-policy-application">6. Incentives and policy application</a><a href="#7-exercises-with-solutions">7. Exercises with solutions</a><a href="#8-primary-sources-cross-links-and-open-scholarly-checks">8. Primary sources, cross-links and open scholarly checks</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-the-question-when-can-winners-be-displaced-by-a-coalition">1. The question: when can winners be displaced by a coalition?</h2>
+<p>A <strong>core-selecting package auction</strong> chooses an allocation and payments such that, relative to the <strong>submitted bids</strong>, a coalition of bidders together with the seller cannot rearrange the goods in a feasible way and make all relevant members better off. Core selection is particularly valuable when two licenses are complements for one operator but are individually useful to other operators. It addresses a drawback of Vickrey–Clarke–Groves (VCG) payments: with complementarities, VCG’s externality charges can leave enough money on the table that the seller and losing bidders would jointly prefer a different transaction.</p>
+<p>This is not a claim that the auction delivers the true welfare optimum, that it makes truthful bidding dominant, or that core payments must be unique. The <strong>reported-bid core</strong> can differ from the core under actual preferences. A payment-selection rule (minimum revenue, nearest-to-VCG, bidder-optimal in a specified sense) is a substantive part of the mechanism, not cosmetic accounting.</p>
+<h2 id="2-bid-environment-and-allocation">2. Bid environment and allocation</h2>
+<p>There is one seller, set of items $M$, and bidders <span class="math-inline">\(i=1,\ldots,n\)</span>. Bidder $i$ submits a value <span class="math-inline">\(b_i(S)\)</span> for receiving bundle <span class="math-inline">\(S\subseteq M\)</span>, with <span class="math-inline">\(b_i(\varnothing)=0\)</span>. In a conventional XOR package-bid interpretation a bidder receives at most one selected bundle. Feasible allocations $x$ assign disjoint bundles and maximize reported surplus</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+W(N)=\max_{x\in\mathcal F}\sum_{i\in N}b_i(x_i).
+\]</div>
+<p>A winner’s utility at payment <span class="math-inline">\(p_i\)</span> is <span class="math-inline">\(u_i=b_i(x_i)-p_i\)</span> under reported, quasilinear values, and the seller’s utility is <span class="math-inline">\(u_0=\sum_i p_i\)</span>. Assume for the teaching model there is no seller reserve valuation, disposal cost, tax or outside financing. The allocation is efficient <strong>with respect to bids</strong>, not necessarily true valuations.</p>
+<p>For any subset of bidders $S$, the seller and members of $S$ can obtain at most <span class="math-inline">\(W(S)\)</span> from a coalition reallocation. A core payoff vector satisfies</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ u_0+\sum_{i\in S}u_i\geq W(S)
+ \quad\text{for every bidder set }S,
+\]</div>
+<p>and <span class="math-inline">\(u_0+\sum_i u_i=W(N)\)</span> for the efficient outcome, with individual-rationality/nonnegative-utility conditions as appropriate. The inequality is the <strong>coalition constraint</strong>. When packages are complements, it can be stronger than the conditions implicit in individual VCG pivot payments.</p>
+<h2 id="3-fully-solved-example-two-local-bidders-and-a-global-bidder">3. Fully solved example: two local bidders and a global bidder</h2>
+<p>Two items A and B are sold together or separately. Local bidder 1 values A at 7 and has no interest in B; local bidder 2 values B at 7; global bidder G values the package AB at 10 and no proper subset. Reported welfare is maximized by giving A to 1 and B to 2, totaling 14 rather than 10. Assume no alternative bids.</p>
+<p>The VCG pivot payment of bidder 1 is the lost welfare to <em>other bidders</em> from admitting 1:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ p_1^{\mathrm{VCG}}=W(N\setminus\{1\})
+ - \sum_{j\ne1}b_j(x_j^*)=10-7=3.
+\]</div>
+<p>Likewise <span class="math-inline">\(p_2^{\mathrm{VCG}}=10-7=3\)</span>, so the seller collects only 6. Global bidder G loses and pays zero. The seller plus G could instead transact at some price strictly between 6 and 10, making both better off relative to the VCG result. Thus the VCG outcome is outside the core <strong>for the reported bid profile</strong>.</p>
+<p>For the coalition consisting of the seller and G <strong>alone</strong>, the core requires <span class="math-inline">\(p_1+p_2\geq10\)</span>. For the coalition consisting of the seller, G <strong>and local winner 2</strong>, it requires <span class="math-inline">\(p_1\geq3\)</span>; the symmetric coalition including local winner 1 implies <span class="math-inline">\(p_2\geq3\)</span>. A seller-plus-local coalition without G does <em>not</em> generate these stronger inequalities. Winner individual rationality requires <span class="math-inline">\(p_1\leq7\)</span>, <span class="math-inline">\(p_2\leq7\)</span>. Therefore the feasible payment region includes</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+3\leq p_1\leq7,\qquad3\leq p_2\leq7,
+\qquad p_1+p_2\geq10.
+\]</div>
+<p>The symmetric vector <span class="math-inline">\((p_1,p_2)=(5,5)\)</span> is in this region and raises seller revenue 10; winner utilities are 2 and 2. Any perturbation such as <span class="math-inline">\((6,4)\)</span> with the same total is also feasible, showing that <strong>core selection alone does not pick unique payments</strong>. A minimum-revenue core rule minimizes <span class="math-inline">\(p_1+p_2\)</span>, giving 10 here; an additional tie-break is needed to distinguish (5,5) from (6,4).</p>
+<h2 id="4-a-second-example-substitutability-changes-the-picture">4. A second example: substitutability changes the picture</h2>
+<p>Remove the global bidder, keeping only the two local bidders each bidding 7 for a different item. The efficient allocation still gives A to 1 and B to 2, but now <span class="math-inline">\(W(N\setminus\{1\})=7\)</span> and other bidders’ allocated value is 7. Thus <span class="math-inline">\(p_1^{VCG}=0\)</span> and similarly <span class="math-inline">\(p_2^{VCG}=0\)</span>. With no competing use of either object, zero payments satisfy the relevant seller-plus-bidder core constraints. Reintroducing the global package bid creates a competitive <strong>coalition</strong> that forces the combined winners to pay at least 10. It is the complementarity and feasible alternative use, not some abstract preference for high seller revenue, that creates the discrepancy.</p>
+<p>Ausubel and Milgrom’s analysis relates Vickrey/core divergence to departures from substitutability and shows why proxy or ascending package formats merit study. Day and Raghavan (2007) present practical payment and constraint-generation approaches; Day and Milgrom analyze core-selecting package auctions and incentive trade-offs. These are distinct mechanisms with distinct strategic claims.</p>
+<h2 id="5-implementing-constraints-at-scale">5. Implementing constraints at scale</h2>
+<p>In an auction with many packages, explicitly writing every coalition constraint is usually infeasible because there are exponentially many subsets. A common computational strategy starts with a manageable payment program, solves a <strong>separation problem</strong> to find the coalition with the largest violation, adds the corresponding constraint, and iterates. The winner-determination problem itself is a set-packing or integer-programming problem for typical XOR bids. Numerical stability, tie-breaking, reserve values, communication rules and computational limits can influence outcomes.</p>
+<p>One possible second-stage objective is minimizing <span class="math-inline">\(\sum_i p_i\)</span> subject to core and participation constraints. Another is minimizing the squared distance from the VCG payment vector subject to core constraints. In the symmetric worked example the latter gives <span class="math-inline">\((5,5)\)</span>; in more complex cases, the two objectives may not coincide. Neither automatically creates dominant-strategy truthfulness, even though the underlying VCG vector has that property under its ideal assumptions.</p>
+<h2 id="6-incentives-and-policy-application">6. Incentives and policy application</h2>
+<p>Core-selecting rules may reduce incentives to split bids across shill identities or to manipulate the seller with coalition threats, but <strong>the mechanism is not universally shill-proof, collusion-proof or fully strategy-proof</strong>. Claims depend on the exact bidding and payment rule. Bidders may shade or reshape package bids in anticipation of the core-payment solver. If a regulator is auctioning spectrum or procurement lots, it must disclose bidder eligibility, package feasibility, budgets, reserve values, tie-breaking, payment methods, and whether post-auction bargaining is allowed.</p>
+<p>An empirical evaluation should compare prices, revenue, license use, service coverage, auction duration, participation and post-auction investment, while recognizing that formats attract different bidders. A higher revenue number is neither automatically more efficient nor automatically fairer. Bid data may not identify true values, particularly when bidders face financing constraints or complementarities.</p>
+<h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
+<p><strong>Exercise 1: stronger global competition.</strong> Change G’s AB bid from 10 to 12. Find the efficient allocation, VCG charges, and symmetric minimum-revenue core payments. <strong>Solution:</strong> locals still win, since <span class="math-inline">\(14&gt;12\)</span>. VCG charges become <span class="math-inline">\(12-7=5\)</span> each, total 10. The core total-payment constraint is <span class="math-inline">\(p_1+p_2\geq12\)</span>, and symmetric minimum-revenue payments are <span class="math-inline">\((6,6)\)</span>; each local winner retains utility 1.</p>
+<p><strong>Exercise 2: infeasible global demand.</strong> If G bids 16 for AB, who wins? <strong>Solution:</strong> the efficient reported-value winner is G at 16, not the two locals at 14. A solver that forces locals to win is no longer reporting the welfare-maximizing allocation; the previous payment inequalities cannot simply be reused.</p>
+<p><strong>Exercise 3: nonunique prices.</strong> In the original example, verify <span class="math-inline">\((6,4)\)</span>. <strong>Solution:</strong> payments total 10, both lie between 3 and 7 and hence satisfy all listed coalition/participation bounds. They select a different point from <span class="math-inline">\((5,5)\)</span> even though total seller revenue is identical.</p>
+<p><strong>Exercise 4: reporting caveat.</strong> Can an analyst call the (5,5) allocation “true welfare optimal”? <strong>Solution:</strong> not from bids alone. Efficient <strong>reported</strong> allocation requires truthful preferences, which core-selecting payment rules do not generally make dominant strategies.</p>
+<h2 id="8-primary-sources-cross-links-and-open-scholarly-checks">8. Primary sources, cross-links and open scholarly checks</h2>
+<ul>
+<li><a href="https://doi.org/10.2202/1534-5963.1019" target="_blank" rel="noopener noreferrer">Ausubel and Milgrom (2002), <em>Ascending Auctions with Package Bidding</em></a>: original publication record and Stanford research abstract checked.</li>
+<li><a href="https://doi.org/10.1287/mnsc.1060.0662" target="_blank" rel="noopener noreferrer">Day and Raghavan (2007), <em>Fair Payments for Efficient Allocations in Public Sector Combinatorial Auctions</em></a>: original INFORMS abstract and metadata checked; computational selection approach.</li>
+<li><a href="https://doi.org/10.1007/s00182-007-0100-7" target="_blank" rel="noopener noreferrer">Day and Milgrom (2008), <em>Core-selecting package auctions</em></a>: original paper preprint and metadata checked; coalition and incentive properties.</li>
+</ul>
+<p>See <a href="/concepts/vcg-mechanism/">VCG</a>, <a href="/concepts/combinatorial-auctions/">combinatorial auctions</a>, <a href="/concepts/exposure-problem/">exposure problem</a>, <a href="/concepts/revenue-equivalence/">revenue equivalence</a>, <a href="/concepts/budget-balance/">budget balance</a>, <a href="/concepts/matching-with-contracts/">matching with contracts</a>, and the <a href="/years/2020/">2020 Nobel chapter</a>. The simple inequalities are checked examples, not a general complete description of all combinatorial-auction cores. Unrestricted full theoretical and empirical review remains pending. <strong>Status: substantial teaching revision, unreviewed.</strong></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/vcg-mechanism/"><span class="related-tag">RELATED CONCEPT</span><strong>VCG mechanism</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/combinatorial-auctions/"><span class="related-tag">RELATED CONCEPT</span><strong>Combinatorial auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/exposure-problem/"><span class="related-tag">RELATED CONCEPT</span><strong>Exposure problem in simultaneous auctions</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/revenue-equivalence/"><span class="related-tag">RELATED CONCEPT</span><strong>Revenue equivalence</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2020/"><span class="related-tag">NOBEL YEAR · 2020</span><strong>Auction theory and new auction formats</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-the-question-when-can-winners-be-displaced-by-a-coalition" class="toc-level-2">1. The question: when can winners be displaced by a coalition?</a><a href="#2-bid-environment-and-allocation" class="toc-level-2">2. Bid environment and allocation</a><a href="#3-fully-solved-example-two-local-bidders-and-a-global-bidder" class="toc-level-2">3. Fully solved example: two local bidders and a global bidder</a><a href="#4-a-second-example-substitutability-changes-the-picture" class="toc-level-2">4. A second example: substitutability changes the picture</a><a href="#5-implementing-constraints-at-scale" class="toc-level-2">5. Implementing constraints at scale</a><a href="#6-incentives-and-policy-application" class="toc-level-2">6. Incentives and policy application</a><a href="#7-exercises-with-solutions" class="toc-level-2">7. Exercises with solutions</a><a href="#8-primary-sources-cross-links-and-open-scholarly-checks" class="toc-level-2">8. Primary sources, cross-links and open scholarly checks</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

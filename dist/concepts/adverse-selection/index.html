@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Adverse selection occurs when participants privately know characteristics relevant to a transaction and their decision to participate depends on those…">
+  <title>Adverse selection | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/moral-hazard/">Moral hazard</a><a class="sidebar-related" href="/concepts/signaling/">Signaling</a><a class="sidebar-related" href="/concepts/screening/">Screening</a><a class="sidebar-related" href="/concepts/credit-rationing/">Credit rationing</a><a class="sidebar-related" href="/years/2001/">2001 Nobel chapter</a><a class="sidebar-related" href="/years/1996/">1996 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Adverse selection</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Adverse selection: prices, private types and the composition of trade</h1><p class="article-deck">Adverse selection occurs when participants privately know characteristics relevant to a transaction and their decision to participate depends on those…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 7 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definition-and-scope">Definition and scope</a><a href="#the-lemons-mechanism-equilibrium-rather-than-one-off-arithmetic">The lemons mechanism: equilibrium rather than one-off arithmetic</a><a href="#insurance-risk-pooling-contract-choice-and-equilibrium-existence">Insurance: risk pooling, contract choice and equilibrium existence</a><a href="#information-remedies-and-limits">Information remedies and limits</a><a href="#identification-and-falsification">Identification and falsification</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#exercises-with-solutions">Exercises with solutions</a><a href="#editorial-status">Editorial status</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definition-and-scope">Definition and scope</h2>
+<p><strong>Adverse selection</strong> occurs when participants privately know characteristics relevant to a transaction and their decision to participate depends on those characteristics. Consequently, changing prices or contract terms changes <em>who</em> trades, which may change the expected value or cost of the trading pool. A buyer’s willingness to pay and a seller’s participation decision can therefore interact in a feedback loop. Market unraveling is one possible outcome, not the definition or a universal prediction.</p>
+<p>This is a <strong>hidden-type</strong> problem: it differs from <a href="/concepts/moral-hazard/">moral hazard</a>, where an agent’s hidden <em>action</em> changes after contracting. The problems may coexist. A high medical-claim rate among insured customers, for example, may reflect higher underlying risk at enrollment, increased use induced by insurance, or both. Neither observation alone establishes adverse selection. See <a href="/concepts/signaling/">signaling</a>, <a href="/concepts/screening/">screening</a>, <a href="/concepts/credit-rationing/">credit rationing</a>, and the <a href="/years/2001/">2001 Nobel research chapter</a>.</p>
+<h2 id="the-lemons-mechanism-equilibrium-rather-than-one-off-arithmetic">The lemons mechanism: equilibrium rather than one-off arithmetic</h2>
+<p>Consider a competitive market for indivisible used goods. Sellers know each unit’s quality, while buyers observe only an offer and the population distribution. Half are high-quality and half low-quality. Buyers value high quality at 120 and low quality at 40; sellers require at least 100 and 20 respectively. With full information, both types could trade: surplus is 20 for either type. With uninformed buyers, a hypothetical price of 80 based on the original half-and-half mix is <strong>not</strong> a complete equilibrium. High-quality owners refuse because 80 is below 100. If buyers correctly foresee that only low quality is offered, they will pay at most 40. Low-quality owners can trade at, for example, 40, while the high-quality transactions with positive surplus disappear.</p>
+<p>The distinction matters: the price 80 was an inconsistent <em>candidate</em>, not a market-clearing price. This teaching construction shows a failure of a proposed pooling price. With other valuations, seller distributions, disclosure institutions, or buyer beliefs, equilibrium may sustain more varieties or may have multiple outcomes. Akerlof’s 1970 contribution provided a formal way to analyze quality-dependent participation, not a claim that every used-product market is doomed.</p>
+<p><strong>Worked example 1 — continuous selection.</strong> Let the hidden quality type be uniformly distributed, <span class="math-inline">\(\theta\sim U[0,1]\)</span>. A seller’s reservation value is <span class="math-inline">\(c(\theta)=20+80\theta\)</span>; the buyer’s value is <span class="math-inline">\(v(\theta)=40+80\theta\)</span>. Each match has full-information potential surplus <span class="math-inline">\(v-c=20\)</span>. At a common price <span class="math-inline">\(p\in[20,100]\)</span>, sellers with <span class="math-inline">\(\theta\le (p-20)/80\)</span> participate. Define <span class="math-inline">\(t(p)=(p-20)/80\)</span>. Because the original distribution is uniform, the offered quality is uniform on <span class="math-inline">\([0,t(p)]\)</span> and its mean is <span class="math-inline">\(t(p)/2\)</span>. The expected buyer value of a randomly selected offered good is therefore</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+V(p)=E[v(\theta)\mid c(\theta)\le p]
+=40+80\frac{t(p)}2=40+40\frac{p-20}{80}
+=30+\frac p2.
+\]</div>
+<p>For a simple zero-profit, competitive common-price candidate, impose the consistency condition <span class="math-inline">\(p=V(p)\)</span>: <span class="math-inline">\(p=30+p/2\)</span>, hence <strong><span class="math-inline">\(p=60\)</span></strong> and <span class="math-inline">\(t=.5\)</span>. Only half the goods are offered. Each offered trade still yields total surplus 20; the other half of mutually beneficial trades does not occur in this stylized price-taking outcome. The calculation assumes buyers cannot target individual sellers and quality is neither signaled nor verified. It is not a general theorem about all competitive trading institutions or off-equilibrium beliefs.</p>
+<p>A more general expression makes the selection explicit. For hidden type <span class="math-inline">\(\theta\)</span> with density <span class="math-inline">\(f(\theta)\)</span>, reservation cost <span class="math-inline">\(c(\theta)\)</span> and buyer value <span class="math-inline">\(v(\theta)\)</span>, conditional average buyer value is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[v(\theta)\mid c(\theta)\le p]
+=\frac{\int_{\{\theta:c(\theta)\le p\}}v(\theta)f(\theta)\,d\theta}
+{\int_{\{\theta:c(\theta)\le p\}}f(\theta)\,d\theta},
+\]</div>
+<p>provided the denominator is positive. A market model must additionally specify competition, buyer demand, rationing, transaction costs, and what parties infer when an offer is made. Selection alone does not automatically supply a unique equilibrium.</p>
+<h2 id="insurance-risk-pooling-contract-choice-and-equilibrium-existence">Insurance: risk pooling, contract choice and equilibrium existence</h2>
+<p>Suppose low-risk customers face probability <span class="math-inline">\(p_L=.10\)</span> of a loss of 100 and high-risk customers face <span class="math-inline">\(p_H=.40\)</span>. The expected claims for full coverage are 10 and 40. Under a <strong>fixed enrollment mix</strong> of 50% each, the break-even pooled premium is <span class="math-inline">\(25\)</span>. If instead 80% of insured people were low risk and 20% high risk, expected claims would be <span class="math-inline">\(.8(10)+.2(40)=16\)</span>; the change comes from composition, not a change in either group’s accident probability.</p>
+<p><strong>Worked example 2 — why the original pool might not survive.</strong> An insurer quotes 25 based on a presumed 50/50 mix. Assume, for illustration, low-risk applicants choose not to purchase at 25, while high-risk applicants buy. Conditional expected claims then rise to 40; the 25 premium creates a loss of 15 per remaining contract before expenses. The insurer cannot treat 25 as actuarially sustainable if the assumed participation decisions actually occur. But those decisions must be <em>modeled</em>: risk aversion, wealth, loss probability and the outside option determine willingness to pay. One cannot simply assume low-risk customers exit without explaining why.</p>
+<p>In Rothschild–Stiglitz competitive insurance, insurers may offer <strong>coverage-premium pairs</strong>, not just one pooled price. A separating menu may give lower-risk people partial insurance at a lower premium and high-risk people greater coverage at a higher premium. Contracts must satisfy self-selection constraints for both types and expected-profit conditions for insurers. Importantly, depending on parameters and the equilibrium definition, a pure-strategy competitive equilibrium <strong>may fail to exist</strong>. A theoretical possibility is not evidence that all private insurance markets lack an equilibrium.</p>
+<p>Risk preferences can complicate empirical interpretation. People who are more risk averse may both purchase more insurance and adopt more precautions. A zero or negative empirical correlation between coverage and claims does not, by itself, disprove private information. Distinguishing selection from behavior requires data on predetermined risk, contract choice, post-contract outcomes, and plausible behavioral responses.</p>
+<h2 id="information-remedies-and-limits">Information remedies and limits</h2>
+<p>A warranty, credible certification or third-party inspection can sometimes recover high-quality trades. In the two-type lemons example, suppose inspection perfectly reveals high quality at a cost of 5 <strong>paid by the buyer</strong>, and a high-quality good sells for 110. The seller gains <span class="math-inline">\(110-100=10\)</span> relative to keeping the item; the buyer gains <span class="math-inline">\(120-110-5=5\)</span>. Total gain is 15 after verification cost, versus the full-information gain of 20 without that cost. If verification is inaccurate, or a seller can counterfeit the certificate, these numbers no longer apply. Another institution might instead use reputation or repeated purchasing, with its own setup and exclusion costs.</p>
+<p>Interventions may also introduce distributional and behavioral trade-offs. Compulsory pooling can stabilize enrollment but creates cross-subsidies. Risk-adjusted transfers can reduce insurer incentives to avoid vulnerable applicants but depend on data quality and gaming resistance. Transparency rules may improve consumer information while exposing private medical information. A useful policy evaluation distinguishes efficiency from access, redistribution and privacy.</p>
+<h2 id="identification-and-falsification">Identification and falsification</h2>
+<p>To empirically assess adverse selection, ask: what do traders know before contracting? Is the characteristic measured <em>before</em> price or insurance can affect it? Do customers face genuinely different offers? Can contract demand be separated from supply-side screening? Is the distribution of claims conditional on coverage confounded by preferences, geography, regulation or provider behavior? A regression of claims on insurance coverage alone rarely answers all of these questions. Natural experiments in plan pricing or eligibility can be helpful but need an explicit exclusion or parallel-trends argument as appropriate.</p>
+<p>A counterexample to simplistic reasoning is a market with costless, perfectly credible quality certification: buyers observe the relevant private quality before trading, so the original informational wedge disappears. Another is a market where each quality is worth less to buyers than to its seller; even perfect information cannot create gains from trade. Neither is evidence against Akerlof’s mechanism; each changes its assumptions.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.2307/1879431" target="_blank" rel="noopener noreferrer">Akerlof (1970), <em>The Market for “Lemons”</em></a>: quality uncertainty, average-quality inference and possible reduction in market size; the numerical and continuous examples above are original teaching constructions, not calculations attributed to Akerlof.</li>
+<li><a href="https://doi.org/10.2307/1885326" target="_blank" rel="noopener noreferrer">Rothschild and Stiglitz (1976), <em>Equilibrium in Competitive Insurance Markets</em></a>: screening contracts and possible competitive nonexistence; the 10/40 claim-cost example is synthetic.</li>
+<li><a href="/years/2001/">2001 Nobel chapter</a>: context for the economics of markets with asymmetric information. This cross-link is an interpretive guide, not a substitute for the journal papers.</li>
+</ul>
+<h2 id="exercises-with-solutions">Exercises with solutions</h2>
+<p><strong>Exercise 1.</strong> In the continuous example, what share of goods is offered at <span class="math-inline">\(p=60\)</span> and what is the expected buyer value? <strong>Solution:</strong> <span class="math-inline">\(t=(60-20)/80=.5\)</span>, mean type <span class="math-inline">\(.25\)</span>, so average value is <span class="math-inline">\(40+80(.25)=60\)</span>. Full-information surplus remains 20 per unit, including units left out of the pooled market.</p>
+<p><strong>Exercise 2.</strong> If the insurance pool has 70% low-risk and 30% high-risk types, what is the full-coverage break-even claims premium? <strong>Solution:</strong> <span class="math-inline">\(.7(10)+.3(40)=19\)</span>, before loadings, administrative costs or risk capital. This is conditional on that actual insured composition.</p>
+<p><strong>Exercise 3.</strong> In the two-type used-good example, what surplus remains if quality inspection for the high type costs 25? <strong>Solution:</strong> The original high-quality surplus is <span class="math-inline">\(120-100=20\)</span>, so inspecting solely to complete the trade would consume more than the gain and produce <span class="math-inline">\(20-25=-5\)</span> total surplus. A quality signal is not worth purchasing at every cost.</p>
+<h2 id="editorial-status">Editorial status</h2>
+<p><strong>Version 5.4 — substantive editorial revision, not expert-certified.</strong> Source identities and relevant publisher abstracts were checked; numerical examples were independently recalculated. This entry does not reproduce the original equilibrium proofs or identify causal empirical effects. The wider scholarly review remains open.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/moral-hazard/"><span class="related-tag">RELATED CONCEPT</span><strong>Moral hazard</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/signaling/"><span class="related-tag">RELATED CONCEPT</span><strong>Signaling</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/screening/"><span class="related-tag">RELATED CONCEPT</span><strong>Screening</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/credit-rationing/"><span class="related-tag">RELATED CONCEPT</span><strong>Credit rationing</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2001/"><span class="related-tag">NOBEL YEAR · 2001</span><strong>Markets with asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1996/"><span class="related-tag">NOBEL YEAR · 1996</span><strong>Economic theory of incentives under asymmetric information</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definition-and-scope" class="toc-level-2">Definition and scope</a><a href="#the-lemons-mechanism-equilibrium-rather-than-one-off-arithmetic" class="toc-level-2">The lemons mechanism: equilibrium rather than one-off arithmetic</a><a href="#insurance-risk-pooling-contract-choice-and-equilibrium-existence" class="toc-level-2">Insurance: risk pooling, contract choice and equilibrium existence</a><a href="#information-remedies-and-limits" class="toc-level-2">Information remedies and limits</a><a href="#identification-and-falsification" class="toc-level-2">Identification and falsification</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#exercises-with-solutions" class="toc-level-2">Exercises with solutions</a><a href="#editorial-status" class="toc-level-2">Editorial status</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

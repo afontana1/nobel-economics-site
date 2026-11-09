@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Definition. An error-correction model (ECM) specifies how changes in economic variables respond to deviations from a maintained long-run relationship. A vector…">
+  <title>Error-correction models | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/weak-exogeneity-cointegration/">Weak exogeneity in cointegrated systems</a><a class="sidebar-related" href="/concepts/cointegration/">Cointegration</a><a class="sidebar-related" href="/concepts/cointegration-rank/">Cointegration rank</a><a class="sidebar-related" href="/concepts/unit-root/">Unit roots</a><a class="sidebar-related" href="/years/2003/">2003 Nobel chapter</a><a class="sidebar-related" href="/years/2011/">2011 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Error-correction models</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Error-correction models: short-run changes and long-run equilibrium</h1><p class="article-deck">Definition. An error-correction model (ECM) specifies how changes in economic variables respond to deviations from a maintained long-run relationship. A vector…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derive-the-error-correction-term-rather-than-asserting-it">1. Derive the error-correction term rather than asserting it</a><a href="#2-worked-correction-with-a-demand-relation">2. Worked correction with a demand relation</a><a href="#3-long-run-equilibrium-versus-direction-of-causality">3. Long-run equilibrium versus direction of causality</a><a href="#4-how-an-ecm-should-be-estimated">4. How an ECM should be estimated</a><a href="#5-interpreting-coefficients-responsibly">5. Interpreting coefficients responsibly</a><a href="#6-problem-set-and-solutions">6. Problem set and solutions</a><a href="#dynamic-extension-a-negative-adjustment-coefficient-is-not-the-whole-story">Dynamic extension: a negative adjustment coefficient is not the whole story</a><a href="#original-sources-and-connected-concepts">Original sources and connected concepts</a></nav></details>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> An error-correction model (ECM) specifies how changes in economic variables respond to deviations from a maintained long-run relationship. A vector ECM (VECM) can be the natural representation of a cointegrated VAR. The phrase “correction” describes adjustment of a modeled stationary error, not proof that agents optimize toward a socially desirable equilibrium.</p>
+<h2 id="1-derive-the-error-correction-term-rather-than-asserting-it">1. Derive the error-correction term rather than asserting it</h2>
+<p>For two <span class="math-inline">\(I(1)\)</span> series with stationary equilibrium error <span class="math-inline">\(e_t=y_t-\theta x_t\)</span>, a simple equation for the change in $y$ is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta y_t=\lambda e_{t-1}+\delta\Delta x_t+u_t,\qquad e_{t-1}=y_{t-1}-\theta x_{t-1}.
+\]</div>
+<p>The coefficient <span class="math-inline">\(\lambda\)</span> governs how $y$ responds to its inherited gap when other terms are fixed. If <span class="math-inline">\(\lambda&lt;0\)</span>, $y$ falls when above the equilibrium relative to $x$ and rises when below. But stable correction requires a condition on the <em>full system</em>, because $x$ may move as well. If <span class="math-inline">\(\Delta x_t=0\)</span> and <span class="math-inline">\(u_t=0\)</span>, then <span class="math-inline">\(e_t=(1+\lambda)e_{t-1}\)</span>; stability of this scalar adjustment requires <span class="math-inline">\(|1+\lambda|&lt;1\)</span>, equivalently <span class="math-inline">\(-2&lt;\lambda&lt;0\)</span>. A negative value alone is not enough: <span class="math-inline">\(\lambda=-3\)</span> causes explosive sign-flipping dynamics.</p>
+<p>More generally, if <span class="math-inline">\(z_t\)</span> contains several variables, a VECM takes the form</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta z_t=\alpha\beta&#x27;z_{t-1}+\sum_{i=1}^{p-1}\Gamma_i\Delta z_{t-i}+c+u_t.
+\]</div>
+<p>The <span class="math-inline">\(n\times r\)</span> matrix <span class="math-inline">\(\alpha\)</span> contains adjustment coefficients and <span class="math-inline">\(\beta\)</span> defines $r$ cointegrating combinations. Dynamics also depend on short-run lag terms, deterministic components and shocks. A single “speed of adjustment” percentage cannot describe an entire multivariate process without specifying the horizon and whose equation is being evaluated.</p>
+<h2 id="2-worked-correction-with-a-demand-relation">2. Worked correction with a demand relation</h2>
+<p>Suppose a synthetic long-run relation is <span class="math-inline">\(y_t=2x_t\)</span> and the previous levels are <span class="math-inline">\(x_{t-1}=10\)</span>, <span class="math-inline">\(y_{t-1}=24\)</span>. The gap is 4. Take <span class="math-inline">\(\lambda=-0.25\)</span>, <span class="math-inline">\(\delta=0.5\)</span>, new <span class="math-inline">\(\Delta x_t=2\)</span> and no residual shock. Then</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\Delta y_t=-0.25(4)+0.5(2)=0.
+\]</div>
+<p>The level $y$ stays 24 while $x$ rises to 12; hence <span class="math-inline">\(e_t=24-2(12)=0\)</span>. It would be wrong to say the correction is incomplete because $y$ did not fall. The changing long-run target moved upward and eliminated the discrepancy. This illustrates why dynamic models must evaluate the whole vector, not only the coefficient multiplying the lagged error.</p>
+<p><strong>Second constructed case.</strong> Keep <span class="math-inline">\(\Delta x_t=0\)</span>, gap 4 and set <span class="math-inline">\(\lambda=-0.5\)</span>. Then <span class="math-inline">\(\Delta y_t=-2\)</span>, leaving a gap of 2. Next period with no shock, <span class="math-inline">\(\Delta y=-1\)</span>, leaving 1. The gap decays geometrically by <span class="math-inline">\(0.5\)</span> per period. The often-quoted “50% speed” describes the deterministic scalar gap in this simplified setting; with other short-run lags, adjustment need not be monotone.</p>
+<h2 id="3-long-run-equilibrium-versus-direction-of-causality">3. Long-run equilibrium versus direction of causality</h2>
+<p>A common error is to interpret the error-correction coefficient as a treatment effect. If consumption responds to income disequilibrium, this need not imply an exogenous income increase will cause consumption to adjust at the same coefficient under a new tax or monetary regime. Simultaneity, expectations, adjustment in several equations and structural invariance matter. The representation theorem tells us that certain stochastic processes <em>admit</em> an ECM, not that one equation has been structurally identified for interventions.</p>
+<p>One may test whether a row of <span class="math-inline">\(\alpha\)</span> is zero. Under proper regularity conditions and an identified cointegrating space, a zero adjustment row can support <strong>weak exogeneity for the long-run parameters</strong>. This is narrower than saying the variable is exogenous for every causal or forecasting question. Consult <a href="/concepts/weak-exogeneity-cointegration/">weak-exogeneity cointegration</a>.</p>
+<h2 id="4-how-an-ecm-should-be-estimated">4. How an ECM should be estimated</h2>
+<p>Begin with theory and a credible integration-order diagnosis. If the series are all stationary, a dynamic model in levels may be more direct. If they are integrated but not cointegrated, imposing a stationary lagged level error can be spurious. With a proposed single relation, a residual-based two-step method offers one path; a system estimate can address multiple relations. Both require attention to deterministic terms, structural breaks and testing critical values. Check whether lagged differenced variables are required to remove residual serial dependence, and whether parameters are stable across financial crises or policy changes.</p>
+<p>A cointegration vector estimated by a separate first-stage regression introduces parameter-estimation uncertainty and often a nonstandard asymptotic analysis; naively applying ordinary OLS standard errors to all stages may be misleading. Rank selection and identifying restrictions in a system have their own uncertainty. Out-of-sample comparisons must make genuine one-step or multi-step forecasts with data available at the origin, rather than reuse future estimates of the long-run relation.</p>
+<h2 id="5-interpreting-coefficients-responsibly">5. Interpreting coefficients responsibly</h2>
+<p>A meaningful applied ECM reports the normalization of <span class="math-inline">\(\beta\)</span>, the adjustment signs, estimated confidence intervals, short-run lag coefficients, deterministic terms, integration tests, rank evidence, residual diagnostics and stability checks. It should state whether errors are measured in logs, levels or percentage points. The coefficient <span class="math-inline">\(\lambda=-0.25\)</span> applied to log deviations gives an approximate proportional correction under the model; the same number on raw dollar levels is a different object. Care is especially necessary when data have changing base years or policy-defined breaks.</p>
+<p>An equilibrium error need not be zero each period. The model allows transient shocks and a stationary distribution of deviations. A positive or negative gap is not automatically evidence of market inefficiency. Price and quantity variables may adjust at different speeds, and a policy change can move the target itself. A credible interpretation provides an institutional story for who changes which decision and why.</p>
+<h2 id="6-problem-set-and-solutions">6. Problem set and solutions</h2>
+<p><strong>A.</strong> If <span class="math-inline">\(e_{t-1}=5\)</span>, <span class="math-inline">\(\lambda=-0.3\)</span>, <span class="math-inline">\(\Delta x_t=1\)</span>, <span class="math-inline">\(\delta=0.4\)</span>, find <span class="math-inline">\(\Delta y_t\)</span> ignoring shocks. <strong>Solution:</strong> <span class="math-inline">\(-0.3(5)+0.4(1)=-1.1\)</span>.</p>
+<p><strong>B.</strong> For the scalar recursion <span class="math-inline">\(e_t=(1+\lambda)e_{t-1}\)</span>, assess <span class="math-inline">\(\lambda=-3\)</span>. <strong>Solution:</strong> Multiplier <span class="math-inline">\(-2\)</span> has absolute value 2, so the disequilibrium alternates sign and grows; it is not stable correction despite the negative coefficient.</p>
+<p><strong>C.</strong> Does a significant estimated adjustment coefficient prove that interventions on $x$ have a known effect on $y$? <strong>Solution:</strong> No. It expresses conditional dynamic association under the system’s maintained assumptions; causal policy effects require independent structural identification and stability arguments.</p>
+<h2 id="dynamic-extension-a-negative-adjustment-coefficient-is-not-the-whole-story">Dynamic extension: a negative adjustment coefficient is not the whole story</h2>
+<p>Consider the scalar recursion <span class="math-inline">\(e_t=(1+\lambda)e_{t-1}\)</span> arising when $x$ is fixed and other short-run terms vanish. With <span class="math-inline">\(\lambda=-1.5\)</span>, the multiplier is <span class="math-inline">\(-0.5\)</span>. An initial gap of 4 evolves to <span class="math-inline">\(-2\)</span>, then 1, then <span class="math-inline">\(-0.5\)</span>. This is stable but oscillatory adjustment; describing it as “150% of the disequilibrium corrected each period” is potentially confusing unless the overshoot is explained. In contrast, <span class="math-inline">\(\lambda=-0.25\)</span> implies monotone convergence with factor <span class="math-inline">\(0.75\)</span>. The mathematical stability condition <span class="math-inline">\(-2&lt;\lambda&lt;0\)</span> is more informative than the sign alone.</p>
+<p>If a second equation adjusts as well, the relevant scalar gap dynamics depend on <span class="math-inline">\(\beta&#x27;\alpha\)</span>, not merely one component of <span class="math-inline">\(\alpha\)</span>. With <span class="math-inline">\(\beta=(1,-2)&#x27;\)</span> and <span class="math-inline">\(\alpha=(-0.25,0.1)&#x27;\)</span>, the gap’s simplified multiplier becomes <span class="math-inline">\(1+\beta&#x27;\alpha=1-0.25-0.2=0.55\)</span>. Therefore a gap of four shrinks to 2.2 under the specified zero-short-run-shock scenario. A researcher who interprets <span class="math-inline">\(-0.25\)</span> alone would miss the contribution of $x$'s response.</p>
+<p>In empirical applications, uncertainty in the estimated equilibrium vector is transmitted to the gap. Plot the fitted gap, inspect autocorrelation and break behavior, and repeat the estimation on independent sample windows. An ECM that fits historically can become unreliable after a tariff, financial reform or measurement-method change. Policy interpretation should identify which structural parameters could plausibly remain invariant across such interventions.</p>
+<h2 id="original-sources-and-connected-concepts">Original sources and connected concepts</h2>
+<p><a href="https://doi.org/10.2307/1913236" target="_blank" rel="noopener noreferrer">Engle and Granger (1987)</a> introduced the canonical representation/estimation framework; <a href="https://doi.org/10.1016/0165-1889(88)90041-3" target="_blank" rel="noopener noreferrer">Johansen (1988)</a> provides a multivariate likelihood approach. Follow <a href="/concepts/cointegration/">cointegration</a>, <a href="/concepts/cointegration-rank/">cointegration rank</a>, <a href="/concepts/unit-root/">unit roots</a>, and the <a href="/years/2003/">2003 prize chapter</a>. All numerical dynamics here are hypothetical. Model regularity, original-paper theorem conditions and genuine empirical parameter estimates remain to be verified by specialists.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/weak-exogeneity-cointegration/"><span class="related-tag">RELATED CONCEPT</span><strong>Weak exogeneity in cointegrated systems</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cointegration/"><span class="related-tag">RELATED CONCEPT</span><strong>Cointegration</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/cointegration-rank/"><span class="related-tag">RELATED CONCEPT</span><strong>Cointegration rank</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/unit-root/"><span class="related-tag">RELATED CONCEPT</span><strong>Unit roots</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2003/"><span class="related-tag">NOBEL YEAR · 2003</span><strong>Time-series econometrics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2011/"><span class="related-tag">NOBEL YEAR · 2011</span><strong>Empirical research on cause and effect in macroeconomics</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-derive-the-error-correction-term-rather-than-asserting-it" class="toc-level-2">1. Derive the error-correction term rather than asserting it</a><a href="#2-worked-correction-with-a-demand-relation" class="toc-level-2">2. Worked correction with a demand relation</a><a href="#3-long-run-equilibrium-versus-direction-of-causality" class="toc-level-2">3. Long-run equilibrium versus direction of causality</a><a href="#4-how-an-ecm-should-be-estimated" class="toc-level-2">4. How an ECM should be estimated</a><a href="#5-interpreting-coefficients-responsibly" class="toc-level-2">5. Interpreting coefficients responsibly</a><a href="#6-problem-set-and-solutions" class="toc-level-2">6. Problem set and solutions</a><a href="#dynamic-extension-a-negative-adjustment-coefficient-is-not-the-whole-story" class="toc-level-2">Dynamic extension: a negative adjustment coefficient is not the whole story</a><a href="#original-sources-and-connected-concepts" class="toc-level-2">Original sources and connected concepts</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

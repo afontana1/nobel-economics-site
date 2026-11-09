@@ -1,0 +1,151 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="A counterfactual describes what would happen under an intervention that is not the observed treatment history. Identification means a specified estimand is…">
+  <title>Counterfactual identification | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/counterfactual-history/">Counterfactual economic history</a><a class="sidebar-related" href="/concepts/causal-inference/">Causal inference</a><a class="sidebar-related" href="/concepts/difference-in-differences/">Difference-in-differences</a><a class="sidebar-related" href="/concepts/natural-experiment/">Natural experiments</a><a class="sidebar-related" href="/years/1993/">1993 Nobel chapter</a><a class="sidebar-related" href="/years/2021/">2021 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Counterfactual identification</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Counterfactual identification: model restrictions and testable implications</h1><p class="article-deck">A counterfactual describes what would happen under an intervention that is not the observed treatment history. Identification means a specified estimand is…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-what-makes-a-counterfactual-identifiable">1. What makes a counterfactual identifiable?</a><a href="#2-observational-equivalence-and-the-fundamental-problem">2. Observational equivalence and the fundamental problem</a><a href="#3-a-constructive-nonidentification-demonstration">3. A constructive nonidentification demonstration</a><a href="#4-partial-identification-and-bounding">4. Partial identification and bounding</a><a href="#5-historical-and-structural-counterfactuals">5. Historical and structural counterfactuals</a><a href="#6-exercises-lineage-and-limitations">6. Exercises, lineage and limitations</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="1-what-makes-a-counterfactual-identifiable">1. What makes a counterfactual identifiable?</h2>
+<p>A <strong>counterfactual</strong> describes what would happen under an intervention that is not the observed treatment history. <strong>Identification</strong> means a specified estimand is uniquely determined by the observable-data distribution <em>together with explicitly stated assumptions</em>. A plausible story is not an identifying restriction. Different causal models can fit the same observations and yield different policy counterfactuals. Historical counterfactual work in cliometrics emphasizes feasible substitutes and resource constraints; modern potential-outcomes methods emphasize assignment and missing outcomes. These traditions meet in the question: which structural restrictions permit an otherwise unobserved comparison?</p>
+<p>The <a href="/years/1993/">1993 Nobel chapter</a> considers economic history and historical comparisons, while the <a href="/years/2021/">2021 Nobel chapter</a> develops contemporary identification strategies. This concept differs from <a href="/concepts/counterfactual-history/">counterfactual history</a>: it centers on the mathematical assumptions that make a target quantity a function of observed data.</p>
+<h2 id="2-observational-equivalence-and-the-fundamental-problem">2. Observational equivalence and the fundamental problem</h2>
+<p>For binary treatment $D$ and potential outcomes <span class="math-inline">\((Y(0),Y(1))\)</span>, observed data reveal <span class="math-inline">\(Y=D Y(1)+(1-D)Y(0)\)</span>. We cannot see both potential outcomes for the same unit. The average treatment effect is</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE=E[Y(1)]-E[Y(0)].
+\]</div>
+<p>An observed difference <span class="math-inline">\(E[Y\mid D=1]-E[Y\mid D=0]\)</span> equals ATE only under specific restrictions. For example, ignorability <span class="math-inline">\((Y(0),Y(1))\perp D\)</span> suffices under positive treatment probabilities. With pre-treatment covariates $X$, conditional ignorability and overlap imply the adjustment formula</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+ATE=E_X\left[E[Y\mid D=1,X]-E[Y\mid D=0,X]\right].
+\]</div>
+<p>The data identify conditional averages only where each treatment occurs. If some stratum is always treated, no regression formula can nonparametrically reveal its untreated mean. Extrapolating through a parametric response curve becomes a <strong>model-dependent prediction</strong>, not identification from overlap. In historical research, a similarly unsupported extrapolation can occur when a hypothetical technology is assumed to perform the same across unobserved environments.</p>
+<h2 id="3-a-constructive-nonidentification-demonstration">3. A constructive nonidentification demonstration</h2>
+<p>Imagine an observational dataset in which treated people’s outcomes average 10 and untreated people’s outcomes average 6, with half of the sample treated. Two radically different worlds could fit these exact observations.</p>
+<p><em>World A:</em> every person’s untreated outcome is 6 and treatment adds 4, so <span class="math-inline">\(ATE=4\)</span>. Self-selection is absent and the observed contrast is causal.</p>
+<p><em>World B:</em> individuals with inherently high outcomes have untreated outcome 10 and choose treatment; low-outcome individuals have untreated outcome 6 and do not. Treatment has effect zero on everyone. The observed contrast is still 4 but <span class="math-inline">\(ATE=0\)</span>.</p>
+<p>Both worlds imply the same observed conditional outcome means (and can be extended to the same entire observed distribution), yet the treatment effect differs. This is observational equivalence. Adding more observations without an identifying design cannot distinguish them. More precise measurement of the same confounded contrast only shrinks a confidence interval around the wrong causal target.</p>
+<p>Now imagine a randomized offer among otherwise comparable applicants gives mean outcome 10 in the offered arm and 6 in the control arm. Random assignment, consistency and no interference eliminate the World B selection explanation for the <em>assignment effect</em>. But if offer and treatment receipt differ, the identified effect is ITT, not necessarily the effect of participation. Each design solves a precisely delimited identification problem.</p>
+<h2 id="4-partial-identification-and-bounding">4. Partial identification and bounding</h2>
+<p>When point identification fails, researchers can still learn useful <strong>bounds</strong>. Suppose the outcome is binary <span class="math-inline">\(Y\in[0,1]\)</span>, treatment share <span class="math-inline">\(p=0.4\)</span>, treated observed success rate <span class="math-inline">\(E[Y\mid D=1]=0.8\)</span> and controls’ rate <span class="math-inline">\(E[Y\mid D=0]=0.5\)</span>. Without exchangeability, missing potential outcomes have means somewhere in <span class="math-inline">\([0,1]\)</span>. Hence</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y(1)]\in[p(0.8),\ p(0.8)+(1-p)]
+=[0.32,0.92],
+\]</div>
+<p>and</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+E[Y(0)]\in[(1-p)(0.5),\ (1-p)(0.5)+p]
+=[0.30,0.70].
+\]</div>
+<p>With no further restrictions, the ATE is thus bounded by <span class="math-inline">\([0.32-0.70,\ 0.92-0.30]=[-0.38,0.62]\)</span>. This wide interval includes benefits and harms. This synthetic arithmetic illustrates why a four-tenths observed difference is not proof of a positive effect. Credible assumptions such as monotone treatment response, valid random assignment, or informative instruments can narrow bounds, but they must be justified rather than chosen merely to deliver a preferred sign.</p>
+<h2 id="5-historical-and-structural-counterfactuals">5. Historical and structural counterfactuals</h2>
+<p>Historical economic analysis asks how output, transport, labor use or institutions might have evolved without a technology or reform. An accounting counterfactual may compute costs of feasible substitutes while holding demand, prices and behavior fixed. An equilibrium counterfactual must instead account for responses in quantities, wages, land use, trade patterns and investment. These are different estimands. A model in which equilibrium prices are fixed by assumption can be useful for a narrow question but should not be represented as a general-equilibrium projection.</p>
+<p>The credibility of a historical reconstruction depends on the alternatives available at the relevant time, the resource constraints agents faced, measured costs, substitution elasticities, and possible innovations created by the absence of the historical technology. Historical data do not randomize the counterfactual path. A transparent sensitivity range—different substitution technologies, transport cost assumptions and elasticities—can be more valuable than a single overconfident point estimate.</p>
+<p>For policy today, competing counterfactual models should be evaluated against out-of-sample facts and institutional evidence when possible. A good policy prediction identifies which parameters are learned from variation, which are calibrated, and which are imposed. Assumption-driven identification can be mathematically valid conditional on assumptions while still being substantively unpersuasive.</p>
+<h2 id="6-exercises-lineage-and-limitations">6. Exercises, lineage and limitations</h2>
+<p><strong>Problem A.</strong> Observed means are 12 in treated units and 9 in controls. Can the ATE be concluded to equal 3? <strong>Solution:</strong> no, unless assignment, conditional ignorability or some other design identifies it. Selection into treatment can explain any part of the difference.</p>
+<p><strong>Problem B.</strong> In the binary-outcome example above, compute the maximum possible ATE. <strong>Solution:</strong> <span class="math-inline">\(0.92-0.30=0.62\)</span>; the minimum is <span class="math-inline">\(0.32-0.70=-0.38\)</span>.</p>
+<p><strong>Problem C.</strong> A model says roads would exactly replace railroads at unchanged freight prices. Which uncertain assumption matters? <strong>Solution:</strong> road capacity and induced demand may alter equilibrium quantities and prices; sensitivity to substitutes and relative costs is required.</p>
+<p><strong>Source map:</strong> Rubin (1974) provides a potential-outcomes causal-inference tradition (verify the original paper and access conditions independently); Angrist and Imbens (1994) formalize a restricted identified treatment-effect parameter (<a href="https://www.nber.org/papers/t0118" target="_blank" rel="noopener noreferrer">NBER record</a>); Campbell (1957) discusses research-design validity (<a href="https://rogosateaching.com/somgen290/campbell_1957.pdf" target="_blank" rel="noopener noreferrer">paper</a>). The Fogel–North tradition is discussed in the <a href="/years/1993/">1993 chapter</a>; the illustrative Worlds A/B and bounding arithmetic are authored teaching cases, not historical findings. Full bibliography and research replication remain pending.</p>
+<p><strong>Connected:</strong> <a href="/concepts/causal-inference/">Causal inference</a> · <a href="/concepts/counterfactual-history/">Counterfactual history</a> · <a href="/concepts/difference-in-differences/">DID</a> · <a href="/concepts/natural-experiment/">Natural experiments</a> · <a href="/years/2021/">2021 chapter</a>.</p>
+<h3 id="why-a-models-fit-is-not-its-causal-validation">Why a model’s fit is not its causal validation</h3>
+<p>A perfectly fitting predictive equation can remain agnostic between the two observationally equivalent worlds. For instance, using flexible machine-learning methods to predict untreated earnings among nonparticipants may reduce forecast error but cannot show that the same equation applies to those who selected training. The additional assumption is exchangeability across treatment groups conditional on measured variables; it is not delivered by algorithmic flexibility. Identification questions should be settled before choosing estimators. A researcher can use sensitivity analyses and partial-identification intervals to present honest uncertainty instead of imposing untestable extrapolations as if the data had identified them.</p>
+<p><em>Provenance: original teaching reconstruction, Version 3.4; unreviewed.</em></p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/counterfactual-history/"><span class="related-tag">RELATED CONCEPT</span><strong>Counterfactual economic history</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/causal-inference/"><span class="related-tag">RELATED CONCEPT</span><strong>Causal inference</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/difference-in-differences/"><span class="related-tag">RELATED CONCEPT</span><strong>Difference-in-differences</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/natural-experiment/"><span class="related-tag">RELATED CONCEPT</span><strong>Natural experiments</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1993/"><span class="related-tag">NOBEL YEAR · 1993</span><strong>Economic history using theory and quantitative methods</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2021/"><span class="related-tag">NOBEL YEAR · 2021</span><strong>Empirical labour economics and causal relationships</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#1-what-makes-a-counterfactual-identifiable" class="toc-level-2">1. What makes a counterfactual identifiable?</a><a href="#2-observational-equivalence-and-the-fundamental-problem" class="toc-level-2">2. Observational equivalence and the fundamental problem</a><a href="#3-a-constructive-nonidentification-demonstration" class="toc-level-2">3. A constructive nonidentification demonstration</a><a href="#4-partial-identification-and-bounding" class="toc-level-2">4. Partial identification and bounding</a><a href="#5-historical-and-structural-counterfactuals" class="toc-level-2">5. Historical and structural counterfactuals</a><a href="#6-exercises-lineage-and-limitations" class="toc-level-2">6. Exercises, lineage and limitations</a><a href="#why-a-models-fit-is-not-its-causal-validation" class="toc-level-3">Why a model&#39;s fit is not its causal validation</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Uncovered interest parity (UIP) is an equilibrium benchmark linking the interest-rate differential to the expected percentage change in the exchange rate when…">
+  <title>Uncovered interest parity | Nobel Economics</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)'], ['$', '$']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: {'[+]': ['noerrors', 'noundefined']}
+      },
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      svg: {fontCache: 'global'}
+    };
+  </script>
+  <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
+  
+  <script defer src="/assets/site.js"></script>
+</head>
+<body data-base="/" data-page="concepts">
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7c-2.5-2-6-2.5-10-2v14c4-.5 7.5 0 10 2 2.5-2 6-2.5 10-2V5c-4-.5-7.5 0-10 2Z"/><path d="M12 7v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.5"/><path d="m16.5 16.5 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M7 16l4-5 3 2 6-8"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m11 6-5 11m7-11 5 11M7 19h10"/></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6M3 9h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 13c-7 0-9-4-9-9 6 0 9 3 9 9Zm0 3c0-7 3-10 9-10 0 7-3 10-9 10Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 11a3 3 0 1 0-1.5-5.6M18 15a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4C15 20 20 14 20 4ZM4 21c3-6 7-9 12-12"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 16H6a4 4 0 0 1 0-8h4M14 8h4a4 4 0 0 1 0 8h-4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress"></div>
+  <header class="site-header">
+    <div class="header-inner container-wide">
+      <a class="brand" href="/" aria-label="Nobel Economics home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><span class="brand-words"><strong>Nobel Economics</strong><small>RESEARCH LIBRARY</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="/years/" >Nobel years</a>
+        <a href="/topics/" >Topics</a>
+        <a href="/concepts/" aria-current="page">Concepts</a>
+        <a href="/bibliography/" >Bibliography</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="Open site search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><span>Search</span><kbd>/</kbd></button>
+        <button class="mobile-nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-menu"></use></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a><a href="/bibliography/">Bibliography</a><a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="main">
+<div class="article-shell container-wide" data-article-page>
+  <aside class="article-left"><div class="article-left-inner"><span class="sidebar-title">YOUR LIBRARY</span><a href="/years/" class="side-link "><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Nobel years</a><a href="/topics/" class="side-link"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-network"></use></svg> Topics</a><a href="/concepts/" class="side-link active"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> Concepts</a><hr><div class="sidebar-title">CONTINUE EXPLORING</div><a class="sidebar-related" href="/concepts/impossible-trinity/">Impossible trinity</a><a class="sidebar-related" href="/concepts/exchange-rate-regimes/">Exchange-rate regimes</a><a class="sidebar-related" href="/concepts/sterilized-foreign-exchange-intervention/">Sterilized foreign-exchange intervention</a><a class="sidebar-related" href="/concepts/mundell-fleming/">Mundell–Fleming model</a><a class="sidebar-related" href="/years/1999/">1999 Nobel chapter</a><a class="sidebar-related" href="/years/2013/">2013 Nobel chapter</a></div></aside>
+  <div class="article-primary">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><a href="/concepts/">Concepts</a><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg><span>Uncovered interest parity</span></nav>
+    <header class="article-header"><div class="article-kicker">ECONOMICS CONCEPT</div><h1>Uncovered interest parity: exchange-rate expectations and risk</h1><p class="article-deck">Uncovered interest parity (UIP) is an equilibrium benchmark linking the interest-rate differential to the expected percentage change in the exchange rate when…</p>
+      <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 5 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
+    </header>
+    <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#definition-and-the-central-distinction">Definition and the central distinction</a><a href="#research-lineage-and-empirical-puzzle">Research lineage and empirical puzzle</a><a href="#solved-example-1-exact-expected-depreciation">Solved example 1: exact expected depreciation</a><a href="#solved-example-2-exchange-rate-risk-changes-returns">Solved example 2: exchange-rate risk changes returns</a><a href="#how-tests-work-and-why-naive-regressions-fail">How tests work and why naive regressions fail</a><a href="#failure-case-distribution-and-policy">Failure case, distribution and policy</a><a href="#source-to-claim-map">Source-to-claim map</a><a href="#three-solved-checks">Three solved checks</a><a href="#explicit-risk-premium-bookkeeping">Explicit risk-premium bookkeeping</a><a href="#editorial-boundary">Editorial boundary</a></nav></details>
+    <article class="prose" id="article-body"><h2 id="definition-and-the-central-distinction">Definition and the central distinction</h2>
+<p><strong>Uncovered interest parity (UIP)</strong> is an equilibrium benchmark linking the interest-rate differential to the expected percentage change in the exchange rate when investors are willing to hold domestic and foreign <em>unhedged</em> one-period assets without an expected return premium. The word <em>uncovered</em> matters: investors do not lock in the final conversion rate with a forward contract. UIP is an economic hypothesis requiring expectations and risk assumptions, whereas covered interest parity is a contract-arbitrage relation subject to funding frictions. Neither says that high-yield currencies must appreciate or depreciate with certainty.</p>
+<p>Let <span class="math-inline">\(E_t\)</span> denote domestic currency per unit of foreign currency. Thus an increase is domestic depreciation. A domestic one-period deposit pays <span class="math-inline">\(1+i_t\)</span>. A foreign deposit, converted initially at <span class="math-inline">\(E_t\)</span>, pays <span class="math-inline">\((1+i_t^*)E_{t+1}/E_t\)</span> in domestic currency next period. The foreign return is uncertain when <span class="math-inline">\(E_{t+1}\)</span> is not hedged. Under risk neutrality and comparable credit, tax and liquidity characteristics, equality of <strong>expected arithmetic gross domestic-currency returns</strong> gives</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+1+i_t=(1+i_t^*)\frac{\mathbb E_t[E_{t+1}]}{E_t}.
+\]</div>
+<p>Therefore, <span class="math-inline">\(\mathbb E_t[E_{t+1}]/E_t=(1+i_t)/(1+i_t^*)\)</span>. For small rates and small exchange-rate changes, expected depreciation is approximately <span class="math-inline">\(i_t-i_t^*\)</span>. Taking logs without approximation does not generally permit swapping expectation and logarithm: <span class="math-inline">\(\mathbb E[\log E_{t+1}]\ne\log\mathbb E[E_{t+1}]\)</span>. Risk aversion adds covariance terms and an endogenous currency risk premium; adding a generic wedge without defining its sign convention is a frequent source of errors.</p>
+<h2 id="research-lineage-and-empirical-puzzle">Research lineage and empirical puzzle</h2>
+<p>International asset pricing and early interest-parity scholarship motivate the benchmark. Fama (1984) decomposed forward exchange-rate movements into expected future spot movements and premiums, highlighting that forward exchange rates poorly predict subsequent spot rates in many samples. Modern work studies carry-trade premia, intermediary constraints and state dependence. Those findings do not contradict pure no-arbitrage with <strong>hedged</strong> contracts, because the unhedged payoff contains exchange-rate risk. Link to <a href="/years/1999/">1999 Nobel economics chapter</a>, <a href="/years/2013/">2013 finance chapter</a>, and <a href="/concepts/impossible-trinity/">impossible trinity</a>.</p>
+<h2 id="solved-example-1-exact-expected-depreciation">Solved example 1: exact expected depreciation</h2>
+<p>Suppose domestic one-year interest is 8%, foreign interest is 3%, and today’s spot quote is <span class="math-inline">\(E_t=2\)</span> domestic units per foreign unit. The risk-neutral UIP benchmark yields <span class="math-inline">\(\mathbb E_t E_{t+1}=2(1.08/1.03)\approx2.09709\)</span>. Expected depreciation is <span class="math-inline">\(4.854\%\)</span>, not exactly 5%, because the simple-rate approximation neglects the foreign gross return in the denominator. A single realized outcome at <span class="math-inline">\(E_{t+1}=1.9\)</span> or <span class="math-inline">\(2.2\)</span> does not by itself refute the hypothesis; the restriction concerns the forecast distribution and conditional expected payoff.</p>
+<h2 id="solved-example-2-exchange-rate-risk-changes-returns">Solved example 2: exchange-rate risk changes returns</h2>
+<p>An investor initially exchanges <span class="math-inline">\(100\)</span> domestic units at <span class="math-inline">\(E_t=2\)</span> and obtains 50 foreign units. At 3% foreign interest, the investor holds 51.5 foreign units next year. If <span class="math-inline">\(E_{t+1}=2.2\)</span>, the domestic payoff is <span class="math-inline">\(113.30\)</span>, a realized return of 13.3%; if <span class="math-inline">\(E_{t+1}=1.8\)</span>, payoff is <span class="math-inline">\(92.70\)</span>, a realized loss of 7.3%. A domestic 8% deposit would instead yield <span class="math-inline">\(108\)</span> under the assumed absence of default. There is no riskless way to infer the superior future asset from today’s nominal yields. Expected returns and risks must be jointly evaluated.</p>
+<h2 id="how-tests-work-and-why-naive-regressions-fail">How tests work and why naive regressions fail</h2>
+<p>The common empirical regression relates ex post exchange-rate depreciation to the prior interest differential, sometimes using a forward premium. Under appropriate expectation and orthogonality assumptions, the benchmark slope is near one. But realized depreciation equals expected depreciation plus a forecast error; a time-varying risk premium enters the same regression and may correlate with interest differentials. Overlapping forecast horizons produce serially correlated errors; regime changes, crisis tails and measurement conventions also complicate inference. A negative estimated coefficient often called the forward-premium puzzle does not logically prove arbitrage profit after trading costs and tail risk.</p>
+<p>Good practice states whether the dependent variable uses the domestic-per-foreign or inverse quote, whether observations are arithmetic or log changes, and whether interest rates match currencies, maturities, credit risk and tax treatments. Instruments and survey expectations have their own measurement problems. The forward rate is not generally a direct observation of market expected future spot: pricing also embeds risk, hedging demand and collateral constraints.</p>
+<h2 id="failure-case-distribution-and-policy">Failure case, distribution and policy</h2>
+<p>Consider a high-interest currency with rare but severe depreciation in crises. Investors may earn carry income for years, then lose it rapidly when funding tightens. A one-year average may conceal exposure to precisely those global states in which marginal utility is highest. Risk premiums compensate some investors for bearing this tail exposure; realized profits do not demonstrate an exploitable free lunch. Currency mismatches also make a UIP-motivated portfolio strategy risky for firms borrowing in foreign money and earning domestic revenues.</p>
+<p>For monetary policy, an interest-rate increase can be associated with immediate currency appreciation followed by expected depreciation, depending on how future policy and risk premiums are revised. Observing contemporaneous appreciation after a surprise hike is not a denial of UIP. Policy analysis must specify the full expected exchange-rate path, the surprise component and how the price of risk changes. See <a href="/concepts/exchange-rate-regimes/">exchange-rate regimes</a>, <a href="/concepts/sterilized-foreign-exchange-intervention/">sterilized intervention</a>, and <a href="/concepts/mundell-fleming/">Mundell–Fleming</a>.</p>
+<h2 id="source-to-claim-map">Source-to-claim map</h2>
+<ul>
+<li><a href="https://doi.org/10.1016/0304-3932(84)90046-1" target="_blank" rel="noopener noreferrer">Fama (1984), <em>Forward and Spot Exchange Rates</em></a>: empirical decomposition of exchange-rate forecasts and forward premia.</li>
+<li><a href="https://doi.org/10.2307/139336" target="_blank" rel="noopener noreferrer">Mundell (1963), <em>Capital Mobility and Stabilization Policy</em></a>: open-economy policy context, distinct from a complete modern currency-risk model.</li>
+<li><a href="https://www.nber.org/papers/w10396" target="_blank" rel="noopener noreferrer">Obstfeld, Shambaugh and Taylor (2005), <em>The Trilemma in History</em></a>: historical interest-rate integration, not direct proof of UIP.</li>
+</ul>
+<h2 id="three-solved-checks">Three solved checks</h2>
+<p><strong>Exercise 1.</strong> <span class="math-inline">\(E=5\)</span>, <span class="math-inline">\(i=6\%\)</span>, <span class="math-inline">\(i^*=2\%\)</span>. <strong>Solution:</strong> <span class="math-inline">\(\mathbb E E&#x27;=5(1.06/1.02)\approx5.19608\)</span> under risk-neutral UIP.</p>
+<p><strong>Exercise 2.</strong> The spot rate moves from 5 to 4.5. What happened to the domestic currency? <strong>Solution:</strong> it appreciated by 10% in the domestic-per-foreign quotation; a log-change would be <span class="math-inline">\(\log(4.5/5)\approx-10.536\%\)</span>.</p>
+<p><strong>Exercise 3.</strong> Is a 4-percentage-point interest advantage guaranteed as profit? <strong>Solution:</strong> no. Future conversion is uncertain, and expected excess returns may reflect risk or credit/liquidity characteristics.</p>
+<h2 id="explicit-risk-premium-bookkeeping">Explicit risk-premium bookkeeping</h2>
+<p>If currency risk matters, define a premium <span class="math-inline">\(\rho_t\)</span> as the domestic interest rate minus the expected simple domestic-currency return on the foreign deposit. This fixes the sign by definition:</p>
+<div class="equation" role="group" aria-label="Mathematical equation">\[
+\rho_t=i_t-\left[(1+i_t^*)\frac{\mathbb E_tE_{t+1}}{E_t}-1\right].
+\]</div>
+<p>UIP in its zero-premium form is the special case <span class="math-inline">\(\rho_t=0\)</span>. With <span class="math-inline">\(i=8\%\)</span>, <span class="math-inline">\(i^*=3\%\)</span> and a 2% expected domestic depreciation, expected unhedged foreign return is <span class="math-inline">\(1.03(1.02)-1=5.06\%\)</span>. The defined premium is <span class="math-inline">\(8-5.06=2.94\)</span> percentage points. That difference may reflect compensation for currency risk, imperfect comparability of deposits or expectations measured with error. It is not automatically the profit available to a trader: the promised domestic return and realized foreign-currency conversion have different risk exposures. Any empirical estimate should report whether it uses arithmetic returns, log returns or futures prices and why.</p>
+<h2 id="editorial-boundary">Editorial boundary</h2>
+<p>This is an <strong>unreviewed teaching article</strong> using synthetic examples. It does not claim that UIP is empirically true at every horizon or that particular currency investments are suitable. Academic review should confirm definitions of expected returns, sample-dependent empirical descriptions and the distinction between covered and uncovered parity.</p>
+</article>
+    <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/impossible-trinity/"><span class="related-tag">RELATED CONCEPT</span><strong>Impossible trinity</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/exchange-rate-regimes/"><span class="related-tag">RELATED CONCEPT</span><strong>Exchange-rate regimes</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/sterilized-foreign-exchange-intervention/"><span class="related-tag">RELATED CONCEPT</span><strong>Sterilized foreign-exchange intervention</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/mundell-fleming/"><span class="related-tag">RELATED CONCEPT</span><strong>Mundell–Fleming model</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/1999/"><span class="related-tag">NOBEL YEAR · 1999</span><strong>Monetary/fiscal policy under exchange-rate regimes and optimum currency areas</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2013/"><span class="related-tag">NOBEL YEAR · 2013</span><strong>Empirical analysis of asset prices</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
+    <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>
+  </div>
+  <aside class="article-right"><div class="toc-sticky"><div class="sidebar-title">ON THIS PAGE</div><nav id="article-toc" aria-label="Table of contents"><a href="#definition-and-the-central-distinction" class="toc-level-2">Definition and the central distinction</a><a href="#research-lineage-and-empirical-puzzle" class="toc-level-2">Research lineage and empirical puzzle</a><a href="#solved-example-1-exact-expected-depreciation" class="toc-level-2">Solved example 1: exact expected depreciation</a><a href="#solved-example-2-exchange-rate-risk-changes-returns" class="toc-level-2">Solved example 2: exchange-rate risk changes returns</a><a href="#how-tests-work-and-why-naive-regressions-fail" class="toc-level-2">How tests work and why naive regressions fail</a><a href="#failure-case-distribution-and-policy" class="toc-level-2">Failure case, distribution and policy</a><a href="#source-to-claim-map" class="toc-level-2">Source-to-claim map</a><a href="#three-solved-checks" class="toc-level-2">Three solved checks</a><a href="#explicit-risk-premium-bookkeeping" class="toc-level-2">Explicit risk-premium bookkeeping</a><a href="#editorial-boundary" class="toc-level-2">Editorial boundary</a></nav><a class="toc-back-top" href="#main">↑ Back to top</a></div></aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container-wide footer-upper">
+      <div><div class="footer-brand"><span class="brand-mark small"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg></span><strong>Nobel Economics</strong></div><p>A free educational library exploring the ideas, methods, and researchers behind Nobel economics.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="/years/">Nobel years</a><a href="/topics/">Topics</a><a href="/concepts/">Concepts</a></div><div><strong>Library</strong><a href="/bibliography/">Bibliography</a><a href="/about/">About &amp; editorial scope</a><a href="/search/">Search</a></div></div>
+    </div>
+    <div class="container-wide footer-bottom"><span>Educational manuscripts · Not independently peer-reviewed</span><span>Built as a static, accessible reference library</span></div>
+  </footer>
+  <dialog id="search-dialog" class="search-dialog" aria-label="Search the library">
+    <div class="search-dialog-content">
+      <div class="dialog-search-row"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-search"></use></svg><input id="global-search" type="search" placeholder="Search concepts, Nobel years, authors…" aria-label="Search the library" autocomplete="off"><button class="icon-button dialog-close" type="button" data-close-search aria-label="Close search"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></div>
+      <div class="search-help" id="search-help">Search 309 concepts, 35 Nobel chapters, and research sources.</div>
+      <div id="global-search-results" class="search-results" aria-live="polite"><div class="search-empty">Try “causal inference”, “bank runs”, or “2024”.</div></div>
+      <div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate <kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </dialog>
+</body>
+</html>
