@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -93,7 +92,7 @@ dV=V_SdS+V_tdt+\tfrac12V_{SS}\sigma^2S^2dt.
 <p>Consider a call with <span class="math-inline">\(S=K=100\)</span>, <span class="math-inline">\(r=0.05\)</span>, <span class="math-inline">\(\sigma=0.20\)</span>, and one year to maturity. Its idealized Black–Scholes delta is <span class="math-inline">\(\Phi(0.35)\approx0.636831\)</span>. A dealer short 10 contracts, each representing 100 shares, has delta <span class="math-inline">\(-10(100)(0.636831)=-636.831\)</span> share equivalents. To start with roughly zero first-order underlying exposure, buy 637 shares if only whole shares are possible, or 636.831 in a stylized divisible-share market. Rounding leaves a residual exposure; share borrow and lot-size rules also matter.</p>
 <p>The same option has gamma approximately <span class="math-inline">\(0.018762\)</span> per share-dollar. Short 1,000 underlying-share equivalents of the call implies position gamma about <span class="math-inline">\(-18.762\)</span>. A five-dollar stock move produces a second-order short-option loss around <span class="math-inline">\(0.5(18.762)(5)^2\approx234.525\)</span> before theta, vega, delta changes and transaction costs. A portfolio can be delta-flat at time zero yet be materially exposed to curvature. This is one reason a delta-neutral trading rule is not a profit guarantee.</p>
 <h2 id="3-discrete-rebalancing-and-the-gammatheta-tradeoff">3. Discrete rebalancing and the gamma/theta tradeoff</h2>
-<p>In practice hedges are adjusted at specified intervals or thresholds rather than continuously. For a hedge frozen between $t$ and <span class="math-inline">\(t+\Delta t\)</span>, a second-order option value change is approximately</p>
+<p>In practice hedges are adjusted at specified intervals or thresholds rather than continuously. For a hedge frozen between <span class="math-inline">\(t\)</span> and <span class="math-inline">\(t+\Delta t\)</span>, a second-order option value change is approximately</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \Delta V\approx\Delta_t\Delta S+\tfrac12\Gamma_t(\Delta S)^2+\Theta_t\Delta t+\mathrm{Vega}_t\Delta\sigma.
 \]</div>

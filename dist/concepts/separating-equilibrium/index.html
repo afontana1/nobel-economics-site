@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>A <strong>separating equilibrium</strong> arises in an asymmetric-information game when different privately informed types select observably different actions or contracts. The action reveals type on the equilibrium path because each type prefers its assigned choice to imitation. This differs from a pooling equilibrium, where different types take the same observable action and information is not fully revealed, and from partial pooling, where some types remain observationally mixed. The concept appears in education signaling, insurance, credit and regulation. Research by Spence on labor-market signals and Rothschild and Stiglitz on competitive insurance contracts provides major original foundations. See the <a href="/years/2001/">2001 chapter</a>, <a href="/concepts/signaling/">signaling</a> and <a href="/concepts/screening/">screening</a>.</p>
 <p>Separation is not the same as efficient sorting. Education can acquire productivity as well as signal underlying productivity. An observed premium for a credential may reflect selection, human-capital accumulation, family resources or job assignment. A model in which credentials are purely wasteful is a useful theoretical benchmark but not a complete empirical interpretation.</p>
 <h2 id="a-two-type-signaling-model">A two-type signaling model</h2>
-<p>Let worker type be $H$ or $L$ with productivity values <span class="math-inline">\(v_H=120\)</span> and <span class="math-inline">\(v_L=80\)</span>. Type is private, employers observe education <span class="math-inline">\(e\ge0\)</span>, and a competitive employer pays the expected productivity conditional on its beliefs about the worker’s type. Assume education does not change productivity in this <em>teaching model</em>. It costs <span class="math-inline">\(c_H(e)=e\)</span> for the high type and <span class="math-inline">\(c_L(e)=3e\)</span> for the low type, so high-productivity workers find the credential less costly. A candidate separating strategy has <span class="math-inline">\(e_H=20\)</span> and <span class="math-inline">\(e_L=0\)</span>, with employers paying 120 after education 20 and 80 after education 0.</p>
+<p>Let worker type be <span class="math-inline">\(H\)</span> or <span class="math-inline">\(L\)</span> with productivity values <span class="math-inline">\(v_H=120\)</span> and <span class="math-inline">\(v_L=80\)</span>. Type is private, employers observe education <span class="math-inline">\(e\ge0\)</span>, and a competitive employer pays the expected productivity conditional on its beliefs about the worker’s type. Assume education does not change productivity in this <em>teaching model</em>. It costs <span class="math-inline">\(c_H(e)=e\)</span> for the high type and <span class="math-inline">\(c_L(e)=3e\)</span> for the low type, so high-productivity workers find the credential less costly. A candidate separating strategy has <span class="math-inline">\(e_H=20\)</span> and <span class="math-inline">\(e_L=0\)</span>, with employers paying 120 after education 20 and 80 after education 0.</p>
 <p>The high type prefers its strategy if</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 w(20)-c_H(20)\ge w(0)-c_H(0),\qquad 120-20=100\ge80.

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>External validity</strong> concerns whether a causal effect identified in one study setting predicts outcomes for another population, policy version, or historical period. Internal validity asks whether the original design identifies its chosen effect; external validity asks how that effect changes when the intervention and environment change. They are related, not interchangeable. Donald Campbell’s work on validity threats helped formalize this distinction long before modern field experimentation. The <a href="/years/2019/">2019 Nobel chapter</a> discusses randomized evaluation in development economics, while the <a href="/years/2021/">2021 chapter</a> addresses credible causal inference from natural experiments.</p>
 <p>A precise trial effect among volunteers in a single district cannot simply be multiplied by the number of eligible individuals nationwide. Differences in baseline resources, teacher training, prices, network spillovers, political enforcement, and the decision to join may change individual treatment effects and market equilibrium. <strong>Transportability is an empirical and structural claim</strong>, not a reward for small p-values.</p>
 <h2 id="2-deriving-population-reweighting">2. Deriving population reweighting</h2>
-<p>Let <span class="math-inline">\(S_i=1\)</span> indicate study membership and <span class="math-inline">\(S_i=0\)</span> membership in a target population. For treatment <span class="math-inline">\(D\in\{0,1\}\)</span>, let <span class="math-inline">\(\tau(x)=E[Y(1)-Y(0)\mid X=x,S=1]\)</span>. Suppose treatment is randomized within the study, effect heterogeneity is adequately captured by measured <strong>pre-treatment</strong> covariates $X$, and selection exchangeability for effects holds:</p>
+<p>Let <span class="math-inline">\(S_i=1\)</span> indicate study membership and <span class="math-inline">\(S_i=0\)</span> membership in a target population. For treatment <span class="math-inline">\(D\in\{0,1\}\)</span>, let <span class="math-inline">\(\tau(x)=E[Y(1)-Y(0)\mid X=x,S=1]\)</span>. Suppose treatment is randomized within the study, effect heterogeneity is adequately captured by measured <strong>pre-treatment</strong> covariates <span class="math-inline">\(X\)</span>, and selection exchangeability for effects holds:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[Y(1)-Y(0)\mid X=x,S=1]
 =E[Y(1)-Y(0)\mid X=x,S=0].
@@ -94,9 +93,9 @@ E[Y(1)-Y(0)\mid X=x,S=1]
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 ATE_{target}=\int \tau(x)\,dF_{target}(x).
 \]</div>
-<p>For discrete strata this is <span class="math-inline">\(\sum_x P_{target}(X=x)\tau(x)\)</span>. The target covariate distribution—not the study’s distribution—determines the weighting. An inverse-odds sampling weight can be proportional to <span class="math-inline">\(P(S=0\mid X)/P(S=1\mid X)\)</span>; its exact normalization and sampling scheme matter. When only a selected range of $X$ appears in the study, extrapolation outside support cannot be identified by reweighting alone.</p>
+<p>For discrete strata this is <span class="math-inline">\(\sum_x P_{target}(X=x)\tau(x)\)</span>. The target covariate distribution—not the study’s distribution—determines the weighting. An inverse-odds sampling weight can be proportional to <span class="math-inline">\(P(S=0\mid X)/P(S=1\mid X)\)</span>; its exact normalization and sampling scheme matter. When only a selected range of <span class="math-inline">\(X\)</span> appears in the study, extrapolation outside support cannot be identified by reweighting alone.</p>
 <h2 id="3-full-synthetic-stratification-example">3. Full synthetic stratification example</h2>
-<p>Imagine an experiment that separately estimates effects of $4$ points for rural households and $1$ point for urban households. The study sample is 70% urban and 30% rural, so its sample-weighted effect is <span class="math-inline">\(0.7(1)+0.3(4)=1.9\)</span> points. The intended national target is only 20% urban and 80% rural. Under conditional effect transportability, the national effect is instead</p>
+<p>Imagine an experiment that separately estimates effects of <span class="math-inline">\(4\)</span> points for rural households and <span class="math-inline">\(1\)</span> point for urban households. The study sample is 70% urban and 30% rural, so its sample-weighted effect is <span class="math-inline">\(0.7(1)+0.3(4)=1.9\)</span> points. The intended national target is only 20% urban and 80% rural. Under conditional effect transportability, the national effect is instead</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 ATE_{national}=0.2(1)+0.8(4)=3.4.
 \]</div>

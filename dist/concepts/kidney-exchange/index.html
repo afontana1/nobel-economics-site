@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Kidney exchange</strong> coordinates living-donor and patient pairs in which a donor is willing to give but is not medically compatible with their intended recipient. Rather than treating the incompatibility of each pair as the end of donation, a program can identify exchanges in which one pair’s donor matches another pair’s patient. The classic two-pair swap is one possibility; longer cycles and donation chains create additional options. Alvin Roth, Tayfun Sönmez and M. Utku Ünver developed influential theoretical kidney-exchange mechanisms and connected them to market design. The <a href="/years/2012/">2012 Nobel chapter</a>, <a href="/concepts/matching-markets/">matching markets</a> and <a href="/concepts/kidney-exchange-cycle-packing/">kidney-exchange cycle packing</a> provide connected reading.</p>
 <p>This is a research explanation, <strong>not medical advice</strong>. Determining compatibility requires clinical assessment, and real exchanges depend on donor eligibility, crossmatching, informed consent, timing, legal restrictions and transplant-team judgment. A mathematical match is not authorization for a transplant, and maximizing operation count cannot override patient or donor safety.</p>
 <h2 id="directed-compatibility-graphs">Directed compatibility graphs</h2>
-<p>Represent each incompatible pair $i$ by one vertex with an intended recipient and a willing donor. Draw edge <span class="math-inline">\(i\to j\)</span> if donor $i$ may be able to donate to patient $j$ under the model’s compatibility information. A directed cycle</p>
+<p>Represent each incompatible pair <span class="math-inline">\(i\)</span> by one vertex with an intended recipient and a willing donor. Draw edge <span class="math-inline">\(i\to j\)</span> if donor <span class="math-inline">\(i\)</span> may be able to donate to patient <span class="math-inline">\(j\)</span> under the model’s compatibility information. A directed cycle</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 i_1\to i_2\to\cdots\to i_k\to i_1
 \]</div>

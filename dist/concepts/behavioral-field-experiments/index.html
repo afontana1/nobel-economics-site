@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <h2 id="from-a-behavioral-hypothesis-to-a-research-design">From a behavioral hypothesis to a research design</h2>
 <p>Behavioral field experiments investigate how information, attention, defaults, social norms, incentives or decision contexts influence real choices outside an entirely abstract laboratory setting. The distinguishing feature is an explicit experimental or quasi-experimental comparison, not the mere observation of an unusual choice. Randomization can identify an average effect of treatment assignment when implemented correctly, but it does not automatically reveal the mental mechanism causing the effect. An invitation, default, advertisement or reminder can change several dimensions at once. A rigorous study therefore defines the causal estimand, treatment implementation, measurement calendar and plausible mechanisms before analyzing results.</p>
 <h2 id="potential-outcomes-and-the-treatment-contrast">Potential outcomes and the treatment contrast</h2>
-<p>For individual $i$, let <span class="math-inline">\(Y_i(1)\)</span> denote the potential outcome under treatment and <span class="math-inline">\(Y_i(0)\)</span> the outcome under control. With randomized assignment <span class="math-inline">\(Z_i\)</span>, consistency and no interference, a difference in average observed outcomes estimates</p>
+<p>For individual <span class="math-inline">\(i\)</span>, let <span class="math-inline">\(Y_i(1)\)</span> denote the potential outcome under treatment and <span class="math-inline">\(Y_i(0)\)</span> the outcome under control. With randomized assignment <span class="math-inline">\(Z_i\)</span>, consistency and no interference, a difference in average observed outcomes estimates</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  \tau=E[Y_i(1)-Y_i(0)],\qquad\widehat\tau=\overline Y_1-\overline Y_0.
 \]</div>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -86,7 +85,7 @@
 <p><strong>Delphic guidance</strong> is an informative forecast of likely future policy given the authority’s outlook. For example, it may predict low rates because policymakers expect weak growth. Recipients could interpret the message as adverse news, reducing investment. <strong>Odyssean guidance</strong>, in the common literature terminology, attempts to commit the authority to particular future behavior conditional on states of the world. A commitment can change the expected real-rate path even if private forecasts of the economy do not initially change. In practice a single statement can combine both functions, making empirical identification difficult.</p>
 <p>Guidance may be calendar-based (“we expect a low rate until a date”) or outcome-based (“the rate will remain low until specified inflation and employment conditions are satisfied”). Calendar guidance can become implausible if shocks arrive; conditional guidance is more state contingent but requires clarity about thresholds, exceptions, and what the committee knows. Neither format makes communication legally or economically binding on its own.</p>
 <h2 id="2-derivation-from-intertemporal-demand">2. Derivation from intertemporal demand</h2>
-<p>A representative-consumer New Keynesian model yields <span class="math-inline">\(x_t=E_tx_{t+1}-\sigma^{-1}(i_t-E_t\pi_{t+1}-r_t^n)\)</span>. Iterating $H$ times produces:</p>
+<p>A representative-consumer New Keynesian model yields <span class="math-inline">\(x_t=E_tx_{t+1}-\sigma^{-1}(i_t-E_t\pi_{t+1}-r_t^n)\)</span>. Iterating <span class="math-inline">\(H\)</span> times produces:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 x_t=E_tx_{t+H}-\frac1\sigma\sum_{j=0}^{H-1}E_t(i_{t+j}-\pi_{t+j+1}-r^n_{t+j}).
 \]</div>

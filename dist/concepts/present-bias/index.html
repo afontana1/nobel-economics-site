@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -104,7 +103,7 @@
 <p>A calendar-based experiment can create apparent reversals even for an exponential discounter when payments due ‘now’ are delivered in cash but later payments require a risky bank transfer. Equalizing transaction costs, delivery mechanisms, trust and information across dates is essential. Researchers should separately measure choices about effort, consumption and money: receiving cash later, taking leisure later and postponing medical treatment may not share one discount parameter. Hyperbolic-looking patterns in aggregate data can also arise from heterogeneous exponential discounters, uncertain mortality or unanticipated liquidity constraints.</p>
 <p>The formal prediction makes a useful falsification exercise. An agent choosing a larger delayed payoff from date 0 but reversing at date 1 should not be classified as present-biased if the interest rate, delivery guarantee or expected income changed between those dates. A policy experiment could elicit a binding date-0 plan with and without an opt-in commitment account, then measure both take-up and realized utility-relevant outcomes. Sophisticated agents may refuse commitment rationally when shocks are frequent; a low commitment take-up rate does not refute present bias. Report the fraction who could make an informed choice, whether the device was reversible, and the costs of locking up liquidity.</p>
 <h2 id="exercises-and-solutions">Exercises and solutions</h2>
-<p><strong>1. Reversal condition.</strong> With date-1 amount $A$ and date-2 amount $B$, derive conditions for a date-0 plan to wait but date-1 temptation to take $A$. <strong>Solution:</strong> date 0 chooses $B$ if <span class="math-inline">\(\delta B&gt;A\)</span>, since <span class="math-inline">\(\beta\delta\)</span> cancels; date 1 chooses $A$ if <span class="math-inline">\(A&gt;\beta\delta B\)</span>. Therefore <span class="math-inline">\(\beta\delta B&lt;A&lt;\delta B\)</span> is the reversal range.</p>
+<p><strong>1. Reversal condition.</strong> With date-1 amount <span class="math-inline">\(A\)</span> and date-2 amount <span class="math-inline">\(B\)</span>, derive conditions for a date-0 plan to wait but date-1 temptation to take <span class="math-inline">\(A\)</span>. <strong>Solution:</strong> date 0 chooses <span class="math-inline">\(B\)</span> if <span class="math-inline">\(\delta B&gt;A\)</span>, since <span class="math-inline">\(\beta\delta\)</span> cancels; date 1 chooses <span class="math-inline">\(A\)</span> if <span class="math-inline">\(A&gt;\beta\delta B\)</span>. Therefore <span class="math-inline">\(\beta\delta B&lt;A&lt;\delta B\)</span> is the reversal range.</p>
 <p><strong>2. Check the example.</strong> For <span class="math-inline">\(\beta=0.6\)</span>, <span class="math-inline">\(\delta=0.95\)</span>, <span class="math-inline">\(B=110\)</span>, calculate the range. <strong>Solution:</strong> <span class="math-inline">\(62.70&lt;A&lt;104.50\)</span>; <span class="math-inline">\(A=90\)</span> satisfies both inequalities.</p>
 <p><strong>3. Competing interpretation.</strong> A worker delays a course registration after losing income. <strong>Solution:</strong> the delay could be optimal adjustment to a new budget constraint, not evidence of inconsistent discounting. Reconstruct expected resources before assigning a psychological mechanism.</p>
 <h2 id="source-by-claim-map-and-further-reading">Source-by-claim map and further reading</h2>

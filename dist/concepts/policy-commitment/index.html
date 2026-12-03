@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,11 +86,11 @@
 <h2 id="research-connections-and-what-follows">Research connections and what follows</h2>
 <p>Kydland and Prescott (1977) show how a policy plan can become suboptimal once private decisions respond to it. Barro and Gordon (1983) examine repeated interaction and reputation. The <a href="/years/2004/">2004 chapter</a> places dynamic consistency in the broader real-business-cycle and policy literature; the <a href="/years/2014/">2014 chapter</a> links regulation to private incentives and information. A commitment device can improve expectations in a particular model, but not every hard legal constraint raises welfare when shocks and incomplete contracts matter.</p>
 <h2 id="a-two-stage-investment-promise-game">A two-stage investment promise game</h2>
-<p>Consider a firm that must incur sunk investment cost $K$ now to produce future gross value $V$. After investment, the government chooses a tax share <span class="math-inline">\(\tau\in[0,1]\)</span> of that value. The firm invests if its <em>expected retained payoff</em> satisfies</p>
+<p>Consider a firm that must incur sunk investment cost <span class="math-inline">\(K\)</span> now to produce future gross value <span class="math-inline">\(V\)</span>. After investment, the government chooses a tax share <span class="math-inline">\(\tau\in[0,1]\)</span> of that value. The firm invests if its <em>expected retained payoff</em> satisfies</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 (1-\mathbb E\tau)V-K\geq0.
 \]</div>
-<p>Assume risk neutrality and no other uncertainty solely for this exercise. Ex ante the state may prefer modest taxation to induce the investment. Once $K$ is sunk, if the government values tax revenue alone and has no reputational or legal constraint, it would choose <span class="math-inline">\(\tau=1\)</span>. Anticipating complete expropriation, the firm declines to invest whenever <span class="math-inline">\(K&gt;0\)</span>. The project may have large total social value yet never begin. This is a stylized hold-up mechanism, not a description of an actual country’s tax institutions.</p>
+<p>Assume risk neutrality and no other uncertainty solely for this exercise. Ex ante the state may prefer modest taxation to induce the investment. Once <span class="math-inline">\(K\)</span> is sunk, if the government values tax revenue alone and has no reputational or legal constraint, it would choose <span class="math-inline">\(\tau=1\)</span>. Anticipating complete expropriation, the firm declines to invest whenever <span class="math-inline">\(K&gt;0\)</span>. The project may have large total social value yet never begin. This is a stylized hold-up mechanism, not a description of an actual country’s tax institutions.</p>
 <p>Introduce an enforceable upper tax share <span class="math-inline">\(\bar\tau&lt;1\)</span>. Investment occurs if <span class="math-inline">\((1-\bar\tau)V\geq K\)</span>. Such a rule may make some otherwise unrealized projects privately feasible. The optimal cap for society depends on public-goods benefits of taxation, distribution, risk, alternative funding and the cost of enforcement; our toy inequality does not select a unique constitutional arrangement.</p>
 <h2 id="solved-example-1-credible-cap-versus-discretion">Solved example 1: credible cap versus discretion</h2>
 <p>Let <span class="math-inline">\(V=100\)</span>, <span class="math-inline">\(K=60\)</span>. Without commitment, anticipate <span class="math-inline">\(\tau=1\)</span>: retained value is zero and net private payoff is <span class="math-inline">\(-60\)</span>, so no investment. With an enforceable cap <span class="math-inline">\(\bar\tau=0.3\)</span>, the firm retains 70, nets 10 after cost and invests. Government collects 30 in tax revenue. Total gross surplus net of real investment cost, if taxes are pure transfers, is <span class="math-inline">\(100-60=40\)</span>. This comparison assumes no competing investment opportunity, no collection cost and that the capped tax is actually collected and used without waste.</p>
@@ -114,7 +113,7 @@
 <p><strong>Exercise 2.</strong> The cap is 25% and <span class="math-inline">\(V=80\)</span>. What maximum cost is compatible with investment? <strong>Solution:</strong> <span class="math-inline">\((1-0.25)80=60\)</span>; projects costing more than 60 fail the private condition.</p>
 <p><strong>Exercise 3.</strong> Does creating an independent agency automatically guarantee credible decisions? <strong>Solution:</strong> no. Budget dependence, legal override, poor information and political capture may erode enforcement or shift policy incentives.</p>
 <h2 id="why-enforcement-probability-matters">Why enforcement probability matters</h2>
-<p>Suppose a promised tax cap of 30% is honored with probability $p$, but with probability <span class="math-inline">\(1-p\)</span> the government unexpectedly applies a 100% tax. Under risk neutrality the firm’s expected retained share is <span class="math-inline">\(0.7p\)</span> and its expected private net payoff is</p>
+<p>Suppose a promised tax cap of 30% is honored with probability <span class="math-inline">\(p\)</span>, but with probability <span class="math-inline">\(1-p\)</span> the government unexpectedly applies a 100% tax. Under risk neutrality the firm’s expected retained share is <span class="math-inline">\(0.7p\)</span> and its expected private net payoff is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mathbb E\Pi=0.7pV-K.
 \]</div>

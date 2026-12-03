@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,13 +84,13 @@
 <p>The <strong>social saving</strong> of an innovation compares resources used in an observed economy with resources that would have been required by a specified feasible alternative, often under a fixed quantity and expenditure accounting convention. Robert Fogel’s analysis of nineteenth-century American railroads made the term a leading example of quantitative counterfactual economic history. It challenged the inference that a large or conspicuous sector must have been indispensable to aggregate growth. The <a href="/years/1993/">1993 chapter</a> describes Fogel’s approach; <a href="/concepts/cliometrics/">cliometrics</a> explains the evidence standard.</p>
 <p>A social saving is neither an automatic causal effect of inventing the technology nor a universal measure of consumer surplus. It depends on the comparison technology, the activities held fixed, changes permitted in the counterfactual, and whether costs are measured at economic opportunity cost rather than their accounting prices. The most illuminating question is often not the reported point estimate but which replacement networks, investment and price responses are allowed.</p>
 <h2 id="a-fixed-output-accounting-benchmark">A fixed-output accounting benchmark</h2>
-<p>Let <span class="math-inline">\(q_j\)</span> be shipments on route or commodity category $j$, <span class="math-inline">\(c_j^A\)</span> the unit resource cost under the observed technology, and <span class="math-inline">\(c_j^0\)</span> the least-cost feasible alternative. A transparent first-pass measure is</p>
+<p>Let <span class="math-inline">\(q_j\)</span> be shipments on route or commodity category <span class="math-inline">\(j\)</span>, <span class="math-inline">\(c_j^A\)</span> the unit resource cost under the observed technology, and <span class="math-inline">\(c_j^0\)</span> the least-cost feasible alternative. A transparent first-pass measure is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 SS_{fixed}=\sum_j q_j(c_j^0-c_j^A),\qquad s=SS_{fixed}/Y,
 \]</div>
-<p>where $Y$ is a stated measure of national product. The choice of $Y$ and its historical price basis matters; one must avoid combining nominal costs from one year with output from another or treating freight prices containing monopoly markups as equal to marginal social resource costs. If observed prices include transfers or taxes, expenditure differences may not equal real resource savings. Furthermore, a benchmark at fixed shipment patterns does not capture induced trade or new production locations.</p>
+<p>where <span class="math-inline">\(Y\)</span> is a stated measure of national product. The choice of <span class="math-inline">\(Y\)</span> and its historical price basis matters; one must avoid combining nominal costs from one year with output from another or treating freight prices containing monopoly markups as equal to marginal social resource costs. If observed prices include transfers or taxes, expenditure differences may not equal real resource savings. Furthermore, a benchmark at fixed shipment patterns does not capture induced trade or new production locations.</p>
 <h2 id="worked-example-1-disaggregating-routes">Worked example 1: disaggregating routes</h2>
-<p>Consider two synthetic routes. Route A moves 40,000 units; its hypothetical nonrail alternative costs $0.08 per unit and rail costs $0.05. Route B moves 20,000 units; its alternative costs $0.07 while rail costs $0.06. The fixed-output difference is <span class="math-inline">\(40{,}000(0.08-0.05)+20{,}000(0.07-0.06)=\\)</span>1{,}400$. With hypothetical <span class="math-inline">\(Y=\\)</span>280{,}000$, the ratio is 0.005, or 0.5%. Notice that simply averaging the two per-unit gaps to <span class="math-inline">\(0.02\)</span> and multiplying by total traffic would give <span class="math-inline">\(1,200\)</span>, a wrong answer because route volumes differ.</p>
+<p>Consider two synthetic routes. Route A moves 40,000 units; its hypothetical nonrail alternative costs $0.08 per unit and rail costs $0.05. Route B moves 20,000 units; its alternative costs $0.07 while rail costs $0.06. The fixed-output difference is <span class="math-inline">\(40{,}000(0.08-0.05)+20{,}000(0.07-0.06)=\$1{,}400\)</span>. With hypothetical <span class="math-inline">\(Y=\$280{,}000\)</span>, the ratio is 0.005, or 0.5%. Notice that simply averaging the two per-unit gaps to <span class="math-inline">\(0.02\)</span> and multiplying by total traffic would give <span class="math-inline">\(1,200\)</span>, a wrong answer because route volumes differ.</p>
 <p>A plausible adjustment might add $500 of annualized canal and transshipment capital expenses to the no-rail alternative. If these costs are genuinely additional resources not already reflected in unit costs, social saving rises to $1,900. But adding capital expenditure without annualization, or counting the same canal expense twice, exaggerates the result. The counterfactual should identify the stock of substitute infrastructure, its financing and depreciation, and the constraints under which it could be built.</p>
 <h2 id="endogenous-quantities-integration-rather-than-rectangles">Endogenous quantities: integration rather than rectangles</h2>
 <p>When demand reacts to freight price, a rectangle based on observed quantity need not match welfare. In a partial-equilibrium competitive market with inverse demand <span class="math-inline">\(P(q)\)</span> and constant resource marginal costs <span class="math-inline">\(c^0&gt;c^A\)</span>, the value of reducing cost can be expressed as a change in total surplus:</p>

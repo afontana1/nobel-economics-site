@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,25 +84,25 @@
 <p><strong>Moral hazard</strong> arises when an action affecting the distribution of outcomes is not fully observable, verifiable, or contractible, so risk sharing or other contractual protections change the agent’s incentives. It is an economic term for an incentive problem, not a moral verdict. The timing is analytically important: an insurer may be unsure of a customer’s health <em>before</em> enrollment (<a href="/concepts/adverse-selection/">adverse selection</a>) and unsure of precaution or utilization <em>after</em> enrollment (moral hazard). A single claims correlation cannot separately identify these channels.</p>
 <p>In <a href="/concepts/contract-theory/">contract theory</a> and the <a href="/concepts/principal-agent/">principal–agent problem</a>, a principal selects a reward rule while an agent chooses an action. The principal may observe a noisy output, not the underlying effort. Both want some productive outcome, but they disagree about who bears effort costs and financial risk. Contract design consequently trades off incentives, risk-sharing, participation, information collection, and manipulation of measured performance. See also <a href="/concepts/incentive-compatibility/">incentive compatibility</a> and the <a href="/years/2016/">2016 Nobel chapter</a>.</p>
 <h2 id="hidden-action-model-and-incentive-compatibility">Hidden-action model and incentive compatibility</h2>
-<p>Let effort <span class="math-inline">\(e\in\{L,H\}\)</span> be costly, with <span class="math-inline">\(c(H)&gt;c(L)\)</span>. Output $y$ has probability distribution <span class="math-inline">\(f(y\mid e)\)</span>, and the principal pays an enforceable amount <span class="math-inline">\(w(y)\)</span>. If the agent has von Neumann–Morgenstern utility <span class="math-inline">\(u(w)-c(e)\)</span>, then the agent’s expected utility when choosing action $e$ is</p>
+<p>Let effort <span class="math-inline">\(e\in\{L,H\}\)</span> be costly, with <span class="math-inline">\(c(H)&gt;c(L)\)</span>. Output <span class="math-inline">\(y\)</span> has probability distribution <span class="math-inline">\(f(y\mid e)\)</span>, and the principal pays an enforceable amount <span class="math-inline">\(w(y)\)</span>. If the agent has von Neumann–Morgenstern utility <span class="math-inline">\(u(w)-c(e)\)</span>, then the agent’s expected utility when choosing action <span class="math-inline">\(e\)</span> is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 U(e;w)=\sum_{y}f(y\mid e)u(w(y))-c(e).
 \]</div>
 <p>To <strong>implement high effort</strong>, the contract needs an incentive constraint <span class="math-inline">\(U(H;w)\ge U(L;w)\)</span> <em>and</em> a participation constraint <span class="math-inline">\(U(H;w)\ge\bar U\)</span>, where <span class="math-inline">\(\bar U\)</span> is the outside option. Weak inequality admits indifference; actual implementation may require a tie-breaking convention or strict slack. A principal maximizing expected profit additionally considers gross output less expected wages. If wages can be negative, the optimal contract might use penalties that are legally impossible under limited liability; if the worker is risk averse, placing all output risk on the worker usually has a welfare cost.</p>
-<p>For continuous effort, the agent chooses $e$ to maximize <span class="math-inline">\(E[u(w(Y))\mid e]-c(e)\)</span>, and an <strong>interior first-order condition</strong> may be written</p>
+<p>For continuous effort, the agent chooses <span class="math-inline">\(e\)</span> to maximize <span class="math-inline">\(E[u(w(Y))\mid e]-c(e)\)</span>, and an <strong>interior first-order condition</strong> may be written</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \sum_y\frac{\partial f(y\mid e)}{\partial e}u(w(y))=c&#x27;(e).
 \]</div>
 <p>This is only a necessary condition unless the agent’s global problem is concave or another sufficiency argument applies. First-order approaches to moral hazard cannot be used without checking the choice set, boundary optima and second-order conditions. When the principal sees an extra indicator informative about effort conditional on output, it may be possible to improve the incentive–insurance trade-off, as studied by Holmström (1979).</p>
 <h2 id="worked-example-1-success-bonus-with-participation">Worked example 1: success bonus with participation</h2>
-<p>A project pays the principal 25 if successful and zero otherwise. High effort yields success probability .8 and costs the worker 3; low effort yields .4 and costs zero. Both parties are risk-neutral; the employee receives bonus $b$ upon success and no payment on failure. The worker compares high effort’s expected utility <span class="math-inline">\(.8b-3\)</span> with low effort’s <span class="math-inline">\(.4b\)</span>. Therefore</p>
+<p>A project pays the principal 25 if successful and zero otherwise. High effort yields success probability .8 and costs the worker 3; low effort yields .4 and costs zero. Both parties are risk-neutral; the employee receives bonus <span class="math-inline">\(b\)</span> upon success and no payment on failure. The worker compares high effort’s expected utility <span class="math-inline">\(.8b-3\)</span> with low effort’s <span class="math-inline">\(.4b\)</span>. Therefore</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 .8b-3\ge .4b\quad\Longleftrightarrow\quad b\ge 7.5.
 \]</div>
 <p>At <span class="math-inline">\(b=7.5\)</span> the worker is <strong>indifferent</strong>, with expected utility 3 under either action. If the outside option is 2, participation is satisfied; if it is 4, this contract does <strong>not</strong> satisfy participation despite satisfying weak incentive compatibility. The principal’s expected payoff conditional on high effort is <span class="math-inline">\(.8(25-7.5)=14\)</span>. Conditional on low effort it is <span class="math-inline">\(.4(25-7.5)=7\)</span>. Inducing high effort raises gross expected output by <span class="math-inline">\((.8-.4)25=10\)</span> and expected bonus expense by <span class="math-inline">\((.8-.4)7.5=3\)</span>, an incremental principal payoff of 7 at this fixed contract. Adding worker effort cost 3, the social-output comparison is <span class="math-inline">\(20-3=17\)</span> for high effort versus 10 for low effort, a total gain of 7.</p>
 <p>Suppose the worker’s outside option is instead 4, and no fixed wage is available. A bonus <span class="math-inline">\(b\ge 8.75\)</span> makes high-effort participation hold: <span class="math-inline">\(.8(8.75)-3=4\)</span>. The incentive constraint holds strictly because <span class="math-inline">\(.8(8.75)-3=4\)</span> exceeds <span class="math-inline">\(.4(8.75)=3.5\)</span>. At this bonus, expected principal profit under high effort is <span class="math-inline">\(20-7=13\)</span>. This calculation distinguishes solving a <em>particular contract-design feasibility problem</em> from solving an unconstrained optimum over all possible contracts.</p>
 <h2 id="worked-example-2-deductible-and-prevention">Worked example 2: deductible and prevention</h2>
-<p>Consider an insured loss of 100. Without precautions, its probability is .20; with precautions, it is .10, at a personal effort cost of 4. Suppose the insurer reimburses loss above a deductible $d$, the person is risk-neutral, and neither premium nor coverage changes with the action. The reduction in expected personal loss from taking precautions is <span class="math-inline">\((.20-.10)d=.10d\)</span>. Taking care is attractive only when</p>
+<p>Consider an insured loss of 100. Without precautions, its probability is .20; with precautions, it is .10, at a personal effort cost of 4. Suppose the insurer reimburses loss above a deductible <span class="math-inline">\(d\)</span>, the person is risk-neutral, and neither premium nor coverage changes with the action. The reduction in expected personal loss from taking precautions is <span class="math-inline">\((.20-.10)d=.10d\)</span>. Taking care is attractive only when</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 .10d\ge4\quad\Longleftrightarrow\quad d\ge40.
 \]</div>

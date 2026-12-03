@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -89,7 +88,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  P=\begin{pmatrix}0.8&amp;0.2\\0.3&amp;0.7\end{pmatrix},
 \]</div>
-<p>where the entry in row $i$, column $j$ is <span class="math-inline">\(P(S_{t+1}=j\mid S_t=i)\)</span>. Each row sums to one. If <span class="math-inline">\(q_t\)</span> is the current share in H, next period’s high-class share is <span class="math-inline">\(q_{t+1}=0.2(1-q_t)+0.7q_t=0.2+0.5q_t\)</span>. A stationary share solves <span class="math-inline">\(q=0.2+0.5q\)</span>, hence <span class="math-inline">\(q^*=0.4\)</span> and the lower-class share is <span class="math-inline">\(0.6\)</span>. The convergence coefficient is <span class="math-inline">\(0.5\)</span>, so deviations of <span class="math-inline">\(q_t\)</span> from <span class="math-inline">\(0.4\)</span> halve each period. These are probabilities in an illustrative Markov chain, not estimated national mobility rates.</p>
+<p>where the entry in row <span class="math-inline">\(i\)</span>, column <span class="math-inline">\(j\)</span> is <span class="math-inline">\(P(S_{t+1}=j\mid S_t=i)\)</span>. Each row sums to one. If <span class="math-inline">\(q_t\)</span> is the current share in H, next period’s high-class share is <span class="math-inline">\(q_{t+1}=0.2(1-q_t)+0.7q_t=0.2+0.5q_t\)</span>. A stationary share solves <span class="math-inline">\(q=0.2+0.5q\)</span>, hence <span class="math-inline">\(q^*=0.4\)</span> and the lower-class share is <span class="math-inline">\(0.6\)</span>. The convergence coefficient is <span class="math-inline">\(0.5\)</span>, so deviations of <span class="math-inline">\(q_t\)</span> from <span class="math-inline">\(0.4\)</span> halve each period. These are probabilities in an illustrative Markov chain, not estimated national mobility rates.</p>
 <h2 id="transition-and-inequality-can-tell-different-stories">Transition and inequality can tell different stories</h2>
 <p>The matrix above says nothing about the dollar incomes in L and H. Suppose L earns <span class="math-inline">\(20\)</span> and H earns <span class="math-inline">\(40\)</span>. At the stationary class shares the mean is <span class="math-inline">\(0.6(20)+0.4(40)=28\)</span>. If instead the top-class income rises to <span class="math-inline">\(80\)</span> but transition probabilities stay unchanged, the stationary high-class share remains <span class="math-inline">\(0.4\)</span>, yet income dispersion and mean income increase. Conversely, policy could increase upward transition probability while the within-class wage gap widens. A researcher should report at least the transition rates, income levels and the sampling period; one scalar mobility or inequality statistic cannot substitute for the joint distribution.</p>
 <h2 id="earnings-trajectories-wealth-and-composition">Earnings trajectories, wealth and composition</h2>

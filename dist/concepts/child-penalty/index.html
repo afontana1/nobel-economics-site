@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-event-time-framework">1. Event-time framework</a><a href="#2-counterfactual-construction-and-identifying-risks">2. Counterfactual construction and identifying risks</a><a href="#3-worked-synthetic-trajectory">3. Worked synthetic trajectory</a><a href="#4-why-selection-changes-wage-based-conclusions">4. Why selection changes wage-based conclusions</a><a href="#5-economic-mechanisms-and-welfare">5. Economic mechanisms and welfare</a><a href="#6-worked-assessment">6. Worked assessment</a><a href="#further-interpretation-time-use-anticipation-and-timing">Further interpretation: time use, anticipation and timing</a><a href="#research-provenance-and-remaining-checks">Research provenance and remaining checks</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> A child penalty measures the difference in labor-market trajectories associated with the arrival of a child, often comparing mothers’ and fathers’ outcomes before and after the first birth. Relevant outcomes include annual earnings, employment, hours worked, hourly wages, promotion and occupational choice. It is an <em>event-study estimand</em> under an appropriate counterfactual strategy, not a universal biological constant or a direct measure of employer prejudice. It can reflect household specialization, social norms, labor demand, childcare constraints and institutional incentives.</p>
 <h2 id="1-event-time-framework">1. Event-time framework</h2>
-<p>Let <span class="math-inline">\(k=t-G_i\)</span> denote years relative to first childbirth for parent $i$ with first-birth date <span class="math-inline">\(G_i\)</span>. A simple descriptive design adjusts for age and calendar period, then plots predicted earnings changes <span class="math-inline">\(\widehat Y^g_k\)</span> for gender $g$ against the prebirth reference <span class="math-inline">\(k=-1\)</span>. A ratio-style child penalty for mothers, relative to a counterfactual continuation, is sometimes expressed as:</p>
+<p>Let <span class="math-inline">\(k=t-G_i\)</span> denote years relative to first childbirth for parent <span class="math-inline">\(i\)</span> with first-birth date <span class="math-inline">\(G_i\)</span>. A simple descriptive design adjusts for age and calendar period, then plots predicted earnings changes <span class="math-inline">\(\widehat Y^g_k\)</span> for gender <span class="math-inline">\(g\)</span> against the prebirth reference <span class="math-inline">\(k=-1\)</span>. A ratio-style child penalty for mothers, relative to a counterfactual continuation, is sometimes expressed as:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_k=\frac{\widehat Y^{\text{counterfactual,mother}}_k-
 \widehat Y^{\text{observed,mother}}_k}

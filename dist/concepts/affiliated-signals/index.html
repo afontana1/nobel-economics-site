@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -95,7 +94,7 @@ P(H,H)P(L,L)\ge P(H,L)P(L,H).
 \]</div>
 <p>In a continuously differentiable two-signal density that is strictly positive on a rectangular support, the log-supermodularity condition <span class="math-inline">\(\partial^2\log f(s_1,s_2)/(\partial s_1\partial s_2)\ge0\)</span> is a convenient sufficient/equivalent local characterization under the regularity and support assumptions. One must not infer such a condition from the sign of a single sample covariance.</p>
 <h2 id="3-worked-example-a-hidden-common-quality-creates-affiliation">3. Worked example A: hidden common quality creates affiliation</h2>
-<p>Let <span class="math-inline">\(V\in\{0,100\}\)</span> have prior probability <span class="math-inline">\(1/2\)</span> for either value. Conditional on $V$, each of two signals <span class="math-inline">\(S_i\in\{L,H\}\)</span> is correct with probability <span class="math-inline">\(.75\)</span>; the signals are conditionally independent. Then</p>
+<p>Let <span class="math-inline">\(V\in\{0,100\}\)</span> have prior probability <span class="math-inline">\(1/2\)</span> for either value. Conditional on <span class="math-inline">\(V\)</span>, each of two signals <span class="math-inline">\(S_i\in\{L,H\}\)</span> is correct with probability <span class="math-inline">\(.75\)</span>; the signals are conditionally independent. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \begin{aligned}
 P(H,H)&amp;=\tfrac12(.75^2+.25^2)=.3125,\\
@@ -107,7 +106,7 @@ P(H,L)&amp;=P(L,H)=\tfrac12(.75\cdot.25+.25\cdot.75)=.1875.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P(S_2=H\mid S_1=H)=.3125/.5=.625,
 \]</div>
-<p>whereas <span class="math-inline">\(P(S_2=H\mid S_1=L)=.1875/.5=.375\)</span>. Observing a favorable signal makes another favorable signal more probable. But the two signals are <strong>not</strong> independent in the unconditional distribution even though they are independent given $V$.</p>
+<p>whereas <span class="math-inline">\(P(S_2=H\mid S_1=L)=.1875/.5=.375\)</span>. Observing a favorable signal makes another favorable signal more probable. But the two signals are <strong>not</strong> independent in the unconditional distribution even though they are independent given <span class="math-inline">\(V\)</span>.</p>
 <p>For a bidder with high signal, posterior probability that <span class="math-inline">\(V=100\)</span> is <span class="math-inline">\(.75\)</span>. Learning the other signal was low reduces the posterior to <span class="math-inline">\(.5\)</span>; learning it was high raises it to <span class="math-inline">\(.9\)</span>. Thus winning when the rival’s bid reveals a low signal can reduce conditional value—precisely the <a href="/concepts/winners-curse/">winner’s-curse</a> calculation. The example is synthetic, not estimated from field data.</p>
 <h2 id="4-worked-example-b-a-diagnostic-for-violation">4. Worked example B: a diagnostic for violation</h2>
 <p>Consider a joint distribution of two binary signals with <span class="math-inline">\(P(H,H)=.10\)</span>, <span class="math-inline">\(P(L,L)=.10\)</span> and <span class="math-inline">\(P(H,L)=P(L,H)=.40\)</span>. This is a valid table because the four cells sum to one, but it violates affiliation: <span class="math-inline">\(.10(.10)=.01&lt;.16=.40(.40)\)</span>. Conditional probabilities tell the same story:</p>
@@ -117,7 +116,7 @@ P(S_2=H\mid S_1=H)=.1/.5=.2,
 \]</div>
 <p>A favorable first signal now makes a favorable second signal <em>less</em> likely. One cannot apply a revenue ranking derived for affiliated signals to this distribution. In multi-signal systems, checking all pairwise covariances is likewise insufficient to prove the full MTP<span class="math-inline">\(_2\)</span> property.</p>
 <h2 id="5-why-dependence-affects-strategic-bidding">5. Why dependence affects strategic bidding</h2>
-<p>Suppose the object’s value for bidder $i$ is <span class="math-inline">\(v_i(S_i,S_{-i})\)</span>, increasing with relevant signals. A bidder who only observes <span class="math-inline">\(s_i\)</span> must maximize expected profit using the conditional distribution <span class="math-inline">\(f(s_{-i}\mid s_i)\)</span>, not the unconditional distribution. Moreover the event of winning imposes inequalities on rivals’ bidding signals, further truncating that distribution. For a first-price payment <span class="math-inline">\(b_i\)</span>, the objective is</p>
+<p>Suppose the object’s value for bidder <span class="math-inline">\(i\)</span> is <span class="math-inline">\(v_i(S_i,S_{-i})\)</span>, increasing with relevant signals. A bidder who only observes <span class="math-inline">\(s_i\)</span> must maximize expected profit using the conditional distribution <span class="math-inline">\(f(s_{-i}\mid s_i)\)</span>, not the unconditional distribution. Moreover the event of winning imposes inequalities on rivals’ bidding signals, further truncating that distribution. For a first-price payment <span class="math-inline">\(b_i\)</span>, the objective is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \Pi_i(b_i\mid s_i)=
 \Pr(W_i\mid s_i,b_i)

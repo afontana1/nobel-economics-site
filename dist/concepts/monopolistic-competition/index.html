@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,15 +84,15 @@
 <p>Monopolistic competition combines differentiated varieties and firm-specific pricing power with the possibility that new firms enter and reduce existing firms’ sales. Because products are imperfect substitutes, each seller faces a downward-sloping residual demand curve even if many firms operate. Because entry may continue until expected profit no longer covers fixed costs, a long-run free-entry equilibrium can feature <strong>prices above marginal cost and zero net economic profit simultaneously</strong>. That is not a contradiction: the markup helps pay fixed development, establishment or distribution costs.</p>
 <p>Chamberlin developed the early monopolistic-competition tradition. Spence (1976) examined product selection when fixed costs and consumer surplus create potential discrepancies between profitable and socially desirable varieties. Dixit and Stiglitz (1977) provided a tractable model of monopolistic competition and product diversity. Krugman (1979, 1980) used differentiated products and increasing returns to explain trade patterns even among countries with similar factor endowments. These authors address related but distinct questions, not one identical model.</p>
 <h2 id="preferences-firm-demand-and-the-markup">Preferences, firm demand and the markup</h2>
-<p>Consider a continuum or a large set of differentiated varieties indexed by $i$. Consumers have constant elasticity of substitution <span class="math-inline">\(\sigma&gt;1\)</span> between varieties. A standard expenditure index is</p>
+<p>Consider a continuum or a large set of differentiated varieties indexed by <span class="math-inline">\(i\)</span>. Consumers have constant elasticity of substitution <span class="math-inline">\(\sigma&gt;1\)</span> between varieties. A standard expenditure index is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P=\left(\sum_i p_i^{1-\sigma}\right)^{1/(1-\sigma)}.
 \]</div>
-<p>Conditional on total sector expenditure $E$ and taking the aggregate price index as given for a small individual firm, expenditure minimization gives firm $i$'s demand</p>
+<p>Conditional on total sector expenditure <span class="math-inline">\(E\)</span> and taking the aggregate price index as given for a small individual firm, expenditure minimization gives firm <span class="math-inline">\(i\)</span>’s demand</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 q_i=E\,P^{\sigma-1}p_i^{-\sigma}.
 \]</div>
-<p>Assume that each variety has fixed operating cost <span class="math-inline">\(F&gt;0\)</span> and constant marginal cost <span class="math-inline">\(c&gt;0\)</span>, and that an individual firm treats $E$ and $P$ as independent of its own price. It maximizes <span class="math-inline">\((p_i-c)q_i-F\)</span>. Differentiating and using constant elasticity <span class="math-inline">\(\sigma\)</span> yields</p>
+<p>Assume that each variety has fixed operating cost <span class="math-inline">\(F&gt;0\)</span> and constant marginal cost <span class="math-inline">\(c&gt;0\)</span>, and that an individual firm treats <span class="math-inline">\(E\)</span> and <span class="math-inline">\(P\)</span> as independent of its own price. It maximizes <span class="math-inline">\((p_i-c)q_i-F\)</span>. Differentiating and using constant elasticity <span class="math-inline">\(\sigma\)</span> yields</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 p_i=\frac{\sigma}{\sigma-1}c,\qquad \frac{p_i-c}{p_i}=\frac{1}{\sigma}.
 \]</div>
@@ -105,7 +104,7 @@ q=\frac{F}{p-c}=\frac{F(\sigma-1)}{c}.
 \]</div>
 <p>Total resources determine how many firms can cover fixed costs. Entry adds varieties but reduces the sales available to each; the number of products is generally endogenous, not always equal to the welfare-optimal count. The model holds fixed product quality and assumes varieties are symmetrically valued. If some products are much better or consumers prefer identical standards, symmetric CES variety counts may be misleading.</p>
 <h2 id="solved-example-1-positive-markup-with-no-net-profit">Solved example 1: positive markup with no net profit</h2>
-<p>Use hypothetical <span class="math-inline">\(\sigma=4\)</span>, <span class="math-inline">\(c=6\)</span>, and <span class="math-inline">\(F=30\)</span>. The price is <span class="math-inline">\(p=4(6)/3=8\)</span>, so the unit contribution margin is $2$. Zero profit requires <span class="math-inline">\(q=F/(p-c)=30/2=15\)</span>. Revenue is <span class="math-inline">\(8(15)=120\)</span>; variable cost is <span class="math-inline">\(6(15)=90\)</span> and fixed cost is <span class="math-inline">\(30\)</span>, so net economic profit is exactly zero. The price remains two currency units above marginal cost. A regulator who compared only price with variable cost would mistake the contribution toward setup costs for pure economic profit.</p>
+<p>Use hypothetical <span class="math-inline">\(\sigma=4\)</span>, <span class="math-inline">\(c=6\)</span>, and <span class="math-inline">\(F=30\)</span>. The price is <span class="math-inline">\(p=4(6)/3=8\)</span>, so the unit contribution margin is <span class="math-inline">\(2\)</span>. Zero profit requires <span class="math-inline">\(q=F/(p-c)=30/2=15\)</span>. Revenue is <span class="math-inline">\(8(15)=120\)</span>; variable cost is <span class="math-inline">\(6(15)=90\)</span> and fixed cost is <span class="math-inline">\(30\)</span>, so net economic profit is exactly zero. The price remains two currency units above marginal cost. A regulator who compared only price with variable cost would mistake the contribution toward setup costs for pure economic profit.</p>
 <h2 id="solved-example-2-elasticity-changes-the-equilibrium">Solved example 2: elasticity changes the equilibrium</h2>
 <p>With <span class="math-inline">\(\sigma=3\)</span>, <span class="math-inline">\(c=10\)</span> and <span class="math-inline">\(F=40\)</span>, CES pricing implies <span class="math-inline">\(p=3(10)/2=15\)</span>. The unit margin is five and a break-even variety must sell eight units. If demand became more elastic at <span class="math-inline">\(\sigma=5\)</span> with the same costs, the markup factor would be <span class="math-inline">\(5/4\)</span> and <span class="math-inline">\(p=12.5\)</span>; each variety would then need <span class="math-inline">\(40/2.5=16\)</span> units to cover its fixed cost. This comparison isolates the markup and entry condition, not the equilibrium number of varieties, which also depends on aggregate spending and available resources.</p>
 <h2 id="counterexample-why-entry-does-not-fix-every-distortion">Counterexample: why entry does not fix every distortion</h2>
@@ -123,7 +122,7 @@ q=\frac{F}{p-c}=\frac{F(\sigma-1)}{c}.
 <li><a href="https://doi.org/10.1016/0022-1996(79)90017-5" target="_blank" rel="noopener noreferrer">Krugman (1979), <em>Increasing Returns, Monopolistic Competition, and International Trade</em></a>: noncomparative-advantage trade with differentiated products.</li>
 </ul>
 <h2 id="assessment-and-solved-responses">Assessment and solved responses</h2>
-<p><strong>Exercise 1.</strong> If <span class="math-inline">\(\sigma=2\)</span> and marginal cost is $4$, what is the CES price? <strong>Solution:</strong> <span class="math-inline">\(p=2/(2-1)\cdot4=8\)</span> and the contribution margin is four.</p>
+<p><strong>Exercise 1.</strong> If <span class="math-inline">\(\sigma=2\)</span> and marginal cost is <span class="math-inline">\(4\)</span>, what is the CES price? <strong>Solution:</strong> <span class="math-inline">\(p=2/(2-1)\cdot4=8\)</span> and the contribution margin is four.</p>
 <p><strong>Exercise 2.</strong> At that price, if fixed cost is <span class="math-inline">\(24\)</span>, what is break-even quantity? <strong>Solution:</strong> <span class="math-inline">\(q=24/(8-4)=6\)</span> units.</p>
 <p><strong>Exercise 3.</strong> Would a finding of zero accounting profit prove perfect competition? <strong>Solution:</strong> no. Entry can exhaust economic profit despite differentiated-product prices above marginal cost, and accounting measures can treat sunk costs differently from economic profit.</p>
 <h2 id="editorial-status-and-limits">Editorial status and limits</h2>

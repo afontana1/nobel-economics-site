@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -90,7 +89,7 @@
 L=\frac12\pi^2+\frac\lambda2(x-k)^2,
 \qquad \lambda&gt;0,\quad k&gt;0.
 \]</div>
-<p>The output target $k$ is <em>above</em> the natural benchmark. This positive target distortion creates the temptation to surprise wage setters. Taking <span class="math-inline">\(\pi^e\)</span> as given, differentiate:</p>
+<p>The output target <span class="math-inline">\(k\)</span> is <em>above</em> the natural benchmark. This positive target distortion creates the temptation to surprise wage setters. Taking <span class="math-inline">\(\pi^e\)</span> as given, differentiate:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac{\partial L}{\partial\pi}=\pi+\lambda\alpha[\alpha(\pi-\pi^e)-k]=0.
 \]</div>
@@ -107,7 +106,7 @@ L=\frac12\pi^2+\frac\lambda2(x-k)^2,
 <p>Suppose the policymaker can credibly commit before expectations form to a deterministic inflation number and the public anticipates it exactly. Then <span class="math-inline">\(\pi=\pi^e\)</span>, <span class="math-inline">\(x=0\)</span>, and the commitment authority minimizes <span class="math-inline">\(L=\pi^2/2+\lambda k^2/2\)</span>, choosing <span class="math-inline">\(\pi^C=0\)</span>. Its loss is <span class="math-inline">\(.5625\)</span> for the numerical example, compared with 1.6875 under discretion. The difference of 1.125 is the model’s equilibrium welfare cost of inflation bias.</p>
 <p>The comparison relies on full credibility, no supply shocks and the specific output-target distortion. If <span class="math-inline">\(k=0\)</span>, the discretionary inflation bias disappears. If inflation itself offers insurance against a lower-bound constraint, or if stabilization responses to shocks are valuable, an inflexible zero-inflation rule may not be optimal. Kydland and Prescott’s broader argument concerns dynamic inconsistency, not a universal prohibition on judgment or state-contingent policy.</p>
 <h2 id="4-introducing-a-cost-push-shock">4. Introducing a cost-push shock</h2>
-<p>Now suppose the economy follows <span class="math-inline">\(x=\alpha(\pi-\pi^e)+u\)</span>, where $u$ is a supply or productivity disturbance realized after expectation formation. The policymaker’s first-order condition becomes</p>
+<p>Now suppose the economy follows <span class="math-inline">\(x=\alpha(\pi-\pi^e)+u\)</span>, where <span class="math-inline">\(u\)</span> is a supply or productivity disturbance realized after expectation formation. The policymaker’s first-order condition becomes</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \pi+\lambda\alpha[\alpha(\pi-\pi^e)+u-k]=0.
 \]</div>
@@ -116,7 +115,7 @@ L=\frac12\pi^2+\frac\lambda2(x-k)^2,
 \pi=\lambda\alpha k-\frac{\lambda\alpha}{1+\lambda\alpha^2}u,
 \qquad x=\frac{u}{1+\lambda\alpha^2}.
 \]</div>
-<p>A positive favorable supply shock $u$ permits higher output and lower inflation relative to the mean; an adverse shock raises inflation and depresses output. Note that this formula’s shock coefficient is not a direct estimate of how a real central bank responds to oil prices; it follows from the assumed quadratic loss and linear supply curve.</p>
+<p>A positive favorable supply shock <span class="math-inline">\(u\)</span> permits higher output and lower inflation relative to the mean; an adverse shock raises inflation and depresses output. Note that this formula’s shock coefficient is not a direct estimate of how a real central bank responds to oil prices; it follows from the assumed quadratic loss and linear supply curve.</p>
 <h2 id="5-delegation-reputation-and-institutional-credibility">5. Delegation, reputation and institutional credibility</h2>
 <p>Possible institutional responses include binding state-contingent rules, a more inflation-averse delegate, enforceable contracts, transparent targets, operational independence, and reputational relationships in repeated games. They work through different mechanisms. A central bank with a stronger inflation weight may reduce discretionary bias, but excessive inflation aversion can weaken stabilization of real shocks. Reputation can sustain low inflation if the benefit from future credibility exceeds the one-time temptation to deviate, but private information and political turnover can undermine this mechanism.</p>
 <p>Policy rules must also specify contingencies: economic shocks, financial crises, measurement revisions and changes in fiscal support. A commitment mechanism can be credible yet flawed if it ignores unknown future states. At the opposite extreme, formal independence without accountable objectives may constrain public oversight. Institutional evaluation requires both inflation outcomes and costs borne by workers, debtors, savers and the fiscal authority.</p>

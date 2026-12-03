@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Congestion pricing</strong> is the use of charges that vary with the social costs created by travel, particularly delays imposed on other travelers. It follows the general logic of correcting a negative externality: a driver considers fuel, personal travel time and tolls, but not necessarily the time added to everyone else’s journey. The result can be excessive trips, departures concentrated in a peak period, or inefficient route choices. William Vickrey’s transportation work clarified the importance of time-sensitive prices; subsequent bottleneck models developed explicit departure-time and queuing equilibria. See <a href="/concepts/negative-externalities/">externalities</a>, <a href="/concepts/carbon-pricing/">carbon pricing</a>, <a href="/concepts/social-cost-of-carbon/">social cost of carbon</a>, and the <a href="/years/1996/">1996 chapter</a>.</p>
 <p>The policy target is not traffic for its own sake. Travel provides benefits, and some congestion may be worth tolerating when reducing it further costs more than the saved delay. Optimal taxes under uncertainty, imperfect alternative transport and distributional objectives need not equal a single textbook toll everywhere. A charge may also be justified for local emissions or crash risks, but those components must be separately modeled to avoid counting the same harm twice.</p>
 <h2 id="deriving-the-static-marginal-social-cost">Deriving the static marginal social cost</h2>
-<p>Let $q$ be the number of trips per period and <span class="math-inline">\(c(q)\)</span> the average generalized resource cost per trip, measured in currency including monetized travel time. Suppose <span class="math-inline">\(c&#x27;(q)&gt;0\)</span>. The total cost incurred by travelers is <span class="math-inline">\(TC(q)=q c(q)\)</span>, so</p>
+<p>Let <span class="math-inline">\(q\)</span> be the number of trips per period and <span class="math-inline">\(c(q)\)</span> the average generalized resource cost per trip, measured in currency including monetized travel time. Suppose <span class="math-inline">\(c&#x27;(q)&gt;0\)</span>. The total cost incurred by travelers is <span class="math-inline">\(TC(q)=q c(q)\)</span>, so</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 MSC(q)=\frac{d\,TC(q)}{dq}=c(q)+qc&#x27;(q).
 \]</div>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -90,7 +89,7 @@
 Q=V_R-V_A.
 \]</div>
 <p>When <span class="math-inline">\(V_R=120\)</span> and <span class="math-inline">\(V_A=70\)</span>, <span class="math-inline">\(Q=50\)</span>. This is the incremental continuation value at risk if the focal trade breaks down. It is <strong>not</strong> automatically economic profit: the original investment may have cost more than 50, and both <span class="math-inline">\(V_R\)</span> and <span class="math-inline">\(V_A\)</span> can depend on future conditions. The appropriate units are present values measured at the <em>same date and with the same feasible asset configuration</em>.</p>
-<p>More generally the supplier’s outside option can include sale, repurposing, and redeployment costs. A high accounting price of a machine is not a direct measure of specificity. If alternatives grow—through modular components, interoperability or local competition—<span class="math-inline">\(V_A\)</span> can rise and $Q$ can fall even when the machine’s physical characteristics remain unchanged.</p>
+<p>More generally the supplier’s outside option can include sale, repurposing, and redeployment costs. A high accounting price of a machine is not a direct measure of specificity. If alternatives grow—through modular components, interoperability or local competition—<span class="math-inline">\(V_A\)</span> can rise and <span class="math-inline">\(Q\)</span> can fall even when the machine’s physical characteristics remain unchanged.</p>
 <h2 id="3-a-hold-up-model-with-endogenous-investment">3. A hold-up model with endogenous investment</h2>
 <p>Suppose a supplier first selects noncontractible relationship-specific effort <span class="math-inline">\(e\geq0\)</span> and pays cost <span class="math-inline">\(e^2/2\)</span>. The resulting gross value in the buyer relationship is <span class="math-inline">\(S(e)=40+10e\)</span>; the supplier’s best alternative is <span class="math-inline">\(O(e)=10+2e\)</span>. If bargaining takes place <em>after</em> investment, and the supplier receives its outside option plus share <span class="math-inline">\(\beta\)</span> of the incremental surplus, its expected private payoff is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -101,8 +100,8 @@ Q=V_R-V_A.
 \Pi_S&#x27;(e)=2+8\beta-e,
 \qquad e^{\mathrm{private}}=2+8\beta.
 \]</div>
-<p>A planner who can fully capture the benefit of the relationship would choose $e$ to maximize <span class="math-inline">\(S(e)-e^2/2\)</span>, giving <span class="math-inline">\(e^{\mathrm{efficient}}=10\)</span>. With equal incremental-surplus bargaining shares, <span class="math-inline">\(\beta=.5\)</span>, the supplier chooses <span class="math-inline">\(e=6\)</span>, not 10. Then <span class="math-inline">\(S(6)=100\)</span>, <span class="math-inline">\(O(6)=22\)</span>, and <span class="math-inline">\(Q(6)=78\)</span>. Net joint relationship value is <span class="math-inline">\(100-18=82\)</span>; at the benchmark investment <span class="math-inline">\(e=10\)</span>, net value is <span class="math-inline">\(140-50=90\)</span>. The toy underinvestment loss is <span class="math-inline">\(90-82=8\)</span>.</p>
-<p>The model’s investment interpretation requires careful accounting: $S$ and $O$ are stylized continuation values and the outside option is available to the investing supplier. The efficient choice uses the relationship value because the planned trade is assumed to occur. If bargaining failures sometimes end the relationship, optimal investment can differ. This algebra illustrates <strong>hold-up</strong>, not the complete Grossman–Hart framework.</p>
+<p>A planner who can fully capture the benefit of the relationship would choose <span class="math-inline">\(e\)</span> to maximize <span class="math-inline">\(S(e)-e^2/2\)</span>, giving <span class="math-inline">\(e^{\mathrm{efficient}}=10\)</span>. With equal incremental-surplus bargaining shares, <span class="math-inline">\(\beta=.5\)</span>, the supplier chooses <span class="math-inline">\(e=6\)</span>, not 10. Then <span class="math-inline">\(S(6)=100\)</span>, <span class="math-inline">\(O(6)=22\)</span>, and <span class="math-inline">\(Q(6)=78\)</span>. Net joint relationship value is <span class="math-inline">\(100-18=82\)</span>; at the benchmark investment <span class="math-inline">\(e=10\)</span>, net value is <span class="math-inline">\(140-50=90\)</span>. The toy underinvestment loss is <span class="math-inline">\(90-82=8\)</span>.</p>
+<p>The model’s investment interpretation requires careful accounting: <span class="math-inline">\(S\)</span> and <span class="math-inline">\(O\)</span> are stylized continuation values and the outside option is available to the investing supplier. The efficient choice uses the relationship value because the planned trade is assumed to occur. If bargaining failures sometimes end the relationship, optimal investment can differ. This algebra illustrates <strong>hold-up</strong>, not the complete Grossman–Hart framework.</p>
 <h2 id="4-why-integration-is-neither-necessary-nor-sufficient">4. Why integration is neither necessary nor sufficient</h2>
 <p>Vertical integration can give one party additional control over how assets are used if bargaining breaks down. But changing control rights can improve one person’s incentive to invest while reducing the other’s. If the buyer is the principal innovator, buyer ownership may help; if a specialist supplier’s noncontractible effort is crucial, that same transfer may hurt productivity. Integration also creates administration costs and may weaken high-powered market incentives.</p>
 <p>Consider a simple governance budget in annual units: market contracting has expected drafting/monitoring cost 8, renegotiation cost 14 and misalignment loss 9, totaling 31; a hybrid relationship contract has corresponding costs 13, 9 and 4, totaling 26; integrated operation costs 19, 5 and 3, totaling 27. <strong>Hybrid governance is cheapest in this invented comparison</strong>, even though specificity is high. The numbers are designed to show that asset specificity alone never logically determines ownership.</p>

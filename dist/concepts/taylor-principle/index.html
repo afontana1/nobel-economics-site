@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -120,7 +119,7 @@ A=\begin{pmatrix}
 -\kappa/\beta&amp;1/\beta
 \end{pmatrix}.
 \]</div>
-<p>Both output and inflation are forward-looking variables in this simple formulation. A unique bounded solution around steady state requires an appropriate configuration of the eigenvalues of $A$ (outside the unit circle under the usual forward-solution convention and regularity assumptions), not just an inspection of a nominal-rate response coefficient. This matrix also clarifies why adding lagged interest-rate adjustment, capital or fiscal variables changes the problem’s dimension and characteristic roots.</p>
+<p>Both output and inflation are forward-looking variables in this simple formulation. A unique bounded solution around steady state requires an appropriate configuration of the eigenvalues of <span class="math-inline">\(A\)</span> (outside the unit circle under the usual forward-solution convention and regularity assumptions), not just an inspection of a nominal-rate response coefficient. This matrix also clarifies why adding lagged interest-rate adjustment, capital or fiscal variables changes the problem’s dimension and characteristic roots.</p>
 <p><strong>Numerical check.</strong> For <span class="math-inline">\(\sigma=1\)</span>, <span class="math-inline">\(\beta=.99\)</span>, <span class="math-inline">\(\kappa=.1\)</span>, <span class="math-inline">\(\phi_\pi=1.5\)</span> and <span class="math-inline">\(\phi_x=0\)</span>, the approximate matrix is <span class="math-inline">\(((1.1010,.4899),(-.1010,1.0101))\)</span>. Its eigenvalues are complex with modulus approximately <span class="math-inline">\(\sqrt{\det A}\approx\sqrt{1.1616}\approx1.0778\)</span>, illustrating an active rule in this elementary configuration. Determinacy still depends on correct classification of state and jump variables and on excluding explosive paths.</p>
 <h2 id="7-a-rule-in-a-changed-economic-regime">7. A rule in a changed economic regime</h2>
 <p>The policy coefficient is not a sufficient statistic for stabilization across regimes. At a nominal lower bound, the actual rule can be piecewise: the rate cannot respond freely in every state. If expected inflation becomes unanchored because fiscal backing is doubtful, the price level may depend on fiscal valuation of nominal liabilities. When policymakers use a real-time estimate of the output gap, data revisions can make a seemingly “optimal” contemporaneous response act on mistaken information. A good policy-rule study therefore includes measurement noise, regime switching, fiscal consistency, and robustness to parameter uncertainty rather than using one parameter threshold as a policy scorecard.</p>

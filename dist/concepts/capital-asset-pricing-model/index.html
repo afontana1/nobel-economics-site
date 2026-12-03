@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -84,14 +83,14 @@
     <article class="prose" id="article-body"><p><strong>Definition.</strong> The capital asset pricing model (CAPM) predicts a linear relationship between an asset’s expected excess return and its exposure to the aggregate market portfolio. In the classical Sharpe–Lintner benchmark, only covariance with the market’s return is <em>priced</em> at the margin; an asset’s idiosyncratic variance can be diversified away. CAPM is an equilibrium theory under restrictive assumptions, not a numerical law equating realized returns with fitted beta every year.</p>
 <h2 id="1-state-the-assumptions-before-the-formula">1. State the assumptions before the formula</h2>
 <p>A common textbook derivation assumes a single investment horizon, competitive price taking, investors who evaluate portfolios using mean and variance (supported by quadratic utility or suitable return distributions), common beliefs about expected returns and covariances, frictionless trading, and borrowing and lending at one risk-free rate. All investors can choose the same risky tangency portfolio; market clearing identifies that portfolio with the value-weighted aggregate risky wealth portfolio. Real-world indices omit private assets and human capital, so a broad equity index is a <em>proxy</em>, not the theoretical market portfolio.</p>
-<p>Under these assumptions the expected return of asset $i$ satisfies</p>
+<p>Under these assumptions the expected return of asset <span class="math-inline">\(i\)</span> satisfies</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[R_i]-R_f=\beta_i\{E[R_M]-R_f\},\qquad
 \beta_i=\frac{\operatorname{Cov}(R_i,R_M)}{\operatorname{Var}(R_M)}.
 \]</div>
 <p><span class="math-inline">\(R_f\)</span> is the risk-free simple gross or net return with consistent units; all variables must be in matching return conventions. The factor loading beta is not the probability that the asset will rise, the fraction of wealth invested, or a causal effect of market fluctuations. A beta of 1.5 means the asset’s covariance with the market is 1.5 times the market variance, not that it will rise 15% when the market rises 10% in every period.</p>
 <h2 id="2-derive-the-security-market-line-from-portfolio-optimality">2. Derive the security market line from portfolio optimality</h2>
-<p>Let $w$ be the vector of risky portfolio weights funded by excess return over a risk-free asset, <span class="math-inline">\(\mu-R_f\mathbf1\)</span> expected excess returns, and <span class="math-inline">\(\Sigma\)</span> the return covariance matrix. A mean–variance investor solves</p>
+<p>Let <span class="math-inline">\(w\)</span> be the vector of risky portfolio weights funded by excess return over a risk-free asset, <span class="math-inline">\(\mu-R_f\mathbf1\)</span> expected excess returns, and <span class="math-inline">\(\Sigma\)</span> the return covariance matrix. A mean–variance investor solves</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_w\; w^\top(\mu-R_f\mathbf1)-\frac{\gamma}{2}w^\top\Sigma w.
 \]</div>
@@ -99,7 +98,7 @@ E[R_i]-R_f=\beta_i\{E[R_M]-R_f\},\qquad
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mu-R_f\mathbf1=\gamma\Sigma w.
 \]</div>
-<p>If all investors’ risky demand is proportional to the same tangency portfolio, market clearing means aggregate risky demand is proportional to market weights <span class="math-inline">\(w_M\)</span>. Thus <span class="math-inline">\(\mu-R_f\mathbf1=\lambda\Sigma w_M\)</span>. The component for asset $i$ is <span class="math-inline">\(E[R_i]-R_f=\lambda\operatorname{Cov}(R_i,R_M)\)</span>. Apply the same relationship to the market portfolio: <span class="math-inline">\(E[R_M]-R_f=\lambda\operatorname{Var}(R_M)\)</span>. Dividing the asset equation by the market equation yields the CAPM beta formula, provided market variance is positive.</p>
+<p>If all investors’ risky demand is proportional to the same tangency portfolio, market clearing means aggregate risky demand is proportional to market weights <span class="math-inline">\(w_M\)</span>. Thus <span class="math-inline">\(\mu-R_f\mathbf1=\lambda\Sigma w_M\)</span>. The component for asset <span class="math-inline">\(i\)</span> is <span class="math-inline">\(E[R_i]-R_f=\lambda\operatorname{Cov}(R_i,R_M)\)</span>. Apply the same relationship to the market portfolio: <span class="math-inline">\(E[R_M]-R_f=\lambda\operatorname{Var}(R_M)\)</span>. Dividing the asset equation by the market equation yields the CAPM beta formula, provided market variance is positive.</p>
 <p>This derivation shows why <em>covariance</em> and not individual standard deviation appears. In a fully diversified market portfolio, an extra security’s idiosyncratic shock can be nearly diversified away; a shock that reduces market wealth in bad states cannot. The derivation also reveals the assumptions behind the result: constrained holdings, heterogeneous beliefs, nontradable human capital and a different horizon may break two-fund separation.</p>
 <h2 id="3-worked-beta-and-alpha-examples">3. Worked beta and alpha examples</h2>
 <p><strong>Synthetic example A.</strong> Take risk-free annual expected return <span class="math-inline">\(R_f=3\%\)</span>, expected market return <span class="math-inline">\(E[R_M]=9\%\)</span>, and a stock beta of 1.2. CAPM predicts</p>

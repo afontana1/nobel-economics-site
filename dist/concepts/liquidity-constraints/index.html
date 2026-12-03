@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <h2 id="why-future-earnings-are-not-liquid-wealth">Why future earnings are not liquid wealth</h2>
 <p>A household can be solvent in present-value terms yet unable to finance an expense today because it cannot borrow against future labor income. A liquidity constraint is a restriction on borrowing or the convertibility of assets into immediate spending power. It is distinct from low lifetime wealth, though the two often overlap. Limits may arise from default risk, collateral, legal restrictions, incomplete records, market power or lenders’ inability to enforce future repayments. When binding, a household’s optimal consumption path differs from the familiar permanent-income annuity. A high response to temporary income may be rational rather than evidence of impatience.</p>
 <h2 id="constrained-two-period-program">Constrained two-period program</h2>
-<p>Let initial and future incomes be <span class="math-inline">\(y_0,y_1\)</span>, gross interest $R$, and net borrowing today $b$ with <span class="math-inline">\(0\leq b\leq\bar b\)</span>. Then <span class="math-inline">\(c_0=y_0+b\)</span> and <span class="math-inline">\(c_1=y_1-Rb\)</span>. With log preferences <span class="math-inline">\(\log c_0+\beta\log c_1\)</span>, an unconstrained interior solution satisfies <span class="math-inline">\(1/(y_0+b)=\beta R/(y_1-Rb)\)</span>. Solving,</p>
+<p>Let initial and future incomes be <span class="math-inline">\(y_0,y_1\)</span>, gross interest <span class="math-inline">\(R\)</span>, and net borrowing today <span class="math-inline">\(b\)</span> with <span class="math-inline">\(0\leq b\leq\bar b\)</span>. Then <span class="math-inline">\(c_0=y_0+b\)</span> and <span class="math-inline">\(c_1=y_1-Rb\)</span>. With log preferences <span class="math-inline">\(\log c_0+\beta\log c_1\)</span>, an unconstrained interior solution satisfies <span class="math-inline">\(1/(y_0+b)=\beta R/(y_1-Rb)\)</span>. Solving,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  b^*=\frac{y_1-\beta R y_0}{R(1+\beta)}.
 \]</div>
@@ -106,7 +105,7 @@
 <h3 id="extension-shadow-values-and-financial-contracts">Extension: shadow values and financial contracts</h3>
 <p>The difference between the constrained and unconstrained Euler marginal valuations can be expressed as a shadow price on the borrowing limit. It rises as current consumption scarcity becomes severe, but its magnitude depends on utility curvature and future resources. The shadow value is not directly observable from whether a person has debt: someone with positive debt may still have unused borrowing capacity, and someone holding savings may face a short-run constraint because those assets are contractually locked. Credit-limit increases are informative only when eligibility and take-up are modeled. If the offered interest rate rises along with the credit ceiling, the experiment shifts two parameters at once. Distinguish collateral constraints, underwriting rationing, and voluntary aversion to debt.</p>
 <h3 id="extension-robustness-and-risk-adjustment">Extension: robustness and risk adjustment</h3>
-<p>Suppose the borrowing ceiling is <span class="math-inline">\(10\)</span>, but repayment could be due in an unemployment state with much lower income than the deterministic example assumes. The household may choose not to use the limit fully because of repayment risk, even though future <em>expected</em> income is high. A researcher observing current consumption of <span class="math-inline">\(45\)</span> cannot infer that the cap was $5$ without knowing precautionary motives. Structural estimation should model both the distribution of income and access to credit. Cash-transfer experiments may identify average spending responses but not a unique borrowing shadow price. Welfare evaluations must include the possibility of high-cost rollover debt and defaults as well as the relaxation of current cash constraints. Short-run consumption smoothing and long-run solvency are separate dimensions of the policy objective.</p>
+<p>Suppose the borrowing ceiling is <span class="math-inline">\(10\)</span>, but repayment could be due in an unemployment state with much lower income than the deterministic example assumes. The household may choose not to use the limit fully because of repayment risk, even though future <em>expected</em> income is high. A researcher observing current consumption of <span class="math-inline">\(45\)</span> cannot infer that the cap was <span class="math-inline">\(5\)</span> without knowing precautionary motives. Structural estimation should model both the distribution of income and access to credit. Cash-transfer experiments may identify average spending responses but not a unique borrowing shadow price. Welfare evaluations must include the possibility of high-cost rollover debt and defaults as well as the relaxation of current cash constraints. Short-run consumption smoothing and long-run solvency are separate dimensions of the policy objective.</p>
 <h2 id="related-concepts-and-study-path">Related concepts and study path</h2>
 <p><a href="/concepts/permanent-income-hypothesis/">permanent income hypothesis</a> · <a href="/concepts/consumption-euler-equation/">consumption euler equation</a> · <a href="/concepts/household-risk-sharing/">household risk sharing</a> · <a href="/concepts/present-bias/">present bias</a> · <a href="/concepts/cost-benefit-analysis/">cost benefit analysis</a></p>
 <p>See also the linked Nobel chapter manuscripts in the source discussion. Read the theoretical assumptions before applying a worked numerical result to policy.</p>

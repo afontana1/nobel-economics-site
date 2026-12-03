@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -90,7 +89,7 @@
 Y_i=\beta I_i+X_i&#x27;\gamma+u_i,
 \qquad I_i=\pi Z_i+X_i&#x27;\delta+v_i.
 \]</div>
-<p>After residualizing with respect to $X$, the single-instrument IV ratio in population is <span class="math-inline">\(\beta_{IV}=\mathrm{Cov}(Z,Y)/\mathrm{Cov}(Z,I)\)</span>, provided the denominator is nonzero. A useful thought experiment adds a rival direct channel:</p>
+<p>After residualizing with respect to <span class="math-inline">\(X\)</span>, the single-instrument IV ratio in population is <span class="math-inline">\(\beta_{IV}=\mathrm{Cov}(Z,Y)/\mathrm{Cov}(Z,I)\)</span>, provided the denominator is nonzero. A useful thought experiment adds a rival direct channel:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 Y_i=\beta I_i+\theta Z_i+u_i,
 \quad \mathrm{Cov}(Z,u_i)=0.
@@ -112,7 +111,7 @@ Y_i=\beta I_i+\theta Z_i+u_i,
 <p>A researcher should reconstruct each historical observation: primary source, locality, year, population at risk, mortality-rate denominator, whether the recorded population was settlers, soldiers or another group, and any geographic substitution used to fill missing data. A mortality rate measured for troops during disease campaigns may not be comparable with peacetime mortality of settlers. Applying one value to neighboring colonies can manufacture smoothness or precision that primary records do not support.</p>
 <p>Albouy (2012) raised substantive objections to the settler-mortality dataset and its first-stage robustness. Acemoglu, Johnson and Robinson (2012) replied with alternative corrections and robustness arguments. <strong>Both sides should be read</strong>, because the disagreement concerns source coding and econometric sensitivity; neither position should be caricatured as having settled exclusion conclusively. Even agreement over the instrument’s statistical strength would not prove the historical exclusion restriction. Nor would criticism of one instrument refute the broader proposition that institutions can affect prosperity through other designs.</p>
 <h2 id="6-exercises-and-reference-trail">6. Exercises and reference trail</h2>
-<p><strong>Exercise A.</strong> First stage is <span class="math-inline">\(0.25\)</span> and reduced form <span class="math-inline">\(0.50\)</span>. <strong>Solution:</strong> IV estimate $2$. If a direct channel contributes <span class="math-inline">\(\theta=0.10\)</span> per instrument unit, institutional effect is <span class="math-inline">\(2-0.10/0.25=1.6\)</span> under this linear model.</p>
+<p><strong>Exercise A.</strong> First stage is <span class="math-inline">\(0.25\)</span> and reduced form <span class="math-inline">\(0.50\)</span>. <strong>Solution:</strong> IV estimate <span class="math-inline">\(2\)</span>. If a direct channel contributes <span class="math-inline">\(\theta=0.10\)</span> per instrument unit, institutional effect is <span class="math-inline">\(2-0.10/0.25=1.6\)</span> under this linear model.</p>
 <p><strong>Exercise B.</strong> Why does an instrument dated 1700 not automatically satisfy modern exclusion? <strong>Solution:</strong> historical exposure can persist through health, migration, culture or geographic investment outside the measured institution.</p>
 <p><strong>Exercise C.</strong> A historian replaces missing mortality rates with rates from other colonies. What should an audit report? <strong>Solution:</strong> original population, place and year, reason for borrowing, uncertainty, and sensitivity to excluding or recoding the imputed observations.</p>
 <p><strong>Source-to-claim ledger:</strong> Original institutional IV argument: Acemoglu, Johnson and Robinson (2001), <a href="https://www.aeaweb.org/articles?id=10.1257/aer.91.5.1369" target="_blank" rel="noopener noreferrer">American Economic Review</a>. Historical-data critique: Albouy (2008 working paper, 2012 published comment), <a href="https://www.nber.org/papers/w14130" target="_blank" rel="noopener noreferrer">NBER publication record</a>. Authors’ reply: Acemoglu, Johnson and Robinson (2012), <a href="https://www.aeaweb.org/articles?id=10.1257/aer.102.6.3077" target="_blank" rel="noopener noreferrer">American Economic Review</a>. The direct-effect equations and numeric sensitivities are original teaching illustrations. We have not independently recoded the original historical mortality data or adjudicated their debate.</p>

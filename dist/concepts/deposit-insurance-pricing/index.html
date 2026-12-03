@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,12 +84,12 @@
 <p>Deposit insurance pricing determines what insured financial institutions contribute to a fund that protects eligible depositors if a bank fails. A premium must cover expected losses over an appropriate horizon and, depending on institutional design, administrative expenses, funding targets, adverse selection and systemic risk. Its economic purpose differs from the depositor’s claim: the depositor may be insulated from loss, while the insurer still bears risk that must ultimately be allocated across banks, investors or taxpayers.</p>
 <p>A flat charge proportional to deposits can help fund an insurance system but may subsidize risky strategies when banks’ expected loss contributions vary widely. A risk-sensitive charge can strengthen incentives, yet imperfect measurement and changing risk can induce regulatory arbitrage. The FDIC’s U.S. assessment framework incorporates bank characteristics and specified assessment bases; its exact formula changes over time and differs by institution category. The simplified formulas below explain incentives, not a legal fee schedule.</p>
 <h2 id="2-expected-loss-limited-liability-and-premium-calculation">2. Expected loss, limited liability and premium calculation</h2>
-<p>Let $F$ be eligible insured exposure, $p$ the probability that the insurer must pay due to failure in the relevant period, and <span class="math-inline">\(\ell\)</span> the conditional fraction of insured exposure not recovered from the receivership. Under a simple binary event model,</p>
+<p>Let <span class="math-inline">\(F\)</span> be eligible insured exposure, <span class="math-inline">\(p\)</span> the probability that the insurer must pay due to failure in the relevant period, and <span class="math-inline">\(\ell\)</span> the conditional fraction of insured exposure not recovered from the receivership. Under a simple binary event model,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \operatorname{ExpectedInsurerLoss}=p\ell F.
 \]</div>
-<p>If an insurer wants a premium <span class="math-inline">\(\tau\)</span> that covers expected claim costs plus expense allowance $c$, a break-even calculation is <span class="math-inline">\(\tau=p\ell F+c\)</span>. But this is an <em>expected-value</em> premium, not necessarily one that keeps a fund solvent in a correlated crisis. Risk loading, liquidity needs, fund capitalization and public backstops can all matter. The model must also distinguish failure probability from the probability that insured deposits actually suffer a loss after asset recovery and statutory subrogation.</p>
-<p>The incentive problem becomes clear when a bank can take risk that raises $p$ while its insured deposit rate remains relatively insensitive to risk. Shareholders may enjoy upside returns while the insurance fund bears an enlarged downside. If fees depend on observable risk categories that banks can manipulate, the price signal becomes weaker. More effective design may combine premiums with capital and supervision rather than requiring a single noisy premium to discipline every behavior.</p>
+<p>If an insurer wants a premium <span class="math-inline">\(\tau\)</span> that covers expected claim costs plus expense allowance <span class="math-inline">\(c\)</span>, a break-even calculation is <span class="math-inline">\(\tau=p\ell F+c\)</span>. But this is an <em>expected-value</em> premium, not necessarily one that keeps a fund solvent in a correlated crisis. Risk loading, liquidity needs, fund capitalization and public backstops can all matter. The model must also distinguish failure probability from the probability that insured deposits actually suffer a loss after asset recovery and statutory subrogation.</p>
+<p>The incentive problem becomes clear when a bank can take risk that raises <span class="math-inline">\(p\)</span> while its insured deposit rate remains relatively insensitive to risk. Shareholders may enjoy upside returns while the insurance fund bears an enlarged downside. If fees depend on observable risk categories that banks can manipulate, the price signal becomes weaker. More effective design may combine premiums with capital and supervision rather than requiring a single noisy premium to discipline every behavior.</p>
 <h2 id="3-risk-pooling-tail-loss-and-operational-design">3. Risk pooling, tail loss and operational design</h2>
 <p>Suppose a fund insures many banks whose losses are independent. Diversification lowers the variance of aggregate payout relative to the sum of individual variances. With common exposures, however, failure events can become highly correlated and the fund’s worst-case funding needs can remain large even when average expected losses are modest. Risk-based pricing that depends solely on each individual bank’s failure probability can therefore overlook the incremental cost of <em>joint</em> distress.</p>
 <p>A credible scheme also needs rules on who pays into the fund, whose claims are covered, the size and timing of transfers, and recovery rights against a failed estate. Premium receipts collected in tranquil periods are not a substitute for emergency liquidity planning. Nor does a relatively high fee necessarily reveal that a bank has poor management: the schedule may reflect portfolio structure, model choices and supervisory ratings that are imperfect proxies for true ex ante risk.</p>

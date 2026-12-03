@@ -38,7 +38,7 @@ These two values can differ because the cost of achieving a utility level depend
 
 ## A fully worked Cobb–Douglas example
 
-Suppose a household has preferences $u(x,y)=x^{0.4}y^{0.6}$, constant income $m=$2,000$, and initial prices $p_x=p_y=1$. The cost-minimizing Hicksian shares equal $0.4$ and $0.6$, and the exact expenditure function has the form $e(p,u)=K u p_x^{0.4}p_y^{0.6}$ for constant $K$. If the price of $x$ rises by 10% with $p_y$ fixed, the exact cost-of-living multiplier is $(1.1)^{0.4}$.
+Suppose a household has preferences $u(x,y)=x^{0.4}y^{0.6}$, constant income $m=\$2{,}000$, and initial prices $p_x=p_y=1$. The cost-minimizing Hicksian shares equal $0.4$ and $0.6$, and the exact expenditure function has the form $e(p,u)=K u p_x^{0.4}p_y^{0.6}$ for constant $K$. If the price of $x$ rises by 10% with $p_y$ fixed, the exact cost-of-living multiplier is $(1.1)^{0.4}$.
 
 $$
  CV=2000[(1.1)^{0.4}-1]\approx\$77.72,

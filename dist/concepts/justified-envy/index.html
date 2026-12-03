@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>A student has <strong>justified envy</strong> of another student’s school assignment when the envious student (a) prefers that school to their own assignment and (b) outranks someone placed there under the school’s <em>official priority order</em>. This is a particular <strong>procedural equity criterion</strong>: nobody who is entitled to a higher-priority seat can be passed over for a lower-priority student who receives it. It is not a definition of equal access, equal educational outcomes, need-based justice, or envy-freeness without qualification.</p>
 <p>In many school-choice systems students have different preferences and schools have legislated priorities: siblings, residence zones, disabilities, or other eligible claims. The mechanism must respect capacities and priorities without pretending that all schools are unrestricted commercial goods. Stable matching and the absence of justified envy are closely related in the standard fixed-priority model.</p>
 <h2 id="2-formal-criterion">2. Formal criterion</h2>
-<p>Let <span class="math-inline">\(x_{ih}\in\{0,1\}\)</span> indicate that student $i$ receives school $h$. Capacities satisfy <span class="math-inline">\(\sum_i x_{ih}\leq q_h\)</span> and students satisfy <span class="math-inline">\(\sum_h x_{ih}\leq 1\)</span>. Let <span class="math-inline">\(\mu(i)\)</span> be the assigned school or unmatched option. Define <span class="math-inline">\(i\succ_h j\)</span> to mean that school $h$ gives student $i$ higher priority than student $j$.</p>
+<p>Let <span class="math-inline">\(x_{ih}\in\{0,1\}\)</span> indicate that student <span class="math-inline">\(i\)</span> receives school <span class="math-inline">\(h\)</span>. Capacities satisfy <span class="math-inline">\(\sum_i x_{ih}\leq q_h\)</span> and students satisfy <span class="math-inline">\(\sum_h x_{ih}\leq 1\)</span>. Let <span class="math-inline">\(\mu(i)\)</span> be the assigned school or unmatched option. Define <span class="math-inline">\(i\succ_h j\)</span> to mean that school <span class="math-inline">\(h\)</span> gives student <span class="math-inline">\(i\)</span> higher priority than student <span class="math-inline">\(j\)</span>.</p>
 <p>An <strong>envy witness</strong> is a triple <span class="math-inline">\((i,j,h)\)</span> such that</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mu(j)=h,\qquad h\succ_i\mu(i),\qquad i\succ_h j.
@@ -104,7 +103,7 @@
 \]</div>
 <p>provided preferences, priorities, acceptability and capacity restrictions are defined in the standard way. This is a decomposition of a stability criterion, not a welfare or equal-opportunity theorem.</p>
 <h2 id="5-measuring-violations-in-actual-assignment-records">5. Measuring violations in actual assignment records</h2>
-<p>For each student $i$, form the set of schools $h$ strictly preferred to <span class="math-inline">\(\mu(i)\)</span>. For each such school, compare $i$ to the lowest-priority enrolled occupant. An apparent violation requires at least one occupant $j$ with <span class="math-inline">\(i\succ_h j\)</span>; record <span class="math-inline">\((i,j,h)\)</span> and the rule used. Compute the total number of <em>distinct students</em> with justified envy as well as the total number of witness triples, because a single student can envy several positions. In a large school system a useful normalized rate is</p>
+<p>For each student <span class="math-inline">\(i\)</span>, form the set of schools <span class="math-inline">\(h\)</span> strictly preferred to <span class="math-inline">\(\mu(i)\)</span>. For each such school, compare <span class="math-inline">\(i\)</span> to the lowest-priority enrolled occupant. An apparent violation requires at least one occupant <span class="math-inline">\(j\)</span> with <span class="math-inline">\(i\succ_h j\)</span>; record <span class="math-inline">\((i,j,h)\)</span> and the rule used. Compute the total number of <em>distinct students</em> with justified envy as well as the total number of witness triples, because a single student can envy several positions. In a large school system a useful normalized rate is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E=\frac{\#\{i:\text{student } i\text{ has at least one witness}\}}{\#\{\text{participating students}\}}.
 \]</div>
@@ -118,8 +117,8 @@ E=\frac{\#\{i:\text{student } i\text{ has at least one witness}\}}{\#\{\text{par
 <h2 id="8-problems-and-solutions">8. Problems and solutions</h2>
 <p><strong>Problem A.</strong> North has two seats occupied by Ben and Cy. Ada is assigned South but prefers North. North ranks Ada above Cy and below Ben. Does she have justified envy? <strong>Solution:</strong> yes; <span class="math-inline">\((A,C,N)\)</span> is a witness, despite Ada ranking below Ben.</p>
 <p><strong>Problem B.</strong> In Problem A, North has capacity three and leaves one place open. What additional condition fails? <strong>Solution:</strong> non-wastefulness; an eligible Ada who prefers North should not be assigned South while North has a free seat. There may simultaneously be justified envy and waste.</p>
-<p><strong>Problem C.</strong> Suppose 8 of 100 participants have at least one witness, and they generate 19 distinct triples. What is $E$? <strong>Solution:</strong> <span class="math-inline">\(E=8/100=0.08=8\%\)</span>; 19 is the number of witness triples, not the number of harmed students.</p>
-<p><strong>Problem D.</strong> Suppose a school has <span class="math-inline">\(B\sim_h A\)</span> within a statutory tie class. Does $A$ automatically have justified envy if B gets the seat? <strong>Solution:</strong> no, the strict-priority relation <span class="math-inline">\(A\succ_h B\)</span> is absent. A lottery or another tie policy may still merit separate fairness evaluation.</p>
+<p><strong>Problem C.</strong> Suppose 8 of 100 participants have at least one witness, and they generate 19 distinct triples. What is <span class="math-inline">\(E\)</span>? <strong>Solution:</strong> <span class="math-inline">\(E=8/100=0.08=8\%\)</span>; 19 is the number of witness triples, not the number of harmed students.</p>
+<p><strong>Problem D.</strong> Suppose a school has <span class="math-inline">\(B\sim_h A\)</span> within a statutory tie class. Does <span class="math-inline">\(A\)</span> automatically have justified envy if B gets the seat? <strong>Solution:</strong> no, the strict-priority relation <span class="math-inline">\(A\succ_h B\)</span> is absent. A lottery or another tie policy may still merit separate fairness evaluation.</p>
 <h2 id="9-sources-and-scholarly-checks">9. Sources and scholarly checks</h2>
 <ul>
 <li><a href="https://doi.org/10.1080/00029890.1962.11989827" target="_blank" rel="noopener noreferrer">Gale and Shapley (1962)</a> provides the stability framework that generates the no-priority-blocking condition.</li>

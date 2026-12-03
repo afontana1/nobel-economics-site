@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -81,16 +80,16 @@
       <div class="article-meta"><span><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book"></use></svg> 6 min read</span><span class="article-meta-dot">·</span><span>Research &amp; teaching material</span><button type="button" class="copy-link" data-copy-url><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-link"></use></svg> <span>Copy link</span></button></div>
     </header>
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-a-naive-flexible-plug-in-is-vulnerable">1. Why a naive flexible plug-in is vulnerable</a><a href="#2-cross-fitting-algorithm">2. Cross-fitting algorithm</a><a href="#3-a-worked-residualization-example">3. A worked residualization example</a><a href="#4-correct-confidence-intervals-and-difficult-designs">4. Correct confidence intervals and difficult designs</a><a href="#5-exercises-failure-cases-and-historical-attribution">5. Exercises, failure cases, and historical attribution</a><a href="#6-scores-influence-functions-and-orthogonality-are-separate-ideas">6. Scores, influence functions, and orthogonality are separate ideas</a></nav></details>
-    <article class="prose" id="article-body"><p><strong>Definition.</strong> Cross-fitting divides observations into folds, fits nuisance functions on complementary training folds, and evaluates an estimating equation on observations not used to fit those nuisance functions. Neyman orthogonality describes a score whose <em>population expectation</em> changes only at second order under small nuisance perturbations at the truth. Combined with suitable convergence rates, design assumptions, and sample independence, these ideas can enable approximately root-$n$ inference for a low-dimensional causal parameter while using flexible nuisance learners.</p>
+    <article class="prose" id="article-body"><p><strong>Definition.</strong> Cross-fitting divides observations into folds, fits nuisance functions on complementary training folds, and evaluates an estimating equation on observations not used to fit those nuisance functions. Neyman orthogonality describes a score whose <em>population expectation</em> changes only at second order under small nuisance perturbations at the truth. Combined with suitable convergence rates, design assumptions, and sample independence, these ideas can enable approximately root-<span class="math-inline">\(n\)</span> inference for a low-dimensional causal parameter while using flexible nuisance learners.</p>
 <h2 id="1-why-a-naive-flexible-plug-in-is-vulnerable">1. Why a naive flexible plug-in is vulnerable</h2>
 <p>Suppose <span class="math-inline">\(\theta\)</span> is the target parameter and <span class="math-inline">\(\eta\)</span> is a collection of high-dimensional nuisance functions. A naive plug-in estimator solves <span class="math-inline">\(n^{-1}\sum_i\psi(W_i;\theta,\widehat\eta)=0\)</span>. If <span class="math-inline">\(\widehat\eta\)</span> overfits outcomes, the same observation’s noise can enter both the nuisance fit and the moment evaluation. Ordinary Taylor expansions contain a first-order nuisance-estimation error that can swamp <span class="math-inline">\(n^{-1/2}\)</span> sampling noise. Prediction quality alone does not guarantee valid structural inference, even when a machine learning method predicts outcomes very well.</p>
-<p>A Neyman-orthogonal moment satisfies, for sufficiently regular directions $h$:</p>
+<p>A Neyman-orthogonal moment satisfies, for sufficiently regular directions <span class="math-inline">\(h\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \left.\frac{\partial}{\partial t}E\big[\psi(W;\theta_0,\eta_0+th)\big]\right|_{t=0}=0.
 \]</div>
 <p>This removes the linear sensitivity to nuisance errors in the <em>population score</em>. It does not make the score indifferent to large nuisance errors or eliminate identification assumptions. A remainder often depends on products of errors, so convergence at roughly <span class="math-inline">\(o_p(n^{-1/4})\)</span> for suitable nuisance norms can suffice in common two-nuisance settings, along with other empirical-process and regularity conditions. That rate is an illustration, not a theorem that applies unchanged to every score.</p>
 <h2 id="2-cross-fitting-algorithm">2. Cross-fitting algorithm</h2>
-<p>For $K$ folds, partition observation indices into <span class="math-inline">\(I_1,\ldots,I_K\)</span>. On all indices except <span class="math-inline">\(I_k\)</span>, estimate each needed nuisance function <span class="math-inline">\(\widehat\eta_{-k}\)</span>. For each <span class="math-inline">\(i\in I_k\)</span>, evaluate <span class="math-inline">\(\psi(W_i;\theta,\widehat\eta_{-k})\)</span>. Aggregate those held-out scores over all folds and solve their estimating equation:</p>
+<p>For <span class="math-inline">\(K\)</span> folds, partition observation indices into <span class="math-inline">\(I_1,\ldots,I_K\)</span>. On all indices except <span class="math-inline">\(I_k\)</span>, estimate each needed nuisance function <span class="math-inline">\(\widehat\eta_{-k}\)</span>. For each <span class="math-inline">\(i\in I_k\)</span>, evaluate <span class="math-inline">\(\psi(W_i;\theta,\widehat\eta_{-k})\)</span>. Aggregate those held-out scores over all folds and solve their estimating equation:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac1n\sum_{k=1}^K\sum_{i\in I_k}\psi(W_i;\widehat\theta,\widehat\eta_{-k})=0.
 \]</div>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Quality-step growth</strong> represents technological improvement as discrete innovations that raise the productivity or quality of an existing product line by a factor greater than one. An improved product can displace its predecessor: it is a <em>vertical</em> innovation rather than an extra horizontal variety. When discoveries occur at uncertain dates, a stochastic arrival process is a convenient teaching model. It separates the <em>size</em> of each improvement from the <em>frequency</em> of discoveries.</p>
 <p>Aghion and Howitt’s creative-destruction framework explains how expected monopoly profits, research labor, and the threat of replacement can determine innovation incentives. Grossman and Helpman develop quality ladders across product sectors. The simple Poisson process below illustrates the stochastic mathematics, not the complete economic equilibrium of either paper. See the <a href="/years/2025/">2025 Nobel chapter</a>, <a href="/concepts/creative-destruction/">creative destruction</a>, <a href="/concepts/expanding-variety-technology/">expanding-variety technology</a>, and <a href="/concepts/research-appropriability/">research appropriability</a>.</p>
 <h2 id="the-arrival-process-and-its-interpretation">The arrival process and its interpretation</h2>
-<p>Let <span class="math-inline">\(N_t\)</span> count successful innovations by time $t$ and suppose innovations arrive as a homogeneous Poisson process with rate <span class="math-inline">\(\lambda&gt;0\)</span> per year. Each innovation multiplies productivity by <span class="math-inline">\(\gamma&gt;1\)</span>, and the initial productivity is <span class="math-inline">\(A_0&gt;0\)</span>. Then</p>
+<p>Let <span class="math-inline">\(N_t\)</span> count successful innovations by time <span class="math-inline">\(t\)</span> and suppose innovations arrive as a homogeneous Poisson process with rate <span class="math-inline">\(\lambda&gt;0\)</span> per year. Each innovation multiplies productivity by <span class="math-inline">\(\gamma&gt;1\)</span>, and the initial productivity is <span class="math-inline">\(A_0&gt;0\)</span>. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  N_t\sim\operatorname{Poisson}(\lambda t),
  \qquad A_t=A_0\gamma^{N_t}.
@@ -105,7 +104,7 @@
 <h2 id="solved-example-2-likelihood-of-no-discovery">Solved example 2: likelihood of no discovery</h2>
 <p>Suppose the innovation rate is <span class="math-inline">\(\lambda=0.5\)</span> per year. Over a four-year horizon the expected innovation count is 2, but the probability of <em>no</em> successful invention is <span class="math-inline">\(\Pr(N_4=0)=e^{-2}\approx13.53\%\)</span>. The probability of at least one invention is <span class="math-inline">\(1-e^{-2}\approx86.47\%\)</span>. Average arrival rates therefore do not ensure smooth year-by-year progress. A firm facing financing constraints may be unable to survive a long spell without a successful innovation even when the expected research payoff appears positive.</p>
 <h2 id="how-endogenous-research-would-change-the-model">How endogenous research would change the model</h2>
-<p>Taking <span class="math-inline">\(\lambda\)</span> as fixed makes the Poisson process an <strong>exogenous</strong> statistical representation. An innovation-based growth model instead connects the arrival intensity to research effort, technology and incentives. For instance, a pedagogic relation <span class="math-inline">\(\lambda(r)=\eta r\)</span> with <span class="math-inline">\(\eta&gt;0\)</span> and costly research $r$ suggests that more research increases the hazard of discovery. But the value of inventing today depends on future product-market profits and how rapidly a later innovator may replace the invention. A high future replacement hazard can shorten current monopoly rents and reduce present research incentives.</p>
+<p>Taking <span class="math-inline">\(\lambda\)</span> as fixed makes the Poisson process an <strong>exogenous</strong> statistical representation. An innovation-based growth model instead connects the arrival intensity to research effort, technology and incentives. For instance, a pedagogic relation <span class="math-inline">\(\lambda(r)=\eta r\)</span> with <span class="math-inline">\(\eta&gt;0\)</span> and costly research <span class="math-inline">\(r\)</span> suggests that more research increases the hazard of discovery. But the value of inventing today depends on future product-market profits and how rapidly a later innovator may replace the invention. A high future replacement hazard can shorten current monopoly rents and reduce present research incentives.</p>
 <p>In a full Schumpeterian model, the private desire to replace incumbents can create a <strong>business-stealing</strong> effect. At the same time, innovators may not capture benefits that their improved designs create for later research. As a result, decentralized innovation can be too fast or too slow relative to a social benchmark, depending on the model’s parameters. The presence of creative destruction alone does not prove that every research subsidy improves welfare.</p>
 <h2 id="counterexample-identical-quality-jumps-cannot-describe-every-industry">Counterexample: identical quality jumps cannot describe every industry</h2>
 <p>A single identical <span class="math-inline">\(\gamma\)</span> assumes every breakthrough improves productivity by the same proportion. Real innovations vary greatly in value, arrive in clusters, depend on complementary investments and sometimes fail. A medical discovery may reduce morbidity without proportionately increasing measured output; a product redesign may raise marketing quality while reducing durability. Counting every patent as one Poisson step ignores such differences. Research programs can also share common shocks that violate independent-increment assumptions.</p>
@@ -124,7 +123,7 @@
 <h2 id="exercises-with-worked-solutions">Exercises with worked solutions</h2>
 <p><strong>Exercise 1.</strong> For <span class="math-inline">\(\lambda=1\)</span> and <span class="math-inline">\(\gamma=1.1\)</span>, find the expected log growth per year. <strong>Solution:</strong> <span class="math-inline">\(\log(1.1)\approx0.09531\)</span> log units, while the expected-level growth rate is <span class="math-inline">\(0.1\)</span>.</p>
 <p><strong>Exercise 2.</strong> With <span class="math-inline">\(\lambda=3\)</span> per year, what is the probability of zero discoveries over two years? <strong>Solution:</strong> expected count 6, so <span class="math-inline">\(e^{-6}\approx0.002479\)</span>, or 0.248%.</p>
-<p><strong>Exercise 3.</strong> Why is <span class="math-inline">\(\lambda=\eta r\)</span> alone not a complete endogenous-growth model? <strong>Solution:</strong> it lacks the researcher’s cost, profit opportunity, patent life, market equilibrium, research financing, and the rule determining research effort $r$.</p>
+<p><strong>Exercise 3.</strong> Why is <span class="math-inline">\(\lambda=\eta r\)</span> alone not a complete endogenous-growth model? <strong>Solution:</strong> it lacks the researcher’s cost, profit opportunity, patent life, market equilibrium, research financing, and the rule determining research effort <span class="math-inline">\(r\)</span>.</p>
 <h2 id="editorial-provenance">Editorial provenance</h2>
 <p>This is an <strong>unreviewed teaching article</strong>. Its Poisson identities are textbook probability results. Hypothetical parameter values have no empirical calibration, and the economic implications of complete published growth models need separate scholarly review.</p>
 </article>

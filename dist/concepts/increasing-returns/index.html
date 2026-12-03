@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>Increasing returns to scale in production mean that multiplying <strong>all relevant variable inputs</strong> by a common factor raises feasible output by more than that factor over a specified range. Economies of scale in cost mean that average cost falls as output increases. They are connected in many models but not identical in every environment: input prices, fixed operating requirements, congestion, capacity, learning and product mix determine whether the two concepts align. External economies of scale arise when one firm’s cost falls as the industry or locality expands, whereas internal economies accrue within a particular firm.</p>
 <p>Classical trade models emphasized differences in productivity and factor endowments. Krugman’s 1979 and 1980 research showed how internal increasing returns, imperfect competition and differentiated goods can generate gains from exchange even when countries are otherwise similar. The concept also matters for market organization and agglomeration, but an observed large firm is not by itself evidence of an increasing-returns technology.</p>
 <h2 id="a-production-function-definition">A production-function definition</h2>
-<p>For a technology <span class="math-inline">\(Y=f(K,L)\)</span> with capital $K$ and labor $L$, local returns to scale can be explored by comparing <span class="math-inline">\(f(tK,tL)\)</span> with <span class="math-inline">\(t f(K,L)\)</span> for <span class="math-inline">\(t&gt;1\)</span>. For a Cobb–Douglas example,</p>
+<p>For a technology <span class="math-inline">\(Y=f(K,L)\)</span> with capital <span class="math-inline">\(K\)</span> and labor <span class="math-inline">\(L\)</span>, local returns to scale can be explored by comparing <span class="math-inline">\(f(tK,tL)\)</span> with <span class="math-inline">\(t f(K,L)\)</span> for <span class="math-inline">\(t&gt;1\)</span>. For a Cobb–Douglas example,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 Y=AK^{\alpha}L^{\beta},\qquad
 f(tK,tL)=t^{\alpha+\beta}f(K,L).
@@ -96,7 +95,7 @@ f(tK,tL)=t^{\alpha+\beta}f(K,L).
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 AC(q)=\frac{F}{q}+c,\qquad \frac{dAC}{dq}=-\frac{F}{q^2}&lt;0.
 \]</div>
-<p>Thus average cost declines while a fixed setup expense is spread across more output. If producing at two separate plants requires paying $F$ twice, a single plant that can serve the full output at the same marginal cost saves one fixed cost. The economic advantage depends on its capacity, geography, transport cost and reliability constraints. A highly concentrated plant may be cheaper to operate but create supply-chain vulnerabilities.</p>
+<p>Thus average cost declines while a fixed setup expense is spread across more output. If producing at two separate plants requires paying <span class="math-inline">\(F\)</span> twice, a single plant that can serve the full output at the same marginal cost saves one fixed cost. The economic advantage depends on its capacity, geography, transport cost and reliability constraints. A highly concentrated plant may be cheaper to operate but create supply-chain vulnerabilities.</p>
 <h2 id="solved-example-1-spreading-fixed-cost">Solved example 1: spreading fixed cost</h2>
 <p>Take constructed <span class="math-inline">\(F=100\)</span> and <span class="math-inline">\(c=5\)</span>. At <span class="math-inline">\(q=10\)</span>, total cost is <span class="math-inline">\(150\)</span> and average cost is <span class="math-inline">\(15\)</span>. At <span class="math-inline">\(q=20\)</span>, total cost is <span class="math-inline">\(200\)</span> and average cost is <span class="math-inline">\(10\)</span>. Scaling output by two increases cost by only <span class="math-inline">\(200/150=4/3\)</span>, not by two, because the original setup is used more intensively. This demonstrates scale economies across these two quantities, not a claim that all productive inputs can be scaled freely or that a real firm can double production without new equipment.</p>
 <h2 id="solved-example-2-one-plant-versus-two-plants">Solved example 2: one plant versus two plants</h2>

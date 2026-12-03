@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-invert-the-model-only-after-stating-its-assumptions">1. Invert the model only after stating its assumptions</a><a href="#2-existence-uniqueness-and-numerical-inversion">2. Existence, uniqueness, and numerical inversion</a><a href="#3-quantitative-worked-cases">3. Quantitative worked cases</a><a href="#4-why-different-options-produce-different-implied-volatilities">4. Why different options produce different implied volatilities</a><a href="#5-practical-calibration-protocol-and-failure-modes">5. Practical calibration protocol and failure modes</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#source-trail-and-related-concepts">Source trail and related concepts</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Implied volatility is the value of a volatility parameter which, inserted into a <em>specified</em> option-pricing formula with a specified stock/forward price, strike, time, interest rate and dividend treatment, reproduces a particular option premium. It is not a direct observation of future variance, a constant inherent property of a stock, or a guarantee about realized returns. Changing the formula, conventions or price snapshot can change the implied number.</p>
 <h2 id="1-invert-the-model-only-after-stating-its-assumptions">1. Invert the model only after stating its assumptions</h2>
-<p>In the European Black–Scholes benchmark with a non-dividend-paying stock, constant interest rate $r$, horizon $T$, lognormal diffusion volatility <span class="math-inline">\(\sigma\)</span> and frictionless dynamic hedging, the model call value is</p>
+<p>In the European Black–Scholes benchmark with a non-dividend-paying stock, constant interest rate <span class="math-inline">\(r\)</span>, horizon <span class="math-inline">\(T\)</span>, lognormal diffusion volatility <span class="math-inline">\(\sigma\)</span> and frictionless dynamic hedging, the model call value is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C_{BS}(S,K,r,T,\sigma)=S\Phi(d_1)-Ke^{-rT}\Phi(d_2),
 \]</div>
@@ -91,7 +90,7 @@ C_{BS}(S,K,r,T,\sigma)=S\Phi(d_1)-Ke^{-rT}\Phi(d_2),
 d_1=\frac{\ln(S/K)+(r+\sigma^2/2)T}{\sigma\sqrt T},\qquad
  d_2=d_1-\sigma\sqrt T.
 \]</div>
-<p>Here <span class="math-inline">\(\Phi\)</span> is the standard normal cumulative distribution. Market implied volatility <span class="math-inline">\(\widehat\sigma\)</span> solves <span class="math-inline">\(C_{BS}(\widehat\sigma)=C_{market}\)</span>, keeping all the other inputs fixed. For a dividend yield $q$, use the adjusted model <span class="math-inline">\(Se^{-qT}\Phi(d_1)-Ke^{-rT}\Phi(d_2)\)</span> and the corresponding forward-price term in <span class="math-inline">\(d_1\)</span>. A market premium is not automatically a pure model-implied diffusion variance when volatility jumps, dividends are uncertain, funding differs by participant or exercise is American.</p>
+<p>Here <span class="math-inline">\(\Phi\)</span> is the standard normal cumulative distribution. Market implied volatility <span class="math-inline">\(\widehat\sigma\)</span> solves <span class="math-inline">\(C_{BS}(\widehat\sigma)=C_{market}\)</span>, keeping all the other inputs fixed. For a dividend yield <span class="math-inline">\(q\)</span>, use the adjusted model <span class="math-inline">\(Se^{-qT}\Phi(d_1)-Ke^{-rT}\Phi(d_2)\)</span> and the corresponding forward-price term in <span class="math-inline">\(d_1\)</span>. A market premium is not automatically a pure model-implied diffusion variance when volatility jumps, dividends are uncertain, funding differs by participant or exercise is American.</p>
 <h2 id="2-existence-uniqueness-and-numerical-inversion">2. Existence, uniqueness, and numerical inversion</h2>
 <p>A necessary requirement is that the observed price lies within no-arbitrage bounds. For the zero-dividend European call with <span class="math-inline">\(r\ge0\)</span>, a practical bound is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[

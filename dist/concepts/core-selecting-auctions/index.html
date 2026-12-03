@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,12 +84,12 @@
 <p>A <strong>core-selecting package auction</strong> chooses an allocation and payments such that, relative to the <strong>submitted bids</strong>, a coalition of bidders together with the seller cannot rearrange the goods in a feasible way and make all relevant members better off. Core selection is particularly valuable when two licenses are complements for one operator but are individually useful to other operators. It addresses a drawback of Vickrey–Clarke–Groves (VCG) payments: with complementarities, VCG’s externality charges can leave enough money on the table that the seller and losing bidders would jointly prefer a different transaction.</p>
 <p>This is not a claim that the auction delivers the true welfare optimum, that it makes truthful bidding dominant, or that core payments must be unique. The <strong>reported-bid core</strong> can differ from the core under actual preferences. A payment-selection rule (minimum revenue, nearest-to-VCG, bidder-optimal in a specified sense) is a substantive part of the mechanism, not cosmetic accounting.</p>
 <h2 id="2-bid-environment-and-allocation">2. Bid environment and allocation</h2>
-<p>There is one seller, set of items $M$, and bidders <span class="math-inline">\(i=1,\ldots,n\)</span>. Bidder $i$ submits a value <span class="math-inline">\(b_i(S)\)</span> for receiving bundle <span class="math-inline">\(S\subseteq M\)</span>, with <span class="math-inline">\(b_i(\varnothing)=0\)</span>. In a conventional XOR package-bid interpretation a bidder receives at most one selected bundle. Feasible allocations $x$ assign disjoint bundles and maximize reported surplus</p>
+<p>There is one seller, set of items <span class="math-inline">\(M\)</span>, and bidders <span class="math-inline">\(i=1,\ldots,n\)</span>. Bidder <span class="math-inline">\(i\)</span> submits a value <span class="math-inline">\(b_i(S)\)</span> for receiving bundle <span class="math-inline">\(S\subseteq M\)</span>, with <span class="math-inline">\(b_i(\varnothing)=0\)</span>. In a conventional XOR package-bid interpretation a bidder receives at most one selected bundle. Feasible allocations <span class="math-inline">\(x\)</span> assign disjoint bundles and maximize reported surplus</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 W(N)=\max_{x\in\mathcal F}\sum_{i\in N}b_i(x_i).
 \]</div>
 <p>A winner’s utility at payment <span class="math-inline">\(p_i\)</span> is <span class="math-inline">\(u_i=b_i(x_i)-p_i\)</span> under reported, quasilinear values, and the seller’s utility is <span class="math-inline">\(u_0=\sum_i p_i\)</span>. Assume for the teaching model there is no seller reserve valuation, disposal cost, tax or outside financing. The allocation is efficient <strong>with respect to bids</strong>, not necessarily true valuations.</p>
-<p>For any subset of bidders $S$, the seller and members of $S$ can obtain at most <span class="math-inline">\(W(S)\)</span> from a coalition reallocation. A core payoff vector satisfies</p>
+<p>For any subset of bidders <span class="math-inline">\(S\)</span>, the seller and members of <span class="math-inline">\(S\)</span> can obtain at most <span class="math-inline">\(W(S)\)</span> from a coalition reallocation. A core payoff vector satisfies</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  u_0+\sum_{i\in S}u_i\geq W(S)
  \quad\text{for every bidder set }S,

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,7 +86,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 R_{t+1}=\frac{P_{t+1}+D_{t+1}}{P_t}.
 \]</div>
-<p>With a constant required gross return <span class="math-inline">\(R=1+r\)</span>, a restrictive risk-adjusted pricing assumption gives <span class="math-inline">\(P_t=E_t[(P_{t+1}+D_{t+1})/R]\)</span>. Substitute the same expression forward one period, then repeatedly. After $T$ steps,</p>
+<p>With a constant required gross return <span class="math-inline">\(R=1+r\)</span>, a restrictive risk-adjusted pricing assumption gives <span class="math-inline">\(P_t=E_t[(P_{t+1}+D_{t+1})/R]\)</span>. Substitute the same expression forward one period, then repeatedly. After <span class="math-inline">\(T\)</span> steps,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_t=\sum_{j=1}^T\frac{E_t[D_{t+j}]}{R^j}+\frac{E_t[P_{t+T}]}{R^T}.
 \]</div>
@@ -96,18 +95,18 @@ P_t=\sum_{j=1}^T\frac{E_t[D_{t+j}]}{R^j}+\frac{E_t[P_{t+T}]}{R^T}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_t=E_t\!\left[\sum_{j=1}^T M_{t,t+j}D_{t+j}+M_{t,t+T}P_{t+T}\right],
 \]</div>
-<p>where <span class="math-inline">\(M_{t,t+j}\)</span> is the intertemporal marginal-price process from $t$ to <span class="math-inline">\(t+j\)</span>. Risk premia, correlations and time variation now enter valuation. Discounting every expected dividend by a single observed Treasury rate is generally incorrect for risky equity cash flows.</p>
+<p>where <span class="math-inline">\(M_{t,t+j}\)</span> is the intertemporal marginal-price process from <span class="math-inline">\(t\)</span> to <span class="math-inline">\(t+j\)</span>. Risk premia, correlations and time variation now enter valuation. Discounting every expected dividend by a single observed Treasury rate is generally incorrect for risky equity cash flows.</p>
 <h2 id="2-gordon-growth-model-and-a-checked-example">2. Gordon-growth model and a checked example</h2>
-<p>If the next dividend is <span class="math-inline">\(D_1\)</span> and expected dividends thereafter grow deterministically at rate $g$ while the required return is the constant <span class="math-inline">\(r&gt;g\)</span>, the geometric sum yields</p>
+<p>If the next dividend is <span class="math-inline">\(D_1\)</span> and expected dividends thereafter grow deterministically at rate <span class="math-inline">\(g\)</span> while the required return is the constant <span class="math-inline">\(r&gt;g\)</span>, the geometric sum yields</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_0=\sum_{j=1}^{\infty}\frac{D_1(1+g)^{j-1}}{(1+r)^j}=\frac{D_1}{r-g}.
 \]</div>
-<p>This formula is extremely sensitive to <span class="math-inline">\(r-g\)</span>. With <span class="math-inline">\(D_1=4\)</span>, <span class="math-inline">\(r=0.06\)</span> and <span class="math-inline">\(g=0.02\)</span>, price is <span class="math-inline">\(4/0.04=100\)</span>. If $r$ increases to 0.07 while cash-flow forecasts remain unchanged, price falls to <span class="math-inline">\(4/0.05=80\)</span>. If $g$ approaches $r$, the calculated price diverges: that is a warning about an implausible perpetual-growth assumption rather than evidence that the asset has infinite real value.</p>
+<p>This formula is extremely sensitive to <span class="math-inline">\(r-g\)</span>. With <span class="math-inline">\(D_1=4\)</span>, <span class="math-inline">\(r=0.06\)</span> and <span class="math-inline">\(g=0.02\)</span>, price is <span class="math-inline">\(4/0.04=100\)</span>. If <span class="math-inline">\(r\)</span> increases to 0.07 while cash-flow forecasts remain unchanged, price falls to <span class="math-inline">\(4/0.05=80\)</span>. If <span class="math-inline">\(g\)</span> approaches <span class="math-inline">\(r\)</span>, the calculated price diverges: that is a warning about an implausible perpetual-growth assumption rather than evidence that the asset has infinite real value.</p>
 <p>Differentiation illustrates discount-rate sensitivity:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac{\partial P_0}{\partial r}=-\frac{D_1}{(r-g)^2}.
 \]</div>
-<p>At the original parameters the derivative is <span class="math-inline">\(-4/(0.04)^2=-2500\)</span> dollars per unit change in $r$, so a one-percentage-point increase gives a <em>local</em> prediction of about minus 25. The exact change from 6% to 7% is minus 20 because the model is nonlinear. Report which calculation is a first-order approximation and which is exact.</p>
+<p>At the original parameters the derivative is <span class="math-inline">\(-4/(0.04)^2=-2500\)</span> dollars per unit change in <span class="math-inline">\(r\)</span>, so a one-percentage-point increase gives a <em>local</em> prediction of about minus 25. The exact change from 6% to 7% is minus 20 because the model is nonlinear. Report which calculation is a first-order approximation and which is exact.</p>
 <h2 id="3-cash-flow-news-versus-discount-rate-news">3. Cash-flow news versus discount-rate news</h2>
 <p>A price can move because investors revise forecasts of dividends, revise required returns, or both. In an idealized log-linear present-value decomposition, unexpected returns can be interpreted as revisions to expected future cash flows minus revisions to expected future returns. This is a decomposition conditional on the model and information set, not a machine that identifies psychological sentiment from prices alone. Expected-return changes are especially important when dividend growth is comparatively smooth and price–dividend ratios vary dramatically.</p>
 <p>Consider a company whose expected next-period payoff is 106 and whose required gross return is 1.06: its price is 100. If the expected payoff remains 106 but the required gross return changes to 1.08, price drops to <span class="math-inline">\(106/1.08\approx98.148\)</span>. A raw price decline of roughly 1.852 is fully consistent with unchanged cash-flow news in this one-period model. Conversely, if the discount factor stays at 1.06 and expected payoff rises to 108, price rises to about 101.887. The two mechanisms cannot be separated from prices alone without additional observable restrictions.</p>

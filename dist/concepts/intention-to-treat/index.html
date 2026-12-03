@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>An <strong>intention-to-treat (ITT)</strong> effect compares outcomes according to originally assigned treatment, whether or not assigned units comply. In a randomized offer of job training, it estimates what offering places does, not necessarily what actually attending training does. This distinction is central to program design: administrators can often assign invitations more readily than they can compel participation. In tightly controlled clinical settings the same idea protects the assignment comparison from endogenous switching; in economics, actual take-up and substitution can be central outcomes themselves.</p>
 <p>The distinction is developed in the randomized-evaluation literature and clarified in the instrument/noncompliance framework of Angrist, Imbens and Rubin (1996). See <a href="/concepts/randomized-controlled-trial/">randomized controlled trials</a>, the <a href="/years/2019/">2019 chapter</a>, and <a href="/concepts/local-average-treatment-effect/">LATE</a>.</p>
 <h2 id="2-potential-assignments-versus-potential-receipt">2. Potential assignments versus potential receipt</h2>
-<p>For each unit define randomized offer <span class="math-inline">\(Z_i\in\{0,1\}\)</span>, actual program receipt <span class="math-inline">\(D_i(z)\)</span>, and outcome <span class="math-inline">\(Y_i(z)\)</span> under assignment $z$. Assignment ITT is</p>
+<p>For each unit define randomized offer <span class="math-inline">\(Z_i\in\{0,1\}\)</span>, actual program receipt <span class="math-inline">\(D_i(z)\)</span>, and outcome <span class="math-inline">\(Y_i(z)\)</span> under assignment <span class="math-inline">\(z\)</span>. Assignment ITT is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 ITT_Y=E[Y_i(1)-Y_i(0)].
 \]</div>
@@ -99,7 +98,7 @@ Y_i(D_i(1))-Y_i(D_i(0))=
 ITT_Y=P(C)\cdot LATE,
 \qquad ITT_D=P(C),
 \]</div>
-<p>where $C$ is the complier principal stratum. Hence <span class="math-inline">\(ITT_Y/ITT_D=LATE\)</span> if <span class="math-inline">\(ITT_D&gt;0\)</span>. Without exclusion, assignment can change information, motivation, access to other services or expectations directly, and the ratio is not generally a treatment effect.</p>
+<p>where <span class="math-inline">\(C\)</span> is the complier principal stratum. Hence <span class="math-inline">\(ITT_Y/ITT_D=LATE\)</span> if <span class="math-inline">\(ITT_D&gt;0\)</span>. Without exclusion, assignment can change information, motivation, access to other services or expectations directly, and the ratio is not generally a treatment effect.</p>
 <h2 id="3-solved-synthetic-offer-example">3. Solved synthetic offer example</h2>
 <p>Suppose 200 eligible applicants are assigned evenly to invitation and control groups. Outcomes are measured for all. Mean monthly earnings are 2,300 in the invitation arm and 2,180 in the control arm. The assignment effect is <span class="math-inline">\(ITT_Y=120\)</span> currency units per month. Training take-up is 70% in the invitation arm and 10% in the control arm, so <span class="math-inline">\(ITT_D=0.70-0.10=0.60\)</span>. Under the strong instrument assumptions, the implied complier treatment effect is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -109,7 +108,7 @@ LATE=\frac{120}{0.60}=200
 <p>The 200-unit estimate is not the difference between attendees and nonattendees, and it is not necessarily the effect for every applicant. A 70% take-up rate among the invited is not itself the first stage because 10% of controls obtain training. With an invitation policy, the decision-maker may directly care about the assignment effect of 120 at the cost of inviting applicants, rather than an effect of taking training hypothetically forced on people who would not attend.</p>
 <p>In a second illustration, suppose the program invitation increases receipt by 0.50 but directly raises earnings through a career-counseling email by 20 units even for nonparticipants. A treatment-only causal effect for compliers of 160 would generate <span class="math-inline">\(0.50(160)=80\)</span> via receipt; the total assignment effect becomes <span class="math-inline">\(80+20=100\)</span>. The naive ratio <span class="math-inline">\(100/0.50=200\)</span> misattributes the direct email channel to training and overstates the assumed treatment effect by 40.</p>
 <h2 id="4-why-as-treated-estimates-can-mislead">4. Why as-treated estimates can mislead</h2>
-<p>An ‘as-treated’ difference compares those who actually joined versus those who did not. But joining may depend on motivation, baseline health, available childcare, family resources or expected gains. Random assignment no longer protects that comparison because $D$ was chosen after assignment. Similarly, deleting ‘noncompliant’ observations conditions on post-randomization behavior and may create selection bias. ITT preserves the original random contrast.</p>
+<p>An ‘as-treated’ difference compares those who actually joined versus those who did not. But joining may depend on motivation, baseline health, available childcare, family resources or expected gains. Random assignment no longer protects that comparison because <span class="math-inline">\(D\)</span> was chosen after assignment. Similarly, deleting ‘noncompliant’ observations conditions on post-randomization behavior and may create selection bias. ITT preserves the original random contrast.</p>
 <p>Selective loss to follow-up can still invalidate an observed ITT comparison. Suppose low earners in the control group are less likely to answer the survey. The mean among interviewed controls may rise, lowering the observed ITT even if treatment assignment was perfect. Pre-analysis plans should state how missing outcomes will be handled. Bounding the impacts of missingness, recording administrative outcomes, and analyzing attrition as an outcome can reveal uncertainty that complete-case estimates conceal.</p>
 <p>Treatment contamination can dilute an assignment contrast even without bias for the <strong>effect of assignment under the actual environment</strong>. For instance, teachers in control schools may copy materials from treated schools. The estimated ITT can reflect a policy with knowledge diffusion, rather than the effect of an isolated program. Define the intervention to match the policy question.</p>
 <h2 id="5-heterogeneity-uncertainty-and-welfare">5. Heterogeneity, uncertainty, and welfare</h2>

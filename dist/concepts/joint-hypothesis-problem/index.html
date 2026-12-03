@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -91,7 +90,7 @@ E_t[m_{t+1}R_{i,t+1}\mid\mathcal I_t]=1,
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E\left[z_t\{m_{t+1}(\theta)R_{i,t+1}-1\}\right]=0,
 \]</div>
-<p>where <span class="math-inline">\(z_t\)</span> is an instrument measurable using the relevant information set. A rejection can mean the efficiency/information claim is false, the assumed $m$ is incorrect, the instrument timing is wrong, or the sampling model is misspecified. In practice, the data often identify a <em>joint</em> failure rather than one unique mechanism. That is why Fama’s 1970 and 1991 reviews emphasize how benchmark expected-return models are inseparable from conventional efficiency tests.</p>
+<p>where <span class="math-inline">\(z_t\)</span> is an instrument measurable using the relevant information set. A rejection can mean the efficiency/information claim is false, the assumed <span class="math-inline">\(m\)</span> is incorrect, the instrument timing is wrong, or the sampling model is misspecified. In practice, the data often identify a <em>joint</em> failure rather than one unique mechanism. That is why Fama’s 1970 and 1991 reviews emphasize how benchmark expected-return models are inseparable from conventional efficiency tests.</p>
 <p>An event study often instead uses abnormal return <span class="math-inline">\(AR_{i,t}=R_{i,t}-R_{i,t}^{benchmark}\)</span>. This subtraction is not simply measurement: it implicitly chooses a risk and return model. Changing the benchmark can change whether a strategy appears to earn positive alpha. A researcher should not report a rejected CAPM intercept as a direct measure of investor irrationality without evaluating competing factors and data assumptions.</p>
 <h2 id="2-derive-what-capm-alpha-does-and-does-not-say">2. Derive what CAPM alpha does and does not say</h2>
 <p>Consider the time-series regression in excess simple returns</p>
@@ -108,7 +107,7 @@ R_{i,t}-R_{f,t}=\alpha_i+\beta_i(R_{m,t}-R_{f,t})+\varepsilon_{i,t}.
 <h2 id="4-a-research-design-that-confronts-the-joint-hypothesis">4. A research design that confronts the joint hypothesis</h2>
 <p>First state the theoretical information set and a candidate pricing kernel or factor model. Then show observable moment implications, the sample period, instrument construction, frequency, handling of dividends and delistings, and the benchmark asset universe. Next estimate uncertainty using methods appropriate to correlated returns and cross-sectional dependence, and test alternative defensible expected-return models. For return strategies, use executable transaction prices, borrowing costs, capacity limits and risk exposure; paper excess performance at midquotes is not the same as an attainable alpha.</p>
 <p>A strong design makes at least one additional discriminating prediction: for example, does an apparent alpha concentrate in specific bad consumption states? Is the gain explained by higher drawdown risk, illiquidity, tail exposures or trading restrictions? Do model residuals correlate with observable macroeconomic shocks? None alone fully identifies efficiency, but they reduce the set of plausible stories compared with a single intercept t-statistic.</p>
-<p>Formal econometric tests such as GMM $J$ statistics may reject all supplied moments but do not identify which economic assumption is wrong. Tests can be overidentified yet still fail to isolate a single causal mechanism. Publication bias, specification searches and regime changes mean that retrospective significant anomalies need prospective evaluation, not just another in-sample regression.</p>
+<p>Formal econometric tests such as GMM <span class="math-inline">\(J\)</span> statistics may reject all supplied moments but do not identify which economic assumption is wrong. Tests can be overidentified yet still fail to isolate a single causal mechanism. Publication bias, specification searches and regime changes mean that retrospective significant anomalies need prospective evaluation, not just another in-sample regression.</p>
 <h2 id="5-common-misreadings-and-counterexamples">5. Common misreadings and counterexamples</h2>
 <p><strong>Counterexample — zero alpha does not prove efficiency.</strong> If an inefficiently priced asset’s average mispricing error happens to cancel across the sample, a market-factor regression may estimate alpha near zero. A low-power test or an information signal missing from the regression could fail to detect an exploitable inefficiency. Non-rejection is not verification of the maintained null.</p>
 <p><strong>Counterexample — alpha need not be tradable.</strong> A small-cap strategy may produce a historical gross alpha that vanishes after spreads, market impact, borrowing fees and turnover. If it has a severe crash exposure, investors may demand compensation not captured by a simple market beta. Even a statistically stable alpha is not by itself a mathematical arbitrage because payoffs remain uncertain.</p>

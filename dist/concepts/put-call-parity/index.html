@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,22 +82,22 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derive-the-identity-state-by-state">1. Derive the identity state by state</a><a href="#2-fully-worked-no-dividend-numerical-case">2. Fully worked no-dividend numerical case</a><a href="#3-dividend-and-forward-adjustments">3. Dividend and forward adjustments</a><a href="#4-why-american-exercise-complicates-the-formula">4. Why American exercise complicates the formula</a><a href="#5-additional-solved-questions">5. Additional solved questions</a><a href="#6-evidence-and-implementation-workflow">6. Evidence and implementation workflow</a><a href="#supplement-extracting-a-synthetic-forward-and-checking-carry">Supplement: extracting a synthetic forward and checking carry</a><a href="#7-source-lineage-and-related-articles">7. Source lineage and related articles</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Put–call parity is an exact payoff identity linking European calls, European puts, the underlying and a zero-coupon bond when option strike, maturity, underlying, exercise style and settlement terms match. With a non-dividend-paying stock and deterministic discount factor <span class="math-inline">\(D(0,T)\)</span>, it states <span class="math-inline">\(C_0-P_0=S_0-KD(0,T)\)</span>. This relation is not a test of investors’ beliefs or a prediction of future stock returns; it comes from matching terminal payoffs.</p>
 <h2 id="1-derive-the-identity-state-by-state">1. Derive the identity state by state</h2>
-<p>At maturity $T$, a European call pays <span class="math-inline">\(C_T=(S_T-K)^+\)</span> and a European put pays <span class="math-inline">\(P_T=(K-S_T)^+\)</span>. For <span class="math-inline">\(S_T\geq K\)</span>, call minus put is <span class="math-inline">\(S_T-K\)</span>; for <span class="math-inline">\(S_T&lt;K\)</span>, it is <span class="math-inline">\(0-(K-S_T)=S_T-K\)</span>. Therefore the <em>same algebra</em> applies in every state:</p>
+<p>At maturity <span class="math-inline">\(T\)</span>, a European call pays <span class="math-inline">\(C_T=(S_T-K)^+\)</span> and a European put pays <span class="math-inline">\(P_T=(K-S_T)^+\)</span>. For <span class="math-inline">\(S_T\geq K\)</span>, call minus put is <span class="math-inline">\(S_T-K\)</span>; for <span class="math-inline">\(S_T&lt;K\)</span>, it is <span class="math-inline">\(0-(K-S_T)=S_T-K\)</span>. Therefore the <em>same algebra</em> applies in every state:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 (S_T-K)^+-(K-S_T)^+=S_T-K.
 \]</div>
-<p>The left side is a long call and a short put. The right side is long one share and short a bond promising $K$ at maturity. Under frictionless trading, equal maturity payoffs demand equal prices:</p>
+<p>The left side is a long call and a short put. The right side is long one share and short a bond promising <span class="math-inline">\(K\)</span> at maturity. Under frictionless trading, equal maturity payoffs demand equal prices:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C_0-P_0=S_0-Ke^{-rT}
 \]</div>
-<p>if rates are continuously compounded at constant $r$ and no dividends occur. With gross accumulation $R$, replace <span class="math-inline">\(e^{-rT}\)</span> by <span class="math-inline">\(1/R\)</span>. With a known present value of dividends <span class="math-inline">\(PV(D)\)</span> paid before expiration, the usual European-stock relation becomes <span class="math-inline">\(C-P=S_0-PV(D)-Ke^{-rT}\)</span>. For contracts on futures or forwards, change the underlying leg accordingly. Mixing a stock option with a futures option without correcting carry can create a spurious violation.</p>
+<p>if rates are continuously compounded at constant <span class="math-inline">\(r\)</span> and no dividends occur. With gross accumulation <span class="math-inline">\(R\)</span>, replace <span class="math-inline">\(e^{-rT}\)</span> by <span class="math-inline">\(1/R\)</span>. With a known present value of dividends <span class="math-inline">\(PV(D)\)</span> paid before expiration, the usual European-stock relation becomes <span class="math-inline">\(C-P=S_0-PV(D)-Ke^{-rT}\)</span>. For contracts on futures or forwards, change the underlying leg accordingly. Mixing a stock option with a futures option without correcting carry can create a spurious violation.</p>
 <h2 id="2-fully-worked-no-dividend-numerical-case">2. Fully worked no-dividend numerical case</h2>
 <p>Let the stock cost 100, with one-period up/down values <span class="math-inline">\(120\)</span> and <span class="math-inline">\(90\)</span>, strike <span class="math-inline">\(K=100\)</span> and riskless gross return <span class="math-inline">\(R=1.05\)</span>. Risk-neutral up probability is 0.5. The call payoffs are <span class="math-inline">\((20,0)\)</span> and the put payoffs are <span class="math-inline">\((0,10)\)</span>, giving prices</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C_0=\frac{0.5(20)}{1.05}=9.523810,\qquad P_0=\frac{0.5(10)}{1.05}=4.761905.
 \]</div>
 <p>Subtracting yields <span class="math-inline">\(4.761905\)</span>. The stock–bond expression is <span class="math-inline">\(100-100/1.05=4.761905\)</span>. The check succeeds without assuming that the real-world up probability is 0.5. This payoff method is stronger than a regression showing calls and puts move together: no-arbitrage parity is an accounting identity given its enforceable trade assumptions.</p>
-<p>If a put is quoted at 7 while the call remains at 9.523810, parity is violated by <span class="math-inline">\(2.238095\)</span> in this idealized market. One can buy the underpriced <em>synthetic put</em> (long call, short stock, long bond paying $K$) and sell the quoted expensive put; or equivalently construct the opposite cash-flow spread. Terminal payoffs net to zero and the initial spread is positive before costs. But an executable arbitrage requires matching contracts, bid/ask prices, shorting permission, settlement compatibility, and funding at the assumed rate.</p>
+<p>If a put is quoted at 7 while the call remains at 9.523810, parity is violated by <span class="math-inline">\(2.238095\)</span> in this idealized market. One can buy the underpriced <em>synthetic put</em> (long call, short stock, long bond paying <span class="math-inline">\(K\)</span>) and sell the quoted expensive put; or equivalently construct the opposite cash-flow spread. Terminal payoffs net to zero and the initial spread is positive before costs. But an executable arbitrage requires matching contracts, bid/ask prices, shorting permission, settlement compatibility, and funding at the assumed rate.</p>
 <h2 id="3-dividend-and-forward-adjustments">3. Dividend and forward adjustments</h2>
 <p>Suppose a stock has current price 100, a known dividend with present value 3 before expiration, <span class="math-inline">\(K=100\)</span>, and the one-period discount factor is <span class="math-inline">\(1/1.05\)</span>. If a European call costs 8, parity implies</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[

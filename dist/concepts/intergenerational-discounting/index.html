@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,7 +86,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 W=\sum_{t=0}^{\infty}\frac{1}{(1+\rho)^t}L_tu(c_t),\qquad u(c)=\frac{c^{1-\eta}-1}{1-\eta},
 \]</div>
-<p>with limiting log utility when <span class="math-inline">\(\eta=1\)</span>. Here <span class="math-inline">\(L_t\)</span> is a population or welfare weight, <span class="math-inline">\(c_t\)</span> per-person consumption, <span class="math-inline">\(\rho\)</span> the pure preference discount parameter, and <span class="math-inline">\(\eta\)</span> the elasticity of marginal utility with respect to consumption. Under differentiability and perfect capital-market assumptions, an approximate Ramsey expression is <span class="math-inline">\(r\approx\rho+\eta g\)</span> for constant consumption growth $g$. Using the exact continuous-time expression <span class="math-inline">\(r=\rho+\eta g\)</span> requires continuous compounding and the corresponding continuous-time utility setup. This is an economic model relation, not an ethical proof that a unique <span class="math-inline">\(\rho\)</span> or <span class="math-inline">\(\eta\)</span> is correct.</p>
+<p>with limiting log utility when <span class="math-inline">\(\eta=1\)</span>. Here <span class="math-inline">\(L_t\)</span> is a population or welfare weight, <span class="math-inline">\(c_t\)</span> per-person consumption, <span class="math-inline">\(\rho\)</span> the pure preference discount parameter, and <span class="math-inline">\(\eta\)</span> the elasticity of marginal utility with respect to consumption. Under differentiability and perfect capital-market assumptions, an approximate Ramsey expression is <span class="math-inline">\(r\approx\rho+\eta g\)</span> for constant consumption growth <span class="math-inline">\(g\)</span>. Using the exact continuous-time expression <span class="math-inline">\(r=\rho+\eta g\)</span> requires continuous compounding and the corresponding continuous-time utility setup. This is an economic model relation, not an ethical proof that a unique <span class="math-inline">\(\rho\)</span> or <span class="math-inline">\(\eta\)</span> is correct.</p>
 <p>If expected future consumption grows, marginal utility of an extra dollar falls for a concave utility function. That is an economic argument for discounting consumption benefits even when a planner gives future persons equal intrinsic ethical concern. Conversely, very low or negative growth for vulnerable regions can raise the welfare value of future consumption despite the passage of time. The social discount rate may vary by region, state and horizon rather than remain constant.</p>
 <h2 id="2-a-transparent-present-value-comparison">2. A transparent present-value comparison</h2>
 <p>In a synthetic example, avoiding future damages generates 100 currency units in year 50, while mitigation costs 30 now. At constant annual real discount rate 3%, the present value of benefits is <span class="math-inline">\(100/(1.03)^{50}\approx22.81\)</span>, below cost 30; at 1%, the value is <span class="math-inline">\(100/(1.01)^{50}\approx60.80\)</span>, above cost. The policy ranking reverses solely because of discounting. This demonstrates sensitivity, not which rate a society ought to use. Both numbers assume a certain, monetary, single future payoff and neglect other climate co-benefits or risks.</p>

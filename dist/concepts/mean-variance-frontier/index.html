@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-optimization-problem">1. The optimization problem</a><a href="#2-derive-diversification-in-a-two-asset-portfolio">2. Derive diversification in a two-asset portfolio</a><a href="#3-fully-worked-two-asset-example">3. Fully worked two-asset example</a><a href="#4-adding-a-risk-free-asset-and-the-tangency-portfolio">4. Adding a risk-free asset and the tangency portfolio</a><a href="#5-statistical-and-implementation-problems">5. Statistical and implementation problems</a><a href="#6-decomposing-risk-contributions">6. Decomposing risk contributions</a><a href="#7-exercises-and-solutions">7. Exercises and solutions</a><a href="#literature-and-links">Literature and links</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> The mean–variance frontier describes portfolios with the smallest possible return variance for a specified expected return, given a particular set of assets, expected returns, covariance matrix and trading constraints. Its <em>efficient upper branch</em> comprises portfolios for which no available alternative offers equal or higher expected return with lower variance. A mathematical frontier is only as economically meaningful as the estimates and investable opportunity set underlying it.</p>
 <h2 id="1-the-optimization-problem">1. The optimization problem</h2>
-<p>For $n$ risky assets, let $w$ be portfolio weights, <span class="math-inline">\(\mu\)</span> expected simple returns, and <span class="math-inline">\(\Sigma\)</span> their covariance matrix. A fully invested portfolio has <span class="math-inline">\(\mathbf1^\top w=1\)</span>. Its expected return and variance are</p>
+<p>For <span class="math-inline">\(n\)</span> risky assets, let <span class="math-inline">\(w\)</span> be portfolio weights, <span class="math-inline">\(\mu\)</span> expected simple returns, and <span class="math-inline">\(\Sigma\)</span> their covariance matrix. A fully invested portfolio has <span class="math-inline">\(\mathbf1^\top w=1\)</span>. Its expected return and variance are</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[R_p]=w^\top\mu,\qquad \operatorname{Var}(R_p)=w^\top\Sigma w.
 \]</div>
@@ -100,19 +99,19 @@ w_{GMV}=\frac{\Sigma^{-1}\mathbf1}{\mathbf1^\top\Sigma^{-1}\mathbf1}.
 \]</div>
 <p>A portfolio on the lower branch of the hyperbola is mean–variance inefficient if there exists another portfolio with the same variance and higher expected return. Variance treats upside and downside deviations symmetrically; for skewed or fat-tailed payoffs, it may be a poor stand-alone description of investor risk.</p>
 <h2 id="2-derive-diversification-in-a-two-asset-portfolio">2. Derive diversification in a two-asset portfolio</h2>
-<p>Take assets $A$ and $B$ with standard deviations <span class="math-inline">\(\sigma_A,\sigma_B\)</span> and correlation <span class="math-inline">\(\rho\)</span>. A weight $w$ in $A$ and <span class="math-inline">\(1-w\)</span> in $B$ gives</p>
+<p>Take assets <span class="math-inline">\(A\)</span> and <span class="math-inline">\(B\)</span> with standard deviations <span class="math-inline">\(\sigma_A,\sigma_B\)</span> and correlation <span class="math-inline">\(\rho\)</span>. A weight <span class="math-inline">\(w\)</span> in <span class="math-inline">\(A\)</span> and <span class="math-inline">\(1-w\)</span> in <span class="math-inline">\(B\)</span> gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \sigma_p^2=w^2\sigma_A^2+(1-w)^2\sigma_B^2
 +2w(1-w)\rho\sigma_A\sigma_B.
 \]</div>
-<p>Differentiate with respect to $w$, set the result to zero, and solve:</p>
+<p>Differentiate with respect to <span class="math-inline">\(w\)</span>, set the result to zero, and solve:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 w_A^{GMV}=\frac{\sigma_B^2-\rho\sigma_A\sigma_B}
 {\sigma_A^2+\sigma_B^2-2\rho\sigma_A\sigma_B}.
 \]</div>
 <p>The denominator is the variance of <span class="math-inline">\(R_A-R_B\)</span>; it is positive unless their returns differ by a constant almost surely. Negative correlation improves diversification, but there is no guarantee that correlation remains stable in a crisis. If <span class="math-inline">\(w_A^{GMV}&lt;0\)</span> or <span class="math-inline">\(&gt;1\)</span>, an unrestricted solution involves shorting one asset; a long-only investor must respect the boundary.</p>
 <h2 id="3-fully-worked-two-asset-example">3. Fully worked two-asset example</h2>
-<p>Assume <strong>synthetic</strong> annual statistics: <span class="math-inline">\(E[R_A]=6\%\)</span>, <span class="math-inline">\(E[R_B]=10\%\)</span>, <span class="math-inline">\(\sigma_A=15\%\)</span>, <span class="math-inline">\(\sigma_B=25\%\)</span>, <span class="math-inline">\(\rho=0.20\)</span>. The covariance is <span class="math-inline">\(0.2(0.15)(0.25)=0.0075\)</span>, with variances 0.0225 and 0.0625. The GMV weight in $A$ is</p>
+<p>Assume <strong>synthetic</strong> annual statistics: <span class="math-inline">\(E[R_A]=6\%\)</span>, <span class="math-inline">\(E[R_B]=10\%\)</span>, <span class="math-inline">\(\sigma_A=15\%\)</span>, <span class="math-inline">\(\sigma_B=25\%\)</span>, <span class="math-inline">\(\rho=0.20\)</span>. The covariance is <span class="math-inline">\(0.2(0.15)(0.25)=0.0075\)</span>, with variances 0.0225 and 0.0625. The GMV weight in <span class="math-inline">\(A\)</span> is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 w_A^{GMV}=\frac{0.0625-0.0075}{0.0225+0.0625-0.015}
 =\frac{0.055}{0.070}\simeq0.785714.
@@ -130,7 +129,7 @@ w_T\propto\Sigma^{-1}(\mu-r_f\mathbf1).
 <p>The main practical challenge is not solving a quadratic program; it is estimating its inputs. Sample means are far noisier than they look over short histories, covariance matrices become ill-conditioned when assets are highly correlated, and optimization magnifies estimation error. A one-percentage-point revision to an expected return can cause a very large change in unconstrained weights. Estimation-window choice, regime shifts, survivorship bias, stale prices and the omission of trading costs can produce a seemingly perfect but infeasible historical frontier.</p>
 <p>A credible empirical study distinguishes <em>ex ante</em> frontier optimization using only information then available from <em>ex post</em> performance computed later. Benchmark portfolios such as equal-weight or minimum-variance can be surprisingly hard to beat out of sample. Robust approaches may shrink estimates, penalize turnover or incorporate explicit constraint uncertainty; these are design choices, not implications of the original Markowitz theorem.</p>
 <h2 id="6-decomposing-risk-contributions">6. Decomposing risk contributions</h2>
-<p>The total variance of a portfolio can also be written as <span class="math-inline">\(\sigma_p^2=\sum_i w_i\operatorname{Cov}(R_i,R_p)\)</span>. Thus the contribution of asset $i$ to variance is <span class="math-inline">\(w_i\operatorname{Cov}(R_i,R_p)\)</span>, not simply its standalone variance times its weight. An asset can look risky by itself but reduce total portfolio risk if its covariance with the rest is low or negative. For an interior unconstrained global minimum-variance portfolio, first-order conditions equalize marginal variance contributions with respect to small reallocations that preserve the budget: otherwise shifting a little weight would reduce variance. With binding long-only or sector constraints, the corresponding KKT inequalities replace equality. This provides an operational diagnostic: inspect both marginal contribution and constraints rather than judging holdings solely by their own historical volatility. But estimated covariances can vary precisely when they matter most, so ex-post risk decomposition is not a stable prospective hedge guarantee.</p>
+<p>The total variance of a portfolio can also be written as <span class="math-inline">\(\sigma_p^2=\sum_i w_i\operatorname{Cov}(R_i,R_p)\)</span>. Thus the contribution of asset <span class="math-inline">\(i\)</span> to variance is <span class="math-inline">\(w_i\operatorname{Cov}(R_i,R_p)\)</span>, not simply its standalone variance times its weight. An asset can look risky by itself but reduce total portfolio risk if its covariance with the rest is low or negative. For an interior unconstrained global minimum-variance portfolio, first-order conditions equalize marginal variance contributions with respect to small reallocations that preserve the budget: otherwise shifting a little weight would reduce variance. With binding long-only or sector constraints, the corresponding KKT inequalities replace equality. This provides an operational diagnostic: inspect both marginal contribution and constraints rather than judging holdings solely by their own historical volatility. But estimated covariances can vary precisely when they matter most, so ex-post risk decomposition is not a stable prospective hedge guarantee.</p>
 <h2 id="7-exercises-and-solutions">7. Exercises and solutions</h2>
 <p><strong>Exercise 1.</strong> If two assets each have standard deviation 20% and correlation -1, what 50–50 portfolio volatility results? <strong>Solution:</strong> Variance is <span class="math-inline">\(0.25(0.04)+0.25(0.04)+2(0.5)(0.5)(-0.04)=0\)</span>. This is perfect cancellation under a fixed -1 correlation and matching variances, not a practical guarantee.</p>
 <p><strong>Exercise 2.</strong> For the synthetic A/B portfolio above, what weight in A gives 8% expected return? <strong>Solution:</strong> Solve <span class="math-inline">\(0.06w+0.10(1-w)=0.08\)</span>, so <span class="math-inline">\(w=0.5\)</span>. Variance is <span class="math-inline">\(0.25(0.0225)+0.25(0.0625)+0.5(0.0075)=0.025\)</span>, standard deviation <span class="math-inline">\(\sqrt{0.025}\simeq15.81\%\)</span>.</p>

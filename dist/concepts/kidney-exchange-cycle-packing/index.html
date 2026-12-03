@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>In kidney exchange, a directed graph represents potential donations among pairs. <strong>Cycle packing</strong> chooses a collection of vertex-disjoint directed cycles, often subject to an upper bound on cycle length, to optimize a stated objective. The prohibition on reusing a vertex matters because a patient/donor pair cannot participate in two competing exchanges at once. The mathematical problem is related to combinatorial optimization and set packing. It is not the same as simply following the single longest cycle or the largest number of compatible edges. See <a href="/concepts/kidney-exchange/">kidney exchange</a>, the <a href="/years/2012/">2012 chapter</a> and <a href="/concepts/top-trading-cycles/">top-trading cycles</a>.</p>
 <p>Abraham, Blum and Sandholm studied computational methods for clearing barter and kidney-exchange markets. Their work builds on the economic market-design literature including Roth, Sönmez and Ünver. Algorithmic correctness must be separated from the quality of medical compatibility information and from ethical allocation rules.</p>
 <h2 id="the-binary-cycle-formulation">The binary cycle formulation</h2>
-<p>Let $V$ be a set of pairs, $E$ a set of directed compatible donation possibilities, and <span class="math-inline">\(\mathcal C\)</span> the enumerated medically and operationally admissible cycles. For each cycle $c$, define binary choice <span class="math-inline">\(x_c\in\{0,1\}\)</span> and value <span class="math-inline">\(w_c\)</span> equal to the number of transplants or another carefully defined score. The basic integer program is</p>
+<p>Let <span class="math-inline">\(V\)</span> be a set of pairs, <span class="math-inline">\(E\)</span> a set of directed compatible donation possibilities, and <span class="math-inline">\(\mathcal C\)</span> the enumerated medically and operationally admissible cycles. For each cycle <span class="math-inline">\(c\)</span>, define binary choice <span class="math-inline">\(x_c\in\{0,1\}\)</span> and value <span class="math-inline">\(w_c\)</span> equal to the number of transplants or another carefully defined score. The basic integer program is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_{x}\ \sum_{c\in\mathcal C}w_cx_c
 \quad\text{subject to}\quad

@@ -111,6 +111,7 @@ def text_index(body: str) -> str:
 def protect_math(src: str):
   """Preserve TeX intact while Markdown processes prose and links."""
   stored=[]
+  currency_number=re.compile(r'\$-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?')
   def store(math: str, display: bool):
     key=f'NEQPLACEHOLDER{len(stored):06d}END'
     span=('\\['+math+'\\]') if display else ('\\('+math+'\\)')
@@ -120,6 +121,48 @@ def protect_math(src: str):
       htmlcode='<span class="math-inline">'+html.escape(span)+'</span>'
     stored.append((key,htmlcode,display))
     return ('\n\n'+key+'\n\n') if display else key
+  def inline_math(part: str):
+    def escaped(pos: int):
+      start=pos
+      while start and part[start-1]=='\\':
+        start-=1
+      return (pos-start)%2==1
+    def currency(pos: int):
+      match=currency_number.match(part,pos)
+      if not match:
+        return None
+      after=part[match.end():match.end()+1]
+      # A closing $ means this is $2$ or $0.25$, not a price.
+      if after=='$':
+        return None
+      # Comma-separated vectors such as $1,2,3$ are TeX, not prices.
+      next_char=part[match.end()+1:match.end()+2]
+      if after==',' and next_char and next_char in '0123456789-.':
+        return None
+      if not after or after.isspace() or after in ',.;:!?)}]*_':
+        return match.end()
+      # Also cover adjacent prices in arithmetic prose: $50,000-$47,000.
+      if after=='-' and ',' in match.group():
+        return match.end()
+      return None
+    out=[]
+    i=0
+    while i<len(part):
+      if part[i]!='$' or escaped(i) or (i and part[i-1]=='$') or part[i:i+2]=='$$':
+        out.append(part[i]);i+=1;continue
+      end=currency(i)
+      if end is not None:
+        out.append(part[i:end]);i=end;continue
+      j=i+1
+      while j<len(part) and part[j]!='\n':
+        if part[j]=='$' and not escaped(j) and part[j:j+2]!="$$" and (j+1==len(part) or part[j+1]!='$'):
+          break
+        j+=1
+      if j<len(part) and part[j]=='$' and j>i+1 and not part[i+1].isspace() and not part[j-1].isspace():
+        out.append(store(part[i+1:j],False));i=j+1
+      else:
+        out.append(part[i]);i+=1
+    return ''.join(out)
   # Preserve fenced code literally; match equations only in non-fenced regions.
   out=[]
   for part in re.split(r'(?ms)(^```.*?^```\s*$|^~~~.*?^~~~\s*$)',src):
@@ -128,7 +171,7 @@ def protect_math(src: str):
     part=re.sub(r'(?<!\\)\$\$(.+?)\$\$',lambda m:store(m.group(1),True),part,flags=re.S)
     part=re.sub(r'(?<!\\)\\\[(.+?)\\\]',lambda m:store(m.group(1),True),part,flags=re.S)
     part=re.sub(r'(?<!\\)\\\((.+?)\\\)',lambda m:store(m.group(1),False),part,flags=re.S)
-    part=re.sub(r'(?<![\\$])\$(?!\$|\s)([^$\n]+?\S)\$(?!\$)',lambda m:store(m.group(1),False),part)
+    part=inline_math(part)
     out.append(part)
   return ''.join(out),stored
 

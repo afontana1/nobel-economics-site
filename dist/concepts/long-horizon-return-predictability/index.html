@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,21 +82,21 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-set-up-a-correctly-timed-forecast">1. Set up a correctly timed forecast</a><a href="#2-derive-the-economic-present-value-restriction">2. Derive the economic present-value restriction</a><a href="#3-two-worked-calculations-and-the-distinction-between-them">3. Two worked calculations, and the distinction between them</a><a href="#4-why-long-horizons-invite-misleading-significance">4. Why long horizons invite misleading significance</a><a href="#5-interpretation-identification-and-empirical-research">5. Interpretation, identification and empirical research</a><a href="#6-solved-exercises-and-research-checks">6. Solved exercises and research checks</a><a href="#sources-boundaries-and-connections">Sources, boundaries, and connections</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Question.</strong> Can a valuation ratio observed today help forecast the cumulative return earned over several years? Return predictability concerns conditional expected returns, not a guarantee that prices will fall, the ability to time a particular crash, or a trading strategy net of costs. The horizon matters: a statistically detectable relationship over ten years can provide little information about next month’s price direction. The seminal Campbell–Shiller research connects forecastable returns to a present-value accounting restriction. The Nobel 2013 contribution of Fama, Hansen and Shiller reflects different but complementary approaches to testing prices and expected returns.</p>
 <h2 id="1-set-up-a-correctly-timed-forecast">1. Set up a correctly timed forecast</h2>
-<p>Let <span class="math-inline">\(P_t\)</span> be the ex-dividend price and <span class="math-inline">\(D_{t+1}\)</span> the dividend paid between dates $t$ and <span class="math-inline">\(t+1\)</span>. The gross realized return is</p>
+<p>Let <span class="math-inline">\(P_t\)</span> be the ex-dividend price and <span class="math-inline">\(D_{t+1}\)</span> the dividend paid between dates <span class="math-inline">\(t\)</span> and <span class="math-inline">\(t+1\)</span>. The gross realized return is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 R_{t+1}=\frac{P_{t+1}+D_{t+1}}{P_t},\qquad r_{t+1}=\log R_{t+1}.
 \]</div>
-<p>A one-year predictive regression might be <span class="math-inline">\(r_{t+1}=a+b x_t+\varepsilon_{t+1}\)</span>, where <span class="math-inline">\(x_t=\log(P_t/D_t)\)</span> is observable at date $t$ and the estimated error is a future innovation. Forecasting <em>cumulative</em> log returns requires defining the target explicitly:</p>
+<p>A one-year predictive regression might be <span class="math-inline">\(r_{t+1}=a+b x_t+\varepsilon_{t+1}\)</span>, where <span class="math-inline">\(x_t=\log(P_t/D_t)\)</span> is observable at date <span class="math-inline">\(t\)</span> and the estimated error is a future innovation. Forecasting <em>cumulative</em> log returns requires defining the target explicitly:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 r_{t,t+h}=\sum_{j=1}^{h} r_{t+j}=a_h+b_h x_t+u_{t,t+h}.
 \]</div>
-<p>An $h$-year sum is not an annualized arithmetic return. The annualized geometric gross return is <span class="math-inline">\(\exp(r_{t,t+h}/h)\)</span>. If forecasts are formed monthly for five-year outcomes, adjacent dependent variables share 59 months of returns, producing strongly autocorrelated regression errors even if monthly unexpected returns themselves are independent. An ordinary IID t-test is not valid. Horizon-specific HAC methods, a carefully justified block bootstrap, or simulation under a fitted persistent-regressor model address parts of the problem, but do not automatically resolve small-sample bias.</p>
+<p>An <span class="math-inline">\(h\)</span>-year sum is not an annualized arithmetic return. The annualized geometric gross return is <span class="math-inline">\(\exp(r_{t,t+h}/h)\)</span>. If forecasts are formed monthly for five-year outcomes, adjacent dependent variables share 59 months of returns, producing strongly autocorrelated regression errors even if monthly unexpected returns themselves are independent. An ordinary IID t-test is not valid. Horizon-specific HAC methods, a carefully justified block bootstrap, or simulation under a fitted persistent-regressor model address parts of the problem, but do not automatically resolve small-sample bias.</p>
 <h2 id="2-derive-the-economic-present-value-restriction">2. Derive the economic present-value restriction</h2>
 <p>Write <span class="math-inline">\(p_t=\log P_t\)</span>, <span class="math-inline">\(d_t=\log D_t\)</span> and <span class="math-inline">\(x_t=p_t-d_t\)</span>. A first-order log-linearization of the exact gross-return identity around a representative price-dividend ratio gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 r_{t+1}\simeq\kappa+\rho x_{t+1}+\Delta d_{t+1}-x_t,
 \]</div>
-<p>where <span class="math-inline">\(0&lt;\rho&lt;1\)</span> is determined by the chosen linearization point. Rearranging, taking expectations conditional on time-$t$ information, and recursively substituting yields</p>
+<p>where <span class="math-inline">\(0&lt;\rho&lt;1\)</span> is determined by the chosen linearization point. Rearranging, taking expectations conditional on time-<span class="math-inline">\(t\)</span> information, and recursively substituting yields</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 x_t\simeq\frac{\kappa}{1-\rho}
 +E_t\sum_{j=1}^{\infty}\rho^{j-1}

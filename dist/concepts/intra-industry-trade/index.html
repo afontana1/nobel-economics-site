@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>Intra-industry trade means a country simultaneously imports and exports products classified within the same industry. It is distinct from <em>inter</em>-industry trade, in which trade patterns are separated across sectors, such as exporting textiles while importing machinery. Two-way trade can occur because consumers value different varieties, firms exploit increasing returns, goods differ by quality, or production is fragmented across borders. An observed sector label does not establish which explanation is correct: broad statistical categories can group economically very different products.</p>
 <p>Grubel and Lloyd (1975) developed influential measures of trade overlap. Krugman (1979, 1980) offered theoretical models where internal scale economies and product differentiation generate exchange between countries with similar factor endowments. Their results complement rather than refute comparative advantage. Modern multinational production, intermediate inputs, heterogeneous firms and quality differentiation add mechanisms beyond the original symmetric models.</p>
 <h2 id="a-standard-measure-of-two-way-trade">A standard measure of two-way trade</h2>
-<p>Let <span class="math-inline">\(X_i\geq0\)</span> and <span class="math-inline">\(M_i\geq0\)</span> be exports and imports within industry $i$ over the same period, geography, valuation basis and currency. The Grubel–Lloyd index is</p>
+<p>Let <span class="math-inline">\(X_i\geq0\)</span> and <span class="math-inline">\(M_i\geq0\)</span> be exports and imports within industry <span class="math-inline">\(i\)</span> over the same period, geography, valuation basis and currency. The Grubel–Lloyd index is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 GL_i=1-\frac{|X_i-M_i|}{X_i+M_i}
 =\frac{2\min(X_i,M_i)}{X_i+M_i},\quad X_i+M_i&gt;0.
@@ -101,7 +100,7 @@ GL_{weighted}=1-\frac{|100-60|+|10-50|}{100+60+10+50}
 \]</div>
 <p>If the two industries were inappropriately collapsed into one category, total exports and imports would both equal 110 and the pooled index would be one. Thus category aggregation can artificially inflate measured two-way overlap by canceling opposing net trade balances. This is a measurement issue, not new trade created by aggregation.</p>
 <h2 id="a-theoretical-mechanism-firms-scale-and-trade">A theoretical mechanism: firms, scale and trade</h2>
-<p>Consider a world of differentiated varieties. Every new product involves fixed setup cost $F$ and marginal cost $c$. Consumers like distinct varieties with imperfect substitutability, and each producer has some pricing power. Without international trade, each country’s market supports a limited number of viable firms. Opening trade can let each firm reach more buyers, spread fixed costs over more output and give consumers access to differentiated foreign goods. Similar countries may both export and import cars, machinery or chemicals while specializing in different brands or models.</p>
+<p>Consider a world of differentiated varieties. Every new product involves fixed setup cost <span class="math-inline">\(F\)</span> and marginal cost <span class="math-inline">\(c\)</span>. Consumers like distinct varieties with imperfect substitutability, and each producer has some pricing power. Without international trade, each country’s market supports a limited number of viable firms. Opening trade can let each firm reach more buyers, spread fixed costs over more output and give consumers access to differentiated foreign goods. Similar countries may both export and import cars, machinery or chemicals while specializing in different brands or models.</p>
 <p>This mechanism does not require one country to be technologically superior in every good. It does require a theory of product differentiation and entry; simply asserting that similar countries exchange products provides no derivation. Transport costs, border frictions, sunk exporting costs and firm productivity heterogeneity affect which firms actually serve foreign markets. The standard model is more informative when read alongside <a href="/concepts/monopolistic-competition/">monopolistic competition</a>, <a href="/concepts/increasing-returns/">increasing returns</a>, and <a href="/concepts/love-of-variety/">love of variety</a>.</p>
 <h2 id="horizontal-and-vertical-differentiation">Horizontal and vertical differentiation</h2>
 <p>Horizontal differentiation means customers prefer different varieties at similar quality levels: two otherwise comparable vehicles may differ by design or features. Vertical differentiation ranks products along quality dimensions that many buyers agree upon, even though their willingness to pay differs. Countries can simultaneously export premium goods and import budget goods within one industry; the aggregate index cannot distinguish that pattern from exchanges of similarly priced horizontal varieties. Researchers sometimes use unit values as proxies for quality, but unit values mix product composition, transport cost and the measurement of quantities. See <a href="/concepts/unit-values/">unit values</a>, which itself requires further development.</p>

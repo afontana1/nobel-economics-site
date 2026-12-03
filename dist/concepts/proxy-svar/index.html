@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -93,7 +92,7 @@ u_t=B\varepsilon_t,\quad E[\varepsilon_t\varepsilon_t&#x27;]=I,\quad \Sigma_u=BB
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[u_tz_t]=B E[\varepsilon_tz_t]=\gamma Be_1.
 \]</div>
-<p>Thus the $n$-vector <span class="math-inline">\(g=\operatorname{Cov}(u,z)\)</span> is proportional to the first structural impact column <span class="math-inline">\(b_1=Be_1\)</span>. If <span class="math-inline">\(g_1\ne0\)</span>, the <em>relative impact response</em> on variable $i$ normalized to a unit impact on variable 1 is</p>
+<p>Thus the <span class="math-inline">\(n\)</span>-vector <span class="math-inline">\(g=\operatorname{Cov}(u,z)\)</span> is proportional to the first structural impact column <span class="math-inline">\(b_1=Be_1\)</span>. If <span class="math-inline">\(g_1\ne0\)</span>, the <em>relative impact response</em> on variable <span class="math-inline">\(i\)</span> normalized to a unit impact on variable 1 is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac{b_{i1}}{b_{11}}=\frac{\operatorname{Cov}(u_i,z)}{\operatorname{Cov}(u_1,z)}.
 \]</div>
@@ -111,7 +110,7 @@ B=\begin{bmatrix}1&amp;0\\0.3&amp;1\end{bmatrix}.
 <p>A one-unit initial response of variable 1 to the target shock therefore accompanies a <span class="math-inline">\(0.30\)</span> response of variable 2 under the maintained instrument conditions. This is not an estimated macroeconomic multiplier. Now introduce <span class="math-inline">\(\operatorname{Cov}(z,\varepsilon_2)=0.20\)</span>. The first covariance remains <span class="math-inline">\(.5\)</span>, while the second becomes <span class="math-inline">\(0.3(.5)+0.2=0.35\)</span>, giving a biased ratio <span class="math-inline">\(0.35/0.5=0.70\)</span>. Even a modest correlation with a rival shock more than doubles the ratio; statistical relevance alone cannot rescue invalid exclusion.</p>
 <p>If the fitted dynamics are <span class="math-inline">\(A=\begin{bmatrix}.5&amp;0\\.2&amp;.4\end{bmatrix}\)</span>, the normalized target response after one period equals <span class="math-inline">\(A(1,.3)&#x27;=(.5,.32)&#x27;\)</span>. The second-variable response starts at <span class="math-inline">\(.3\)</span> and rises to <span class="math-inline">\(.32\)</span> before declining. The proxy identifies the <strong>direction</strong>; the VAR propagates it over time. Uncertainty in both steps belongs in the reported confidence interval.</p>
 <h2 id="4-central-bank-information-effects">4. Central-bank information effects</h2>
-<p>A surprise rise in futures rates can reflect (a) unexpected tightening or (b) good news about the economy revealed by the central bank, which makes traders anticipate higher future rates. These effects may have opposite implications for output and inflation. The usual shock-proxy exclusion condition fails if $z$ correlates with an information shock that also enters <span class="math-inline">\(u_t\)</span>. Controlling for contemporaneous macro forecasts, separating event-window surprises by accompanying equity-price movements, or using alternative high-frequency decompositions may help, but none is universally valid.</p>
+<p>A surprise rise in futures rates can reflect (a) unexpected tightening or (b) good news about the economy revealed by the central bank, which makes traders anticipate higher future rates. These effects may have opposite implications for output and inflation. The usual shock-proxy exclusion condition fails if <span class="math-inline">\(z\)</span> correlates with an information shock that also enters <span class="math-inline">\(u_t\)</span>. Controlling for contemporaneous macro forecasts, separating event-window surprises by accompanying equity-price movements, or using alternative high-frequency decompositions may help, but none is universally valid.</p>
 <p>Fiscal narrative proxies have analogous issues. A legislated tax change may be announced long before implementation; households adjust on announcement, so the implementation-date residual can miss the relevant surprise. Exogenous legislated motives may be correlated with other anticipated policy changes. A valid identification argument reconstructs information and timing, not just the accounting date of tax receipts.</p>
 <h2 id="5-practical-inference-checklist">5. Practical inference checklist</h2>
 <p>Report the exact instrument, time zone and event-window rule, its construction and units, the VAR variables and lag orders, the shock normalization, and how missing events are handled. Show a first-stage relevance diagnostic suited to time-series dependence, alternative sample periods, alternative specifications, and identification-robust confidence sets when weak instruments are plausible. Economic exclusion usually requires qualitative institutional justification; a statistical overidentification test, when available, cannot establish that all instruments are valid.</p>

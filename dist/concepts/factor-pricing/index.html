@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,16 +82,16 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derive-a-basic-linear-factor-representation">1. Derive a basic linear factor representation</a><a href="#2-distinguish-capm-arbitrage-pricing-and-empirical-factors">2. Distinguish CAPM, arbitrage pricing and empirical factors</a><a href="#3-worked-factor-pricing-calculations">3. Worked factor-pricing calculations</a><a href="#4-estimation-time-series-and-cross-sections">4. Estimation: time series and cross sections</a><a href="#5-factor-pricing-is-not-perfect-hedging">5. Factor pricing is not perfect hedging</a><a href="#6-exercises-and-solutions">6. Exercises and solutions</a><a href="#primary-sources-and-links">Primary sources and links</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> A factor-pricing model relates an asset’s expected return to its exposure to a small number of common economic or statistical sources of return variation. It asks a different question from a regression that merely summarizes correlations: does the factor <em>price</em> cross-sectional differences in expected returns? Commonly cited factors include aggregate equity-market returns, firm size and book-to-market portfolios, and macroeconomic shocks. The factor list, risk-premium interpretation and identification assumptions must be stated; a factor’s existence as an empirical covariance pattern does not prove that it is a priced source of risk.</p>
 <h2 id="1-derive-a-basic-linear-factor-representation">1. Derive a basic linear factor representation</h2>
-<p>A time-series return-generating process for asset $i$ may be written</p>
+<p>A time-series return-generating process for asset <span class="math-inline">\(i\)</span> may be written</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 R_{i,t+1}-R_{f,t}=\alpha_i+\beta_i^\top f_{t+1}+\varepsilon_{i,t+1},
 \]</div>
-<p>where $f$ is a vector of <em>traded excess-return factors</em> in the simplest implementation, <span class="math-inline">\(\beta_i\)</span> is a vector of loadings, and the residual is chosen orthogonal to factors in a population projection. A cross-sectional expected-return restriction is often expressed</p>
+<p>where <span class="math-inline">\(f\)</span> is a vector of <em>traded excess-return factors</em> in the simplest implementation, <span class="math-inline">\(\beta_i\)</span> is a vector of loadings, and the residual is chosen orthogonal to factors in a population projection. A cross-sectional expected-return restriction is often expressed</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[R_i]-R_f=\beta_i^\top\lambda,
 \]</div>
 <p>where <span class="math-inline">\(\lambda\)</span> is the vector of factor risk prices. This is not a tautology: the time-series coefficients alone do not guarantee that expected returns line up with a common <span class="math-inline">\(\lambda\)</span>. When factors are themselves correctly normalized traded excess returns and the model prices each factor portfolio exactly, the corresponding factor-price restriction typically ties <span class="math-inline">\(\lambda\)</span> to the factor expected excess returns. For nontraded macroeconomic shocks, estimating risk prices requires additional identification and normalization.</p>
-<p>From the stochastic-discount-factor side, consider a linear kernel <span class="math-inline">\(m=a-b^\top f\)</span> that prices each gross return. The restrictions <span class="math-inline">\(E[m R_i]=1\)</span> translate into equations involving factor covariances and mean returns. Depending on how $f$ is centered and scaled, the implied coefficients and risk prices change numerically, even though the underlying pricing content need not. A legitimate paper must define the normalization.</p>
+<p>From the stochastic-discount-factor side, consider a linear kernel <span class="math-inline">\(m=a-b^\top f\)</span> that prices each gross return. The restrictions <span class="math-inline">\(E[m R_i]=1\)</span> translate into equations involving factor covariances and mean returns. Depending on how <span class="math-inline">\(f\)</span> is centered and scaled, the implied coefficients and risk prices change numerically, even though the underlying pricing content need not. A legitimate paper must define the normalization.</p>
 <h2 id="2-distinguish-capm-arbitrage-pricing-and-empirical-factors">2. Distinguish CAPM, arbitrage pricing and empirical factors</h2>
 <p>The classical CAPM uses a <em>single</em> market factor, with market beta and the market expected premium; its derivation rests on a mean–variance-efficient aggregate market portfolio. Ross’s arbitrage-pricing theory analyzes how diversified returns in a broad economy can be constrained by an approximate factor structure and the absence of asymptotic arbitrage, under its own assumptions. Fama and French’s 1993 model uses observable traded portfolios to characterize common variation in stocks and bonds and to study the cross section of average returns. These research programs are related but not logically identical. Fama–French’s “size” and “value” spreads are constructed portfolio returns, not primitive shocks directly observed in the production function of an economy.</p>
 <p>A researcher must never infer a causal economic mechanism solely from a statistically strong factor loading. A value factor might reflect distress risk, investment policy, investor behavior, liquidity, or a mixture. Covariance decomposition and pricing tests are not natural experiments. The evidence that a factor predicts mean returns can change with sample period, weighting scheme and whether the factor survives comparisons with previously published models.</p>

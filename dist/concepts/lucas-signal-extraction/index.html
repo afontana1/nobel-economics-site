@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Lucas signal extraction</strong> describes a producer who observes a local nominal price but cannot perfectly tell whether its movement reflects an attractive change in the <em>relative</em> price of the product or an economy-wide movement in the aggregate price level. If the producer mistakes a general nominal price rise for improved relative demand, supply can respond temporarily even when anticipated aggregate nominal changes ultimately leave real output unchanged. It is an informational model of aggregate supply, not a claim that all recessions arise from confused firms or that nominal rigidities are irrelevant.</p>
 <p>Robert Lucas’s 1972 monetary-neutrality model and his 1973 empirical study emphasized how an agent can use partial information rationally. The central idea is Bayesian inference from noisy observations. The textbook Gaussian filtering representation below is a simplified teaching adaptation; it does not replicate every market, timing or monetary specification in Lucas (1972). Connect it to <a href="/concepts/surprise-supply/">surprise supply</a>, <a href="/concepts/rational-expectations/">rational expectations</a>, and the <a href="/years/1995/">1995 Nobel chapter</a>.</p>
 <h2 id="formal-gaussian-filtering-derivation">Formal Gaussian filtering derivation</h2>
-<p>Let a producer observe a local log-price deviation <span class="math-inline">\(s=p+z\)</span>. Here $p$ is the aggregate nominal price-level deviation from the producer’s prior expectation, and $z$ is the idiosyncratic relative-price component. Assume the two innovations have independent zero-mean normal distributions with variances <span class="math-inline">\(\sigma_p^2\)</span> and <span class="math-inline">\(\sigma_z^2\)</span>. The agent observes $s$ but not $p$ and $z$ separately. Standard normal signal extraction gives</p>
+<p>Let a producer observe a local log-price deviation <span class="math-inline">\(s=p+z\)</span>. Here <span class="math-inline">\(p\)</span> is the aggregate nominal price-level deviation from the producer’s prior expectation, and <span class="math-inline">\(z\)</span> is the idiosyncratic relative-price component. Assume the two innovations have independent zero-mean normal distributions with variances <span class="math-inline">\(\sigma_p^2\)</span> and <span class="math-inline">\(\sigma_z^2\)</span>. The agent observes <span class="math-inline">\(s\)</span> but not <span class="math-inline">\(p\)</span> and <span class="math-inline">\(z\)</span> separately. Standard normal signal extraction gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mathbb E[z\mid s]=\frac{\sigma_z^2}{\sigma_z^2+\sigma_p^2}s,
 \qquad

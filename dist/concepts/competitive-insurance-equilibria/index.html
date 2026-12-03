@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>An insurance company may offer a menu that induces customers of different risks to select the intended policies. <strong>Competitive insurance equilibrium</strong> requires more: no other insurer can introduce a contract or menu yielding positive expected profit given the contracts that customers would choose and the market’s rules. Rothschild and Stiglitz (1976) showed that asymmetric information can produce separating contracts, but that the plausible separating allocation need not always withstand entry; indeed the classical model can lack any pure-strategy competitive equilibrium under some parameter values.</p>
 <p>This is a market-organization result, not a claim that adverse selection inevitably eliminates all insurance. Equilibrium existence depends on risk distributions, outside options, feasible contracts and timing (including whether firms may withdraw policies after deviations). It is wrong to treat “both types like their assigned policies” as a complete equilibrium proof.</p>
 <h2 id="2-two-type-setup">2. Two-type setup</h2>
-<p>A consumer has wealth $W$, faces a loss $L$, and has privately known risk <span class="math-inline">\(q\in\{q_L,q_H\}\)</span>, where <span class="math-inline">\(0&lt;q_L&lt;q_H&lt;1\)</span>. A contract charges premium $P$ and pays indemnity $I$ after loss. With strictly increasing, concave utility $u$, expected utility is</p>
+<p>A consumer has wealth <span class="math-inline">\(W\)</span>, faces a loss <span class="math-inline">\(L\)</span>, and has privately known risk <span class="math-inline">\(q\in\{q_L,q_H\}\)</span>, where <span class="math-inline">\(0&lt;q_L&lt;q_H&lt;1\)</span>. A contract charges premium <span class="math-inline">\(P\)</span> and pays indemnity <span class="math-inline">\(I\)</span> after loss. With strictly increasing, concave utility <span class="math-inline">\(u\)</span>, expected utility is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 U_q(P,I)=(1-q)u(W-P)+q\,u(W-L+I-P).
 \]</div>

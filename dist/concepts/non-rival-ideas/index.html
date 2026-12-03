@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -88,11 +87,11 @@
 <p>Romer (1990) places non-rival, partially excludable designs within an endogenous-growth model featuring imperfect competition and research incentives. Earlier public-goods reasoning distinguishes non-rival consumption from non-excludable access; modern growth theory uses that distinction to analyze innovation funding. The <a href="/years/2018/">2018 Nobel research chapter</a> develops the growth connection. For the variety mechanism, see <a href="/concepts/expanding-variety-technology/">expanding-variety technology</a>; for benefits that innovators retain, see <a href="/concepts/research-appropriability/">research appropriability</a>.</p>
 <p>The popular statement that ‘ideas are free’ is misleading. The marginal reproduction cost may be low while discovering, validating, translating, distributing, and applying an idea require substantial resources. Some knowledge is rival through exclusive access to scarce lab facilities, data, or expert time even if its abstract content is not.</p>
 <h2 id="a-simple-research-cost-and-access-model">A simple research-cost and access model</h2>
-<p>Suppose one design costs <span class="math-inline">\(F&gt;0\)</span> to discover, each of $N$ prospective users values access at <span class="math-inline">\(v_i\)</span>, and each incurs a real application cost <span class="math-inline">\(c_i\)</span>. Ignore congestion and assume using the information by one person does not affect other users. If the design exists, total net user benefit is</p>
+<p>Suppose one design costs <span class="math-inline">\(F&gt;0\)</span> to discover, each of <span class="math-inline">\(N\)</span> prospective users values access at <span class="math-inline">\(v_i\)</span>, and each incurs a real application cost <span class="math-inline">\(c_i\)</span>. Ignore congestion and assume using the information by one person does not affect other users. If the design exists, total net user benefit is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  B(N)=\sum_{i=1}^{N}\max\{v_i-c_i,0\}.
 \]</div>
-<p>Under a planner benchmark with no distributional weights or external damages, creating the design is worthwhile if <span class="math-inline">\(B(N)\geq F\)</span>. Following creation, an additional user’s efficient adoption condition is <span class="math-inline">\(v_i\geq c_i\)</span>, rather than <span class="math-inline">\(v_i\geq c_i+p\)</span> for a royalty $p$. The royalty is a transfer between licensee and rights-holder but can deter an otherwise valuable use. Conversely, requiring free distribution ex post may leave insufficient expected revenue to cover $F$ ex ante.</p>
+<p>Under a planner benchmark with no distributional weights or external damages, creating the design is worthwhile if <span class="math-inline">\(B(N)\geq F\)</span>. Following creation, an additional user’s efficient adoption condition is <span class="math-inline">\(v_i\geq c_i\)</span>, rather than <span class="math-inline">\(v_i\geq c_i+p\)</span> for a royalty <span class="math-inline">\(p\)</span>. The royalty is a transfer between licensee and rights-holder but can deter an otherwise valuable use. Conversely, requiring free distribution ex post may leave insufficient expected revenue to cover <span class="math-inline">\(F\)</span> ex ante.</p>
 <p>With identical users and <span class="math-inline">\(c_i=c\)</span>, the average real cost of research plus implementation per adopter is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  AC(N)=\frac{F+Nc}{N}=\frac{F}{N}+c.

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>Joel Mokyr distinguishes <strong>propositional knowledge</strong>—statements about natural or social regularities and why processes work—from <strong>prescriptive knowledge</strong>—procedures, techniques and instructions for performing tasks. One can know how to perform a useful operation without understanding the mechanism that makes it work, and one can understand a scientific principle without possessing a workable manufacturing process. Mokyr developed this distinction in <em>The Gifts of Athena: Historical Origins of the Knowledge Economy</em> (2002). It helps explain why broad access to useful knowledge, and not merely an isolated invention, may support sustained technological growth. See <a href="/concepts/stock-of-knowledge/">stock of knowledge</a>, <a href="/concepts/non-rival-ideas/">non-rival ideas</a> and the <a href="/years/2025/">2025 chapter</a>.</p>
 <p>The distinction is conceptual rather than an absolute partition. Engineers can translate scientific models into production practices; craft experimentation can reveal previously unknown regularities. Tacit skills and codified instructions also interact. A manual that says exactly how to temper metal may be prescriptive, while experimental results about phase changes may be propositional. Knowing the mechanism is valuable when the process must be adapted to a new material, but observational experience and local experimentation can sometimes be faster than extensive theory.</p>
 <h2 id="complementarity-in-a-deliberately-simple-production-model">Complementarity in a deliberately simple production model</h2>
-<p>Let $P$ represent usable propositional knowledge and $Q$ reliable prescriptive capability. Suppose the productivity of a technological system is</p>
+<p>Let <span class="math-inline">\(P\)</span> represent usable propositional knowledge and <span class="math-inline">\(Q\)</span> reliable prescriptive capability. Suppose the productivity of a technological system is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 A(P,Q)=A_0+\alpha P+\beta Q+\gamma PQ,\qquad \gamma&gt;0.
 \]</div>
@@ -93,7 +92,7 @@ A(P,Q)=A_0+\alpha P+\beta Q+\gamma PQ,\qquad \gamma&gt;0.
 <p>Knowledge also differs from machines or land: an idea can potentially be reused without being depleted, but access, training and translation are costly. A discovered relationship published in one language may remain inaccessible to a distant workshop. Libraries, scientific correspondence, standards, apprenticeships, universities and experiments are therefore possible channels of diffusion. Patent and trade-secret protections can encourage investment in discoveries while limiting some access; the incentive-access balance depends on appropriability and the field of research.</p>
 <h2 id="worked-example-1-gains-from-combining-research-and-technique">Worked example 1: gains from combining research and technique</h2>
 <p>Take <span class="math-inline">\(A_0=10\)</span>, <span class="math-inline">\(\alpha=2\)</span>, <span class="math-inline">\(\beta=3\)</span> and <span class="math-inline">\(\gamma=1\)</span>. With <span class="math-inline">\(P=1\)</span> and <span class="math-inline">\(Q=1\)</span>, productivity is <span class="math-inline">\(10+2+3+1=16\)</span>. If scientific understanding rises to <span class="math-inline">\(P=2\)</span> while <span class="math-inline">\(Q=1\)</span>, the value is <span class="math-inline">\(10+4+3+2=19\)</span>, a gain of 3. If practical capability instead rises to <span class="math-inline">\(Q=2\)</span> at <span class="math-inline">\(P=1\)</span>, the value is <span class="math-inline">\(10+2+6+2=20\)</span>, a gain of 4. When both rise to 2, productivity is <span class="math-inline">\(10+4+6+4=24\)</span>, exceeding the sum of isolated gains from the original baseline by one unit. That extra gain is the complementarity term, not a measured historical spillover.</p>
-<p>However, a higher $A$ is not automatically a welfare gain. An improved process may consume more scarce resources, produce hazardous waste, require costly worker retraining or displace specific skills. Productivity parameters and distributional outcomes must be measured separately. Technical progress also changes the demand for labor and organizational practices, not just physical output per hour.</p>
+<p>However, a higher <span class="math-inline">\(A\)</span> is not automatically a welfare gain. An improved process may consume more scarce resources, produce hazardous waste, require costly worker retraining or displace specific skills. Productivity parameters and distributional outcomes must be measured separately. Technical progress also changes the demand for labor and organizational practices, not just physical output per hour.</p>
 <h2 id="worked-example-2-value-of-testing-a-recipe">Worked example 2: value of testing a recipe</h2>
 <p>Imagine a workshop has a procedure that yields 10 good units in a day with probability 0.6 and 4 otherwise. Expected production is <span class="math-inline">\(0.6(10)+0.4(4)=7.6\)</span>. An experiment informed by a new explanation of the process raises the success probability to 0.8, without changing outputs in either state. Expected production becomes <span class="math-inline">\(0.8(10)+0.2(4)=8.8\)</span>, an improvement of 1.2 units per day. If the experiment and retraining cost the equivalent of 15 units, the undiscounted break-even period is <span class="math-inline">\(15/1.2=12.5\)</span> working days. No claim is made that historical workshops faced these precise probabilities or costs.</p>
 <p>In reality an experiment can also destroy material, create unexpected discoveries, or require changing the production scale. The important mechanism is that a scientific explanation can suggest which parameter to vary, helping transfer a successful method across conditions. Prescriptive trial-and-error innovation may produce the same improvement without a formal explanation, so causal work must distinguish channels rather than presume a one-way science-to-technology sequence.</p>
@@ -110,7 +109,7 @@ A(P,Q)=A_0+\alpha P+\beta Q+\gamma PQ,\qquad \gamma&gt;0.
 <li><a href="https://www.nobelprize.org/prizes/economic-sciences/1993/north/lecture/" target="_blank" rel="noopener noreferrer">North’s 1993 Nobel lecture</a>: complementary institutional context, not the source of Mokyr’s categories.</li>
 </ul>
 <h2 id="exercises-and-worked-solutions">Exercises and worked solutions</h2>
-<p><strong>Exercise 1.</strong> Using the first model, let <span class="math-inline">\(P=0\)</span> and <span class="math-inline">\(Q=2\)</span>. Find $A$. <strong>Solution:</strong> <span class="math-inline">\(10+0+6+0=16\)</span>.</p>
+<p><strong>Exercise 1.</strong> Using the first model, let <span class="math-inline">\(P=0\)</span> and <span class="math-inline">\(Q=2\)</span>. Find <span class="math-inline">\(A\)</span>. <strong>Solution:</strong> <span class="math-inline">\(10+0+6+0=16\)</span>.</p>
 <p><strong>Exercise 2.</strong> If success probability increases from 0.5 to 0.75, yielding 12 units when successful and 4 otherwise, what is the expected production change? <strong>Solution:</strong> <span class="math-inline">\((0.75-0.5)(12-4)=2\)</span> units.</p>
 <p><strong>Exercise 3.</strong> Why is a patent count not a sufficient measure of prescriptive knowledge? <strong>Solution:</strong> It excludes tacit practice, unpatented processes and innovations that fail or remain unused; patenting incentives also differ by industry and institutional setting.</p>
 <h2 id="editorial-status-and-provenance">Editorial status and provenance</h2>

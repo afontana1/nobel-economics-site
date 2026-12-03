@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,19 +86,19 @@
 <h2 id="lineage-and-scope">Lineage and scope</h2>
 <p>Lucas (1972) developed a model in which dispersed agents observe local prices and infer aggregate nominal shocks imperfectly; his 1973 work studied international output–inflation evidence. Kydland and Prescott (1977) later analyzed optimal-plan inconsistency when expectations respond endogenously to announced policy. Barro and Gordon (1983) supplied a particularly tractable policy inflation-bias application. None of these sources establish that a single estimated supply coefficient is invariant across historical monetary systems. See <a href="/concepts/lucas-signal-extraction/">Lucas signal extraction</a>, <a href="/concepts/time-consistency/">time consistency</a> and the <a href="/years/1995/">1995 chapter</a>.</p>
 <h2 id="formal-aggregate-supply-benchmark">Formal aggregate supply benchmark</h2>
-<p>Let $y$ be log real output, <span class="math-inline">\(y^n\)</span> its natural log level, $p$ the log price level, and <span class="math-inline">\(p^e\)</span> the price expectation formed before the shock. A simplified surprise-supply equation is</p>
+<p>Let <span class="math-inline">\(y\)</span> be log real output, <span class="math-inline">\(y^n\)</span> its natural log level, <span class="math-inline">\(p\)</span> the log price level, and <span class="math-inline">\(p^e\)</span> the price expectation formed before the shock. A simplified surprise-supply equation is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 y-y^n=\alpha(p-p^e)+u,\quad\alpha&gt;0,
 \]</div>
-<p>where $u$ is an independent real supply disturbance. Holding <span class="math-inline">\(u=0\)</span>, actual prices 2 log percentage points above previously expected prices raise output by <span class="math-inline">\(2\alpha\)</span> in corresponding log units. The coefficient <span class="math-inline">\(\alpha\)</span> can reflect how agents interpret price signals or another specified adjustment mechanism. It should not be treated as a universal technology constant.</p>
+<p>where <span class="math-inline">\(u\)</span> is an independent real supply disturbance. Holding <span class="math-inline">\(u=0\)</span>, actual prices 2 log percentage points above previously expected prices raise output by <span class="math-inline">\(2\alpha\)</span> in corresponding log units. The coefficient <span class="math-inline">\(\alpha\)</span> can reflect how agents interpret price signals or another specified adjustment mechanism. It should not be treated as a universal technology constant.</p>
 <p>If monetary policy determines aggregate nominal demand through <span class="math-inline">\(m=p+y\)</span> in a simple quantity identity with velocity normalized and held fixed, substitute <span class="math-inline">\(p=m-y\)</span> into supply:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 (1+\alpha)y=y^n+\alpha(m-p^e)+u,\quad
  y=\frac{y^n+\alpha(m-p^e)+u}{1+\alpha}.
 \]</div>
-<p>This form shows the short-run response of $y$ to <em>unexpected nominal demand</em> when <span class="math-inline">\(p^e\)</span> is predetermined. If the entire $m$ increase is expected and private agents adjust <span class="math-inline">\(p^e\)</span> consistently, the output effect disappears in the simplified long-run equilibrium. The accounting <span class="math-inline">\(m=p+y\)</span> is a normalization for teaching, not an assertion that real-world velocity is constant.</p>
+<p>This form shows the short-run response of <span class="math-inline">\(y\)</span> to <em>unexpected nominal demand</em> when <span class="math-inline">\(p^e\)</span> is predetermined. If the entire <span class="math-inline">\(m\)</span> increase is expected and private agents adjust <span class="math-inline">\(p^e\)</span> consistently, the output effect disappears in the simplified long-run equilibrium. The accounting <span class="math-inline">\(m=p+y\)</span> is a normalization for teaching, not an assertion that real-world velocity is constant.</p>
 <h2 id="solved-example-1-surprise-price-response">Solved example 1: surprise-price response</h2>
-<p>Take <span class="math-inline">\(\alpha=0.5\)</span>, <span class="math-inline">\(u=0\)</span>, expected price-level log <span class="math-inline">\(p^e=4.00\)</span> and observed <span class="math-inline">\(p=4.04\)</span>. Then <span class="math-inline">\(p-p^e=0.04\)</span> and <span class="math-inline">\(y-y^n=0.02\)</span> log points. Relative to its natural level, output is approximately 2% higher (exactly <span class="math-inline">\(e^{0.02}-1\approx2.020\%\)</span>). If price inflation had been fully expected so <span class="math-inline">\(p^e=4.04\)</span>, the same realized price level would generate no surprise-driven output gap. Do not confuse the price level $p$ with the inflation rate <span class="math-inline">\(\pi=\Delta p\)</span>.</p>
+<p>Take <span class="math-inline">\(\alpha=0.5\)</span>, <span class="math-inline">\(u=0\)</span>, expected price-level log <span class="math-inline">\(p^e=4.00\)</span> and observed <span class="math-inline">\(p=4.04\)</span>. Then <span class="math-inline">\(p-p^e=0.04\)</span> and <span class="math-inline">\(y-y^n=0.02\)</span> log points. Relative to its natural level, output is approximately 2% higher (exactly <span class="math-inline">\(e^{0.02}-1\approx2.020\%\)</span>). If price inflation had been fully expected so <span class="math-inline">\(p^e=4.04\)</span>, the same realized price level would generate no surprise-driven output gap. Do not confuse the price level <span class="math-inline">\(p\)</span> with the inflation rate <span class="math-inline">\(\pi=\Delta p\)</span>.</p>
 <h2 id="solved-example-2-a-nominal-demand-shock">Solved example 2: a nominal demand shock</h2>
 <p>Let <span class="math-inline">\(y^n=0\)</span>, <span class="math-inline">\(\alpha=1\)</span>, <span class="math-inline">\(p^e=0\)</span>, <span class="math-inline">\(u=0\)</span>. If nominal demand innovation is <span class="math-inline">\(m=0.06\)</span>, the reduced form gives <span class="math-inline">\(y=0.06/2=0.03\)</span> and the identity implies <span class="math-inline">\(p=m-y=0.03\)</span>. Thus output and the price level each rise 0.03 log points. If the same permanent 0.06 shift becomes fully anticipated, the rational-expectations benchmark has <span class="math-inline">\(y=0\)</span>, <span class="math-inline">\(p^e=p=0.06\)</span>. The difference is <em>information timing</em>, not an arbitrary distinction between good and bad money creation.</p>
 <h2 id="a-counterexample-supply-shocks-and-policy-changes">A counterexample: supply shocks and policy changes</h2>

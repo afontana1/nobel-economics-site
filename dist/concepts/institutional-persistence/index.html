@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,7 +86,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P=\begin{pmatrix}.9&amp;.1\\.2&amp;.8\end{pmatrix}.
 \]</div>
-<p>If <span class="math-inline">\(p_t\)</span> is the probability of H at date $t$, then</p>
+<p>If <span class="math-inline">\(p_t\)</span> is the probability of H at date <span class="math-inline">\(t\)</span>, then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 p_{t+1}=.9p_t+.2(1-p_t)=.2+.7p_t.
 \]</div>

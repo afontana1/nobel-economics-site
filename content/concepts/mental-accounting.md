@@ -46,7 +46,7 @@ Mental accounting also changes risk aggregation. A loss framed as one of many in
 
 Budget categories can prevent impulsive overspending, provide information and coordinate household commitments. They may also lead to costly outcomes, such as retaining a low-interest 'vacation' fund while revolving expensive credit-card debt. But even that pattern can reflect loss of credit access, tax treatment, uncertainty or deliberate insurance against emergency spending. Test the actual costs and reasons before classifying behavior as a mistake.
 
-Suppose a person keeps $500 in an account earning 2% while carrying $500 of revolving debt charging 18%, over one year with no fees, taxes or liquidity shocks. The net interest opportunity cost is approximately $(0.18-0.02)500=$80$. A transfer that pays the debt saves $80 **only under the stated assumptions**; if drawing down the balance removes a valuable emergency buffer, the net welfare change can be smaller or negative. The benchmark is a *cost comparison*, not a command to eliminate all mental accounts.
+Suppose a person keeps $500 in an account earning 2% while carrying $500 of revolving debt charging 18%, over one year with no fees, taxes or liquidity shocks. The net interest opportunity cost is approximately $(0.18-0.02)500=\$80$. A transfer that pays the debt saves $80 **only under the stated assumptions**; if drawing down the balance removes a valuable emergency buffer, the net welfare change can be smaller or negative. The benchmark is a *cost comparison*, not a command to eliminate all mental accounts.
 
 ## Design and evidence
 

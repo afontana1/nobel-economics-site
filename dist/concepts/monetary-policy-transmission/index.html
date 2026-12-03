@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -113,7 +112,7 @@ i^{(2)}_t\approx\frac{i_t+E_t i_{t+1}}{2}+TP_t,
 <p><strong>C. Credit spread.</strong> Reference rate rises by 1 point and the external-finance premium rises by 1.5 points. What is the all-in borrowing-rate change? <strong>Solution:</strong> <span class="math-inline">\(2.5\)</span> percentage points, assuming simple addition and no offsetting contract terms.</p>
 <p><strong>D. Causal inference.</strong> Policy rates and unemployment both rise in a sample. Can the rate coefficient in a simple regression identify a policy shock? <strong>Solution:</strong> No. The bank’s endogenous response, expectations, credit demand and supply shocks need to be distinguished.</p>
 <h2 id="8-duration-and-delayed-transmission">8. Duration and delayed transmission</h2>
-<p>Present value offers a separate view of the interest-rate channel. For a claim to receive <span class="math-inline">\(100\)</span> in five years, under a constant annual discount rate $r$ its simple price and sensitivity are</p>
+<p>Present value offers a separate view of the interest-rate channel. For a claim to receive <span class="math-inline">\(100\)</span> in five years, under a constant annual discount rate <span class="math-inline">\(r\)</span> its simple price and sensitivity are</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P(r)=\frac{100}{(1+r)^5},\qquad \frac{dP}{dr}=-\frac{500}{(1+r)^6}.
 \]</div>

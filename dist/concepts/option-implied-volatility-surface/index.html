@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -91,7 +90,7 @@ C(K,T)=S_0\Phi(d_1)-Ke^{-rT}\Phi(d_2),\quad
 <p>Invert each liquid strike-maturity quote to obtain its model-implied <span class="math-inline">\(\sigma\)</span>. Since strikes and expiries are discrete, the observed quotes alone are not a continuous surface; fitting or interpolation chooses values at unquoted contracts. This choice is economically consequential because hedging requires derivatives with respect to strike, maturity, and the underlying. A polynomial that fits observed quote points can still create negative state-price probabilities between them.</p>
 <p>Practitioners often use <span class="math-inline">\(k=\log(K/F_T)\)</span> because it separates strike location from the moving forward. Beware that comparing fixed strikes across maturities is not identical to comparing fixed forward log-moneyness when <span class="math-inline">\(F_T\)</span> changes with maturity. An empirical surface should specify whether its quotes are midpoints, bids, asks, trades or filtered marks.</p>
 <h2 id="2-derive-static-arbitrage-restrictions-from-payoffs">2. Derive static-arbitrage restrictions from payoffs</h2>
-<p>For a fixed maturity and the same settlement convention, a European call payoff is <span class="math-inline">\((S_T-K)^+\)</span>. Increasing $K$ cannot increase this payoff, so <span class="math-inline">\(C(K,T)\)</span> is nonincreasing in strike. More strongly, the call price is convex in strike:</p>
+<p>For a fixed maturity and the same settlement convention, a European call payoff is <span class="math-inline">\((S_T-K)^+\)</span>. Increasing <span class="math-inline">\(K\)</span> cannot increase this payoff, so <span class="math-inline">\(C(K,T)\)</span> is nonincreasing in strike. More strongly, the call price is convex in strike:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac{\partial C}{\partial K}\le0,\qquad
 \frac{\partial^2 C}{\partial K^2}\ge0.
@@ -107,15 +106,15 @@ C(K,T)=S_0\Phi(d_1)-Ke^{-rT}\Phi(d_2),\quad
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C(90)-2C(100)+C(110)=15-18+5=2\ge0.
 \]</div>
-<p>The butterfly pays $0$, or a positive amount, at expiry in every state, so a nonnegative cost is necessary. The grid passes these <em>particular</em> checks, not every possible check between strikes or across maturities. If the <span class="math-inline">\(K=100\)</span> call cost were <span class="math-inline">\(11\)</span>, the cost would become <span class="math-inline">\(15-22+5=-2\)</span>. Buying the nonnegative-payoff butterfly would then provide $2$ at inception under the idealized frictionless prices, illustrating an arbitrage violation.</p>
+<p>The butterfly pays <span class="math-inline">\(0\)</span>, or a positive amount, at expiry in every state, so a nonnegative cost is necessary. The grid passes these <em>particular</em> checks, not every possible check between strikes or across maturities. If the <span class="math-inline">\(K=100\)</span> call cost were <span class="math-inline">\(11\)</span>, the cost would become <span class="math-inline">\(15-22+5=-2\)</span>. Buying the nonnegative-payoff butterfly would then provide <span class="math-inline">\(2\)</span> at inception under the idealized frictionless prices, illustrating an arbitrage violation.</p>
 <p><strong>Synthetic example B — calendars.</strong> Take two maturities for the same non-dividend-paying asset with <span class="math-inline">\(r=0\)</span> and a <span class="math-inline">\(K=100\)</span> call costing 9 at six months and 11 at one year. This passes the simple no-calendar-arbitrage ordering. If the one-year price were 8, the ordering would fail under those explicit assumptions. A positive dividend yield changes the structure of the maturity comparison and cannot be suppressed in a real-market test.</p>
-<p><strong>Synthetic example C — total variance.</strong> If the implied volatility at 6 months is 20% and at 1 year is 22%, the total implied variances are <span class="math-inline">\(0.5(0.20)^2=0.0200\)</span> and <span class="math-inline">\(1(0.22)^2=0.0484\)</span>. Comparing 20% and 22% directly understates the horizon distinction: it is the total variance $w$ that naturally enters a Black–Scholes total-time parameterization. These values do <strong>not</strong> by themselves prove a calendar-arbitrage-free surface, because strike and forward normalization still matter.</p>
+<p><strong>Synthetic example C — total variance.</strong> If the implied volatility at 6 months is 20% and at 1 year is 22%, the total implied variances are <span class="math-inline">\(0.5(0.20)^2=0.0200\)</span> and <span class="math-inline">\(1(0.22)^2=0.0484\)</span>. Comparing 20% and 22% directly understates the horizon distinction: it is the total variance <span class="math-inline">\(w\)</span> that naturally enters a Black–Scholes total-time parameterization. These values do <strong>not</strong> by themselves prove a calendar-arbitrage-free surface, because strike and forward normalization still matter.</p>
 <h2 id="4-a-model-for-the-smile-not-a-proof-of-admissibility">4. A model for the smile, not a proof of admissibility</h2>
 <p>One common parameterization is the raw stochastic-volatility-inspired (SVI) family</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 w(k)=a+b\bigl\{\rho(k-m)+\sqrt{(k-m)^2+s^2}\bigr\},
 \]</div>
-<p>with <span class="math-inline">\(b\ge0\)</span>, <span class="math-inline">\(|\rho|&lt;1\)</span> and <span class="math-inline">\(s&gt;0\)</span> in a standard interior setup. A calibrated five-parameter curve is often flexible enough to fit a smile. But positivity of $w$ and seemingly sensible parameters do <strong>not</strong> by themselves guarantee absence of every butterfly arbitrage, much less cross-maturity calendar arbitrage. Gatheral and Jacquier develop additional restrictions and constructions for arbitrage-free SVI surfaces; importing their result requires its precise conditions, not merely invoking the SVI formula.</p>
+<p>with <span class="math-inline">\(b\ge0\)</span>, <span class="math-inline">\(|\rho|&lt;1\)</span> and <span class="math-inline">\(s&gt;0\)</span> in a standard interior setup. A calibrated five-parameter curve is often flexible enough to fit a smile. But positivity of <span class="math-inline">\(w\)</span> and seemingly sensible parameters do <strong>not</strong> by themselves guarantee absence of every butterfly arbitrage, much less cross-maturity calendar arbitrage. Gatheral and Jacquier develop additional restrictions and constructions for arbitrage-free SVI surfaces; importing their result requires its precise conditions, not merely invoking the SVI formula.</p>
 <p>An alternative is to project observed option prices onto a discretized convex call-price grid, then interpolate in a shape-constrained way. Such procedures must respect market bid–ask intervals where possible. Smoothest-fit is not synonymous with economically valid or stable hedging sensitivities; extraneous curvature creates artificial butterflies and unstable delta/vega estimates.</p>
 <h2 id="5-why-the-surface-matters-for-economics">5. Why the surface matters for economics</h2>
 <p>The risk-neutral tail shape implicit in option prices contains information about prices of bad states, not merely historical probabilities of events. In the presence of risk aversion, even a well-estimated risk-neutral density need not equal a real-world forecast distribution. One can connect surfaces to stochastic volatility, jumps, leverage, crash insurance, funding constraints, and stochastic discount factors, but identifying the individual mechanism from an option cross-section alone is generally impossible. Trade-level microstructure noise and maturity conventions complicate comparisons across days.</p>

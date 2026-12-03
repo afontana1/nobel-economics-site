@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,14 +84,14 @@
 <p>Bank resolution is the legal and operational process for dealing with a failing bank while protecting specified depositors, enforcing creditor priorities and limiting disruption to critical functions. A resolution regime is not equivalent to a central-bank liquidity loan, nor is it a promise to protect every bank investor. Unlike normal corporate bankruptcy, payment, deposit and settlement continuity may be urgent public concerns. Sound resolution planning attempts to make it possible to impose losses on shareholders and creditors without allowing the financial network to collapse.</p>
 <p>The institutional rules vary across jurisdictions and through time. In the United States, the FDIC generally uses a least-cost requirement for its deposit insurance fund when resolving insured banks, subject to applicable law and exceptions. Purchase-and-assumption transactions, bridge-bank arrangements, deposit payouts and asset sales are distinct methods. One should not apply the same legal creditor hierarchy automatically to foreign subsidiaries, broker-dealers, holding companies or systemically important nonbanks.</p>
 <h2 id="2-a-stylized-loss-waterfall-with-priorities-made-explicit">2. A stylized loss waterfall, with priorities made explicit</h2>
-<p>Let the failed estate produce $R$ after liquidation and settlement. Suppose claims are grouped in seniority classes <span class="math-inline">\(k=1,\ldots,K\)</span> with admitted amounts <span class="math-inline">\(C_k\)</span>. Without cross-class guarantees, a simplified payout recursion is</p>
+<p>Let the failed estate produce <span class="math-inline">\(R\)</span> after liquidation and settlement. Suppose claims are grouped in seniority classes <span class="math-inline">\(k=1,\ldots,K\)</span> with admitted amounts <span class="math-inline">\(C_k\)</span>. Without cross-class guarantees, a simplified payout recursion is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_k=\min\{C_k,\max(0,R-\sum_{j&lt;k}P_j)\}.
 \]</div>
 <p>In this textbook recursion, losses first fall on the lowest-ranking claimants because higher-ranking classes are paid first. But priority depends on statute, collateral, specific asset pledges and administrative expense rules. A guarantee may transfer depositor losses to an insurance fund rather than erase the loss, and subrogation can then place the insurer into the creditor queue. The real distribution of losses is a legal and accounting problem as well as an economic one.</p>
 <p>For example, suppose recoverable assets are 80 and there are secured claims 15, administrative claims 5, insured depositor claims 50, uninsured depositor claims 30 and subordinated bonds 10; assume for illustration exactly this priority order. The first three classes receive 15, 5 and 50, leaving 10 for uninsured depositors and nothing for subordinated debt. Total nominal claims are 110, so unpaid claims total 30. The payout pattern is a <strong>constructed priority example</strong> rather than a representation of an actual bank receivership.</p>
 <h2 id="3-comparing-resolution-strategies-without-hiding-contingent-costs">3. Comparing resolution strategies without hiding contingent costs</h2>
-<p>A planner should compare the present value of costs under credible strategies, not just the immediate cash transfer. A simplified insurance-fund cost of resolution option $s$ is</p>
+<p>A planner should compare the present value of costs under credible strategies, not just the immediate cash transfer. A simplified insurance-fund cost of resolution option <span class="math-inline">\(s\)</span> is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C_s=\operatorname{PV}(\text{insured-payout and assistance}_s+\text{administration}_s-\text{recoveries}_s).
 \]</div>

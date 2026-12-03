@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-price-indexes-and-market-access">1. Price indexes and market access</a><a href="#2-fully-worked-two-region-price-index-example">2. Fully worked two-region price-index example</a><a href="#3-circular-causation-and-equilibrium-stability">3. Circular causation and equilibrium stability</a><a href="#4-transport-investments-and-regional-policy">4. Transport investments and regional policy</a><a href="#5-evidence-and-identification">5. Evidence and identification</a><a href="#6-solved-problems-and-counterexamples">6. Solved problems and counterexamples</a><a href="#7-sources-and-scope">7. Sources and scope</a><a href="#8-extra-problem-interpreting-an-observed-real-wage-advantage">8. Extra problem: interpreting an observed real-wage advantage</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Economic geography studies the location of production and people, including why some regions become manufacturing cores and others remain peripheral. In the “new economic geography” tradition, increasing returns, transport costs and the geographic distribution of expenditure can create mutually reinforcing location decisions. The approach complements—not replaces—natural-resource, institutional and historical explanations of settlement. See <a href="/concepts/agglomeration-economies/">agglomeration economies</a>, <a href="/concepts/home-market-effect/">home-market effects</a> and <a href="/concepts/institutional-persistence/">institutional persistence</a>.</p>
 <h2 id="1-price-indexes-and-market-access">1. Price indexes and market access</h2>
-<p>Imagine an economy with $N$ differentiated manufactured varieties, each priced at the mill at $p$, CES substitution elasticity <span class="math-inline">\(\sigma&gt;1\)</span>, and iceberg shipping factor <span class="math-inline">\(\tau&gt;1\)</span> between regions. If region A produces <span class="math-inline">\(n_A\)</span> varieties and B produces <span class="math-inline">\(N-n_A\)</span>, its manufactured price index is</p>
+<p>Imagine an economy with <span class="math-inline">\(N\)</span> differentiated manufactured varieties, each priced at the mill at <span class="math-inline">\(p\)</span>, CES substitution elasticity <span class="math-inline">\(\sigma&gt;1\)</span>, and iceberg shipping factor <span class="math-inline">\(\tau&gt;1\)</span> between regions. If region A produces <span class="math-inline">\(n_A\)</span> varieties and B produces <span class="math-inline">\(N-n_A\)</span>, its manufactured price index is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_A=\left[n_Ap^{1-\sigma}+(N-n_A)(\tau p)^{1-\sigma}\right]^{1/(1-\sigma)}.
 \]</div>
@@ -95,7 +94,7 @@ P_A=(8+2\times0.4096)^{-1/4},\quad P_B=(2+8\times0.4096)^{-1/4}.
 \]</div>
 <p>Region A’s manufacturing index is lower because more varieties avoid the iceberg wedge. This is a <strong>conditional purchasing-power illustration</strong>; it neither proves all workers migrate to A nor solves the full core–periphery model. Nominal wages, land prices, agricultural income and the profits of relocating firms may overturn the apparent advantage. If the traded-goods expenditure share is small, the manufactured-price advantage has limited influence on overall real consumption.</p>
 <h2 id="3-circular-causation-and-equilibrium-stability">3. Circular causation and equilibrium stability</h2>
-<p>In a complete core–periphery environment, a prospective firm’s profit depends on local demand and competition, workers migrate according to real wages, and their migration changes future demand. A schematic adjustment law for the fraction $s$ of mobile labor in A is</p>
+<p>In a complete core–periphery environment, a prospective firm’s profit depends on local demand and competition, workers migrate according to real wages, and their migration changes future demand. A schematic adjustment law for the fraction <span class="math-inline">\(s\)</span> of mobile labor in A is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \dot s=\kappa s(1-s)\big[\omega_A(s)-\omega_B(s)\big],\qquad\kappa&gt;0,
 \]</div>
@@ -110,7 +109,7 @@ P_A=(8+2\times0.4096)^{-1/4},\quad P_B=(2+8\times0.4096)^{-1/4}.
 <h2 id="6-solved-problems-and-counterexamples">6. Solved problems and counterexamples</h2>
 <p><strong>A.</strong> With the sample prices above, what is the price-index ratio? <strong>Solution:</strong> compute <span class="math-inline">\((8.8192)^{-1/4}/(5.2768)^{-1/4}=(5.2768/8.8192)^{1/4}\)</span>; it is below one, meaning manufactured goods are cheaper at A conditional on unchanged mill prices.</p>
 <p><strong>B.</strong> If <span class="math-inline">\(\tau=1\)</span>, does the number of local varieties matter to the index? <strong>Solution:</strong> <span class="math-inline">\(P_A=P_B=(Np^{1-\sigma})^{1/(1-\sigma)}\)</span>. When varieties are freely traded and priced equally, location alone does not create a manufactured-price advantage in this expression.</p>
-<p><strong>C.</strong> Suppose real-wage advantage near <span class="math-inline">\(s=0.5\)</span> is <span class="math-inline">\(\omega_A-\omega_B=0.3(s-0.5)\)</span>. Is an equal split locally stable? <strong>Solution:</strong> no; a small positive shock to $s$ makes A even more attractive, so the migration rule amplifies the deviation.</p>
+<p><strong>C.</strong> Suppose real-wage advantage near <span class="math-inline">\(s=0.5\)</span> is <span class="math-inline">\(\omega_A-\omega_B=0.3(s-0.5)\)</span>. Is an equal split locally stable? <strong>Solution:</strong> no; a small positive shock to <span class="math-inline">\(s\)</span> makes A even more attractive, so the migration rule amplifies the deviation.</p>
 <p><strong>D.</strong> A city grows after a port expansion. Has a forward linkage been proven? <strong>Solution:</strong> not from population growth alone. The effect could operate through trade, construction employment, land speculation or an unrelated productivity trend. One needs measured prices and plausible identification of the mechanism.</p>
 <h2 id="7-sources-and-scope">7. Sources and scope</h2>
 <p><a href="https://doi.org/10.1086/261763" target="_blank" rel="noopener noreferrer">Krugman (1991), “Increasing Returns and Economic Geography”</a>, provides the canonical core–periphery framework; <a href="https://doi.org/10.7551/mitpress/6389.001.0001" target="_blank" rel="noopener noreferrer">Fujita, Krugman and Venables (1999)</a> synthesize locations, cities and trade. <a href="/years/2008/">The 2008 Nobel chapter</a> develops the broader theoretical setting. The numerical CES example is a teaching construction, not an empirical replication of industrial geography. See <a href="/concepts/home-market-effect/">home-market effects</a>, <a href="/concepts/iceberg-trade-costs/">iceberg trade costs</a>, and <a href="/concepts/market-access/">market access</a>.</p>

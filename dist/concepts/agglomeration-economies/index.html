@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,20 +82,20 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-a-microeconomic-rationale-and-its-boundaries">1. A microeconomic rationale and its boundaries</a><a href="#2-a-local-welfare-and-location-choice-model">2. A local welfare and location-choice model</a><a href="#3-two-region-equilibrium-and-tipping">3. Two-region equilibrium and tipping</a><a href="#4-first-nature-and-second-nature-geography">4. First-nature and second-nature geography</a><a href="#5-empirical-identification-and-policy-analysis">5. Empirical identification and policy analysis</a><a href="#6-exercises-with-solutions">6. Exercises with solutions</a><a href="#7-source-trail-and-limits">7. Source trail and limits</a><a href="#8-further-exercise-marginal-external-benefit-and-local-taxes">8. Further exercise: marginal external benefit and local taxes</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Agglomeration economies are productivity or utility advantages created when people and firms locate near one another. Shared specialized suppliers, thick labor markets and knowledge exchange can make a concentration self-reinforcing. Congestion, high housing costs and pollution work in the opposite direction. The existence of large cities does not, by itself, prove a socially optimal agglomeration. See <a href="/concepts/economic-geography/">economic geography</a>, <a href="/concepts/home-market-effect/">home-market effects</a> and the <a href="/years/2008/">2008 Nobel chapter</a>.</p>
 <h2 id="1-a-microeconomic-rationale-and-its-boundaries">1. A microeconomic rationale and its boundaries</h2>
-<p>A representative firm may produce with technology <span class="math-inline">\(y_i=A(N)f(k_i,l_i)\)</span> where $N$ is local employment. If <span class="math-inline">\(A&#x27;(N)&gt;0\)</span>, a larger local economy raises each firm’s productivity even when its own inputs are unchanged. One concrete mechanism is a larger set of specialist intermediates. Another is a labor pooling market: firms can fill vacancies faster and workers have better fallback options. A third is knowledge sharing. These are empirically different mechanisms, and a high estimated city wage premium does not automatically identify any one of them.</p>
+<p>A representative firm may produce with technology <span class="math-inline">\(y_i=A(N)f(k_i,l_i)\)</span> where <span class="math-inline">\(N\)</span> is local employment. If <span class="math-inline">\(A&#x27;(N)&gt;0\)</span>, a larger local economy raises each firm’s productivity even when its own inputs are unchanged. One concrete mechanism is a larger set of specialist intermediates. Another is a labor pooling market: firms can fill vacancies faster and workers have better fallback options. A third is knowledge sharing. These are empirically different mechanisms, and a high estimated city wage premium does not automatically identify any one of them.</p>
 <p>Under a constant-elasticity reduced form,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 y_i=\bar A N^{\eta}l_i^{\alpha}k_i^{1-\alpha},\qquad\eta&gt;0.
 \]</div>
-<p>The firm treats $N$ as given, so it generally does not capture the benefit its hiring or location creates for others. Yet $N$ is endogenous: productive regions attract firms and skilled workers. If <span class="math-inline">\(\eta\)</span> is estimated using a regression of wages on density, selection, sorting and housing costs may confound the relationship. An externality is not identified by a correlation alone.</p>
+<p>The firm treats <span class="math-inline">\(N\)</span> as given, so it generally does not capture the benefit its hiring or location creates for others. Yet <span class="math-inline">\(N\)</span> is endogenous: productive regions attract firms and skilled workers. If <span class="math-inline">\(\eta\)</span> is estimated using a regression of wages on density, selection, sorting and housing costs may confound the relationship. An externality is not identified by a correlation alone.</p>
 <h2 id="2-a-local-welfare-and-location-choice-model">2. A local welfare and location-choice model</h2>
-<p>Let $n$ be a location’s population and imagine the net private attractiveness of a worker’s location is <span class="math-inline">\(U(n)=a+bn-cn^2\)</span> with <span class="math-inline">\(b,c&gt;0\)</span>. The linear term represents local scale benefits; the quadratic term captures congestion and rent increases. Its private marginal response to additional local people is</p>
+<p>Let <span class="math-inline">\(n\)</span> be a location’s population and imagine the net private attractiveness of a worker’s location is <span class="math-inline">\(U(n)=a+bn-cn^2\)</span> with <span class="math-inline">\(b,c&gt;0\)</span>. The linear term represents local scale benefits; the quadratic term captures congestion and rent increases. Its private marginal response to additional local people is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 U&#x27;(n)=b-2cn.
 \]</div>
 <p>This simple expression creates a useful distinction: net agglomeration advantages can be positive at small scale yet negative at large scale. The planner also has to account for the fact that one entrant changes the utility of <em>other</em> residents. For local total utility <span class="math-inline">\(nU(n)\)</span>, the marginal change is <span class="math-inline">\(U(n)+nU&#x27;(n)\)</span>, not merely <span class="math-inline">\(U(n)\)</span>. Decentralized location choice can therefore over- or under-concentrate people depending on the signs and distribution of external effects.</p>
 <h2 id="3-two-region-equilibrium-and-tipping">3. Two-region equilibrium and tipping</h2>
-<p>Suppose 100 identical mobile workers choose regions A and B and per-worker net attractiveness follows <span class="math-inline">\(U(n)=5+0.12n-0.001n^2\)</span>. Then A has $n$ residents and B has <span class="math-inline">\(100-n\)</span>. Subtracting attractions gives</p>
+<p>Suppose 100 identical mobile workers choose regions A and B and per-worker net attractiveness follows <span class="math-inline">\(U(n)=5+0.12n-0.001n^2\)</span>. Then A has <span class="math-inline">\(n\)</span> residents and B has <span class="math-inline">\(100-n\)</span>. Subtracting attractions gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 U_A(n)-U_B(100-n)=0.04n-2.
 \]</div>

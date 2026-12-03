@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -84,11 +83,11 @@
     <article class="prose" id="article-body"><p><strong>Definition.</strong> The forward-looking New Keynesian Phillips curve (NKPC) describes inflation produced by firms that cannot all reset prices simultaneously. Under specific assumptions, current inflation depends on <strong>expected future inflation</strong> and the real marginal cost of producing output. It is not a universal stable tradeoff between unemployment and inflation and does not imply the central bank can painlessly control inflation by making an announcement.</p>
 <h2 id="1-the-price-setting-mechanism">1. The price-setting mechanism</h2>
 <p>A firm sells a differentiated good with demand elasticity <span class="math-inline">\(\varepsilon&gt;1\)</span>. If it could choose its price freely and faced constant nominal marginal cost <span class="math-inline">\(MC\)</span>, its unconstrained price is a markup <span class="math-inline">\(P=\varepsilon MC/(\varepsilon-1)\)</span>. But firms may face costs, contracts or practical obstacles to frequent price adjustment. In the baseline Calvo model, each firm independently receives an opportunity to change its nominal price with probability <span class="math-inline">\(1-\theta\)</span> each period. The expected fixed-price spell is <span class="math-inline">\(1/(1-\theta)\)</span> periods in the stationary geometric setting.</p>
-<p>A firm allowed to reset price at date $t$ knows that its chosen price may apply in several future states. Therefore it cares about expected future costs, discounting and demand. Schematic optimality requires a sum of discounted expected nominal markups over the duration of the price to balance:</p>
+<p>A firm allowed to reset price at date <span class="math-inline">\(t\)</span> knows that its chosen price may apply in several future states. Therefore it cares about expected future costs, discounting and demand. Schematic optimality requires a sum of discounted expected nominal markups over the duration of the price to balance:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \sum_{k=0}^{\infty}\theta^kE_t\left[Q_{t,t+k}Y_{t+k|t}\left(P_t^*-\frac{\varepsilon}{\varepsilon-1}MC_{t+k}\right)\right]=0.
 \]</div>
-<p>Here <span class="math-inline">\(P_t^*\)</span> is the reset price, $Q$ incorporates discounting and suitable units, and <span class="math-inline">\(Y_{t+k|t}\)</span> is the demand at the inherited reset price. This is a schematic equation with suppressed equilibrium-specific indexing; it shows why future expected costs matter, not a universal firm first-order condition for every demand system.</p>
+<p>Here <span class="math-inline">\(P_t^*\)</span> is the reset price, <span class="math-inline">\(Q\)</span> incorporates discounting and suitable units, and <span class="math-inline">\(Y_{t+k|t}\)</span> is the demand at the inherited reset price. This is a schematic equation with suppressed equilibrium-specific indexing; it shows why future expected costs matter, not a universal firm first-order condition for every demand system.</p>
 <h2 id="2-from-optimal-reset-prices-to-aggregate-inflation">2. From optimal reset prices to aggregate inflation</h2>
 <p>In a zero-steady-state-inflation benchmark, a common log-linearization produces:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -112,7 +111,7 @@
 <p><strong>Primary reading:</strong> Calvo (1983), <a href="https://doi.org/10.1016/0304-3932(83)90060-0" target="_blank" rel="noopener noreferrer"><em>Staggered Prices in a Utility-Maximizing Framework</em></a>; Woodford (2003), <a href="https://press.princeton.edu/books/hardcover/9780691010496/interest-and-prices" target="_blank" rel="noopener noreferrer">publisher</a>; <a href="/years/2026/">2026 research chapter</a>. The particular coefficients are model dependent and require proof checking against the full stated economy.</p>
 <p><strong>Related:</strong> <a href="/concepts/new-keynesian-is/">New Keynesian IS</a> · <a href="/concepts/taylor-principle/">Taylor principle</a> · <a href="/concepts/rational-expectations/">Rational expectations</a> · <a href="/concepts/credible-commitment/">Credible commitment</a>.</p>
 <h2 id="6-forward-solution-and-why-the-terminal-condition-matters">6. Forward solution and why the terminal condition matters</h2>
-<p>Iterate <span class="math-inline">\(\pi_t=\beta E_t\pi_{t+1}+\kappa x_t+u_t\)</span> forward $H$ periods:</p>
+<p>Iterate <span class="math-inline">\(\pi_t=\beta E_t\pi_{t+1}+\kappa x_t+u_t\)</span> forward <span class="math-inline">\(H\)</span> periods:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \pi_t=\beta^H E_t\pi_{t+H}
 +\sum_{j=0}^{H-1}\beta^jE_t(\kappa x_{t+j}+u_{t+j}).

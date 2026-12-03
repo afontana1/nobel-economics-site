@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -82,9 +81,9 @@
     </header>
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-why-bidders-may-need-packages-rather-than-isolated-objects">1. Why bidders may need packages rather than isolated objects</a><a href="#2-solved-example-a-explicit-package-optimization">2. Solved example A: explicit package optimization</a><a href="#3-solved-example-b-vcg-payments-with-the-same-bundle-bids">3. Solved example B: VCG payments with the same bundle bids</a><a href="#4-the-exposure-problem">4. The exposure problem</a><a href="#5-market-design-empirical-evidence-and-distribution">5. Market design, empirical evidence and distribution</a><a href="#6-exercises-and-full-solutions">6. Exercises and full solutions</a><a href="#original-research-routes-and-editorial-provenance">Original research routes and editorial provenance</a></nav></details>
     <article class="prose" id="article-body"><h2 id="1-why-bidders-may-need-packages-rather-than-isolated-objects">1. Why bidders may need packages rather than isolated objects</h2>
-<p>An airline may value takeoff and landing slots <strong>together</strong> but not separately; a telecommunications firm may value neighboring frequency licenses in combination; a logistics company may need several route rights to operate a service. A <strong>combinatorial auction</strong> permits bids on subsets $S$ of a set of items $M$. This accommodates <strong>complementarities</strong>, where <span class="math-inline">\(v(A\cup B)\)</span> exceeds the value of acquiring the subsets individually, and substitutions, where additional items add little value once one alternative is obtained. An auction permitting bundle bids does not by itself specify how winners are determined, what they pay or whether truthful reporting is optimal.</p>
-<p>Let each bidder $i$ have a valuation function <span class="math-inline">\(v_i:2^M\to\mathbb R\)</span>, often normalized by <span class="math-inline">\(v_i(\varnothing)=0\)</span>. Bidder $i$ may submit reported package bids <span class="math-inline">\(b_i(S)\)</span> for specified bundles. The auctioneer must choose compatible winners: no item may be allocated to two bidders, and a bidder cannot receive inconsistent packages under the bid language. If the objective is maximum reported value, the <strong>winner-determination problem</strong> becomes a discrete optimization problem.</p>
-<p>A conventional integer formulation has decision variable <span class="math-inline">\(x_{iS}\in\{0,1\}\)</span> indicating whether bidder $i$ wins package $S$:</p>
+<p>An airline may value takeoff and landing slots <strong>together</strong> but not separately; a telecommunications firm may value neighboring frequency licenses in combination; a logistics company may need several route rights to operate a service. A <strong>combinatorial auction</strong> permits bids on subsets <span class="math-inline">\(S\)</span> of a set of items <span class="math-inline">\(M\)</span>. This accommodates <strong>complementarities</strong>, where <span class="math-inline">\(v(A\cup B)\)</span> exceeds the value of acquiring the subsets individually, and substitutions, where additional items add little value once one alternative is obtained. An auction permitting bundle bids does not by itself specify how winners are determined, what they pay or whether truthful reporting is optimal.</p>
+<p>Let each bidder <span class="math-inline">\(i\)</span> have a valuation function <span class="math-inline">\(v_i:2^M\to\mathbb R\)</span>, often normalized by <span class="math-inline">\(v_i(\varnothing)=0\)</span>. Bidder <span class="math-inline">\(i\)</span> may submit reported package bids <span class="math-inline">\(b_i(S)\)</span> for specified bundles. The auctioneer must choose compatible winners: no item may be allocated to two bidders, and a bidder cannot receive inconsistent packages under the bid language. If the objective is maximum reported value, the <strong>winner-determination problem</strong> becomes a discrete optimization problem.</p>
+<p>A conventional integer formulation has decision variable <span class="math-inline">\(x_{iS}\in\{0,1\}\)</span> indicating whether bidder <span class="math-inline">\(i\)</span> wins package <span class="math-inline">\(S\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_x\sum_i\sum_{S\subseteq M} b_i(S)x_{iS}
 \]</div>

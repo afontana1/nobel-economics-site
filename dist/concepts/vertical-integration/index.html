@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>Vertical integration places successive stages of production or distribution under common ownership. It differs from horizontal integration, which combines suppliers at the same stage, and from an exclusive contract, which can coordinate independent owners without transferring residual control. Integration sometimes removes two successive markups, coordinates timing, improves quality, protects specialized investments or prevents contract hold-up. It can also reduce rival access, undermine a trading partner’s investment incentives and introduce internal bureaucracy. <strong>Ownership, efficiency and foreclosure are three different questions.</strong></p>
 <p>Coase’s theory of the firm and Williamson’s transaction-cost scholarship examine why some transactions occur inside firms rather than through markets. Grossman and Hart (1986) formalize incomplete contracts: ownership determines who holds residual control over uses of assets that cannot be specified exhaustively in an enforceable contract. Hart and Tirole (1990) instead emphasize strategic implications for upstream and downstream rivalry. No single framework implies that all mergers of adjacent stages help or hurt consumers.</p>
 <h2 id="model-a-eliminating-successive-monopoly-markups">Model A: eliminating successive monopoly markups</h2>
-<p>Assume inverse final demand <span class="math-inline">\(P(Q)=a-bQ\)</span>, <span class="math-inline">\(a&gt;c_u+c_d\)</span>, an upstream supplier with constant resource cost <span class="math-inline">\(c_u\)</span> and a downstream manufacturer with additional marginal cost <span class="math-inline">\(c_d\)</span>. The supplier chooses wholesale price $w$, then a downstream monopolist chooses quantity. For any $w$, the retailer solves</p>
+<p>Assume inverse final demand <span class="math-inline">\(P(Q)=a-bQ\)</span>, <span class="math-inline">\(a&gt;c_u+c_d\)</span>, an upstream supplier with constant resource cost <span class="math-inline">\(c_u\)</span> and a downstream manufacturer with additional marginal cost <span class="math-inline">\(c_d\)</span>. The supplier chooses wholesale price <span class="math-inline">\(w\)</span>, then a downstream monopolist chooses quantity. For any <span class="math-inline">\(w\)</span>, the retailer solves</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_Q (a-bQ-w-c_d)Q,\qquad Q(w)=\frac{a-w-c_d}{2b}.
 \]</div>
@@ -97,7 +96,7 @@ Q_{separate}=\frac{a-c_u-c_d}{4b},\qquad Q_{integrated}=\frac{a-c_u-c_d}{2b}.
 <h2 id="solved-example-1-separate-versus-unified-prices">Solved example 1: separate versus unified prices</h2>
 <p>Take <span class="math-inline">\(a=100\)</span>, <span class="math-inline">\(b=1\)</span>, <span class="math-inline">\(c_u=10\)</span> and <span class="math-inline">\(c_d=10\)</span>, all hypothetical. The upstream supplier chooses <span class="math-inline">\(w=(100-10+10)/2=50\)</span>. A downstream monopolist then chooses <span class="math-inline">\(Q=(100-50-10)/2=20\)</span>, selling at <span class="math-inline">\(P=80\)</span>. Retail profit is <span class="math-inline">\((80-50-10)20=400\)</span> and supplier profit is <span class="math-inline">\((50-10)20=800\)</span>, for a combined 1,200. The unified owner sets <span class="math-inline">\(Q=(100-20)/2=40\)</span> and <span class="math-inline">\(P=60\)</span>, earning <span class="math-inline">\((60-20)40=1,600\)</span>. Consumers face a lower final price. This comparison omits merger costs, information, competitor response and the allocation of the merger gain between owners.</p>
 <h2 id="model-b-investment-and-residual-rights">Model B: investment and residual rights</h2>
-<p>Suppose one party makes an unverifiable investment $e$ that increases joint value by <span class="math-inline">\(ve\)</span>, at private cost <span class="math-inline">\(ke^2/2\)</span> with <span class="math-inline">\(v,k&gt;0\)</span>. Ex post bargaining gives that investor a fraction <span class="math-inline">\(\beta\in[0,1]\)</span> of the marginal incremental benefit. The investor chooses</p>
+<p>Suppose one party makes an unverifiable investment <span class="math-inline">\(e\)</span> that increases joint value by <span class="math-inline">\(ve\)</span>, at private cost <span class="math-inline">\(ke^2/2\)</span> with <span class="math-inline">\(v,k&gt;0\)</span>. Ex post bargaining gives that investor a fraction <span class="math-inline">\(\beta\in[0,1]\)</span> of the marginal incremental benefit. The investor chooses</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_{e\geq0}\ \beta ve-\frac{k e^2}{2},\quad e_{private}=\frac{\beta v}{k},\quad e_{joint}=\frac{v}{k}.
 \]</div>

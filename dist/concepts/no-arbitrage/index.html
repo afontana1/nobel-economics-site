@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-derive-the-replicating-price-restriction">1. Derive the replicating-price restriction</a><a href="#2-solved-hedge-and-call-price">2. Solved hedge and call price</a><a href="#3-a-second-case-static-inequalities-without-replication">3. A second case: static inequalities without replication</a><a href="#4-fundamental-theorem-interpretation-and-obstacles">4. Fundamental theorem, interpretation and obstacles</a><a href="#5-exercises-with-solutions">5. Exercises with solutions</a><a href="#additional-practical-test-bidask-parity-bands">Additional practical test: bid–ask parity bands</a><a href="#6-original-research-cross-links-and-review-status">6. Original research, cross-links and review status</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> An arbitrage is an admissible trading strategy with no net initial cost (or a net receipt), a nonnegative terminal payoff in every state, and a strictly positive payoff or initial receipt in at least one relevant state. No-arbitrage says such free gains cannot be available under the specified trading, financing and admissibility rules. The law of one price follows when portfolios can be bought and sold without friction: identical future cash flows must command identical current prices. It is a restriction on relative prices, not a claim that investors forecast correctly or that prices equal welfare value.</p>
 <h2 id="1-derive-the-replicating-price-restriction">1. Derive the replicating-price restriction</h2>
-<p>Assume a single-period economy with a riskless gross return <span class="math-inline">\(R&gt;0\)</span>, one stock priced <span class="math-inline">\(S_0\)</span>, and exactly two future stock values <span class="math-inline">\(S_u&gt;S_d\)</span>. Let a call payoff be <span class="math-inline">\(C_u\)</span> after the up move and <span class="math-inline">\(C_d\)</span> after the down move. A portfolio of <span class="math-inline">\(\Delta\)</span> shares and $B$ invested in the riskless asset today has payoffs</p>
+<p>Assume a single-period economy with a riskless gross return <span class="math-inline">\(R&gt;0\)</span>, one stock priced <span class="math-inline">\(S_0\)</span>, and exactly two future stock values <span class="math-inline">\(S_u&gt;S_d\)</span>. Let a call payoff be <span class="math-inline">\(C_u\)</span> after the up move and <span class="math-inline">\(C_d\)</span> after the down move. A portfolio of <span class="math-inline">\(\Delta\)</span> shares and <span class="math-inline">\(B\)</span> invested in the riskless asset today has payoffs</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \Delta S_u+RB=C_u,\qquad \Delta S_d+RB=C_d.
 \]</div>
@@ -96,12 +95,12 @@ C_0=\Delta S_0+B.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 q=\frac{RS_0-S_d}{S_u-S_d},\qquad 0&lt;q&lt;1.
 \]</div>
-<p>This $q$ is the unique <em>risk-neutral</em> up probability for this complete two-state market, not the actual likelihood of an up move. If the market has more states than independent traded payoffs, replication may fail and only price intervals are obtainable.</p>
+<p>This <span class="math-inline">\(q\)</span> is the unique <em>risk-neutral</em> up probability for this complete two-state market, not the actual likelihood of an up move. If the market has more states than independent traded payoffs, replication may fail and only price intervals are obtainable.</p>
 <h2 id="2-solved-hedge-and-call-price">2. Solved hedge and call price</h2>
 <p>Choose <span class="math-inline">\(S_0=100\)</span>, <span class="math-inline">\(S_u=120\)</span>, <span class="math-inline">\(S_d=90\)</span>, <span class="math-inline">\(R=1.05\)</span>, and <span class="math-inline">\(K=100\)</span>. The call pays <span class="math-inline">\((20,0)\)</span>. Thus <span class="math-inline">\(\Delta=20/30=2/3\)</span> and <span class="math-inline">\(B=(0-(2/3)90)/1.05=-57.142857\)</span>. The call price is <span class="math-inline">\((2/3)100-57.142857=9.523810\)</span>. The negative bond holding is borrowing, not an omitted cost. Check the two cash-flow identities: at maturity <span class="math-inline">\(\Delta(120)+1.05B=80-60=20\)</span>, and <span class="math-inline">\(\Delta(90)+1.05B=60-60=0\)</span>. Meanwhile <span class="math-inline">\(q=(105-90)/30=0.5\)</span>, so risk-neutral valuation gives <span class="math-inline">\((0.5\cdot20)/1.05=9.523810\)</span>.</p>
 <p>A common mistake is to treat the hedge ratio as the probability of the up state. The hedge is <span class="math-inline">\(0.666667\)</span> shares; risk-neutral probability is <span class="math-inline">\(0.5\)</span>; physical probability may be any value consistent with security pricing and preferences. These are distinct objects. Another mistake is to discount the <em>stock value</em> twice when constructing the hedge; the borrowing position already accounts for interest.</p>
 <h2 id="3-a-second-case-static-inequalities-without-replication">3. A second case: static inequalities without replication</h2>
-<p>For a European call on a non-dividend stock with strike $K$ and nonnegative rates, its payoff is nonnegative and never exceeds <span class="math-inline">\(S_T\)</span>. Hence, with appropriate trading assumptions, <span class="math-inline">\(0\leq C_0\leq S_0\)</span>. The call payoff exceeds <span class="math-inline">\(S_T-K\)</span>, so comparing to a strategy of one share minus a zero-coupon bond paying $K$ gives</p>
+<p>For a European call on a non-dividend stock with strike <span class="math-inline">\(K\)</span> and nonnegative rates, its payoff is nonnegative and never exceeds <span class="math-inline">\(S_T\)</span>. Hence, with appropriate trading assumptions, <span class="math-inline">\(0\leq C_0\leq S_0\)</span>. The call payoff exceeds <span class="math-inline">\(S_T-K\)</span>, so comparing to a strategy of one share minus a zero-coupon bond paying <span class="math-inline">\(K\)</span> gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max\{0,S_0-K/R\}\leq C_0\leq S_0.
 \]</div>

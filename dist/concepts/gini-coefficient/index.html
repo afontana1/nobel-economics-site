@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -108,7 +107,7 @@
 <h2 id="welfare-and-distributional-decision-making">Welfare and distributional decision-making</h2>
 <p>A planner may want to minimize inequality subject to resource constraints, prioritize poverty reduction, or value rights and agency; these goals are distinct. The <a href="/concepts/social-welfare-function/">social welfare function</a> can implement explicit distributional weights, while <a href="/concepts/capability-approach/">capability approach</a> considers substantive freedom. A tax reducing Gini might raise transaction costs or create new disincentives. Neither the coefficient nor the Lorenz curve estimates those behavioral responses. To evaluate a policy, calculate counterfactual incomes including taxes, transfers and labor supply, then separately measure resulting poverty and opportunity changes.</p>
 <h2 id="finite-sample-normalization-and-extreme-cases">Finite-sample normalization and extreme cases</h2>
-<p>For $n$ equally weighted nonnegative observations, the largest attainable sample Gini under the unadjusted pairwise formula is <span class="math-inline">\((n-1)/n\)</span>, reached when one person receives all positive income. For <span class="math-inline">\(n=4\)</span>, that maximum is <span class="math-inline">\(0.75\)</span>, not $1$. Some statistical reports apply a finite-sample correction <span class="math-inline">\(n/(n-1)\)</span> to rescale the coefficient toward one; analysts must not compare corrected and uncorrected estimates as though they use the same convention. The bound also breaks down for certain definitions involving negative net wealth.</p>
+<p>For <span class="math-inline">\(n\)</span> equally weighted nonnegative observations, the largest attainable sample Gini under the unadjusted pairwise formula is <span class="math-inline">\((n-1)/n\)</span>, reached when one person receives all positive income. For <span class="math-inline">\(n=4\)</span>, that maximum is <span class="math-inline">\(0.75\)</span>, not <span class="math-inline">\(1\)</span>. Some statistical reports apply a finite-sample correction <span class="math-inline">\(n/(n-1)\)</span> to rescale the coefficient toward one; analysts must not compare corrected and uncorrected estimates as though they use the same convention. The bound also breaks down for certain definitions involving negative net wealth.</p>
 <p>A repeated-panel study of inequality asks a different question from a single-period Gini comparison. Two societies can have identical one-year income distributions while one has persistent disadvantage and the other frequent mobility between income ranks. This is why Gini should be combined with poverty, asset and mobility measures rather than interpreted as an exhaustive account of welfare. Inferences about policy-induced reductions must distinguish mechanical redistribution from behavioral changes in taxable income, household formation and asset valuation. Where survey coverage at the top changes, even an apparently smooth time series may contain a substantial measurement break.</p>
 <h2 id="exercises-with-solutions">Exercises with solutions</h2>
 <p><strong>1. Scale invariance.</strong> Double all four incomes in the first example. <strong>Solution:</strong> G remains <span class="math-inline">\(0.25\)</span>, because every absolute gap and mean doubles.</p>

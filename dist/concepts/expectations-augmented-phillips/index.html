@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -89,11 +88,11 @@
 \]</div>
 <p>Here <span class="math-inline">\(\pi_t\)</span> and <span class="math-inline">\(\pi_t^e\)</span> are actual and contract-relevant expected inflation (percentage points over the same horizon); <span class="math-inline">\(u_t\)</span> and <span class="math-inline">\(u_t^n\)</span> are unemployment and a model-dependent benchmark (percentage points); <span class="math-inline">\(s_t\)</span> is a cost-push disturbance. The equation is not a policy rule or a stable causal estimate. Its empirical interpretation requires controlling for expected inflation, shifts in <span class="math-inline">\(u_t^n\)</span>, labor-market composition, and supply shocks.</p>
 <h2 id="2-deriving-a-pricewage-representation">2. Deriving a price–wage representation</h2>
-<p>To understand the signs, let nominal wage growth satisfy <span class="math-inline">\(\Delta w_t=\pi_t^e+g-\alpha(u_t-u_t^n)\)</span>, where $g$ is productivity growth embedded in bargaining. Suppose firms set price inflation approximately equal to nominal unit labor-cost growth plus a markup shock: <span class="math-inline">\(\pi_t=\Delta w_t-g+s_t\)</span>. Substituting gives</p>
+<p>To understand the signs, let nominal wage growth satisfy <span class="math-inline">\(\Delta w_t=\pi_t^e+g-\alpha(u_t-u_t^n)\)</span>, where <span class="math-inline">\(g\)</span> is productivity growth embedded in bargaining. Suppose firms set price inflation approximately equal to nominal unit labor-cost growth plus a markup shock: <span class="math-inline">\(\pi_t=\Delta w_t-g+s_t\)</span>. Substituting gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \pi_t=\pi_t^e-\alpha(u_t-u_t^n)+s_t.
 \]</div>
-<p>The cancellation of $g$ reflects the simplified assumption that productivity growth is accurately anticipated and passed through. In reality, wage-setting institutions, markups, labor shares and productivity shocks vary, and prices are not universally proportional to current unit costs. This derivation is a pedagogical accounting bridge, not a literal reproduction of Phelps’s original paper or a structural estimate.</p>
+<p>The cancellation of <span class="math-inline">\(g\)</span> reflects the simplified assumption that productivity growth is accurately anticipated and passed through. In reality, wage-setting institutions, markups, labor shares and productivity shocks vary, and prices are not universally proportional to current unit costs. This derivation is a pedagogical accounting bridge, not a literal reproduction of Phelps’s original paper or a structural estimate.</p>
 <p>At <span class="math-inline">\(u_t=u_t^n\)</span> and <span class="math-inline">\(s_t=0\)</span>, inflation equals expected inflation. If unemployment is 1.5 points below the benchmark and <span class="math-inline">\(\alpha=.4\)</span>, inflation exceeds expectations by <span class="math-inline">\(0.6\)</span> points. With <span class="math-inline">\(\pi^e=2.0\)</span>, observed inflation is <span class="math-inline">\(2.6\)</span>. If a simultaneous adverse supply shock adds <span class="math-inline">\(s=1.2\)</span>, inflation instead becomes <span class="math-inline">\(3.8\)</span> without a change in the labor-market gap. This distinction is crucial: high inflation need not reveal excess demand.</p>
 <h2 id="3-the-long-run-restriction-and-expectations-adjustment">3. The long-run restriction and expectations adjustment</h2>
 <p>If the policy regime generates accurate long-run expectations so that <span class="math-inline">\(\pi=\pi^e\)</span> on average and <span class="math-inline">\(s=0\)</span> on average, the teaching curve implies <span class="math-inline">\(u=u^n\)</span>. Thus a permanently higher <em>anticipated</em> inflation rate does not lower long-run unemployment in this model. Nothing here says the natural rate is unchanging, known to policymakers, independent of monetary institutions, or socially optimal. It is a benchmark produced by the assumed model and potentially influenced by search frictions, wage bargaining, institutions and demographics.</p>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>The liquidity coverage ratio (LCR) is designed to promote a bank’s short-term resilience to a standardized funding-stress scenario. At a conceptual level it compares eligible high-quality liquid assets with projected net cash outflows over a 30-day horizon. The Basel Committee’s framework specifies eligible asset classes, valuation haircuts, cash flow assumptions, inflow caps and reporting rules. This article builds intuition for the metric; <strong>actual compliance demands applying the current jurisdiction-specific rule</strong>, not a simplified household-style cash budget.</p>
 <p>Liquidity risk differs from credit risk and solvency. A solvent intermediary with valuable long-term loans may fail to meet today’s withdrawals; conversely a bank could have ample cash but be unable to repay its full long-run liabilities. A liquidity buffer can mitigate a run, but hoarding buffers may reduce credit or shift funding risk elsewhere. The useful question is whether liquid resources remain available <strong>when they are needed</strong> under a plausible stress, rather than whether a balance sheet reports a large cash account on a normal date.</p>
 <h2 id="2-a-tractable-30-day-stress-flow-calculation">2. A tractable 30-day stress-flow calculation</h2>
-<p>Let $H$ denote eligible high-quality liquid assets after the rule’s relevant haircuts, $O$ expected modeled cash outflows and $I$ expected cash inflows over 30 days. In a simplified case applying the common cap that recognized inflows are at most 75% of outflows, the net cash outflow denominator is</p>
+<p>Let <span class="math-inline">\(H\)</span> denote eligible high-quality liquid assets after the rule’s relevant haircuts, <span class="math-inline">\(O\)</span> expected modeled cash outflows and <span class="math-inline">\(I\)</span> expected cash inflows over 30 days. In a simplified case applying the common cap that recognized inflows are at most 75% of outflows, the net cash outflow denominator is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 N=O-\min\{I,0.75O\},\qquad LCR=\frac{H}{N}.
 \]</div>

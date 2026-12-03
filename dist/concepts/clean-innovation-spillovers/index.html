@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -86,11 +85,11 @@
 <p>This distinction explains why pricing emissions and supporting clean research can be complementary rather than substitute policies. A carbon price changes private incentives to produce and consume emissions-intensive output. A research subsidy, publicly funded research program, prize, or procurement contract may help bridge the gap between private and social returns to invention. The relative merits depend on institutional design, research additionality, substitution between technologies, and fiscal costs.</p>
 <p>The <a href="/years/2018/">2018 Nobel chapter</a> relates growth and climate-economy modeling. Acemoglu, Aghion, Bursztyn and Hemous (2012) develop a later directed-technical-change model with clean and dirty sectors; this is not a theorem jointly awarded in 2018. Related pages include <a href="/concepts/directed-technical-change/">directed technical change</a>, <a href="/concepts/research-appropriability/">research appropriability</a>, and <a href="/concepts/carbon-pricing/">carbon pricing</a>.</p>
 <h2 id="a-two-activity-social-cost-calculation">A two-activity social-cost calculation</h2>
-<p>Let a firm generate output benefit <span class="math-inline">\(B(q)\)</span> from production $q$, incur real production costs <span class="math-inline">\(C(q)\)</span>, and cause emissions <span class="math-inline">\(e(q,z)\)</span> that decline with investment in clean technology $z$. Let <span class="math-inline">\(D(e)\)</span> represent social climate damages, and <span class="math-inline">\(R(z)\)</span> real innovation effort costs. Let an external discovery benefit <span class="math-inline">\(S(z)\)</span> accrue to future innovators and adopters. Then a stylized social objective is</p>
+<p>Let a firm generate output benefit <span class="math-inline">\(B(q)\)</span> from production <span class="math-inline">\(q\)</span>, incur real production costs <span class="math-inline">\(C(q)\)</span>, and cause emissions <span class="math-inline">\(e(q,z)\)</span> that decline with investment in clean technology <span class="math-inline">\(z\)</span>. Let <span class="math-inline">\(D(e)\)</span> represent social climate damages, and <span class="math-inline">\(R(z)\)</span> real innovation effort costs. Let an external discovery benefit <span class="math-inline">\(S(z)\)</span> accrue to future innovators and adopters. Then a stylized social objective is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  W(q,z)=B(q)-C(q)-D(e(q,z))-R(z)+S(z).
 \]</div>
-<p>The firm without policy takes $D$ and $S$ as external. Its marginal production and innovation decisions can depart from the social benchmark in <em>different ways</em>. For interior choices, the social production condition includes damage from marginal emissions, while the innovation condition includes both avoided damage and the additional discovery spillover:</p>
+<p>The firm without policy takes <span class="math-inline">\(D\)</span> and <span class="math-inline">\(S\)</span> as external. Its marginal production and innovation decisions can depart from the social benchmark in <em>different ways</em>. For interior choices, the social production condition includes damage from marginal emissions, while the innovation condition includes both avoided damage and the additional discovery spillover:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  B&#x27;(q)-C&#x27;(q)=D&#x27;(e)e_q,\qquad
  R&#x27;(z)=-D&#x27;(e)e_z+S&#x27;(z).

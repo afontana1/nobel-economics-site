@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -97,7 +96,7 @@ M_{t+1}=\rho M_t+E_t,\qquad 0\leq\rho\leq1.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mathbf M_{t+1}=A\mathbf M_t+\mathbf b E_t,
 \]</div>
-<p>where $A$ captures exchanges and <span class="math-inline">\(\mathbf b\)</span> the fraction of emissions entering each box. The eigenvalues of $A$ determine short- and long-lived modes. The full impulse response after $h$ periods is <span class="math-inline">\(A^{h-1}\mathbf b\)</span>, subject to the timing convention. Conservation of carbon across reservoirs demands careful accounting of transfers: a transfer from atmosphere to ocean is not a disappearance from the Earth system, though some stores can become effectively sequestered for policy horizons.</p>
+<p>where <span class="math-inline">\(A\)</span> captures exchanges and <span class="math-inline">\(\mathbf b\)</span> the fraction of emissions entering each box. The eigenvalues of <span class="math-inline">\(A\)</span> determine short- and long-lived modes. The full impulse response after <span class="math-inline">\(h\)</span> periods is <span class="math-inline">\(A^{h-1}\mathbf b\)</span>, subject to the timing convention. Conservation of carbon across reservoirs demands careful accounting of transfers: a transfer from atmosphere to ocean is not a disappearance from the Earth system, though some stores can become effectively sequestered for policy horizons.</p>
 <p>A time-varying linear model may still be inaccurate under ocean saturation, ecosystem change and altered natural sinks. Fossil carbon and land-use carbon can have distinct reporting uncertainty. Earth-system models include nonlinear feedbacks; one linear impulse-response matrix is not a calibrated prediction over all warming levels.</p>
 <h2 id="4-carbon-budgets-and-net-zero-interpretation">4. Carbon budgets and net-zero interpretation</h2>
 <p>In stylized cumulative-emissions analyses, temperature may be approximated as proportional to cumulative CO2 emissions across specified ranges, while non-CO2 forcing, aerosol changes, carbon-cycle response, and post-zero-emissions temperature dynamics complicate the relation. Net-zero <strong>CO2 emissions</strong> means that anthropogenic CO2 additions are balanced by anthropogenic removals under an explicitly defined accounting boundary; it does not instantaneously return temperatures or atmospheric concentrations to a preindustrial level. Different gases require different stabilization paths and CO2-equivalence conventions.</p>

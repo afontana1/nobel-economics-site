@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -93,7 +92,7 @@ e^{FB}\in\arg\max_e\{V(e)-c(e)\}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 e^{H}\in\arg\max_e\{\alpha V(e)-c(e)\}.
 \]</div>
-<p>With differentiability, concavity of $V$, convex cost and interior solutions, the first-order conditions are <span class="math-inline">\(V&#x27;(e^{FB})=c&#x27;(e^{FB})\)</span> and <span class="math-inline">\(\alpha V&#x27;(e^H)=c&#x27;(e^H)\)</span>. If <span class="math-inline">\(0&lt;\alpha&lt;1\)</span> and marginal value is positive, <span class="math-inline">\(e^H&lt;e^{FB}\)</span>. The investor does not internalize the entire incremental joint surplus because renegotiation divides the payoff from the already sunk investment.</p>
+<p>With differentiability, concavity of <span class="math-inline">\(V\)</span>, convex cost and interior solutions, the first-order conditions are <span class="math-inline">\(V&#x27;(e^{FB})=c&#x27;(e^{FB})\)</span> and <span class="math-inline">\(\alpha V&#x27;(e^H)=c&#x27;(e^H)\)</span>. If <span class="math-inline">\(0&lt;\alpha&lt;1\)</span> and marginal value is positive, <span class="math-inline">\(e^H&lt;e^{FB}\)</span>. The investor does not internalize the entire incremental joint surplus because renegotiation divides the payoff from the already sunk investment.</p>
 <p>The share <span class="math-inline">\(\alpha\)</span> is a reduced-form bargaining parameter; a fully specified bargaining game would derive it from outside options, bargaining protocol, threat points and legal rules. Real parties may also bargain over quantity, service quality, timing and postinvestment verification costs.</p>
 <h2 id="3-worked-example-a-a-specialized-production-line">3. Worked example A: a specialized production line</h2>
 <p>Assume an investment yields gross value <span class="math-inline">\(V(e)=12e\)</span> for a particular buyer and costs <span class="math-inline">\(c(e)=e^2/2\)</span>. With full ex-ante commitment, maximize <span class="math-inline">\(12e-e^2/2\)</span>, giving <span class="math-inline">\(e^{FB}=12\)</span> and surplus <span class="math-inline">\(144-72=72\)</span>. If the supplier expects to receive half the revenue after the investment becomes sunk, its private objective is <span class="math-inline">\(6e-e^2/2\)</span>, so <span class="math-inline">\(e^H=6\)</span>. Joint surplus then is <span class="math-inline">\(12(6)-6^2/2=72-18=54\)</span>. The <strong>hold-up loss</strong> is 18.</p>

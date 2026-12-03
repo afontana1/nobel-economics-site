@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -94,7 +93,7 @@ x_t=E_tx_{t+1}-\frac{1}{\sigma}\big(i_t-E_t\pi_{t+1}-r_t^n\big).
 1=\beta(1+i_t)E_t\left[\frac{u&#x27;(c_{t+1})}{u&#x27;(c_t)}\frac{P_t}{P_{t+1}}\right].
 \]</div>
 <p>Log-linearizing under standard approximations gives <span class="math-inline">\(\widehat c_t=E_t\widehat c_{t+1}-\sigma^{-1}(\widehat i_t-E_t\pi_{t+1}-\widehat r_t^{\mathrm{pref}})\)</span>. To turn a consumption equation into an <em>output-gap</em> equation, one additionally needs assumptions about market clearing, consumption’s share of demand, government purchases, investment, equilibrium labor supply, and shocks. Subtracting the flexible-price counterpart yields the gap form above. Not every representative-consumer economy has exactly that reduced form; investment and fiscal shocks often introduce additional terms.</p>
-<p>Iterating $H$ periods forward gives:</p>
+<p>Iterating <span class="math-inline">\(H\)</span> periods forward gives:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 x_t=E_tx_{t+H}-\frac1\sigma\sum_{j=0}^{H-1}E_t\big(i_{t+j}-\pi_{t+j+1}-r^n_{t+j}\big).
 \]</div>
@@ -115,7 +114,7 @@ x_t=E_tx_{t+H}-\frac1\sigma\sum_{j=0}^{H-1}E_t\big(i_{t+j}-\pi_{t+j+1}-r^n_{t+j}
 x=-\frac{\phi_\pi u}{\sigma+\phi_x+\phi_\pi\kappa},\qquad
 \pi=\frac{(\sigma+\phi_x)u}{\sigma+\phi_x+\phi_\pi\kappa}.
 \]</div>
-<p>This illustrates a complete small equilibrium conditional on the terminal simplification. With <span class="math-inline">\(u=.02\)</span>, <span class="math-inline">\(\sigma=1\)</span>, <span class="math-inline">\(\phi_\pi=1.5\)</span>, <span class="math-inline">\(\phi_x=.5\)</span> and <span class="math-inline">\(\kappa=.5\)</span>, output is <span class="math-inline">\(-1.333\%\)</span> and inflation is <span class="math-inline">\(+1.333\%\)</span> in the log-gap normalization. Changing <span class="math-inline">\(\phi_\pi\)</span> affects both the policy instrument and private-sector quantities. The real experiment is not changing $i$ holding <span class="math-inline">\(\pi\)</span> forever fixed; the expected nominal/real decomposition changes endogenously.</p>
+<p>This illustrates a complete small equilibrium conditional on the terminal simplification. With <span class="math-inline">\(u=.02\)</span>, <span class="math-inline">\(\sigma=1\)</span>, <span class="math-inline">\(\phi_\pi=1.5\)</span>, <span class="math-inline">\(\phi_x=.5\)</span> and <span class="math-inline">\(\kappa=.5\)</span>, output is <span class="math-inline">\(-1.333\%\)</span> and inflation is <span class="math-inline">\(+1.333\%\)</span> in the log-gap normalization. Changing <span class="math-inline">\(\phi_\pi\)</span> affects both the policy instrument and private-sector quantities. The real experiment is not changing <span class="math-inline">\(i\)</span> holding <span class="math-inline">\(\pi\)</span> forever fixed; the expected nominal/real decomposition changes endogenously.</p>
 <p>This closed-form solution is <em>not</em> a proof of determinacy in an infinite-horizon rational-expectations economy. The terminal exercise eliminates the forward-looking roots by assumption. A complete multi-period model solves the expectation system and imposes suitable boundary and monetary/fiscal conditions.</p>
 <h2 id="7-demand-shocks-fiscal-disturbances-and-imperfect-pass-through">7. Demand shocks, fiscal disturbances and imperfect pass-through</h2>
 <p>In a more realistic specification, household preferences can introduce an autonomous demand disturbance, government purchases change private consumption’s share of total output, and credit spreads create a wedge between policy rates and rates paid by borrowers. If a policy announcement lowers the short rate while bank lending spreads rise, the effective intertemporal price for constrained households may not fall at all. A model with investment also requires a capital Euler equation and adjustment costs; GDP and consumption gaps need not move identically.</p>

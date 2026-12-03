@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,9 +86,9 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 y_t=\begin{cases}a_1+b_1x_t+u_t,&amp;t\le \tau,\\a_2+b_2x_t+u_t,&amp;t&gt;\tau,\end{cases}
 \]</div>
-<p>where break date <span class="math-inline">\(\tau\)</span> may be prespecified from institutional evidence or unknown and selected by a search. The null of parameter constancy is <span class="math-inline">\(H_0:(a_1,b_1)=(a_2,b_2)\)</span>. If the break date is chosen <strong>because it maximizes a sample test statistic</strong>, treating it afterward as a prespecified date understates the search uncertainty. Ordinary $F$ critical values do not apply to an unknown-break supremum test without adjustments.</p>
+<p>where break date <span class="math-inline">\(\tau\)</span> may be prespecified from institutional evidence or unknown and selected by a search. The null of parameter constancy is <span class="math-inline">\(H_0:(a_1,b_1)=(a_2,b_2)\)</span>. If the break date is chosen <strong>because it maximizes a sample test statistic</strong>, treating it afterward as a prespecified date understates the search uncertainty. Ordinary <span class="math-inline">\(F\)</span> critical values do not apply to an unknown-break supremum test without adjustments.</p>
 <h2 id="2-known-date-least-squares-test">2. Known-date least-squares test</h2>
-<p>For a known break date, estimate a pooled regression with $k$ coefficients and two subsample regressions of the same form. Denote pooled residual sum of squares <span class="math-inline">\(SSR_P\)</span> and segment residual sums <span class="math-inline">\(SSR_1,SSR_2\)</span>. Under familiar homoskedastic independent-error assumptions,</p>
+<p>For a known break date, estimate a pooled regression with <span class="math-inline">\(k\)</span> coefficients and two subsample regressions of the same form. Denote pooled residual sum of squares <span class="math-inline">\(SSR_P\)</span> and segment residual sums <span class="math-inline">\(SSR_1,SSR_2\)</span>. Under familiar homoskedastic independent-error assumptions,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 F=\frac{[SSR_P-(SSR_1+SSR_2)]/k}{(SSR_1+SSR_2)/(T-2k)}.
 \]</div>
@@ -106,7 +105,7 @@ F=\frac{(140-100)/2}{100/(100-4)}=\frac{20}{100/96}=19.2.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 SSR(\tau_1,\ldots,\tau_m)=\sum_{j=0}^m\sum_{t=\tau_j+1}^{\tau_{j+1}}(y_t-x_t&#x27;\widehat\beta_j)^2
 \]</div>
-<p>subject to minimum segment lengths. Selecting $m$ and testing additional breaks involves critical values or penalties that account for unknown dates. Bai–Perron methods address multiple changes and can accommodate partial structural change and certain temporal dependence; <strong>the textbook RSS minimization alone is not their complete inference procedure</strong>. Alternatives include state-space time-varying-parameter models, smooth transitions, Markov switching, and Bayesian change-point methods, each with different assumptions and tradeoffs.</p>
+<p>subject to minimum segment lengths. Selecting <span class="math-inline">\(m\)</span> and testing additional breaks involves critical values or penalties that account for unknown dates. Bai–Perron methods address multiple changes and can accommodate partial structural change and certain temporal dependence; <strong>the textbook RSS minimization alone is not their complete inference procedure</strong>. Alternatives include state-space time-varying-parameter models, smooth transitions, Markov switching, and Bayesian change-point methods, each with different assumptions and tradeoffs.</p>
 <p>A time-varying intercept caused by a redefinition of a price index should not be interpreted as a change in monetary-policy transmission. Structural breaks in variance can alter confidence bands without altering conditional means. Near-unit-root processes can mimic persistent mean shifts; breaks can also make a stationary series look unit-root-like. Neither unit-root tests nor a break detector is decisive without sufficient power and economic context.</p>
 <h2 id="5-forecasting-and-policy-use">5. Forecasting and policy use</h2>
 <p>Forecasters should examine rolling and recursive residuals, live-data forecast errors, parameter stability and change in volatility. A model fit over a long stable period may fail abruptly at the onset of a new monetary framework. A short recent sample may better reflect the current regime but carry high estimation variance. Model averaging and robust scenario analysis can provide more defensible forecasts than selecting whichever break date yields the most attractive narrative.</p>
@@ -117,7 +116,7 @@ SSR(\tau_1,\ldots,\tau_m)=\sum_{j=0}^m\sum_{t=\tau_j+1}^{\tau_{j+1}}(y_t-x_t&#x2
 <p>One should preserve source revisions when repeating a historical break analysis. A real-time series released in 2000 and its currently revised counterpart can locate different change points. Unless the project explicitly documents the data vintage, an apparent failure to reproduce a break date may be a definition mismatch rather than a substantive contradiction.</p>
 <h2 id="6-exercises-with-solutions">6. Exercises with solutions</h2>
 <p><strong>A.</strong> With <span class="math-inline">\(T=80\)</span>, <span class="math-inline">\(k=2\)</span>, <span class="math-inline">\(SSR_P=120\)</span>, and <span class="math-inline">\(SSR_1+SSR_2=100\)</span>, compute the known-date statistic. <strong>Solution:</strong> <span class="math-inline">\(F=(20/2)/(100/(80-4))=7.6\)</span> under textbook assumptions.</p>
-<p><strong>B.</strong> A researcher chooses the date with the largest Chow statistic among 30 dates and reports the conventional $F$ p-value. What’s wrong? <strong>Solution:</strong> the date was searched, so selection changes the null distribution; use an unknown-break procedure with appropriate critical values.</p>
+<p><strong>B.</strong> A researcher chooses the date with the largest Chow statistic among 30 dates and reports the conventional <span class="math-inline">\(F\)</span> p-value. What’s wrong? <strong>Solution:</strong> the date was searched, so selection changes the null distribution; use an unknown-break procedure with appropriate critical values.</p>
 <p><strong>C.</strong> A model’s error variance triples, but conditional slopes are unchanged. Must a test of slope constancy reject? <strong>Solution:</strong> not necessarily; a variance break is a different alternative, though inappropriate standard errors can distort conventional tests.</p>
 <h2 id="7-references-and-cross-links">7. References and cross-links</h2>
 <p><a href="https://www.columbia.edu/~jb3064/papers/1998_Estimating_and_testing_linear_models_with_multiple_structural_changes.pdf" target="_blank" rel="noopener noreferrer">Bai and Perron (1998), <em>Estimating and Testing Linear Models with Multiple Structural Changes</em></a> supplies the primary multiple-break research record. The <a href="https://dspace.mit.edu/entities/publication/0f4315df-2f8a-47d0-80dd-c5947d1cdba0" target="_blank" rel="noopener noreferrer">MIT working-paper repository</a> supplies the earlier 1995 version; do not confuse its date with the 1998 journal publication. See <a href="/years/2003/">2003 Nobel chapter</a>, <a href="/concepts/policy-regime/">policy regimes</a>, <a href="/concepts/structural-vars/">VARs</a>, <a href="/concepts/lucas-critique/">Lucas critique</a>, <a href="/concepts/policy-invariance/">policy invariance</a>, and <a href="/concepts/granger-causality/">Granger causality</a>.</p>

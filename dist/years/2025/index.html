@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -119,7 +118,7 @@ Y_t = A_t K_t^{\alpha}L_t^{1-\alpha},\qquad 0&lt;\alpha&lt;1,
 </ol>
 <p>These forces can push innovation in <em>different directions</em>. The theorem is <strong>not</strong> “more R&amp;D is always better” nor “unregulated markets always innovate too little.” The 1992 paper shows that laissez-faire growth can be above or below the socially optimal level, depending on parameters and effects.</p>
 <h2 id="5-formalism-a-transparent-teaching-model-of-growth-through-quality-steps">5. Formalism: a transparent teaching model of growth through quality steps</h2>
-<p>The original Aghion–Howitt model is richer than the small model below. To understand its logic, suppose successful quality-improving innovations multiply a sector’s productivity index by a factor <span class="math-inline">\(\gamma&gt;1\)</span>. Let <span class="math-inline">\(N_t\)</span> be the number of successful improvements by time $t$, and let <span class="math-inline">\(N_t\)</span> be a Poisson process arriving at rate <span class="math-inline">\(\lambda\)</span>. Then productivity is</p>
+<p>The original Aghion–Howitt model is richer than the small model below. To understand its logic, suppose successful quality-improving innovations multiply a sector’s productivity index by a factor <span class="math-inline">\(\gamma&gt;1\)</span>. Let <span class="math-inline">\(N_t\)</span> be the number of successful improvements by time <span class="math-inline">\(t\)</span>, and let <span class="math-inline">\(N_t\)</span> be a Poisson process arriving at rate <span class="math-inline">\(\lambda\)</span>. Then productivity is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 A_t = A_0\gamma^{N_t}.
 \]</div>
@@ -150,7 +149,7 @@ g=0.08\log(1.20)\approx0.014586,
 <p>which exceeds the research cost. But if a likely subsequent innovation halves the expected time the firm can enjoy the rent, the expected value changes. When incumbents anticipate rapid replacement, they may invest less today. Meanwhile, they may invest more to avoid falling behind. Which effect dominates requires a carefully specified model and evidence.</p>
 <h3 id="endogenous-rd-a-deliberately-simplified-equilibrium">Endogenous R&amp;D: a deliberately simplified equilibrium</h3>
 <p>The Poisson calculation above assumes an innovation arrival rate. To see <strong>where that rate could come from</strong>, extend the teaching example into a stripped-down free-entry R&amp;D economy. This is <strong>not a transcription or complete derivation of Aghion–Howitt’s 1992 model</strong>; it keeps just innovation rents, research effort, and the risk of displacement.</p>
-<p>Let $x$ be research effort across competing innovators, <span class="math-inline">\(\kappa x\)</span> the hazard of an innovation, <span class="math-inline">\(\pi\)</span> the leader’s annual operating profit while its technology remains best, $r$ the discount rate, and $c$ the annual resource cost per unit of research. Assume that an incumbent’s leadership ends at the next improvement, also arriving at hazard <span class="math-inline">\(\kappa x\)</span>. In a stationary environment, the value of becoming leader is</p>
+<p>Let <span class="math-inline">\(x\)</span> be research effort across competing innovators, <span class="math-inline">\(\kappa x\)</span> the hazard of an innovation, <span class="math-inline">\(\pi\)</span> the leader’s annual operating profit while its technology remains best, <span class="math-inline">\(r\)</span> the discount rate, and <span class="math-inline">\(c\)</span> the annual resource cost per unit of research. Assume that an incumbent’s leadership ends at the next improvement, also arriving at hazard <span class="math-inline">\(\kappa x\)</span>. In a stationary environment, the value of becoming leader is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V=\int_0^\infty e^{-(r+\kappa x)t}\pi\,dt=\frac{\pi}{r+\kappa x}.
 \]</div>
@@ -180,12 +179,12 @@ g^*=0.05\log(1.10)\approx0.004766.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 rV_t=\pi_t+\dot V_t-\lambda_{t+1}V_t,
 \]</div>
-<p>where <span class="math-inline">\(V_t\)</span> is the value of technological leadership, $r$ a discount rate, <span class="math-inline">\(\pi_t\)</span> its profit flow, and <span class="math-inline">\(\lambda_{t+1}\)</span> the <strong>anticipated</strong> hazard of displacement. The derivative term allows changing expected valuations. In a stationary environment (<span class="math-inline">\(\dot V_t=0\)</span>, constants <span class="math-inline">\(\pi,\lambda\)</span>), it reduces to</p>
+<p>where <span class="math-inline">\(V_t\)</span> is the value of technological leadership, <span class="math-inline">\(r\)</span> a discount rate, <span class="math-inline">\(\pi_t\)</span> its profit flow, and <span class="math-inline">\(\lambda_{t+1}\)</span> the <strong>anticipated</strong> hazard of displacement. The derivative term allows changing expected valuations. In a stationary environment (<span class="math-inline">\(\dot V_t=0\)</span>, constants <span class="math-inline">\(\pi,\lambda\)</span>), it reduces to</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V=\frac{\pi}{r+\lambda},\qquad
 \frac{\partial V}{\partial\lambda}=-\frac{\pi}{(r+\lambda)^2}&lt;0.
 \]</div>
-<p>If the expected hazard rises from 5% to 10% annually, with <span class="math-inline">\(r=5\%\)</span> and a constant flow <span class="math-inline">\(\pi=\\)</span>1$ million/year, then the value of leadership falls from $$10$ million to about $$6.67$ million. The <em>illustration</em> holds profit and discount assumptions fixed; it is not an estimated patent value.</p>
+<p>If the expected hazard rises from 5% to 10% annually, with <span class="math-inline">\(r=5\%\)</span> and a constant flow <span class="math-inline">\(\pi=\$1\)</span> million/year, then the value of leadership falls from <span class="math-inline">\(\$10\)</span> million to about <span class="math-inline">\(\$6.67\)</span> million. The <em>illustration</em> holds profit and discount assumptions fixed; it is not an estimated patent value.</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V_{5\%}=\frac{1{,}000{,}000}{0.05+0.05}=10{,}000{,}000,
 \]</div>
@@ -238,7 +237,7 @@ V_{10\%}=\frac{1{,}000{,}000}{0.05+0.10}\approx6{,}666{,}667.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 I(c)=a+bc-dc^2,\quad b&gt;0,\ d&gt;0,
 \]</div>
-<p>where $I$ represents a measure of innovation and $c$ a competition measure. Its turning point is</p>
+<p>where <span class="math-inline">\(I\)</span> represents a measure of innovation and <span class="math-inline">\(c\)</span> a competition measure. Its turning point is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 c^*=\frac{b}{2d}.
 \]</div>
@@ -263,7 +262,7 @@ c^*=\frac{b}{2d}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 Y_t=K_t^{\alpha}(A_tL_t)^{1-\alpha},\qquad 0&lt;\alpha&lt;1.
 \]</div>
-<p>Here $Y$ is output; $K$ is physical capital; $L$ is labor; $A$ measures labor-augmenting technology; and <span class="math-inline">\(\alpha\)</span> is capital’s production elasticity. In log differences or continuous time, growth accounting gives</p>
+<p>Here <span class="math-inline">\(Y\)</span> is output; <span class="math-inline">\(K\)</span> is physical capital; <span class="math-inline">\(L\)</span> is labor; <span class="math-inline">\(A\)</span> measures labor-augmenting technology; and <span class="math-inline">\(\alpha\)</span> is capital’s production elasticity. In log differences or continuous time, growth accounting gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 g_Y=\alpha g_K+(1-\alpha)g_A+(1-\alpha)g_L.
 \]</div>
@@ -272,7 +271,7 @@ g_Y=\alpha g_K+(1-\alpha)g_A+(1-\alpha)g_L.
 g_Y=0.33(0.05)+0.67(0.02)+0.67(0.01)=0.0366,
 \]</div>
 <p>or approximately <strong>3.66% per year</strong>. This is a constructed calculation, not a historical national-accounts estimate. It does not prove the <span class="math-inline">\(2\%\)</span> technological term was caused by research; the residual is affected by measurement error, utilization, omitted capital quality, and imperfect competition.</p>
-<p>To see the long-run puzzle, divide by effective labor and write <span class="math-inline">\(k=K/(AL)\)</span>, <span class="math-inline">\(y=Y/(AL)=k^{\alpha}\)</span>. With saving rate $s$, depreciation <span class="math-inline">\(\delta_K\)</span>, population growth $n$, and exogenous technological growth $g$, the familiar Solow transition equation is</p>
+<p>To see the long-run puzzle, divide by effective labor and write <span class="math-inline">\(k=K/(AL)\)</span>, <span class="math-inline">\(y=Y/(AL)=k^{\alpha}\)</span>. With saving rate <span class="math-inline">\(s\)</span>, depreciation <span class="math-inline">\(\delta_K\)</span>, population growth <span class="math-inline">\(n\)</span>, and exogenous technological growth <span class="math-inline">\(g\)</span>, the familiar Solow transition equation is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \dot{k}=s k^{\alpha}-(n+g+\delta_K)k.
 \]</div>
@@ -280,7 +279,7 @@ g_Y=0.33(0.05)+0.67(0.02)+0.67(0.01)=0.0366,
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 k^*=\left(\frac{s}{n+g+\delta_K}\right)^{\frac{1}{1-\alpha}}.
 \]</div>
-<p>Increasing $s$ lifts the long-run <strong>level</strong> of capital and output per effective worker; with diminishing returns, it does not permanently raise per-capita growth in this version unless it changes the evolution of $A$. This is a statement about a specific benchmark, not that investment or institutions are unimportant. The central question for innovation-driven models becomes: <strong>What determines the ongoing rate of improvement in technology?</strong> See the <a href="/years/2018/">2018 Romer chapter</a> for a complementary account of nonrival ideas and endogenous research.</p>
+<p>Increasing <span class="math-inline">\(s\)</span> lifts the long-run <strong>level</strong> of capital and output per effective worker; with diminishing returns, it does not permanently raise per-capita growth in this version unless it changes the evolution of <span class="math-inline">\(A\)</span>. This is a statement about a specific benchmark, not that investment or institutions are unimportant. The central question for innovation-driven models becomes: <strong>What determines the ongoing rate of improvement in technology?</strong> See the <a href="/years/2018/">2018 Romer chapter</a> for a complementary account of nonrival ideas and endogenous research.</p>
 <h3 id="93-mokyr-propositions-recipes-and-the-production-of-useful-knowledge">9.3 Mokyr: propositions, recipes, and the production of useful knowledge</h3>
 <p>Mokyr’s framework distinguishes <em>propositional knowledge</em>—understandings of natural regularities, mechanisms, and facts—from <em>prescriptive knowledge</em>—usable instructions and techniques for producing something. A craftsman can discover a recipe by trial and error without understanding its underlying chemistry. But progress may be hard to generalize if practitioners cannot tell when it will work, why it failed, or how to modify the process for new uses. Scientific knowledge can expand the search space for recipes; repeated technological success can generate observations that lead to better explanations. This creates a possible feedback loop.</p>
 <p>The mechanism is not “science must always precede invention.” Many commercially valuable technologies were developed by practical experiment, and formal scientific theory sometimes followed successful practice. The more precise argument is that <strong>a growing stock of explanatory knowledge and institutions capable of disseminating and contesting claims can make improvement more cumulative and self-sustaining</strong>. Mokyr’s <a href="https://www.jstor.org/stable/j.ctt7rz25" target="_blank" rel="noopener noreferrer"><em>The Gifts of Athena</em> (2002)</a> develops useful knowledge as a framework; his <a href="https://doi.org/10.1017/S0022050705000112" target="_blank" rel="noopener noreferrer">2005 <em>Journal of Economic History</em> article</a> links European intellectual developments to the sustained-growth transition. The 2025 Nobel <a href="https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/" target="_blank" rel="noopener noreferrer">official motivation</a> highlights the prerequisites for sustained progress, including openness to new ideas.</p>
@@ -291,7 +290,7 @@ k^*=\left(\frac{s}{n+g+\delta_K}\right)^{\frac{1}{1-\alpha}}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 q_t=q_0\lambda^{N_t},\qquad \lambda&gt;1,
 \]</div>
-<p>where a successful innovation raises the frontier proportionally by factor <span class="math-inline">\(\lambda\)</span>. Suppose discoveries arrive according to a Poisson counting process with constant arrival rate <span class="math-inline">\(\mu\)</span> per year. For an interval of length $t$, <span class="math-inline">\(N_t\sim\operatorname{Poisson}(\mu t)\)</span>, so</p>
+<p>where a successful innovation raises the frontier proportionally by factor <span class="math-inline">\(\lambda\)</span>. Suppose discoveries arrive according to a Poisson counting process with constant arrival rate <span class="math-inline">\(\mu\)</span> per year. For an interval of length <span class="math-inline">\(t\)</span>, <span class="math-inline">\(N_t\sim\operatorname{Poisson}(\mu t)\)</span>, so</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mathbb E[N_t]=\mu t,\qquad
 \operatorname{Var}(N_t)=\mu t.
@@ -309,18 +308,18 @@ q_t=q_0\lambda^{N_t},\qquad \lambda&gt;1,
 <p><strong>Worked example:</strong> let <span class="math-inline">\(\lambda=1.2\)</span> and <span class="math-inline">\(\mu=0.10\)</span>. The expected log-growth rate is <span class="math-inline">\(0.10\log1.2\approx0.01823\)</span>, or <strong>1.823% per year</strong>. The expected-level growth exponent is <span class="math-inline">\(0.10(0.2)=0.020\)</span>, or <strong>2% per year</strong>; over one year the expected level rises by <span class="math-inline">\(e^{0.02}-1\approx2.020\%\)</span>. There is no contradiction: geometric and arithmetic summaries differ when outcomes are uncertain. Stochastic growth also creates dispersion: the variance of <span class="math-inline">\(\log q_t\)</span> is <span class="math-inline">\(\mu t(\log\lambda)^2\)</span>.</p>
 <p>This model deliberately omits capital accumulation, multiple sectors, labor-market equilibrium, innovation-size heterogeneity, and general-equilibrium price effects. It is a clear building block, not a calibrated description of an actual economy.</p>
 <h3 id="95-why-a-firm-pays-for-innovation-that-another-firm-may-destroy">9.5 Why a firm pays for innovation that another firm may destroy</h3>
-<p>Suppose an incumbent innovator earns flow profits <span class="math-inline">\(\pi\)</span> as long as its technology remains the frontier. Future research by potential entrants generates displacement at Poisson hazard rate $h$. Investors discount future profits at rate <span class="math-inline">\(r&gt;0\)</span>. The innovator’s expected value is</p>
+<p>Suppose an incumbent innovator earns flow profits <span class="math-inline">\(\pi\)</span> as long as its technology remains the frontier. Future research by potential entrants generates displacement at Poisson hazard rate <span class="math-inline">\(h\)</span>. Investors discount future profits at rate <span class="math-inline">\(r&gt;0\)</span>. The innovator’s expected value is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V=\mathbb E\!\left[\int_0^{\tau}e^{-rt}\pi\,dt\right],
 \]</div>
-<p>where <span class="math-inline">\(\tau\)</span> is exponentially distributed with hazard $h$. Since <span class="math-inline">\(\Pr(\tau&gt;t)=e^{-ht}\)</span>, we can compute the value directly:</p>
+<p>where <span class="math-inline">\(\tau\)</span> is exponentially distributed with hazard <span class="math-inline">\(h\)</span>. Since <span class="math-inline">\(\Pr(\tau&gt;t)=e^{-ht}\)</span>, we can compute the value directly:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V=\int_0^{\infty}e^{-rt}\pi\Pr(\tau&gt;t)\,dt
 =\int_0^{\infty}\pi e^{-(r+h)t}\,dt
 =\frac{\pi}{r+h}.
 \]</div>
-<p><strong>Interpretation:</strong> the more intense the future innovation race, the sooner a successful innovation expects to lose its monopoly position. Even if current profits remain unchanged, a larger $h$ <strong>reduces the prize for innovating today</strong>. This is the anticipated obsolescence channel emphasized in Aghion and Howitt’s forward-looking approach.</p>
-<p>Now suppose one unit of R&amp;D labor produces innovation opportunities at rate <span class="math-inline">\(\eta\)</span> and costs $w$ per unit of time. Let $R$ denote total research labor, let <span class="math-inline">\(h=\eta R\)</span> in a symmetric stationary setting, and suppose competitive entry drives the expected private revenue from an additional research unit to its cost:</p>
+<p><strong>Interpretation:</strong> the more intense the future innovation race, the sooner a successful innovation expects to lose its monopoly position. Even if current profits remain unchanged, a larger <span class="math-inline">\(h\)</span> <strong>reduces the prize for innovating today</strong>. This is the anticipated obsolescence channel emphasized in Aghion and Howitt’s forward-looking approach.</p>
+<p>Now suppose one unit of R&amp;D labor produces innovation opportunities at rate <span class="math-inline">\(\eta\)</span> and costs <span class="math-inline">\(w\)</span> per unit of time. Let <span class="math-inline">\(R\)</span> denote total research labor, let <span class="math-inline">\(h=\eta R\)</span> in a symmetric stationary setting, and suppose competitive entry drives the expected private revenue from an additional research unit to its cost:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \eta V=w,\qquad V=\frac{\pi}{r+\eta R}.
 \]</div>
@@ -338,14 +337,14 @@ R=12-\frac{0.08}{0.02}=8,
 \qquad V=\frac{12}{0.08+0.16}=50.
 \]</div>
 <p>The free-entry condition verifies: <span class="math-inline">\(\eta V=0.02(50)=1=w\)</span>. If more entrants coordinate on research <span class="math-inline">\(R=10\)</span>, the hazard rises to <span class="math-inline">\(0.20\)</span>, lowering incumbent value to <span class="math-inline">\(12/(0.28)\approx42.86\)</span>; at that point an extra research worker earns only <span class="math-inline">\(0.02(42.86)\approx0.857&lt;1\)</span> and entry pressure reverses. This is the force holding the simplified equilibrium together.</p>
-<p><strong>Research subsidies:</strong> if the government covers fraction $s$ of the wage, the private condition becomes <span class="math-inline">\(\eta V=w(1-s)\)</span> and interior research is</p>
+<p><strong>Research subsidies:</strong> if the government covers fraction <span class="math-inline">\(s\)</span> of the wage, the private condition becomes <span class="math-inline">\(\eta V=w(1-s)\)</span> and interior research is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 R(s)=\frac{\pi}{w(1-s)}-\frac{r}{\eta}.
 \]</div>
 <p>With <span class="math-inline">\(s=0.10\)</span>, <span class="math-inline">\(R\approx9.333\)</span>, hazard <span class="math-inline">\(h\approx0.1867\)</span>, and expected log growth (for <span class="math-inline">\(\lambda=1.2\)</span>) rises from <span class="math-inline">\(0.16\log1.2\approx2.92\%\)</span> to <span class="math-inline">\(0.1867\log1.2\approx3.40\%\)</span> per year. This is a <strong>conditional model prediction</strong>, not a proof that subsidizing R&amp;D in the real world raises welfare or growth by those percentages. Taxes, fiscal opportunity costs, labor reallocation, quality variation, and the ability of R&amp;D to crowd out other production can reverse policy conclusions.</p>
 <h3 id="96-private-versus-social-innovation-not-always-the-same-sign">9.6 Private versus social innovation: not always the same sign</h3>
 <p>An innovator’s private gain is temporary profit. The social impact includes consumer surplus from better products, ideas that other scientists can reuse, productivity gains in downstream firms, environmental consequences, and the displacement of existing producers. <strong>Business stealing</strong> means some rewards earned by the innovator are transferred from competitors rather than representing additional net output. <strong>Knowledge spillovers</strong> mean other users or firms can benefit without compensating the discoverer. The effects point in opposite directions for private versus socially preferred research.</p>
-<p>To expose the arithmetic, deliberately simplify to one-period expected social and private research objectives. Let $R$ be research effort, <span class="math-inline">\(\eta R\)</span> the expected number of innovations, $P$ the private value <em>per innovation</em>, $B$ the <em>net social</em> value per innovation (after counting displacement and benefits), and <span class="math-inline">\(cR^2/2\)</span> the resource cost. Then</p>
+<p>To expose the arithmetic, deliberately simplify to one-period expected social and private research objectives. Let <span class="math-inline">\(R\)</span> be research effort, <span class="math-inline">\(\eta R\)</span> the expected number of innovations, <span class="math-inline">\(P\)</span> the private value <em>per innovation</em>, <span class="math-inline">\(B\)</span> the <em>net social</em> value per innovation (after counting displacement and benefits), and <span class="math-inline">\(cR^2/2\)</span> the resource cost. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \Pi(R)=\eta PR-\frac{cR^2}{2},\qquad
 W(R)=\eta BR-\frac{cR^2}{2}.
@@ -355,7 +354,7 @@ W(R)=\eta BR-\frac{cR^2}{2}.
 R^{\mathrm{private}}=\frac{\eta P}{c},\qquad
 R^{\mathrm{social}}=\frac{\eta B}{c},
 \]</div>
-<p>assuming interior solutions. If <span class="math-inline">\(\eta=0.2\)</span>, <span class="math-inline">\(c=0.4\)</span>, private value <span class="math-inline">\(P=6\)</span>, and net social value <span class="math-inline">\(B=10\)</span>, then <span class="math-inline">\(R^{\mathrm{private}}=3\)</span> and <span class="math-inline">\(R^{\mathrm{social}}=5\)</span>: knowledge spillovers and consumer surplus may make research insufficient from a social perspective. If instead <span class="math-inline">\(B=4\)</span> while <span class="math-inline">\(P=6\)</span>, we get a social optimum of <span class="math-inline">\(R=2\)</span>, <strong>below</strong> private effort of $3$; some private profit may largely reflect business stealing or duplication.</p>
+<p>assuming interior solutions. If <span class="math-inline">\(\eta=0.2\)</span>, <span class="math-inline">\(c=0.4\)</span>, private value <span class="math-inline">\(P=6\)</span>, and net social value <span class="math-inline">\(B=10\)</span>, then <span class="math-inline">\(R^{\mathrm{private}}=3\)</span> and <span class="math-inline">\(R^{\mathrm{social}}=5\)</span>: knowledge spillovers and consumer surplus may make research insufficient from a social perspective. If instead <span class="math-inline">\(B=4\)</span> while <span class="math-inline">\(P=6\)</span>, we get a social optimum of <span class="math-inline">\(R=2\)</span>, <strong>below</strong> private effort of <span class="math-inline">\(3\)</span>; some private profit may largely reflect business stealing or duplication.</p>
 <p>This example makes an important point about the original Aghion–Howitt welfare discussion. It is wrong to take “innovation creates growth” to imply that <strong>every</strong> innovation subsidy is socially beneficial. Their <a href="https://www.nber.org/papers/w3223" target="_blank" rel="noopener noreferrer">working paper’s abstract</a> explicitly identifies negative obsolescence externalities and the possibility of excessive research alongside forces that make innovations insufficiently large. Actual optimal policy requires knowing <em>which externality dominates in which industry</em>, and the simple quadratic model does not estimate that quantity.</p>
 <h3 id="97-why-competition-may-stimulate-and-also-discourage-innovation">9.7 Why competition may stimulate and also discourage innovation</h3>
 <p>Competition affects both what an innovator <strong>escapes</strong> from and how much they <strong>gain</strong> after innovation. For firms operating close to the frontier—sometimes termed <em>neck-and-neck</em> rivals—stronger competition can erode profits before innovation. A breakthrough lets a successful firm escape this competitive pressure, which may <strong>increase</strong> the incremental reward to R&amp;D. For a technological laggard, a harsher competitive environment can reduce the expected benefit of catching up, especially if the frontier leader is already far ahead. Market structure also evolves endogenously as firms innovate and move in and out of leadership.</p>
@@ -434,7 +433,7 @@ g_Y=0.4(0.04)+0.6(0.02)+0.6(0.015)=0.037,
 k^*(0.20)=\left(\frac{0.20}{0.10}\right)^2=4,
 \qquad k^*(0.30)=9.
 \]</div>
-<p>Output per effective worker is <span class="math-inline">\(y^*=\sqrt{k^*}\)</span>, rising from $2$ to $3$. This is a <strong>50% higher level</strong>, not a 50-percentage-point permanent increase in the long-run growth rate. The transition can temporarily involve rapid growth.</p>
+<p>Output per effective worker is <span class="math-inline">\(y^*=\sqrt{k^*}\)</span>, rising from <span class="math-inline">\(2\)</span> to <span class="math-inline">\(3\)</span>. This is a <strong>50% higher level</strong>, not a 50-percentage-point permanent increase in the long-run growth rate. The transition can temporarily involve rapid growth.</p>
 <p><strong>Exercise C — innovation risk and expectations.</strong> With <span class="math-inline">\(q_0=100\)</span>, <span class="math-inline">\(\lambda=1.2\)</span>, <span class="math-inline">\(\mu=0.1\)</span> and a one-year horizon, compute expected log productivity gain, expected quality level, and the probability of no innovation. <strong>Solution:</strong></p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mathbb E[\Delta\log q]=0.1\log1.2\approx0.01823,
@@ -444,24 +443,24 @@ k^*(0.20)=\left(\frac{0.20}{0.10}\right)^2=4,
 \qquad \Pr(N_1=0)=e^{-0.1}\approx0.90484.
 \]</div>
 <p>A high chance of zero breakthroughs within a single year can coexist with positive expected long-run growth.</p>
-<p><strong>Exercise D — research entry.</strong> Set <span class="math-inline">\(\pi=12\)</span>, <span class="math-inline">\(r=0.08\)</span>, <span class="math-inline">\(\eta=0.02\)</span>, and <span class="math-inline">\(w=1\)</span> in §9.5. Calculate $R$, $h$, and $V$, then recompute with <span class="math-inline">\(w=1.2\)</span>. <strong>Solution:</strong> first, <span class="math-inline">\(R=8\)</span>, <span class="math-inline">\(h=0.16\)</span>, <span class="math-inline">\(V=50\)</span>. After the wage increase,</p>
+<p><strong>Exercise D — research entry.</strong> Set <span class="math-inline">\(\pi=12\)</span>, <span class="math-inline">\(r=0.08\)</span>, <span class="math-inline">\(\eta=0.02\)</span>, and <span class="math-inline">\(w=1\)</span> in §9.5. Calculate <span class="math-inline">\(R\)</span>, <span class="math-inline">\(h\)</span>, and <span class="math-inline">\(V\)</span>, then recompute with <span class="math-inline">\(w=1.2\)</span>. <strong>Solution:</strong> first, <span class="math-inline">\(R=8\)</span>, <span class="math-inline">\(h=0.16\)</span>, <span class="math-inline">\(V=50\)</span>. After the wage increase,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 R=\frac{12}{1.2}-\frac{0.08}{0.02}=10-4=6,
 \qquad h=0.12,
 \qquad V=\frac{12}{0.20}=60.
 \]</div>
 <p>The value of an innovation rises because it is now expected to survive longer, while research falls because research labor costs more. Check the margin: <span class="math-inline">\(\eta V=1.2=w\)</span>.</p>
-<p><strong>Exercise E — when an R&amp;D subsidy can be excessive.</strong> Let <span class="math-inline">\(\eta=0.2\)</span>, <span class="math-inline">\(c=0.4\)</span>, <span class="math-inline">\(P=6\)</span>, and net social value <span class="math-inline">\(B=4\)</span>. Find private and social research levels and evaluate welfare at each. <strong>Solution:</strong> <span class="math-inline">\(R_p=3\)</span>, <span class="math-inline">\(R_s=2\)</span>. The social objective is <span class="math-inline">\(W(R)=0.8R-0.2R^2\)</span>. Therefore <span class="math-inline">\(W(2)=1.6-0.8=0.8\)</span> while <span class="math-inline">\(W(3)=2.4-1.8=0.6\)</span>. Subsidizing private research above $3$ would move it even further away from the illustrative social optimum. This is not a calibrated finding about national innovation.</p>
+<p><strong>Exercise E — when an R&amp;D subsidy can be excessive.</strong> Let <span class="math-inline">\(\eta=0.2\)</span>, <span class="math-inline">\(c=0.4\)</span>, <span class="math-inline">\(P=6\)</span>, and net social value <span class="math-inline">\(B=4\)</span>. Find private and social research levels and evaluate welfare at each. <strong>Solution:</strong> <span class="math-inline">\(R_p=3\)</span>, <span class="math-inline">\(R_s=2\)</span>. The social objective is <span class="math-inline">\(W(R)=0.8R-0.2R^2\)</span>. Therefore <span class="math-inline">\(W(2)=1.6-0.8=0.8\)</span> while <span class="math-inline">\(W(3)=2.4-1.8=0.6\)</span>. Subsidizing private research above <span class="math-inline">\(3\)</span> would move it even further away from the illustrative social optimum. This is not a calibrated finding about national innovation.</p>
 <p><strong>Exercise F — interpreting a patent study.</strong> Suppose patent applications rise after an R&amp;D subsidy, but labor productivity and household real income have not yet changed. Does that prove the subsidy was a success? <strong>Solution:</strong> no. Patent applications may include low-value strategic filings or substitution from unpatented research. A defensible answer would assess quality-adjusted innovation, additional R&amp;D, spillovers, opportunity costs, diffusion, and sufficiently long productivity horizons; ideally it would isolate the subsidy effect from technology and business-cycle shocks.</p>
 <h3 id="911-open-problems-and-the-limits-of-synthesis">9.11 Open problems and the limits of synthesis</h3>
 <p>The central contribution of the 2025 prize is not a settled recipe for industrial policy. It supplies <strong>a deeper account of the conditions for ongoing discoveries and a rigorous framework for why enterprises undertake risky, temporarily profitable innovations</strong>. Important open questions remain about the measurement of scientific knowledge, how institutional openness is established, how innovation rewards interact with inequality and market concentration, the welfare effects of artificial intelligence and other general-purpose technologies, and the relative weight of invention versus diffusion. In particular, the political institutions that protect innovation can also protect incumbents and slow reallocation. Understanding the balance requires both historical evidence and modern economic theory.</p>
 <h3 id="912-forward-looking-value-and-why-simply-assuming-a-fixed-innovation-prize-is-incomplete">9.12 Forward-looking value, and why simply assuming a fixed innovation prize is incomplete</h3>
-<p>Our entry model in §9.5 sets current profit <span class="math-inline">\(\pi\)</span> and innovation hazard $h$ as functions that can be taken as given by an individual entrant. The economic idea is sharper in a genuinely forward-looking economy. The entrant chooses research today because success grants a rent whose expected duration depends on <strong>tomorrow’s innovation activity</strong>. If tomorrow’s researchers are expected to be more productive, today’s incumbent profits are more likely to be displaced quickly. Firms may therefore invest <em>less</em> now, even if the technology for their own research is unchanged.</p>
-<p>A dynamic asset-pricing argument formalizes the intuition. Consider a small interval <span class="math-inline">\(dt\)</span> with constant flow profit <span class="math-inline">\(\pi\)</span>, discount rate $r$, and instantaneous displacement hazard <span class="math-inline">\(h_t\)</span>. Let <span class="math-inline">\(V_t\)</span> be the value of being the incumbent. In a stationary setting, the no-displacement event has probability approximately <span class="math-inline">\(1-h\,dt\)</span>. The Bellman equation is</p>
+<p>Our entry model in §9.5 sets current profit <span class="math-inline">\(\pi\)</span> and innovation hazard <span class="math-inline">\(h\)</span> as functions that can be taken as given by an individual entrant. The economic idea is sharper in a genuinely forward-looking economy. The entrant chooses research today because success grants a rent whose expected duration depends on <strong>tomorrow’s innovation activity</strong>. If tomorrow’s researchers are expected to be more productive, today’s incumbent profits are more likely to be displaced quickly. Firms may therefore invest <em>less</em> now, even if the technology for their own research is unchanged.</p>
+<p>A dynamic asset-pricing argument formalizes the intuition. Consider a small interval <span class="math-inline">\(dt\)</span> with constant flow profit <span class="math-inline">\(\pi\)</span>, discount rate <span class="math-inline">\(r\)</span>, and instantaneous displacement hazard <span class="math-inline">\(h_t\)</span>. Let <span class="math-inline">\(V_t\)</span> be the value of being the incumbent. In a stationary setting, the no-displacement event has probability approximately <span class="math-inline">\(1-h\,dt\)</span>. The Bellman equation is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V=\pi\,dt+e^{-r\,dt}\left[(1-h\,dt)V+(h\,dt)(0)\right]+o(dt).
 \]</div>
-<p>Subtracting $V$ and dividing by <span class="math-inline">\(dt\)</span> as <span class="math-inline">\(dt\to0\)</span> yields</p>
+<p>Subtracting <span class="math-inline">\(V\)</span> and dividing by <span class="math-inline">\(dt\)</span> as <span class="math-inline">\(dt\to0\)</span> yields</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 rV=\pi-hV
 \quad\Longrightarrow\quad

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -88,11 +87,11 @@
 <p><strong>Availability</strong> concerns whether food of suitable quantity and quality exists in a location through production, stocks, trade and transfers. <strong>Access</strong> concerns whether individuals can obtain that food given prices, income, location, legal entitlements, discrimination and infrastructure. <strong>Utilization</strong> recognizes that dietary diversity, water quality, disease, sanitation and care affect whether consumed food translates into nutritional well-being. <strong>Stability</strong> asks whether these conditions persist through seasons, price spikes, unemployment, displacement and other shocks.</p>
 <p>These dimensions are related but not interchangeable. An emergency shipment can improve availability without ensuring access to isolated households. A cash transfer can improve purchasing power but may not provide sufficient nutrition if supply is rationed or food is unsafe. A decline in child malnutrition after improved sanitation can reflect better utilization without an increase in calories purchased. Food security analysis must therefore connect household conditions with local and aggregate systems.</p>
 <h2 id="a-household-entitlement-constraint">A household entitlement constraint</h2>
-<p>Let household $h$ receive available resources <span class="math-inline">\(m_h\)</span>, including labor income, transfers and net asset withdrawals. With prices <span class="math-inline">\(p_g\)</span> for food items $g$, a simple feasible purchase set is</p>
+<p>Let household <span class="math-inline">\(h\)</span> receive available resources <span class="math-inline">\(m_h\)</span>, including labor income, transfers and net asset withdrawals. With prices <span class="math-inline">\(p_g\)</span> for food items <span class="math-inline">\(g\)</span>, a simple feasible purchase set is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mathcal E_h=\left\{(q_1,\ldots,q_G):q_g\ge0,\ \sum_g p_gq_g\le m_h\right\}.
 \]</div>
-<p>This is an economic <strong>exchange entitlement</strong> under stylized market access. It is not the complete set of legal, kinship, public-distribution or own-production entitlements described in Sen’s work. Nor does the existence of a budget-feasible food basket prove adequate utilization. Nutrition requires constraints such as <span class="math-inline">\(\sum_g a_{kg}q_g\ge N_k\)</span> for each relevant nutrient $k$, with coefficients <span class="math-inline">\(a_{kg}\)</span> and requirements <span class="math-inline">\(N_k\)</span> sensitive to age, health and other factors. In real settings the nutrients and needs are not fully captured by a simple linear program.</p>
+<p>This is an economic <strong>exchange entitlement</strong> under stylized market access. It is not the complete set of legal, kinship, public-distribution or own-production entitlements described in Sen’s work. Nor does the existence of a budget-feasible food basket prove adequate utilization. Nutrition requires constraints such as <span class="math-inline">\(\sum_g a_{kg}q_g\ge N_k\)</span> for each relevant nutrient <span class="math-inline">\(k\)</span>, with coefficients <span class="math-inline">\(a_{kg}\)</span> and requirements <span class="math-inline">\(N_k\)</span> sensitive to age, health and other factors. In real settings the nutrients and needs are not fully captured by a simple linear program.</p>
 <p>One could compute the minimum market cost <span class="math-inline">\(C_h^*=\min_{q\in\mathcal E_{\mathrm{nutrition}}}\sum_g p_gq_g\)</span> of a feasible healthy diet. When <span class="math-inline">\(m_h&lt;C_h^*\)</span>, the household cannot purchase any basket meeting those stated requirements at those prices, assuming no other sources of food. This inequality is informative but not exhaustive: time, cooking fuel, storage, social norms and contamination can prevent a theoretically affordable diet from being consumed.</p>
 <h2 id="worked-example-1-adequate-supply-without-affordability">Worked example 1: adequate supply without affordability</h2>
 <p>Suppose two foods, grain and beans, are abundantly available at a market. In a deliberately simplified diet, adequate intake requires at least two units of each. Grain costs 2 per unit and beans 3, so the minimum expenditure for the stipulated mix is <span class="math-inline">\(2(2)+2(3)=10\)</span>. A household with food budget 12 can afford it, with 2 remaining. If beans rise to 5 while the household budget remains 12, the required basket costs <span class="math-inline">\(2(2)+2(5)=14\)</span> and is no longer affordable. Availability did not change, but the household’s economic access did. Different nutritional substitutes could alter the true minimum-cost diet; the fixed quantities here are chosen only to explain the constraint.</p>

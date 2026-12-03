@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <h2 id="exponential-versus-present-biased-preferences">Exponential versus present-biased preferences</h2>
 <p>Exponential discounting attaches a constant proportional weight to delaying a payoff by one more period. Quasi-hyperbolic discounting, often called beta–delta discounting, applies an additional one-time discount to all future periods relative to the decision maker’s present. A person can therefore prefer to wait when both alternatives are future but switch to an immediate temptation when one becomes present. This is dynamic inconsistency, not simply high impatience. Laibson’s research also emphasizes commitment technology and illiquid assets, which can help a present-biased individual implement an earlier plan.</p>
 <h2 id="formal-sequence-of-selves">Formal sequence of selves</h2>
-<p>At date $t$ define the current self’s valuation of a dated payoff stream as</p>
+<p>At date <span class="math-inline">\(t\)</span> define the current self’s valuation of a dated payoff stream as</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  U_t=u(c_t)+\beta\sum_{k=1}^{T-t}\delta^k u(c_{t+k}),\quad0&lt;\beta\leq1,\quad0&lt;\delta\leq1.
 \]</div>

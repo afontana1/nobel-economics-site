@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,8 +84,8 @@
 <p>A commitment is credible when the actor who promises an action has a feasible and incentive-compatible reason to follow it when the time to act arrives. A policy announcement can be perfectly sincere and still lack credibility if the decision maker later prefers to reverse it. This is why rational expectations matter for economic policy: citizens, investors and firms respond to their beliefs about future action, not simply to the text of today’s announcement. Credibility is not a psychological virtue or a binary reputation score; it is a property of a dynamic strategic setting.</p>
 <p>Kydland and Prescott (1977) demonstrated that optimal plans selected before private agents form expectations can cease to be optimal once those expectations and investments are fixed. Their argument has implications for inflation policy, capital taxation, bank resolution, floodplain protection and deposit insurance. Each setting changes the payoffs, but the order of moves is the same: a policy maker wants private actors to make beneficial investments, yet later faces incentives to exploit or rescue them.</p>
 <h2 id="2-a-two-period-commitment-game-and-its-arithmetic">2. A two-period commitment game and its arithmetic</h2>
-<p>Let a regulator announce that creditors of a risky bank will bear losses if it fails. Creditors then choose whether to fund a low-return safe bank or a high-return risky bank. If failure occurs after funding is sunk, the regulator may want to protect creditors to avoid a payments collapse. Write $H$ for the social cost of uncompensated disruption and $T$ for the total social cost of rescue, including fiscal distortion. Ex post the regulator rescues if <span class="math-inline">\(H&gt;T\)</span>.</p>
-<p>But if creditors anticipate rescue with probability <span class="math-inline">\(\rho\)</span>, the risky bank’s funding cost can be reduced by the value of the implicit guarantee. Its expected private risk benefit may be <span class="math-inline">\(B+\rho G\)</span>, where $B$ is the intrinsic differential payoff and $G$ the guarantee’s benefit. If high risk imposes unpriced external expected cost $X$, the social comparison is <span class="math-inline">\(B-X\)</span>. Thus even when <span class="math-inline">\(B&lt;X\)</span>, the risky strategy can be privately attractive if <span class="math-inline">\(B+\rho G&gt;0\)</span>.</p>
+<p>Let a regulator announce that creditors of a risky bank will bear losses if it fails. Creditors then choose whether to fund a low-return safe bank or a high-return risky bank. If failure occurs after funding is sunk, the regulator may want to protect creditors to avoid a payments collapse. Write <span class="math-inline">\(H\)</span> for the social cost of uncompensated disruption and <span class="math-inline">\(T\)</span> for the total social cost of rescue, including fiscal distortion. Ex post the regulator rescues if <span class="math-inline">\(H&gt;T\)</span>.</p>
+<p>But if creditors anticipate rescue with probability <span class="math-inline">\(\rho\)</span>, the risky bank’s funding cost can be reduced by the value of the implicit guarantee. Its expected private risk benefit may be <span class="math-inline">\(B+\rho G\)</span>, where <span class="math-inline">\(B\)</span> is the intrinsic differential payoff and <span class="math-inline">\(G\)</span> the guarantee’s benefit. If high risk imposes unpriced external expected cost <span class="math-inline">\(X\)</span>, the social comparison is <span class="math-inline">\(B-X\)</span>. Thus even when <span class="math-inline">\(B&lt;X\)</span>, the risky strategy can be privately attractive if <span class="math-inline">\(B+\rho G&gt;0\)</span>.</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \text{Private high-risk differential}=B+\rho G,\qquad \text{social differential}=B-X.
 \]</div>

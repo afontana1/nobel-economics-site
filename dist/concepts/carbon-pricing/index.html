@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,7 +86,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C&#x27;(a)=\tau,\qquad e=e_0-a.
 \]</div>
-<p>This condition says the next ton is reduced until its marginal cost matches the tax. It does <strong>not</strong> say the facility’s total tax bill is its social abatement cost; tax payments are largely transfers within the jurisdiction. If an allowance market is competitive, the market price $p$ replaces <span class="math-inline">\(\tau\)</span> in the same decision, provided allowances are required for emissions and verified reductions reduce the number needed.</p>
+<p>This condition says the next ton is reduced until its marginal cost matches the tax. It does <strong>not</strong> say the facility’s total tax bill is its social abatement cost; tax payments are largely transfers within the jurisdiction. If an allowance market is competitive, the market price <span class="math-inline">\(p\)</span> replaces <span class="math-inline">\(\tau\)</span> in the same decision, provided allowances are required for emissions and verified reductions reduce the number needed.</p>
 <p>In a synthetic facility example <span class="math-inline">\(C(a)=a^2\)</span>, <span class="math-inline">\(e_0=20\)</span>, and a tax of <span class="math-inline">\(12\)</span> per ton gives <span class="math-inline">\(C&#x27;(a)=2a=12\)</span>, so <span class="math-inline">\(a=6\)</span>, emissions 14, real abatement cost 36, and tax liability <span class="math-inline">\(12\times14=168\)</span>. Ignoring any other distortions, government receives 168, while society uses 36 in real abatement resources. Raising the price to 16 induces <span class="math-inline">\(a=8\)</span> and reduces emissions to 12; tax receipts need not increase proportionately because the tax base changes.</p>
 <h2 id="2-taxes-versus-tradable-caps">2. Taxes versus tradable caps</h2>
 <p>A simple emissions tax offers price certainty and uncertain quantity; a fixed cap gives quantity certainty and an uncertain allowance price. If a cap distributes permits for free, a holder still incurs an opportunity cost by emitting rather than selling an allowance. A freely allocated permit may therefore preserve the marginal incentive under competitive trading, even though it transfers scarcity rents to its recipients. Auctions make permit revenue public; both designs can be adjusted with rebates, border measures, banking and price stability provisions.</p>
@@ -112,7 +111,7 @@ C&#x27;(a)=\tau,\qquad e=e_0-a.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 NPV_{clean}=-I+\sum_{t=1}^{H}\frac{\mathbb E_t[\tau_t\Delta e_t-\Delta c_t]}{(1+r)^t},
 \]</div>
-<p>where the expectation notation is schematic, and risk adjustment may require more than discounting at one fixed $r$. The avoided emissions <span class="math-inline">\(\Delta e_t\)</span> must be defined against a credible counterfactual, while <span class="math-inline">\(\Delta c_t\)</span> is the change in operating cost. A positive NPV is not conclusive if investment is mutually exclusive with alternative projects or requires constrained financing. National policy evaluation must also distinguish emissions within its territory from changes in emissions embodied in imports and exports.</p>
+<p>where the expectation notation is schematic, and risk adjustment may require more than discounting at one fixed <span class="math-inline">\(r\)</span>. The avoided emissions <span class="math-inline">\(\Delta e_t\)</span> must be defined against a credible counterfactual, while <span class="math-inline">\(\Delta c_t\)</span> is the change in operating cost. A positive NPV is not conclusive if investment is mutually exclusive with alternative projects or requires constrained financing. National policy evaluation must also distinguish emissions within its territory from changes in emissions embodied in imports and exports.</p>
 </article>
     <div class="article-bottom"><div class="article-bottom-title">Keep exploring</div><div class="related-links"><a href="/concepts/social-cost-of-carbon/"><span class="related-tag">RELATED CONCEPT</span><strong>Social cost of carbon</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/concepts/marginal-abatement-cost-equalization/"><span class="related-tag">RELATED CONCEPT</span><strong>Marginal abatement costs</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2018/"><span class="related-tag">NOBEL YEAR · 2018</span><strong>Technological innovation and climate change in long-run economic growth</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a><a href="/years/2009/"><span class="related-tag">NOBEL YEAR · 2009</span><strong>Economic governance</strong><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"></use></svg></a></div></div>
     <div class="article-disclaimer">Educational manuscript, not independently peer-reviewed. Numerical illustrations may be hypothetical. Consult primary sources for research claims.</div>

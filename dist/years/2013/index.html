@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -129,7 +128,7 @@ P_f=\frac12(0.9)(100)+\frac12(1.1)(100)=\boxed{100}.
 E[mR]=\tfrac12\left(0.9\frac{120}{98}+1.1\frac{80}{98}\right)=1.
 \]</div>
 <h3 id="from-theory-to-generalized-method-of-moments">From theory to generalized method of moments</h3>
-<p>Suppose a model with parameters <span class="math-inline">\(\theta\)</span> predicts <span class="math-inline">\(E[g(Z_t,\theta)]=0\)</span>, where <span class="math-inline">\(Z_t\)</span> is observed data and $g$ represents an array of model restrictions. Hansen’s GMM estimator chooses parameters to make sample moments small:</p>
+<p>Suppose a model with parameters <span class="math-inline">\(\theta\)</span> predicts <span class="math-inline">\(E[g(Z_t,\theta)]=0\)</span>, where <span class="math-inline">\(Z_t\)</span> is observed data and <span class="math-inline">\(g\)</span> represents an array of model restrictions. Hansen’s GMM estimator chooses parameters to make sample moments small:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \hat\theta=\arg\min_{\theta}\;\bar g_T(\theta)&#x27;W_T\bar g_T(\theta),
 \qquad
@@ -141,7 +140,7 @@ E[mR]=\tfrac12\left(0.9\frac{120}{98}+1.1\frac{80}{98}\right)=1.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_t=E_t\left[\sum_{j=1}^{\infty}M_{t,t+j}D_{t+j}\right],
 \]</div>
-<p>where $D$ denotes future distributions and $M$ the applicable discount factor through each horizon. Under the <em>much stronger</em> Gordon-growth assumptions of constant discount rate $r$, constant growth <span class="math-inline">\(g&lt;r\)</span>, and next-period dividend <span class="math-inline">\(D_1\)</span>,</p>
+<p>where <span class="math-inline">\(D\)</span> denotes future distributions and <span class="math-inline">\(M\)</span> the applicable discount factor through each horizon. Under the <em>much stronger</em> Gordon-growth assumptions of constant discount rate <span class="math-inline">\(r\)</span>, constant growth <span class="math-inline">\(g&lt;r\)</span>, and next-period dividend <span class="math-inline">\(D_1\)</span>,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \boxed{P_0=\frac{D_1}{r-g}}.
 \]</div>
@@ -179,7 +178,7 @@ P_t=E_t\left[\sum_{j=1}^{\infty}M_{t,t+j}D_{t+j}\right],
 <p><strong>Download policy:</strong> Linked author, institutional and NBER records may offer lawful copies; the ZIP does not redistribute publisher-controlled PDFs.</p>
 <h2 id="9-exercises-and-answers">9. Exercises and answers</h2>
 <p><strong>Q1.</strong> If the risky asset in the two-state example trades for <span class="math-inline">\(102\)</span> instead of <span class="math-inline">\(98\)</span> with all state prices unchanged, does its price satisfy the stated SDF model? <strong>Answer:</strong> No: <span class="math-inline">\(E[mX]=98\)</span>, not <span class="math-inline">\(102\)</span>, so at least one maintained modeling assumption or the observed price is inconsistent.</p>
-<p><strong>Q2.</strong> If the next dividend is $4$, <span class="math-inline">\(r=0.09\)</span> and <span class="math-inline">\(g=0.05\)</span>, calculate the Gordon price. <strong>Answer:</strong> <span class="math-inline">\(4/(0.09-0.05)=100\)</span>. The formula is sensitive to the assumed gap <span class="math-inline">\(r-g\)</span>.</p>
+<p><strong>Q2.</strong> If the next dividend is <span class="math-inline">\(4\)</span>, <span class="math-inline">\(r=0.09\)</span> and <span class="math-inline">\(g=0.05\)</span>, calculate the Gordon price. <strong>Answer:</strong> <span class="math-inline">\(4/(0.09-0.05)=100\)</span>. The formula is sensitive to the assumed gap <span class="math-inline">\(r-g\)</span>.</p>
 <p><strong>Q3.</strong> Does finding return predictability reject all definitions of market efficiency? <strong>Answer:</strong> No. The interpretation depends on the risk benchmark, information set, forecast horizon and trading feasibility.</p>
 <hr>
 <h2 id="part-ii-extended-textbook-treatment-information-risk-and-valuation">Part II — Extended textbook treatment: information, risk and valuation</h2>
@@ -252,18 +251,18 @@ m_{t+1}=\beta\frac{u&#x27;(C_{t+1})}{u&#x27;(C_t)}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 m_{t+1}=\beta\left(\frac{C_{t+1}}{C_t}\right)^{-\gamma}.
 \]</div>
-<p>For <span class="math-inline">\(\gamma=1\)</span>, log utility gives the analogous consumption-growth term with exponent -1. The SDF $m$ is high when marginal utility of future consumption is high—typically low-consumption states. A security paying in such states is especially valuable, all else equal. This is a <strong>representative-agent consumption model</strong>; an arbitrary no-arbitrage SDF need not literally be any one observed person’s marginal utility.</p>
+<p>For <span class="math-inline">\(\gamma=1\)</span>, log utility gives the analogous consumption-growth term with exponent -1. The SDF <span class="math-inline">\(m\)</span> is high when marginal utility of future consumption is high—typically low-consumption states. A security paying in such states is especially valuable, all else equal. This is a <strong>representative-agent consumption model</strong>; an arbitrary no-arbitrage SDF need not literally be any one observed person’s marginal utility.</p>
 <p>For an asset with gross return <span class="math-inline">\(R_{i,t+1}=X_{i,t+1}/P_{i,t}\)</span>, divide the pricing equation by <span class="math-inline">\(P_{i,t}\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E_t[m_{t+1}R_{i,t+1}]=1.
 \]</div>
-<p>This Euler equation is a moment restriction suitable for estimation. With instruments <span class="math-inline">\(z_t\)</span> known at time $t$, the conditional restriction implies unconditional restrictions</p>
+<p>This Euler equation is a moment restriction suitable for estimation. With instruments <span class="math-inline">\(z_t\)</span> known at time <span class="math-inline">\(t\)</span>, the conditional restriction implies unconditional restrictions</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[z_t(m_{t+1}(\theta)R_{i,t+1}-1)]=0.
 \]</div>
 <p>Choosing several assets and instruments yields a vector of testable conditions. The instruments encode the <em>information set</em> assumed available at the pricing date. They must not include future outcomes as if they had been known in advance.</p>
 <h2 id="14-a-bridge-from-the-pricing-kernel-to-expected-excess-returns">14. A bridge from the pricing kernel to expected excess returns</h2>
-<p>For a risk-free gross return <span class="math-inline">\(R_f\)</span> known at date $t$, <span class="math-inline">\(1=R_f E_t[m]\)</span>, so</p>
+<p>For a risk-free gross return <span class="math-inline">\(R_f\)</span> known at date <span class="math-inline">\(t\)</span>, <span class="math-inline">\(1=R_f E_t[m]\)</span>, so</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 R_f=\frac{1}{E_t[m]}.
 \]</div>
@@ -275,14 +274,14 @@ R_f=\frac{1}{E_t[m]}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E_t[R_i]-R_f=-R_f\operatorname{Cov}_t(m,R_i).
 \]</div>
-<p>The formula explains risk premia in <strong>state-contingent</strong> terms. A stock whose payoff is high when consumption is high tends to have low returns when marginal utility is especially valuable, creating negative covariance with $m$ and a positive expected excess return. An asset that pays off particularly well in recessions can command a high price and therefore a low expected return. Volatility by itself does not determine a risk premium: only risk correlated with the relevant pricing kernel matters in this representation.</p>
+<p>The formula explains risk premia in <strong>state-contingent</strong> terms. A stock whose payoff is high when consumption is high tends to have low returns when marginal utility is especially valuable, creating negative covariance with <span class="math-inline">\(m\)</span> and a positive expected excess return. An asset that pays off particularly well in recessions can command a high price and therefore a low expected return. Volatility by itself does not determine a risk premium: only risk correlated with the relevant pricing kernel matters in this representation.</p>
 <p>This covariance logic connects to <a href="/years/1997/">1997 option pricing</a>, <a href="/years/2022/">2022 banking and risk</a> and <a href="/years/2018/">2018 long-run growth and climate discounting</a>. It also clarifies why empirical finance cannot just compare average returns without specifying a benchmark and a common unit for risk.</p>
 <h2 id="15-hansens-gmm-from-theory-to-an-estimator">15. Hansen’s GMM: from theory to an estimator</h2>
 <p>A population moment condition is a restriction of the form</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[g(Z_t,\theta_0)]=0,
 \]</div>
-<p>where <span class="math-inline">\(Z_t\)</span> collects returns, consumption or instruments, and <span class="math-inline">\(\theta_0\)</span> is the parameter vector of interest. If we have $q$ moment conditions and $k$ parameters, with <span class="math-inline">\(q\geq k\)</span>, sample moments are</p>
+<p>where <span class="math-inline">\(Z_t\)</span> collects returns, consumption or instruments, and <span class="math-inline">\(\theta_0\)</span> is the parameter vector of interest. If we have <span class="math-inline">\(q\)</span> moment conditions and <span class="math-inline">\(k\)</span> parameters, with <span class="math-inline">\(q\geq k\)</span>, sample moments are</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \bar g_T(\theta)=\frac{1}{T}\sum_{t=1}^Tg(Z_t,\theta).
 \]</div>
@@ -290,7 +289,7 @@ E[g(Z_t,\theta_0)]=0,
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \hat\theta=\arg\min_{\theta}\,T\bar g_T(\theta)&#x27;W_T\bar g_T(\theta).
 \]</div>
-<p>The constant $T$ does not change the minimizer but is convenient for defining the test statistic. <span class="math-inline">\(W_T\)</span> should be symmetric positive definite. Different moment conditions can have very different variances and correlations; simply treating them equally need not be statistically efficient.</p>
+<p>The constant <span class="math-inline">\(T\)</span> does not change the minimizer but is convenient for defining the test statistic. <span class="math-inline">\(W_T\)</span> should be symmetric positive definite. Different moment conditions can have very different variances and correlations; simply treating them equally need not be statistically efficient.</p>
 <h3 id="derivation-in-a-just-identified-linear-example">Derivation in a just-identified linear example</h3>
 <p>Suppose an asset has a single gross return <span class="math-inline">\(R_t\)</span> and we posit a constant unknown discount factor <span class="math-inline">\(m=\theta\)</span>. The Euler equation becomes <span class="math-inline">\(E[\theta R_t-1]=0\)</span>. The just-identified estimate solves the sample moment exactly:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -300,7 +299,7 @@ E[g(Z_t,\theta_0)]=0,
 \]</div>
 <p>If returns are <span class="math-inline">\(1.00\)</span>, <span class="math-inline">\(1.10\)</span>, <span class="math-inline">\(0.90\)</span>, <span class="math-inline">\(1.20\)</span>, the arithmetic average is <span class="math-inline">\(1.05\)</span> and <span class="math-inline">\(\hat\theta=1/1.05\approx0.952381\)</span>. This is an <strong>illustrative estimator under a restrictive model</strong>. The sample could be too small, observations correlated, and a constant SDF economically implausible across many assets; none of these numerical values come from Hansen’s empirical work.</p>
 <h3 id="efficient-weighting-and-uncertainty">Efficient weighting and uncertainty</h3>
-<p>Let $S$ denote the long-run covariance matrix of <span class="math-inline">\(\sqrt{T}\bar g_T(\theta_0)\)</span>, accounting for autocorrelation where relevant. Under regularity conditions, choosing <span class="math-inline">\(W=S^{-1}\)</span> gives the asymptotically efficient GMM weighting within the specified moment family. The sensitivity matrix is</p>
+<p>Let <span class="math-inline">\(S\)</span> denote the long-run covariance matrix of <span class="math-inline">\(\sqrt{T}\bar g_T(\theta_0)\)</span>, accounting for autocorrelation where relevant. Under regularity conditions, choosing <span class="math-inline">\(W=S^{-1}\)</span> gives the asymptotically efficient GMM weighting within the specified moment family. The sensitivity matrix is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 D=E\left[\frac{\partial g(Z_t,\theta_0)}{\partial\theta&#x27;}\right].
 \]</div>
@@ -315,12 +314,12 @@ D=E\left[\frac{\partial g(Z_t,\theta_0)}{\partial\theta&#x27;}\right].
 \]</div>
 <p>This is <strong>asymptotic</strong> theory. The result does not automatically hold in tiny samples, under weak identification, with a singular covariance matrix, or when a model is misspecified. The original Hansen (1982) article proves large-sample properties under conditions such as stationarity and ergodicity; many robust inference extensions came afterward. <a href="https://larspeterhansen.org/lph_research/large-sample-properties-of-generalized-method-of-moments-estimators/" target="_blank" rel="noopener noreferrer">Hansen publication record and author-hosted download</a>.</p>
 <h3 id="overidentification-and-the-j-test">Overidentification and the J test</h3>
-<p>When <span class="math-inline">\(q&gt;k\)</span>, the estimator generally cannot satisfy every sample moment exactly. Under the null that the $q$ restrictions are jointly valid, and with appropriate efficient weighting and regularity conditions, the statistic</p>
+<p>When <span class="math-inline">\(q&gt;k\)</span>, the estimator generally cannot satisfy every sample moment exactly. Under the null that the <span class="math-inline">\(q\)</span> restrictions are jointly valid, and with appropriate efficient weighting and regularity conditions, the statistic</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 J=T\bar g_T(\hat\theta)&#x27;\hat S^{-1}\bar g_T(\hat\theta)
 \overset{a}{\sim}\chi^2_{q-k}.
 \]</div>
-<p>A large $J$ casts doubt on the restrictions taken together. It does not by itself identify <em>which</em> preference assumption, measurement convention, instrument validity condition or equilibrium relationship failed. An instrument correlated with a future economic shock in ways that violate the model can invalidate the moment even if the pricing relation is conceptually sensible.</p>
+<p>A large <span class="math-inline">\(J\)</span> casts doubt on the restrictions taken together. It does not by itself identify <em>which</em> preference assumption, measurement convention, instrument validity condition or equilibrium relationship failed. An instrument correlated with a future economic shock in ways that violate the model can invalidate the moment even if the pricing relation is conceptually sensible.</p>
 <h2 id="16-worked-gmm-system-pricing-two-assets-with-one-parameter">16. Worked GMM system: pricing two assets with one parameter</h2>
 <p><strong>Invented two-period data.</strong> Suppose our simplified model says <span class="math-inline">\(E[m R_i]=1\)</span> with a constant <span class="math-inline">\(m=\theta\)</span> for each of two assets. Estimated mean gross returns are <span class="math-inline">\(\bar R_1=1.05\)</span> and <span class="math-inline">\(\bar R_2=1.10\)</span>. These give two moments</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -362,7 +361,7 @@ E[m]E[R_i^e]+\operatorname{Cov}(m,R_i^e)=0
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_t=E_t\left[\sum_{j=1}^{\infty}\frac{D_{t+j}}{(1+r)^j}\right],
 \]</div>
-<p>where $r$ is a constant real discount rate for this benchmark. Let <span class="math-inline">\(P_t^*\)</span> denote the discounted sum of <strong>realized subsequent</strong> dividends in an idealized ex-post construction:</p>
+<p>where <span class="math-inline">\(r\)</span> is a constant real discount rate for this benchmark. Let <span class="math-inline">\(P_t^*\)</span> denote the discounted sum of <strong>realized subsequent</strong> dividends in an idealized ex-post construction:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_t^*=\sum_{j=1}^{\infty}\frac{D_{t+j}}{(1+r)^j}.
 \]</div>
@@ -378,7 +377,7 @@ E_t[e_t]=0,\qquad \operatorname{Cov}(P_t,e_t)=0,
 \]</div>
 <p>This is the intuition behind a variance-bounds test: if prices are optimal forecasts of an ex-post present value under the maintained discounting model, price variance should not exceed the variance of that ex-post benchmark. Shiller’s reported historical calculations challenged simple models. The <strong>restriction is conditional</strong> on how the ex-post dividend stream is constructed, the discount rate, trend transformations, terminal values and stationarity assumptions. It is not a general theorem that “stocks should fluctuate less than future dividends” in every realistic model.</p>
 <h3 id="why-varying-the-discount-rate-changes-the-result">Why varying the discount rate changes the result</h3>
-<p>Suppose next year’s dividend is fixed at $5$ and thereafter grows at a known 3% indefinitely, with a constant discount rate within a valuation scenario. Under Gordon growth,</p>
+<p>Suppose next year’s dividend is fixed at <span class="math-inline">\(5\)</span> and thereafter grows at a known 3% indefinitely, with a constant discount rate within a valuation scenario. Under Gordon growth,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P_0=\frac{5}{r-0.03},\qquad r&gt;0.03.
 \]</div>
@@ -392,7 +391,7 @@ P_0=\frac{5}{r-0.03},\qquad r&gt;0.03.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 r_{t+1}\approx k+\rho p_{t+1}+(1-\rho)d_{t+1}-p_t,
 \]</div>
-<p>where <span class="math-inline">\(0&lt;\rho&lt;1\)</span> and $k$ depend on the linearization point. Rearranging in terms of the log dividend-price ratio <span class="math-inline">\(dp_t=d_t-p_t\)</span>:</p>
+<p>where <span class="math-inline">\(0&lt;\rho&lt;1\)</span> and <span class="math-inline">\(k\)</span> depend on the linearization point. Rearranging in terms of the log dividend-price ratio <span class="math-inline">\(dp_t=d_t-p_t\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 dp_t\approx-k+r_{t+1}-\Delta d_{t+1}+\rho dp_{t+1}.
 \]</div>
@@ -404,7 +403,7 @@ dp_t\approx-\frac{k}{1-\rho}
 <p>The takeaway is precise: a high dividend-price ratio must correspond, in the maintained approximate identity, to some combination of <strong>higher expected future returns</strong>, <strong>lower expected dividend growth</strong>, or terminal/approximation terms if the infinite-horizon assumption fails. The identity does <strong>not</strong> decide which economic mechanism is responsible. Estimating the forecast components is the empirical problem.</p>
 <p>Campbell and Shiller’s 1988 paper analyzed long historical averages of earnings, forecasts of future dividends and returns, supplying an important empirical bridge between apparent excess volatility and long-run return predictability. <a href="https://www.nber.org/papers/w2511" target="_blank" rel="noopener noreferrer">NBER working paper</a>. This is coauthored research rather than a solo result by Shiller.</p>
 <h2 id="20-predictive-regressions-and-the-false-confidence-of-overlapping-observations">20. Predictive regressions and the false confidence of overlapping observations</h2>
-<p>A typical empirical regression might relate a future $h$-year cumulative log return to today’s log dividend yield:</p>
+<p>A typical empirical regression might relate a future <span class="math-inline">\(h\)</span>-year cumulative log return to today’s log dividend yield:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 r_{t,t+h}=a_h+b_h(dp_t)+u_{t,t+h}.
 \]</div>
@@ -434,17 +433,17 @@ r_{t,t+h}=a_h+b_h(dp_t)+u_{t,t+h}.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P=\tfrac12(0.8)(150)+\tfrac12(1.2)(50)=60+30=90.
 \]</div>
-<p>A safe unit payoff has price <span class="math-inline">\(E[m]=1\)</span>, so the gross risk-free return is 1 under these numbers. The expected risky payoff is 100 and expected gross return is <span class="math-inline">\(100/90=1.1111\)</span>, a positive premium because the asset pays more in the low-$m$ state.</p>
+<p>A safe unit payoff has price <span class="math-inline">\(E[m]=1\)</span>, so the gross risk-free return is 1 under these numbers. The expected risky payoff is 100 and expected gross return is <span class="math-inline">\(100/90=1.1111\)</span>, a positive premium because the asset pays more in the low-<span class="math-inline">\(m\)</span> state.</p>
 <h3 id="problem-3-pricing-kernel-risk-premium">Problem 3. Pricing-kernel risk premium</h3>
 <p>Suppose <span class="math-inline">\(E[m]=0.95\)</span>, and an asset has covariance <span class="math-inline">\(\operatorname{Cov}(m,R)=-0.04\)</span>. What is the expected return? <strong>Solution:</strong> <span class="math-inline">\(1=0.95E[R]-0.04\)</span>, thus <span class="math-inline">\(E[R]=1.04/0.95\approx1.0947368\)</span>. The risk-free gross return is <span class="math-inline">\(1/0.95\approx1.0526316\)</span>, so the expected excess gross return difference is approximately <span class="math-inline">\(0.0421053\)</span> or 4.21 percentage points. This uses a stipulated covariance that must itself be feasible given a complete joint distribution.</p>
 <h3 id="problem-4-just-identified-gmm">Problem 4. Just-identified GMM</h3>
 <p>Observed gross returns are 1.02, 1.06, 1.04 and 1.08. Estimate a constant <span class="math-inline">\(m=\theta\)</span> from <span class="math-inline">\(E[\theta R-1]=0\)</span>. <strong>Solution:</strong> <span class="math-inline">\(\bar R=1.05\)</span> so <span class="math-inline">\(\hat\theta=1/1.05=0.952381\)</span>. No J-test is available because one moment estimates one parameter.</p>
 <h3 id="problem-5-overidentification">Problem 5. Overidentification</h3>
-<p>In section 16 there are two moment restrictions and one parameter. Find degrees of freedom for a correctly constructed J test. <strong>Solution:</strong> <span class="math-inline">\(q-k=2-1=1\)</span>. The numerical value of $J$ requires sample size and the long-run covariance estimate; it cannot be obtained from mean returns alone.</p>
+<p>In section 16 there are two moment restrictions and one parameter. Find degrees of freedom for a correctly constructed J test. <strong>Solution:</strong> <span class="math-inline">\(q-k=2-1=1\)</span>. The numerical value of <span class="math-inline">\(J\)</span> requires sample size and the long-run covariance estimate; it cannot be obtained from mean returns alone.</p>
 <h3 id="problem-6-a-necessary-hansenjagannathan-bound">Problem 6. A necessary Hansen–Jagannathan bound</h3>
 <p>An asset has expected excess return 8% and standard deviation of excess returns 25%. Can a proposed discount factor with coefficient of variation 0.20 price it? <strong>Solution:</strong> the Sharpe ratio is <span class="math-inline">\(0.08/0.25=0.32\)</span>. The necessary bound demands <span class="math-inline">\(\sigma_m/E[m]\geq0.32\)</span>. A candidate with 0.20 fails this condition.</p>
 <h3 id="problem-7-simple-dividend-pricing-and-rate-sensitivity">Problem 7. Simple dividend pricing and rate sensitivity</h3>
-<p>A firm is expected to pay $3$ next year, with perpetual 2% dividend growth. Calculate a Gordon price at discount rates of 8% and 7%. <strong>Solution:</strong> <span class="math-inline">\(3/(0.08-0.02)=50\)</span> and <span class="math-inline">\(3/(0.07-0.02)=60\)</span>. The price rises 20% although the expected cash-flow growth remains the same. The model is not credible when <span class="math-inline">\(r\leq g\)</span>, or where growth, dividends or risk are not constant.</p>
+<p>A firm is expected to pay <span class="math-inline">\(3\)</span> next year, with perpetual 2% dividend growth. Calculate a Gordon price at discount rates of 8% and 7%. <strong>Solution:</strong> <span class="math-inline">\(3/(0.08-0.02)=50\)</span> and <span class="math-inline">\(3/(0.07-0.02)=60\)</span>. The price rises 20% although the expected cash-flow growth remains the same. The model is not credible when <span class="math-inline">\(r\leq g\)</span>, or where growth, dividends or risk are not constant.</p>
 <h3 id="problem-8-variance-bounds-interpretation">Problem 8. Variance-bounds interpretation</h3>
 <p>Suppose observed real stock prices vary substantially more than a researcher-computed ex-post discounted-dividend series. What is established? <strong>Solution:</strong> the data challenge the <strong>particular model</strong> used to construct that series, if its sample and statistical assumptions are appropriate. They do not prove a unique cause such as investor sentiment, nor do they rule out alternative models of expected cash flows, discount rates or terminal payouts.</p>
 <h3 id="problem-9-predicted-return-is-not-a-guaranteed-return">Problem 9. Predicted return is not a guaranteed return</h3>
@@ -536,7 +535,7 @@ E[mR_p]=\sum_i w_iE[mR_i]=\sum_i w_i=1.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[R_p]-R_f=-R_f\operatorname{Cov}(m,R_p),
 \]</div>
-<p>so a portfolio whose payout covaries strongly and negatively with marginal utility may need substantial compensation. The SDF framework generalizes familiar factor beta models: if a tractable approximation expresses $m$ as an affine function of factors, the covariance with the factors helps determine expected excess returns. But a statistically convenient factor is not automatically a primitive shock to investor utility.</p>
+<p>so a portfolio whose payout covaries strongly and negatively with marginal utility may need substantial compensation. The SDF framework generalizes familiar factor beta models: if a tractable approximation expresses <span class="math-inline">\(m\)</span> as an affine function of factors, the covariance with the factors helps determine expected excess returns. But a statistically convenient factor is not automatically a primitive shock to investor utility.</p>
 <h3 id="a-simple-two-asset-portfolio-calculation">A simple two-asset portfolio calculation</h3>
 <p>Let two assets have expected gross returns <span class="math-inline">\(1.10\)</span> and <span class="math-inline">\(1.04\)</span>, and assume the same risk-free gross return <span class="math-inline">\(1.02\)</span>. Under a compatible SDF, the implied covariance restrictions are</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -544,9 +543,9 @@ E[R_p]-R_f=-R_f\operatorname{Cov}(m,R_p),
 \quad
 \operatorname{Cov}(m,R_2)=-\frac{1.04-1.02}{1.02}\approx-0.01961.
 \]</div>
-<p>For an equally weighted portfolio with no trading cost, expected gross return is <span class="math-inline">\(1.07\)</span> and covariance with $m$ is the average of the two covariances, approximately <span class="math-inline">\(-0.04902\)</span>. These equalities require an SDF and joint return distributions consistent with the assumed moments; they are <strong>not market estimates</strong>.</p>
+<p>For an equally weighted portfolio with no trading cost, expected gross return is <span class="math-inline">\(1.07\)</span> and covariance with <span class="math-inline">\(m\)</span> is the average of the two covariances, approximately <span class="math-inline">\(-0.04902\)</span>. These equalities require an SDF and joint return distributions consistent with the assumed moments; they are <strong>not market estimates</strong>.</p>
 <h3 id="conditional-information-matters">Conditional information matters</h3>
-<p>The unconditional restriction <span class="math-inline">\(E[mR]=1\)</span> follows from <span class="math-inline">\(E_t[mR]=1\)</span> through iterated expectations, but the converse is generally false. A model may fit unconditional moments while failing in subsets of the data. If investors at date $t$ observe an instrument <span class="math-inline">\(z_t\)</span> (for instance, a publicly available business-cycle indicator), the stronger set of moment restrictions contains <span class="math-inline">\(E[z_t(mR-1)]=0\)</span>. Choosing instruments expands the model’s testable implications. However, using too many noisy instruments in finite samples can undermine precision and stability. The instrument information set must be dated correctly, and researchers should explain why a variable is available <em>before</em> future returns are realized.</p>
+<p>The unconditional restriction <span class="math-inline">\(E[mR]=1\)</span> follows from <span class="math-inline">\(E_t[mR]=1\)</span> through iterated expectations, but the converse is generally false. A model may fit unconditional moments while failing in subsets of the data. If investors at date <span class="math-inline">\(t\)</span> observe an instrument <span class="math-inline">\(z_t\)</span> (for instance, a publicly available business-cycle indicator), the stronger set of moment restrictions contains <span class="math-inline">\(E[z_t(mR-1)]=0\)</span>. Choosing instruments expands the model’s testable implications. However, using too many noisy instruments in finite samples can undermine precision and stability. The instrument information set must be dated correctly, and researchers should explain why a variable is available <em>before</em> future returns are realized.</p>
 <h2 id="27-a-structural-interpretation-of-valuation-ratios">27. A structural interpretation of valuation ratios</h2>
 <p>A ratio such as price divided by current earnings is not a complete valuation model. Earnings are not cash payouts, accounting standards evolve, and firms finance investment through retained earnings and share repurchases. A simplified constant-growth dividend model can illustrate the mathematics, but it must not be presented as a realistic description of all firms. Starting with</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
@@ -558,7 +557,7 @@ P_0=\frac{D_1}{r-g},
 \qquad
 \frac{\partial\log P_0}{\partial r}=-\frac{1}{r-g}.
 \]</div>
-<p>At <span class="math-inline">\(r=0.08\)</span> and <span class="math-inline">\(g=0.03\)</span>, the log-price sensitivity is <span class="math-inline">\(-20\)</span> per unit change in $r$, or an approximately 20% decline for a one-percentage-point increase in the discount rate, as a <strong>local derivative approximation</strong>. The exact change from <span class="math-inline">\(r=0.08\)</span> to <span class="math-inline">\(0.09\)</span> is from <span class="math-inline">\(D_1/0.05\)</span> to <span class="math-inline">\(D_1/0.06\)</span>, a fall of <span class="math-inline">\(16.67\%\)</span>. This difference illustrates why derivatives give local sensitivity rather than exact large discrete changes.</p>
+<p>At <span class="math-inline">\(r=0.08\)</span> and <span class="math-inline">\(g=0.03\)</span>, the log-price sensitivity is <span class="math-inline">\(-20\)</span> per unit change in <span class="math-inline">\(r\)</span>, or an approximately 20% decline for a one-percentage-point increase in the discount rate, as a <strong>local derivative approximation</strong>. The exact change from <span class="math-inline">\(r=0.08\)</span> to <span class="math-inline">\(0.09\)</span> is from <span class="math-inline">\(D_1/0.05\)</span> to <span class="math-inline">\(D_1/0.06\)</span>, a fall of <span class="math-inline">\(16.67\%\)</span>. This difference illustrates why derivatives give local sensitivity rather than exact large discrete changes.</p>
 <p>In a real market, dividend growth, interest rates and required risk compensation are jointly determined and can move together. An earnings-price ratio may change because the market expects profits to rebound, because firms change payouts, because discount rates move, or because prices reflect beliefs that prove mistaken. Identifying a <em>causal</em> change in expected returns requires additional evidence beyond a valuation chart.</p>
 <h2 id="28-from-in-sample-fit-to-honest-forecasting">28. From in-sample fit to honest forecasting</h2>
 <p>Suppose a researcher tries 100 predictors for five-year future returns and reports the predictor with the smallest p-value. Even when the true coefficients are all zero, searching many models increases the chance of finding a seemingly successful regression by luck. The researcher has mined the sample. Simply adding more historical variables or more model complexity can create extremely good in-sample fit while damaging forecasts. Research designs should reserve out-of-sample evaluation periods, specify a fixed training procedure, compare with transparent benchmarks and report multiple-testing adjustment or model-selection uncertainty as appropriate.</p>
@@ -579,15 +578,15 @@ MSFE=\frac{1}{N}\sum_{t=1}^N(\hat r_{t,t+h\mid t}-r_{t,t+h})^2.
 E[z(mR-1)]=0.5(0.05)=0.025\neq0.
 \]</div>
 <p>The unconditional moment passes while a valid recession indicator reveals failure of the stronger conditional model. This is a constructed demonstration, not a historical finding.</p>
-<p><strong>Exercise C: discount-rate shock versus cash-flow shock.</strong> A forecast revision raises next year’s permanent dividend from $4$ to <span class="math-inline">\(4.20\)</span> while <span class="math-inline">\(r-g=0.04\)</span> stays fixed. Gordon price rises from <span class="math-inline">\(100\)</span> to <span class="math-inline">\(105\)</span>, or 5%. If instead the dividend stays $4$ but <span class="math-inline">\(r-g\)</span> falls from 0.04 to 0.035, price rises to roughly <span class="math-inline">\(114.29\)</span>, or 14.29%. Two different mechanisms generate similar directional stock-price movements, but their implications for future cash flows and discounting differ markedly.</p>
+<p><strong>Exercise C: discount-rate shock versus cash-flow shock.</strong> A forecast revision raises next year’s permanent dividend from <span class="math-inline">\(4\)</span> to <span class="math-inline">\(4.20\)</span> while <span class="math-inline">\(r-g=0.04\)</span> stays fixed. Gordon price rises from <span class="math-inline">\(100\)</span> to <span class="math-inline">\(105\)</span>, or 5%. If instead the dividend stays <span class="math-inline">\(4\)</span> but <span class="math-inline">\(r-g\)</span> falls from 0.04 to 0.035, price rises to roughly <span class="math-inline">\(114.29\)</span>, or 14.29%. Two different mechanisms generate similar directional stock-price movements, but their implications for future cash flows and discounting differ markedly.</p>
 <p><strong>Exercise D: Sharpe bound and units.</strong> An analyst computes a monthly excess-return Sharpe ratio of 0.10 and compares it with the yearly coefficient of variation of a modeled SDF. The comparison is invalid without consistent period definitions and an SDF corresponding to the same return horizon. Annualization of a Sharpe ratio generally needs dependence assumptions; multiplying by a square root of time mechanically can fail under serial correlation.</p>
 <p><strong>Exercise E: claim-to-paper fidelity.</strong> A draft says “Fama proved stock markets are always efficient, Hansen proved the representative consumer, and Shiller proved every bubble is irrational.” Each clause is misleading. Fama developed and reviewed empirical approaches to informational efficiency; Hansen provided a general estimation framework and tests of model-implied moments; Shiller challenged simple constant-discount valuation models and investigated return predictability. None of these contributions proves the corresponding universal slogan.</p>
 <h2 id="31-final-synthesis-why-the-three-contributions-belong-together">31. Final synthesis: why the three contributions belong together</h2>
 <p>Fama showed how market prices can respond swiftly to new information and why tests must specify risk-adjusted benchmarks. Hansen supplied general techniques that take restrictions from financial and macroeconomic theory to observed data without fully specifying every aspect of the statistical distribution. Shiller insisted that the <strong>level and movement of the price itself</strong>, relative to future cash flows and expected returns, must be tested rather than taken for granted. Together, they made asset pricing empirically accountable over different horizons.</p>
 <p>The modern research agenda remains open: how much of variation in valuation ratios arises from risk premia, growth expectations, learning, heterogeneous beliefs, market structure or sentiment? Which empirical restrictions hold across regimes? Which apparent trading patterns survive transaction costs, replication and out-of-sample tests? The best understanding retains all three laureates’ contributions without collapsing complex research into an argument for or against passive investing.</p>
 <h2 id="32-a-practical-research-replication-plan-for-students">32. A practical research replication plan for students</h2>
-<p>An instructive mini-replication can use public broad-market index returns, dividends and a short-rate series obtained with appropriate licensing and a stable download date. Begin by selecting a frequency (monthly or annual) and computing real total returns consistently: reinvested dividends must not be silently omitted from a price-index series. Document whether dividends are distributed during the period and whether a total-return index already incorporates them. Then construct a predetermined predictor such as the log dividend yield at the end of period $t$ and the subsequent annual log total return over <span class="math-inline">\(t+1\)</span>. The predictor must not use data released after the forecast date.</p>
-<p>Create a baseline model with only the historical mean, and a second model with the lagged valuation predictor. For each training sample ending at date $t$, re-estimate using <strong>only</strong> observations available at $t$, make the forecast for <span class="math-inline">\(t+1\)</span>, and score both models after the outcome is known. Report mean squared forecast error, the sample years, transformations and missing-data policy. Carry out a sensitivity test across subperiods, and do not select the final model after looking at all test-period outcomes.</p>
+<p>An instructive mini-replication can use public broad-market index returns, dividends and a short-rate series obtained with appropriate licensing and a stable download date. Begin by selecting a frequency (monthly or annual) and computing real total returns consistently: reinvested dividends must not be silently omitted from a price-index series. Document whether dividends are distributed during the period and whether a total-return index already incorporates them. Then construct a predetermined predictor such as the log dividend yield at the end of period <span class="math-inline">\(t\)</span> and the subsequent annual log total return over <span class="math-inline">\(t+1\)</span>. The predictor must not use data released after the forecast date.</p>
+<p>Create a baseline model with only the historical mean, and a second model with the lagged valuation predictor. For each training sample ending at date <span class="math-inline">\(t\)</span>, re-estimate using <strong>only</strong> observations available at <span class="math-inline">\(t\)</span>, make the forecast for <span class="math-inline">\(t+1\)</span>, and score both models after the outcome is known. Report mean squared forecast error, the sample years, transformations and missing-data policy. Carry out a sensitivity test across subperiods, and do not select the final model after looking at all test-period outcomes.</p>
 <p>A second exercise can estimate an event study around an announcement with a known public release timestamp. Define the estimation window and event window before inspecting the stock chart, and justify the expected-return benchmark. The event’s abnormal return is an estimate <strong>conditional on the benchmark</strong>; it does not automatically establish a causal effect on social welfare, and it should not be mistaken for the profitability of a trading strategy available after the information was public.</p>
 <p>For a GMM extension, construct Euler equation errors from observed returns and a hypothesized discount factor, then calculate sample moments. Use the same sample and instrument set to estimate <span class="math-inline">\(\theta\)</span>, and retain a separate specification test. If the model fails, identify which instruments and assets contribute to the departure, but avoid choosing a winning model solely by sequentially discarding inconvenient conditions. Report numerical optimization settings, covariance estimation and finite-sample limitations.</p>
 <p>Finally, a reproducible research memo should include: <strong>data provenance</strong>, calendar conventions, corporate-action adjustments, the exact model and equations, assumptions needed for asymptotic theory, preplanned checks, robustness across specifications, and a limitations section. This is a clearer route to understanding Fama, Hansen and Shiller than memorizing a slogan about market efficiency.</p>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,18 +82,18 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-one-period-expected-utility">1. One-period expected utility</a><a href="#2-derive-the-familiar-continuous-time-risky-share">2. Derive the familiar continuous-time risky share</a><a href="#3-fully-worked-allocation-examples">3. Fully worked allocation examples</a><a href="#4-portfolio-choice-across-the-life-cycle">4. Portfolio choice across the life cycle</a><a href="#5-rebalancing-dynamic-hedging-and-model-uncertainty">5. Rebalancing, dynamic hedging and model uncertainty</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#sources-and-connections">Sources and connections</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Portfolio choice is the household or investor problem of selecting risky and safer claims to balance consumption opportunities, expected return, uncertainty and exposure to bad states. The optimum depends on preferences, available assets, income risk, investment horizon, liquidity constraints and the probability law for returns. A one-period mean–variance optimum is a useful benchmark, but portfolio choice in an economic life cycle is a joint saving, insurance and asset-allocation problem.</p>
 <h2 id="1-one-period-expected-utility">1. One-period expected utility</h2>
-<p>A simple investor starts with wealth <span class="math-inline">\(W_0\)</span>, invests fraction $w$ in a risky asset with random gross return $R$, and <span class="math-inline">\(1-w\)</span> in a safe claim with gross return <span class="math-inline">\(R_f\)</span>. Terminal wealth is</p>
+<p>A simple investor starts with wealth <span class="math-inline">\(W_0\)</span>, invests fraction <span class="math-inline">\(w\)</span> in a risky asset with random gross return <span class="math-inline">\(R\)</span>, and <span class="math-inline">\(1-w\)</span> in a safe claim with gross return <span class="math-inline">\(R_f\)</span>. Terminal wealth is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 W_1=W_0\{wR+(1-w)R_f\}.
 \]</div>
-<p>An expected-utility investor chooses $w$ to maximize <span class="math-inline">\(E[u(W_1)]\)</span>. Differentiating at an interior optimum yields</p>
+<p>An expected-utility investor chooses <span class="math-inline">\(w\)</span> to maximize <span class="math-inline">\(E[u(W_1)]\)</span>. Differentiating at an interior optimum yields</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E\left[u&#x27;(W_1)W_0(R-R_f)\right]=0.
 \]</div>
 <p>The marginal utility of wealth weights investment returns <em>more heavily in bad states</em>. Thus a risky asset with high arithmetic average return can be undesirable if it loses wealth when the investor most needs consumption. Quadratic mean–variance preferences approximate this problem under explicit assumptions; they do not capture every preference over skewness, fat tails or background risk.</p>
 <p>With constraints <span class="math-inline">\(0\le w\le1\)</span>, the optimality condition becomes a Kuhn–Tucker inequality at a boundary rather than zero interior derivative. Borrowing constraints, collateral needs and emergency liquidity can lead a rational household to hold a lower risky fraction than an unconstrained model suggests.</p>
 <h2 id="2-derive-the-familiar-continuous-time-risky-share">2. Derive the familiar continuous-time risky share</h2>
-<p>In the simplest Merton-style continuous-time setup, a safe asset earns rate $r$ and risky price follows</p>
+<p>In the simplest Merton-style continuous-time setup, a safe asset earns rate <span class="math-inline">\(r\)</span> and risky price follows</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac{dS_t}{S_t}=\mu\,dt+\sigma\,dW_t,
 \]</div>

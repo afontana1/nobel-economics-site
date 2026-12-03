@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -111,7 +110,7 @@
 \]</div>
 <p>Iterating backward (and imposing a bounded initial-condition term) yields <span class="math-inline">\(\pi_t^e=\lambda\sum_{j=1}^{\infty}(1-\lambda)^{j-1}\pi_{t-j}\)</span>. Recent inflation receives the most weight, and weights sum to one. This representation is useful for understanding slow disinflation in a mechanical learning model, but it is not proof that survey expectations use these exact weights.</p>
 <h2 id="5-a-change-in-the-unemployment-gap">5. A change in the unemployment gap</h2>
-<p>The formula <span class="math-inline">\(\Delta\pi=\lambda(\alpha d+s)\)</span> assumed $d$ and $s$ constant. When they change,</p>
+<p>The formula <span class="math-inline">\(\Delta\pi=\lambda(\alpha d+s)\)</span> assumed <span class="math-inline">\(d\)</span> and <span class="math-inline">\(s\)</span> constant. When they change,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \pi_{t+1}-\pi_t=
 \lambda(\alpha d_t+s_t)+\alpha(d_{t+1}-d_t)+(s_{t+1}-s_t).

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -87,10 +86,10 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \Delta_{obs}=E[Y\mid D=1,R=1]-E[Y\mid D=0,R=1].
 \]</div>
-<p>Even if $D$ is randomized, this is generally not <span class="math-inline">\(E[Y(1)-Y(0)]\)</span> because conditioning on <span class="math-inline">\(R=1\)</span> can select different people in treatment and control. If treatment influences participation and unobserved outcome propensity also influences participation, $R$ is a collider. Randomization identifies the distribution of assignment, not the missing counterfactual outcomes among nonresponders.</p>
-<p>A stronger condition, <strong>missing completely at random</strong> (MCAR), requires response independent of the relevant outcomes and treatment variables. A weaker <strong>missing at random</strong> (MAR) condition states that after conditioning on fully observed baseline covariates $X$ and treatment $D$, missingness carries no additional information about the outcome: <span class="math-inline">\(R\perp Y(d)\mid D=d,X\)</span>, together with response positivity. <strong>Missing not at random</strong> (MNAR) permits dependence on the missing outcome itself; nonparametric point identification is generally lost without extra assumptions or data.</p>
+<p>Even if <span class="math-inline">\(D\)</span> is randomized, this is generally not <span class="math-inline">\(E[Y(1)-Y(0)]\)</span> because conditioning on <span class="math-inline">\(R=1\)</span> can select different people in treatment and control. If treatment influences participation and unobserved outcome propensity also influences participation, <span class="math-inline">\(R\)</span> is a collider. Randomization identifies the distribution of assignment, not the missing counterfactual outcomes among nonresponders.</p>
+<p>A stronger condition, <strong>missing completely at random</strong> (MCAR), requires response independent of the relevant outcomes and treatment variables. A weaker <strong>missing at random</strong> (MAR) condition states that after conditioning on fully observed baseline covariates <span class="math-inline">\(X\)</span> and treatment <span class="math-inline">\(D\)</span>, missingness carries no additional information about the outcome: <span class="math-inline">\(R\perp Y(d)\mid D=d,X\)</span>, together with response positivity. <strong>Missing not at random</strong> (MNAR) permits dependence on the missing outcome itself; nonparametric point identification is generally lost without extra assumptions or data.</p>
 <h2 id="2-deriving-inverse-response-weighting">2. Deriving inverse-response weighting</h2>
-<p>Suppose MAR holds, <span class="math-inline">\(p_d(X)=P(R=1\mid D=d,X)&gt;0\)</span>, and assignment is randomized. For a fixed arm $d$, condition on $X$:</p>
+<p>Suppose MAR holds, <span class="math-inline">\(p_d(X)=P(R=1\mid D=d,X)&gt;0\)</span>, and assignment is randomized. For a fixed arm <span class="math-inline">\(d\)</span>, condition on <span class="math-inline">\(X\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E\!\left[\frac{RY}{p_d(X)}\middle| D=d,X\right]
 =\frac{E[R\mid D=d,X]E[Y(d)\mid D=d,X]}{p_d(X)}

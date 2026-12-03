@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <h2 id="why-choices-vary-even-among-similar-people">Why choices vary even among similar people</h2>
 <p>Random-utility models describe discrete decisions when preferences, opportunities, or researcher-observed attributes differ across people or moments. A decision maker selects the option giving greatest latent utility; the econometrician observes only some systematic determinants. The residual term can capture unmeasured tastes, momentary disturbances and measurement error, so it need not mean the person literally draws arbitrary preferences each time. Daniel McFadden developed the conditional logit framework and its econometric foundations. The same model can be used in marketing, transportation, public-program take-up, and behavioral-experiment response analyses—but interpretation depends on the sampling and choice-set assumptions.</p>
 <h2 id="from-latent-utility-to-probabilities">From latent utility to probabilities</h2>
-<p>Write utility of option $j$ for person $i$ as <span class="math-inline">\(U_{ij}=V_{ij}+\epsilon_{ij}\)</span>, where $V$ includes observed price, time and product features. If the errors are independent and identically distributed type-I extreme value with the conventional scale normalization, the choice probabilities are</p>
+<p>Write utility of option <span class="math-inline">\(j\)</span> for person <span class="math-inline">\(i\)</span> as <span class="math-inline">\(U_{ij}=V_{ij}+\epsilon_{ij}\)</span>, where <span class="math-inline">\(V\)</span> includes observed price, time and product features. If the errors are independent and identically distributed type-I extreme value with the conventional scale normalization, the choice probabilities are</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  P_{ij}=\frac{\exp(V_{ij})}{\sum_{k\in\mathcal J_i}\exp(V_{ik})}.
 \]</div>
@@ -99,7 +98,7 @@
 <h2 id="welfare-and-interpretation">Welfare and interpretation</h2>
 <p>Logit consumer-surplus calculations require a monetary price coefficient, a defined population, and maintained utility assumptions. Unobserved choice-set restrictions, default friction or misinformation may make welfare interpretation particularly fragile. A lower willingness to choose an option does not prove it harms an individual’s well-being; constraints and attention can affect choice. The <a href="/concepts/consumer-welfare/">consumer welfare</a> and <a href="/concepts/behavioral-welfare/">behavioral welfare</a> entries distinguish structural welfare calculations from causal treatment effects. The model is also distinct from prospect theory, which imposes a reference-dependent value transformation rather than a particular random-error distribution.</p>
 <h2 id="problems-and-diagnostics">Problems and diagnostics</h2>
-<p><strong>Exercise 1.</strong> Show that adding $7$ to <span class="math-inline">\(V_A\)</span> and <span class="math-inline">\(V_B\)</span> does not change either probability. <strong>Solution:</strong> multiplying numerator and denominator by <span class="math-inline">\(e^7\)</span> cancels. <strong>Exercise 2.</strong> Compute the odds ratio when <span class="math-inline">\(V_A-V_B=.8\)</span>. <strong>Solution:</strong> approximately <span class="math-inline">\(2.22554\)</span>. <strong>Exercise 3.</strong> Why is it problematic to represent three almost identical products as independent logit errors? <strong>Solution:</strong> their diversion ratios may be far more concentrated among one another than IIA allows. <strong>Exercise 4.</strong> Is a fitted logit coefficient automatically causal? <strong>Solution:</strong> no; endogenous prices and selection can confound it.</p>
+<p><strong>Exercise 1.</strong> Show that adding <span class="math-inline">\(7\)</span> to <span class="math-inline">\(V_A\)</span> and <span class="math-inline">\(V_B\)</span> does not change either probability. <strong>Solution:</strong> multiplying numerator and denominator by <span class="math-inline">\(e^7\)</span> cancels. <strong>Exercise 2.</strong> Compute the odds ratio when <span class="math-inline">\(V_A-V_B=.8\)</span>. <strong>Solution:</strong> approximately <span class="math-inline">\(2.22554\)</span>. <strong>Exercise 3.</strong> Why is it problematic to represent three almost identical products as independent logit errors? <strong>Solution:</strong> their diversion ratios may be far more concentrated among one another than IIA allows. <strong>Exercise 4.</strong> Is a fitted logit coefficient automatically causal? <strong>Solution:</strong> no; endogenous prices and selection can confound it.</p>
 <h2 id="research-attribution">Research attribution</h2>
 <p>The foundation is <a href="https://eml.berkeley.edu/reprints/mcfadden/zarembka.pdf" target="_blank" rel="noopener noreferrer">McFadden (1974), <em>Conditional Logit Analysis of Qualitative Choice Behavior</em></a>, linked to the <a href="/years/2000/">2000 Nobel chapter</a>. The numerical utilities are constructed for teaching, and the error normalization is explicit. Original empirical work requires detailed choice-set definitions, sampling weights and robustness to substitution patterns; a simple logit probability alone is not a credible behavioral welfare estimate.</p>
 <h2 id="further-applications-and-identification-safeguards">Further applications and identification safeguards</h2>

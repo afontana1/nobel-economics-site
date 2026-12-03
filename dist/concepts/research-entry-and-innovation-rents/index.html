@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -92,7 +91,7 @@ V=\int_0^\infty \pi e^{-rt}\Pr(T&gt;t)\,dt
 =\frac{\pi}{r+\lambda}.
 \]</div>
 <p>The survival probability is <span class="math-inline">\(\Pr(T&gt;t)=e^{-\lambda t}\)</span>. A higher replacement hazard lowers the value of a leadership rent, holding flow profit fixed. That is a valuation identity for an assumed constant hazard, not evidence about the real duration of patents or firms.</p>
-<p>Let industrywide research effort be <span class="math-inline">\(x\geq0\)</span> and successful entrants arrive with hazard <span class="math-inline">\(\lambda=\kappa x\)</span>, where <span class="math-inline">\(\kappa&gt;0\)</span> measures research productivity. Assume each atomistic research entrant takes the aggregate hazard and payoff as given and faces unit flow research cost <span class="math-inline">\(c&gt;0\)</span>. At an interior free-entry margin, the expected marginal prize from one unit of research is <span class="math-inline">\(\kappa V\)</span> and must equal $c$:</p>
+<p>Let industrywide research effort be <span class="math-inline">\(x\geq0\)</span> and successful entrants arrive with hazard <span class="math-inline">\(\lambda=\kappa x\)</span>, where <span class="math-inline">\(\kappa&gt;0\)</span> measures research productivity. Assume each atomistic research entrant takes the aggregate hazard and payoff as given and faces unit flow research cost <span class="math-inline">\(c&gt;0\)</span>. At an interior free-entry margin, the expected marginal prize from one unit of research is <span class="math-inline">\(\kappa V\)</span> and must equal <span class="math-inline">\(c\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 c=\frac{\kappa\pi}{r+\kappa x},\quad
 x^*=\frac{\pi}{c}-\frac{r}{\kappa}.
@@ -101,7 +100,7 @@ x^*=\frac{\pi}{c}-\frac{r}{\kappa}.
 <h2 id="solved-example-1-entry-disciplines-innovation-rents">Solved example 1: entry disciplines innovation rents</h2>
 <p>Let <span class="math-inline">\(\pi=10\)</span>, <span class="math-inline">\(c=20\)</span>, <span class="math-inline">\(r=0.05\)</span>, and <span class="math-inline">\(\kappa=0.2\)</span> in compatible annualized units. Then <span class="math-inline">\(x^*=10/20-0.05/0.2=0.25\)</span>, and displacement hazard is <span class="math-inline">\(\lambda=0.2(0.25)=0.05\)</span>. The value of the leading firm’s rent is <span class="math-inline">\(V=10/(0.05+0.05)=100\)</span>. A marginal research unit produces an expected prize <span class="math-inline">\(\kappa V=0.2(100)=20\)</span>, exactly its assumed cost. These are constructed quantities, not an estimate of a typical technology company or a repackaging of an original published numerical example.</p>
 <h2 id="solved-example-2-stronger-flow-profits-attract-entrants">Solved example 2: stronger flow profits attract entrants</h2>
-<p>Raise the prospective leader’s profit to <span class="math-inline">\(\pi=12\)</span> with all else fixed. Then <span class="math-inline">\(x^*=12/20-0.25=0.35\)</span>, so <span class="math-inline">\(\lambda=0.07\)</span> and <span class="math-inline">\(V=12/(0.05+0.07)=100\)</span>. Competition for the prize raises the aggregate displacement hazard until the marginal free-entry condition again equates <span class="math-inline">\(0.2V\)</span> with 20. The interesting result that $V$ is unchanged follows from the restrictive <em>interior</em> entry equation, not from an empirical law. In a market with fixed research capacity, entry barriers or a few strategic laboratories, an increase in rents may instead raise leader value.</p>
+<p>Raise the prospective leader’s profit to <span class="math-inline">\(\pi=12\)</span> with all else fixed. Then <span class="math-inline">\(x^*=12/20-0.25=0.35\)</span>, so <span class="math-inline">\(\lambda=0.07\)</span> and <span class="math-inline">\(V=12/(0.05+0.07)=100\)</span>. Competition for the prize raises the aggregate displacement hazard until the marginal free-entry condition again equates <span class="math-inline">\(0.2V\)</span> with 20. The interesting result that <span class="math-inline">\(V\)</span> is unchanged follows from the restrictive <em>interior</em> entry equation, not from an empirical law. In a market with fixed research capacity, entry barriers or a few strategic laboratories, an increase in rents may instead raise leader value.</p>
 <h2 id="a-growth-calculation-and-its-limits">A growth calculation and its limits</h2>
 <p>Suppose each successful discovery raises a quality index by factor <span class="math-inline">\(1.1\)</span>. With a constant Poisson arrival rate <span class="math-inline">\(\lambda=0.05\)</span>, the expected flow change in log quality is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[

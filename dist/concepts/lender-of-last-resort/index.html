@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Central-bank emergency liquidity, not automatic recapitalization of insolvent firms</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
 <p>Emergency central-bank lending addresses short-term funding disruptions when privately traded liquidity dries up. The historical Bagehot prescription is often summarized as lending freely against good collateral at a penalty rate in a panic; that shorthand is context dependent and should not be confused with guaranteeing every insolvent borrower. Modern central banks use collateral frameworks, counterparties, facilities and supervisory information that differ from Victorian London. The analysis below is a teaching model of collateralized liquidity support, not a manual for an actual central bank.</p>
 <h2 id="2-a-banks-funding-constraint">2. A bank’s funding constraint</h2>
-<p>Let a bank face withdrawals $W$ today, hold unencumbered immediate cash $H$, and own eligible collateral of market value $V$. A lender of last resort applies haircut $h$, so maximum secured advance is <span class="math-inline">\(L_{\max}=(1-h)V\)</span>. To satisfy withdrawals without selling long assets, it requires</p>
+<p>Let a bank face withdrawals <span class="math-inline">\(W\)</span> today, hold unencumbered immediate cash <span class="math-inline">\(H\)</span>, and own eligible collateral of market value <span class="math-inline">\(V\)</span>. A lender of last resort applies haircut <span class="math-inline">\(h\)</span>, so maximum secured advance is <span class="math-inline">\(L_{\max}=(1-h)V\)</span>. To satisfy withdrawals without selling long assets, it requires</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 W\le H+(1-h)V.
 \]</div>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,8 +84,8 @@
 <p>In a repeated game, players may wish to cooperate today because cheating could trigger future punishment. With <strong>public monitoring</strong>, everyone sees a common signal correlated with the underlying actions, but actions themselves may be hidden. Even honest behavior can generate a bad signal, and misconduct may escape detection. This makes enforcement both probabilistic and costly. The central problem is to construct strategies whose proposed continuation payoffs satisfy incentives after every public history. The <a href="/years/2005/">2005 Nobel chapter</a> and <a href="/concepts/credible-commitment/">credible commitment</a> provide related context.</p>
 <p>Abreu, Pearce and Stacchetti studied discounted repeated games with imperfect monitoring using continuation values and self-generation. Fudenberg, Levine and Maskin developed a folk theorem under conditions on public signals. Neither contribution says that any noisy signal can enforce any cooperative arrangement. The following two-state trigger model is a deliberately restricted teaching example; it is not a reproduction of the general theorems.</p>
 <h2 id="actors-strategies-and-signal-probabilities">Actors, strategies and signal probabilities</h2>
-<p>Assume infinitely repeated periods and two players. In the cooperative phase each obtains current payoff $R$ by cooperating. A unilateral deviation earns <span class="math-inline">\(T&gt;R\)</span>. If permanent punishment begins, each earns <span class="math-inline">\(P&lt;R\)</span> per period. At the end of every cooperative period the public signal is bad with probability <span class="math-inline">\(q_C\)</span> under compliance and probability <span class="math-inline">\(q_D&gt;q_C\)</span> after one player’s unilateral deviation. A bad signal initiates permanent punishment from the next period. All payoffs are discounted with factor <span class="math-inline">\(0&lt;\delta&lt;1\)</span>. Assume the punishment phase itself is incentive compatible—for example, playing a stage-game Nash equilibrium yielding $P$.</p>
-<p>Let $V$ be the discounted value of starting a cooperative phase, and <span class="math-inline">\(V_P=P/(1-\delta)\)</span> the permanent-punishment value. Then Bellman’s equation is</p>
+<p>Assume infinitely repeated periods and two players. In the cooperative phase each obtains current payoff <span class="math-inline">\(R\)</span> by cooperating. A unilateral deviation earns <span class="math-inline">\(T&gt;R\)</span>. If permanent punishment begins, each earns <span class="math-inline">\(P&lt;R\)</span> per period. At the end of every cooperative period the public signal is bad with probability <span class="math-inline">\(q_C\)</span> under compliance and probability <span class="math-inline">\(q_D&gt;q_C\)</span> after one player’s unilateral deviation. A bad signal initiates permanent punishment from the next period. All payoffs are discounted with factor <span class="math-inline">\(0&lt;\delta&lt;1\)</span>. Assume the punishment phase itself is incentive compatible—for example, playing a stage-game Nash equilibrium yielding <span class="math-inline">\(P\)</span>.</p>
+<p>Let <span class="math-inline">\(V\)</span> be the discounted value of starting a cooperative phase, and <span class="math-inline">\(V_P=P/(1-\delta)\)</span> the permanent-punishment value. Then Bellman’s equation is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V=R+\delta\big[(1-q_C)V+q_CV_P\big].
 \]</div>
@@ -95,7 +94,7 @@ V=R+\delta\big[(1-q_C)V+q_CV_P\big].
 V=\frac{R+\delta q_C P/(1-\delta)}{1-\delta(1-q_C)},\quad
 V-V_P=\frac{R-P}{1-\delta(1-q_C)}.
 \]</div>
-<p>A one-shot deviation changes the immediate payoff to $T$ and raises the probability of the bad signal to <span class="math-inline">\(q_D\)</span>. Following the recommendation is rational if</p>
+<p>A one-shot deviation changes the immediate payoff to <span class="math-inline">\(T\)</span> and raises the probability of the bad signal to <span class="math-inline">\(q_D\)</span>. Following the recommendation is rational if</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \delta(q_D-q_C)\frac{R-P}{1-\delta(1-q_C)}\ge T-R.
 \]</div>
@@ -124,7 +123,7 @@ V-V_P=\frac{R-P}{1-\delta(1-q_C)}.
 <p><strong>Exercise 2.</strong> With the example’s parameters and <span class="math-inline">\(\delta=0.5\)</span>, compare deterrence to the deviation gain. <strong>Solution:</strong> <span class="math-inline">\(0.5(0.7)(2)/(1-0.5(0.9))=0.7/0.55\approx1.273&lt;2\)</span>, so cooperation is not sustained by this strategy.</p>
 <p><strong>Exercise 3.</strong> Why is a low <span class="math-inline">\(q_C\)</span> desirable even when <span class="math-inline">\(q_D\)</span> is held fixed? <strong>Solution:</strong> It reduces punishment for compliance and increases the informational difference <span class="math-inline">\(q_D-q_C\)</span>, making cooperation more attractive under the trigger rule.</p>
 <h2 id="credibility-of-the-punishment-regime">Credibility of the punishment regime</h2>
-<p>A trigger strategy is not an equilibrium merely because cooperation is optimal along the good path. Once the bad public signal arrives, the prescribed punishment must itself be sustainable. If players can jointly renegotiate to restore cooperation, the permanent punishment may fail a renegotiation-proofness test; if unilateral deviation is attractive in punishment, it fails even the simpler subgame incentive test. An academically sound application needs to verify both the on-path constraint and the continuation payoffs in all relevant public states. The two-state model assumes the punishment action gives $P$ as a stage-game Nash equilibrium, which makes unilateral deviation unprofitable there.</p>
+<p>A trigger strategy is not an equilibrium merely because cooperation is optimal along the good path. Once the bad public signal arrives, the prescribed punishment must itself be sustainable. If players can jointly renegotiate to restore cooperation, the permanent punishment may fail a renegotiation-proofness test; if unilateral deviation is attractive in punishment, it fails even the simpler subgame incentive test. An academically sound application needs to verify both the on-path constraint and the continuation payoffs in all relevant public states. The two-state model assumes the punishment action gives <span class="math-inline">\(P\)</span> as a stage-game Nash equilibrium, which makes unilateral deviation unprofitable there.</p>
 <p>Monitoring can become less informative when agents adapt to the metric. For instance, a performance indicator may be easy to inflate without delivering the underlying service. Such adaptation changes <span class="math-inline">\(q_D\)</span> and possibly <span class="math-inline">\(q_C\)</span>, and therefore the deterrence inequality itself. Robust monitoring design may require rotating audits, external verification and appeals, rather than simply making the penalty more severe.</p>
 <h2 id="editorial-status">Editorial status</h2>
 <p><strong>Unreviewed teaching manuscript, revision v5.1.</strong> All signal probabilities and payoff numbers are synthetic. The model proves only its stated one-shot incentive calculation and not the general imperfect-public-monitoring folk theorem.</p>

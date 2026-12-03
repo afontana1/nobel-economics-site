@@ -20,7 +20,7 @@ $$
 
 where $X_{ij}$ is spending by $j$ on products from $i$, $Y_i$ exporter output, $E_j$ destination expenditure, $Y_W$ world output, and $\Pi_i$ and $P_j$ are *outward* and *inward* multilateral resistance terms. The expression requires consistent accounting, a model for internal trade, trade-cost symmetry or an explicit asymmetric extension, and market-clearing restrictions. Resistance terms are solved jointly, not externally assigned to countries by geography alone.
 
-The $“price-index” interpretation of $P_j$ emphasizes that a buyer compares the imported good with all available sources. The $\Pi_i$ term reflects demand for exporter $i$ across destinations. If every supplier faces an equal proportionate increase in a destination's bilateral barrier, relative competitiveness need not change as a single-pair regression implies.
+The “price-index” interpretation of $P_j$ emphasizes that a buyer compares the imported good with all available sources. The $\Pi_i$ term reflects demand for exporter $i$ across destinations. If every supplier faces an equal proportionate increase in a destination's bilateral barrier, relative competitiveness need not change as a single-pair regression implies.
 
 ## 2. Why a bilateral elasticity is incomplete
 

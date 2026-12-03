@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,11 +84,11 @@
 <p>A <strong>counterfactual</strong> describes what would happen under an intervention that is not the observed treatment history. <strong>Identification</strong> means a specified estimand is uniquely determined by the observable-data distribution <em>together with explicitly stated assumptions</em>. A plausible story is not an identifying restriction. Different causal models can fit the same observations and yield different policy counterfactuals. Historical counterfactual work in cliometrics emphasizes feasible substitutes and resource constraints; modern potential-outcomes methods emphasize assignment and missing outcomes. These traditions meet in the question: which structural restrictions permit an otherwise unobserved comparison?</p>
 <p>The <a href="/years/1993/">1993 Nobel chapter</a> considers economic history and historical comparisons, while the <a href="/years/2021/">2021 Nobel chapter</a> develops contemporary identification strategies. This concept differs from <a href="/concepts/counterfactual-history/">counterfactual history</a>: it centers on the mathematical assumptions that make a target quantity a function of observed data.</p>
 <h2 id="2-observational-equivalence-and-the-fundamental-problem">2. Observational equivalence and the fundamental problem</h2>
-<p>For binary treatment $D$ and potential outcomes <span class="math-inline">\((Y(0),Y(1))\)</span>, observed data reveal <span class="math-inline">\(Y=D Y(1)+(1-D)Y(0)\)</span>. We cannot see both potential outcomes for the same unit. The average treatment effect is</p>
+<p>For binary treatment <span class="math-inline">\(D\)</span> and potential outcomes <span class="math-inline">\((Y(0),Y(1))\)</span>, observed data reveal <span class="math-inline">\(Y=D Y(1)+(1-D)Y(0)\)</span>. We cannot see both potential outcomes for the same unit. The average treatment effect is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 ATE=E[Y(1)]-E[Y(0)].
 \]</div>
-<p>An observed difference <span class="math-inline">\(E[Y\mid D=1]-E[Y\mid D=0]\)</span> equals ATE only under specific restrictions. For example, ignorability <span class="math-inline">\((Y(0),Y(1))\perp D\)</span> suffices under positive treatment probabilities. With pre-treatment covariates $X$, conditional ignorability and overlap imply the adjustment formula</p>
+<p>An observed difference <span class="math-inline">\(E[Y\mid D=1]-E[Y\mid D=0]\)</span> equals ATE only under specific restrictions. For example, ignorability <span class="math-inline">\((Y(0),Y(1))\perp D\)</span> suffices under positive treatment probabilities. With pre-treatment covariates <span class="math-inline">\(X\)</span>, conditional ignorability and overlap imply the adjustment formula</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 ATE=E_X\left[E[Y\mid D=1,X]-E[Y\mid D=0,X]\right].
 \]</div>

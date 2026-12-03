@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -100,11 +99,11 @@ E[Y\mid D=1]-E[Y\mid D=0]
 <p>The term in braces is a selection difference in <em>untreated potential outcomes</em>. It can be positive, negative or zero, and is generally unobserved. Thus the raw comparison does not identify ATT unless this term vanishes by design or defensible assumptions. Even if it vanishes, ATT may differ from ATE when effects are heterogeneous across participants and nonparticipants.</p>
 <p>The key question is not simply whether one can control for many covariates. It is whether a proposed adjustment set consists of suitable <strong>pre-treatment causes</strong> and blocks all relevant confounding paths without opening collider paths or removing part of the treatment effect through a mediator. Conditioning on post-treatment variables can bias an otherwise credible design.</p>
 <h2 id="assumptions-behind-standardization">Assumptions behind standardization</h2>
-<p>For observational identification using measured pretreatment covariates $X$, a familiar sufficient set of assumptions is: <strong>conditional exchangeability</strong> <span class="math-inline">\((Y(0),Y(1))\perp D\mid X\)</span>; <strong>positivity</strong> <span class="math-inline">\(0&lt;P(D=1\mid X=x)&lt;1\)</span> wherever the target population has support; and <strong>consistency</strong> for a defined treatment version. Absence of interference is often added for the simple individual potential-outcomes notation. Under these conditions, an average causal effect can be identified by the standardization formula</p>
+<p>For observational identification using measured pretreatment covariates <span class="math-inline">\(X\)</span>, a familiar sufficient set of assumptions is: <strong>conditional exchangeability</strong> <span class="math-inline">\((Y(0),Y(1))\perp D\mid X\)</span>; <strong>positivity</strong> <span class="math-inline">\(0&lt;P(D=1\mid X=x)&lt;1\)</span> wherever the target population has support; and <strong>consistency</strong> for a defined treatment version. Absence of interference is often added for the simple individual potential-outcomes notation. Under these conditions, an average causal effect can be identified by the standardization formula</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 ATE=E_X\left[E[Y\mid D=1,X]-E[Y\mid D=0,X]\right].
 \]</div>
-<p>The inner expectations are observed conditional means; the outer expectation uses the <strong>target population’s</strong> distribution of $X$. Exchangeability is not testable from treated-control balance alone, since unmeasured confounders may remain. Positivity can fail when particular kinds of people are never eligible for one of the two treatments. Consistency can fail as a useful approximation when the label “treatment” hides materially different interventions.</p>
+<p>The inner expectations are observed conditional means; the outer expectation uses the <strong>target population’s</strong> distribution of <span class="math-inline">\(X\)</span>. Exchangeability is not testable from treated-control balance alone, since unmeasured confounders may remain. Positivity can fail when particular kinds of people are never eligible for one of the two treatments. Consistency can fail as a useful approximation when the label “treatment” hides materially different interventions.</p>
 <h2 id="worked-example-1-standardization-versus-a-misleading-mean-difference">Worked example 1: standardization versus a misleading mean difference</h2>
 <p>Suppose 60% of the target population is in a low-baseline-earnings group and 40% in a high-baseline-earnings group. Within the low group, the mean earnings are 12 if treated and 10 if untreated; within the high group, means are 30 if treated and 26 if untreated. Assume these differences identify causal effects <em>within each group</em> because conditional exchangeability holds. The stratum-specific effects are 2 and 4, so the population ATE is <span class="math-inline">\(.6(2)+.4(4)=2.8\)</span>.</p>
 <p>Now suppose <strong>80% of observed treated workers</strong> are high-baseline, but <strong>only 20% of observed untreated workers</strong> are high-baseline. The raw observed treated mean is <span class="math-inline">\(.2(12)+.8(30)=26.4\)</span>, while the observed control mean is <span class="math-inline">\(.8(10)+.2(26)=13.2\)</span>. The naive difference is 13.2, far larger than the standardized ATE 2.8. The example’s composition imbalances explain the discrepancy; neither value is real-world earnings evidence.</p>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-from-individual-model-to-cohort-equation">1. From individual model to cohort equation</a><a href="#2-cohort-construction-membership-and-sampling">2. Cohort construction, membership and sampling</a><a href="#3-worked-pseudo-panel-calculation">3. Worked pseudo-panel calculation</a><a href="#4-estimation-and-errors-in-variables-implications">4. Estimation and errors-in-variables implications</a><a href="#5-age-period-and-cohort-an-identification-triangle">5. Age, period and cohort: an identification triangle</a><a href="#6-practical-workflow-and-solved-questions">6. Practical workflow and solved questions</a><a href="#further-application-cohort-trends-and-survey-redesign">Further application: cohort trends and survey redesign</a><a href="#primary-source-and-limits">Primary source and limits</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> A cohort pseudo-panel uses repeated independent cross-sectional surveys to track <strong>groups of people with stable defining characteristics</strong> across calendar time. A typical cohort consists of people born in a given period, sometimes further stratified by birth region or gender. Researchers observe different people in each survey wave, compute cohort-level means, and study their changes over time. This is not an individual panel: individual transitions, true within-person covariance and individual treatment paths generally cannot be recovered. It is useful where surveys are repeated but individuals cannot be recontacted, and for consumption, labor supply, poverty and demographic research.</p>
 <h2 id="1-from-individual-model-to-cohort-equation">1. From individual model to cohort equation</h2>
-<p>Suppose individual outcomes obey a linear model <span class="math-inline">\(y_{it}=\alpha_i+\beta x_{it}+\lambda_t+u_{it}\)</span> where <span class="math-inline">\(\alpha_i\)</span> is an unobserved fixed effect. For birth cohort $c$, the <strong>population</strong> cohort means satisfy:</p>
+<p>Suppose individual outcomes obey a linear model <span class="math-inline">\(y_{it}=\alpha_i+\beta x_{it}+\lambda_t+u_{it}\)</span> where <span class="math-inline">\(\alpha_i\)</span> is an unobserved fixed effect. For birth cohort <span class="math-inline">\(c\)</span>, the <strong>population</strong> cohort means satisfy:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \mu_{yc,t}=\mu_{\alpha,c}+\beta\mu_{xc,t}+\lambda_t+\mu_{uc,t}.
 \]</div>

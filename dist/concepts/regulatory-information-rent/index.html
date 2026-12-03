@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -89,7 +88,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 U_\theta(q,t)=t-\theta q,
 \]</div>
-<p>where $t$ is the regulator’s total payment. The firm’s outside option is normalized to zero; output is observable and enforceable; valuations and costs are deterministic; and transfers are not constrained by a public budget in this simplified model.</p>
+<p>where <span class="math-inline">\(t\)</span> is the regulator’s total payment. The firm’s outside option is normalized to zero; output is observable and enforceable; valuations and costs are deterministic; and transfers are not constrained by a public budget in this simplified model.</p>
 <p>Incentive compatibility requires</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \begin{aligned}
@@ -119,7 +118,7 @@ q_L=8,\qquad q_H=4.
 <p>At <span class="math-inline">\(q_L=8\)</span>, public gross value is <span class="math-inline">\(V(8)=80-32=48\)</span>, transfer is 24, so the regulator’s net payoff is 24. At <span class="math-inline">\(q_H=4\)</span>, <span class="math-inline">\(V(4)=40-8=32\)</span>, transfer is 16, so net payoff is 16. Expected regulator net payoff is <span class="math-inline">\((24+16)/2=20\)</span>. The expected low-type rent is <span class="math-inline">\(.5(8)=4\)</span>; a social evaluation with alternative welfare weights on consumers, producer profits and tax finance need not rank contracts by regulator net receipts alone.</p>
 <p>A simpler fixed-menu example illustrates the constraints. If <span class="math-inline">\(q_L=3\)</span> and <span class="math-inline">\(q_H=1\)</span>, choose <span class="math-inline">\(t_H=4\)</span> and <span class="math-inline">\(t_L=8\)</span>. Low-cost truthful utility is <span class="math-inline">\(8-2(3)=2\)</span> and low-cost imitation utility is <span class="math-inline">\(4-2(1)=2\)</span>. High-cost truthful utility is <span class="math-inline">\(4-4(1)=0\)</span>, and high-cost imitation utility is <span class="math-inline">\(8-4(3)=-4\)</span>. The 2-unit rent is necessary to prevent this efficient type from preferring the high-cost contract, given the specified menu. <strong>An equilibrium rent is not the same as a bribe, regulatory capture or an illegal subsidy.</strong></p>
 <h2 id="5-extending-the-model-hidden-effort-and-cost-sharing">5. Extending the model: hidden effort and cost sharing</h2>
-<p>In Laffont–Tirole-style cost regulation, reported cost may be <span class="math-inline">\(C=\theta-e+\varepsilon\)</span>, where $e$ is unobserved cost-reducing effort and <span class="math-inline">\(\varepsilon\)</span> a shock. An observed cost decline could arise from better technology, more effort, a favorable shock or quality deterioration. The regulator must trade off risk sharing, truthful type selection and incentives to cut cost. A fixed-price contract forces the firm to internalize more cost overruns, while cost-plus reimbursement softens the marginal payoff to effort.</p>
+<p>In Laffont–Tirole-style cost regulation, reported cost may be <span class="math-inline">\(C=\theta-e+\varepsilon\)</span>, where <span class="math-inline">\(e\)</span> is unobserved cost-reducing effort and <span class="math-inline">\(\varepsilon\)</span> a shock. An observed cost decline could arise from better technology, more effort, a favorable shock or quality deterioration. The regulator must trade off risk sharing, truthful type selection and incentives to cut cost. A fixed-price contract forces the firm to internalize more cost overruns, while cost-plus reimbursement softens the marginal payoff to effort.</p>
 <p>A contract that reimburses a fraction of realized costs and adds a fixed transfer can induce intermediate effort. Yet if output quality is difficult to measure, high-powered cost reduction may create another multitask problem: a firm might save money by skimping on maintenance. Dynamic regulation also affects future investment and knowledge revelation; a regulator that confiscates all realized productivity gains may discourage innovation or truthful reports.</p>
 <h2 id="6-policy-evidence-and-inference-limits">6. Policy evidence and inference limits</h2>
 <p>To test incentive-regulation theories, gather contracts, observed cost and quality, input mix, demand shocks, managerial changes, capital investment and renegotiations. Firms selecting fixed-price contracts may differ systematically from those selecting cost-plus arrangements. A raw cost comparison is not causal. One might exploit contract renewals, exogenous procurement rules, a competitive reform or plausibly random variation in bidding terms; assess how the change affects both prices and service quality.</p>

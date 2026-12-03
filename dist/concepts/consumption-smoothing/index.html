@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -86,7 +85,7 @@
 <p>A wage arrives at discrete times, but housing, food, care, and leisure needs are persistent. An unconstrained household may save during a temporarily lucrative year and draw down assets during a temporary income shortfall. An unexpected lifelong salary increase is different: it expands resources across many dates. Economists therefore distinguish the response to a <strong>level of income</strong>, a <strong>change in income</strong>, and <strong>news about the present value of future income</strong>. This logic underlies permanent-income and life-cycle models, intertemporal public-finance analysis, and tests of fiscal transfers.</p>
 <p>The unit of analysis is important. A household may use durable goods or home equity even when its checking-account balance is small. Separately, a low-income household may hold positive housing wealth but face a binding liquidity constraint and respond strongly to a tax rebate. Aggregate consumption measures also include public consumption and sectors where purchases are lumpy, so a representative-agent path is not a direct description of every observed category.</p>
 <h2 id="2-model-and-interior-optimality">2. Model and interior optimality</h2>
-<p>A household chooses <span class="math-inline">\(c_t\)</span> to maximize <span class="math-inline">\(E_0\sum_{t=0}^{T}\beta^tu(c_t)\)</span> with <span class="math-inline">\(\beta\in(0,1]\)</span>, increasing concave utility, asset positions <span class="math-inline">\(b_t\)</span>, income <span class="math-inline">\(y_t\)</span>, and gross interest return <span class="math-inline">\(R_{t+1}\)</span>. Feasible consumption satisfies <span class="math-inline">\(c_t+b_{t+1}=y_t+R_tb_t\)</span>, a terminal condition, and possible borrowing restrictions. If trade between $t$ and <span class="math-inline">\(t+1\)</span> is unconstrained, moving one unit of resources across dates yields the first-order condition:</p>
+<p>A household chooses <span class="math-inline">\(c_t\)</span> to maximize <span class="math-inline">\(E_0\sum_{t=0}^{T}\beta^tu(c_t)\)</span> with <span class="math-inline">\(\beta\in(0,1]\)</span>, increasing concave utility, asset positions <span class="math-inline">\(b_t\)</span>, income <span class="math-inline">\(y_t\)</span>, and gross interest return <span class="math-inline">\(R_{t+1}\)</span>. Feasible consumption satisfies <span class="math-inline">\(c_t+b_{t+1}=y_t+R_tb_t\)</span>, a terminal condition, and possible borrowing restrictions. If trade between <span class="math-inline">\(t\)</span> and <span class="math-inline">\(t+1\)</span> is unconstrained, moving one unit of resources across dates yields the first-order condition:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 u&#x27;(c_t)=\beta E_t[R_{t+1}u&#x27;(c_{t+1})].
 \]</div>

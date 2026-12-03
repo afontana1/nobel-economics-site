@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>The <strong>local average treatment effect (LATE)</strong> is the average causal effect of treatment for people whose treatment status changes because a particular instrument changes. It is neither the population average treatment effect (ATE) nor automatically the effect for everyone who actually receives treatment. The identification theorem of Imbens and Angrist (1994), developed in potential-outcomes terms with Angrist and Rubin (1996), changed how economists interpret instrumental-variables estimates under heterogeneous effects. See the <a href="/years/2021/">2021 Nobel chapter</a> and <a href="/concepts/instrumental-variables/">instrumental variables</a>.</p>
 <p>An instrument might be a randomly assigned offer, a lottery win, or an eligibility rule; its value must not itself alter the outcome through unmodeled channels. The term <strong>local</strong> refers to the instrument-induced margin of treatment decisions, not necessarily a geographically small population. Different instruments can identify different groups of compliers and hence different causal averages even in the same population.</p>
 <h2 id="2-derivation-with-principal-strata">2. Derivation with principal strata</h2>
-<p>For binary instrument <span class="math-inline">\(Z\in\{0,1\}\)</span> and binary treatment $D$, define potential receipt <span class="math-inline">\(D_i(1)\)</span> and <span class="math-inline">\(D_i(0)\)</span>. Define outcome potentials <span class="math-inline">\(Y_i(d)\)</span> under treatment receipt $d$. Assume: (a) $Z$ is independent of these potential variables; (b) <strong>exclusion</strong> so that $Z$ changes outcomes only by changing $D$; © <strong>monotonicity</strong>, <span class="math-inline">\(D_i(1)\ge D_i(0)\)</span>, ruling out defiers; and (d) a nonzero first stage.</p>
+<p>For binary instrument <span class="math-inline">\(Z\in\{0,1\}\)</span> and binary treatment <span class="math-inline">\(D\)</span>, define potential receipt <span class="math-inline">\(D_i(1)\)</span> and <span class="math-inline">\(D_i(0)\)</span>. Define outcome potentials <span class="math-inline">\(Y_i(d)\)</span> under treatment receipt <span class="math-inline">\(d\)</span>. Assume: (a) <span class="math-inline">\(Z\)</span> is independent of these potential variables; (b) <strong>exclusion</strong> so that <span class="math-inline">\(Z\)</span> changes outcomes only by changing <span class="math-inline">\(D\)</span>; © <strong>monotonicity</strong>, <span class="math-inline">\(D_i(1)\ge D_i(0)\)</span>, ruling out defiers; and (d) a nonzero first stage.</p>
 <p>Units fall into always-takers <span class="math-inline">\((D(0),D(1))=(1,1)\)</span>, never-takers <span class="math-inline">\((0,0)\)</span>, and compliers <span class="math-inline">\((0,1)\)</span> under monotonicity. Independence and exclusion imply</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[Y\mid Z=1]-E[Y\mid Z=0]

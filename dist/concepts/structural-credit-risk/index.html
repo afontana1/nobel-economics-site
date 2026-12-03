@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,18 +82,18 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-build-a-balance-sheet-with-state-contingent-payoffs">1. Build a balance sheet with state-contingent payoffs</a><a href="#2-derive-the-merton-pricing-benchmark">2. Derive the Merton pricing benchmark</a><a href="#3-worked-corporate-balance-sheet-example">3. Worked corporate-balance-sheet example</a><a href="#4-comparative-statics-and-a-counterexample">4. Comparative statics and a counterexample</a><a href="#5-research-interpretation-measurement-and-limits">5. Research interpretation, measurement and limits</a><a href="#6-solved-exercises">6. Solved exercises</a><a href="#sources-links-and-status">Sources, links and status</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Central idea.</strong> A structural credit model begins with the total economic value of a firm and the contractual claims against it. Default occurs when the value available for creditors is insufficient under the specified debt and default rules. In Merton’s 1974 model, shareholders’ limited-liability payoff is economically identical to a European call on the firm’s assets. This connects corporate credit spreads to option pricing, but the result is conditional on an unusually simplified liability structure; it is not a ready-made model of every real corporate bankruptcy.</p>
 <h2 id="1-build-a-balance-sheet-with-state-contingent-payoffs">1. Build a balance sheet with state-contingent payoffs</h2>
-<p>Suppose the firm’s assets have market value <span class="math-inline">\(V_0\)</span>. There is one issue of zero-coupon debt promising face amount $F$ at maturity $T$. Shareholders have limited liability, no intermediate coupons, no new financing, no bankruptcy expenses, and a well-defined terminal settlement rule. At maturity the shareholders receive</p>
+<p>Suppose the firm’s assets have market value <span class="math-inline">\(V_0\)</span>. There is one issue of zero-coupon debt promising face amount <span class="math-inline">\(F\)</span> at maturity <span class="math-inline">\(T\)</span>. Shareholders have limited liability, no intermediate coupons, no new financing, no bankruptcy expenses, and a well-defined terminal settlement rule. At maturity the shareholders receive</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E_T=(V_T-F)^+,\qquad D_T=\min(V_T,F).
 \]</div>
-<p>The accounting payoff identity is <span class="math-inline">\(E_T+D_T=V_T\)</span>, state by state. A firm’s asset value is not the same as its observed equity market capitalization. Financial leverage makes equity a nonlinear residual claim. Below face value, shareholders receive zero while debtholders receive the available assets. Above face value, debtholders receive $F$ while shareholders claim the residual.</p>
+<p>The accounting payoff identity is <span class="math-inline">\(E_T+D_T=V_T\)</span>, state by state. A firm’s asset value is not the same as its observed equity market capitalization. Financial leverage makes equity a nonlinear residual claim. Below face value, shareholders receive zero while debtholders receive the available assets. Above face value, debtholders receive <span class="math-inline">\(F\)</span> while shareholders claim the residual.</p>
 <p>Rewriting debt as a risk-free bond minus a put on asset value gives</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 D_T=F-(F-V_T)^+.
 \]</div>
 <p>This <em>put interpretation</em> reveals the credit guarantee hidden in risky debt. If the firm had a sufficiently capitalized external guarantor promising full face repayment, the guarantee’s payoff would be <span class="math-inline">\((F-V_T)^+\)</span> in the idealized benchmark. Real collateral, priority structure and guarantees are more complex.</p>
 <h2 id="2-derive-the-merton-pricing-benchmark">2. Derive the Merton pricing benchmark</h2>
-<p>Assume $V$ follows risk-neutral geometric Brownian dynamics <span class="math-inline">\(dV_t=rV_tdt+\sigma_V V_tdW_t^Q\)</span> under a constant risk-free rate $r$, with frictionless trading and a tradable or spanned asset portfolio. Equity is the Black–Scholes value of a call struck at $F$:</p>
+<p>Assume <span class="math-inline">\(V\)</span> follows risk-neutral geometric Brownian dynamics <span class="math-inline">\(dV_t=rV_tdt+\sigma_V V_tdW_t^Q\)</span> under a constant risk-free rate <span class="math-inline">\(r\)</span>, with frictionless trading and a tradable or spanned asset portfolio. Equity is the Black–Scholes value of a call struck at <span class="math-inline">\(F\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E_0=V_0\Phi(d_1)-Fe^{-rT}\Phi(d_2),
 \]</div>
@@ -107,7 +106,7 @@ d_1=\frac{\log(V_0/F)+(r+\sigma_V^2/2)T}{\sigma_V\sqrt T},
 D_0=V_0-E_0,
 \quad s=-\frac{\log(D_0/F)}{T}-r.
 \]</div>
-<p>The spread $s$ is the continuously compounded <em>promised-yield</em> spread implied by the modeled price. It should not be called the expected excess return earned by debt investors: expected returns depend on default probabilities, recoveries and the physical pricing measure. The risk-neutral default probability in this simple model is <span class="math-inline">\(Q(V_T&lt;F)=\Phi(-d_2)\)</span>. This is not necessarily the <em>real-world</em> probability of default under the physical probability measure $P$.</p>
+<p>The spread <span class="math-inline">\(s\)</span> is the continuously compounded <em>promised-yield</em> spread implied by the modeled price. It should not be called the expected excess return earned by debt investors: expected returns depend on default probabilities, recoveries and the physical pricing measure. The risk-neutral default probability in this simple model is <span class="math-inline">\(Q(V_T&lt;F)=\Phi(-d_2)\)</span>. This is not necessarily the <em>real-world</em> probability of default under the physical probability measure <span class="math-inline">\(P\)</span>.</p>
 <p>The model assumes default only at maturity. Many observed defaults occur before the final date, and actual debt has covenants, coupons, multiple maturities and strategic restructuring. Structural models with first-passage barriers, endogenous bankruptcy and multiple claim classes extend the benchmark but require different mathematics.</p>
 <h2 id="3-worked-corporate-balance-sheet-example">3. Worked corporate-balance-sheet example</h2>
 <p>Consider a <strong>synthetic</strong> firm with <span class="math-inline">\(V_0=120\)</span>, one-year promised face debt <span class="math-inline">\(F=100\)</span>, risk-free rate <span class="math-inline">\(r=3\%\)</span> continuously compounded, and asset volatility <span class="math-inline">\(\sigma_V=25\%\)</span>. Then</p>
@@ -116,7 +115,7 @@ d_1=\frac{\log(1.2)+0.03+0.25^2/2}{0.25}\simeq0.97429,
 \quad d_2\simeq0.72429.
 \]</div>
 <p>Using standard-normal cumulative probabilities gives equity <span class="math-inline">\(E_0\simeq25.9122\)</span> and debt <span class="math-inline">\(D_0\simeq94.0878\)</span>. The asset value is recovered: <span class="math-inline">\(25.9122+94.0878=120\)</span>. A default-free promise of <span class="math-inline">\(100\)</span> due in one year would be worth <span class="math-inline">\(100e^{-0.03}\simeq97.0446\)</span>; the risky debt is worth less. The promised continuously compounded debt yield is approximately 6.094%, giving spread <span class="math-inline">\(s\simeq3.094\)</span> percentage points. The risk-neutral probability of terminal default is <span class="math-inline">\(\Phi(-0.72429)\simeq23.44\%\)</span>.</p>
-<p><strong>Interpretation:</strong> this 23.44% is a model-implied $Q$ probability, not an independently estimated historical default frequency. A claim that such a firm has a 23.44% real-world default probability would require assumptions on the asset risk premium and a separate mapping to the physical process. Likewise the 3.094-point promised spread is not solely expected loss: it reflects state-pricing and model-specific recovery.</p>
+<p><strong>Interpretation:</strong> this 23.44% is a model-implied <span class="math-inline">\(Q\)</span> probability, not an independently estimated historical default frequency. A claim that such a firm has a 23.44% real-world default probability would require assumptions on the asset risk premium and a separate mapping to the physical process. Likewise the 3.094-point promised spread is not solely expected loss: it reflects state-pricing and model-specific recovery.</p>
 <h2 id="4-comparative-statics-and-a-counterexample">4. Comparative statics and a counterexample</h2>
 <p>Holding <span class="math-inline">\(V_0,F,r,T\)</span> fixed, higher asset volatility generally raises equity’s call value because shareholders have limited downside but retain upside. Then <span class="math-inline">\(D_0=V_0-E_0\)</span> falls, widening the promised debt spread. This result is a classic incentive problem: levered owners may prefer riskier projects even when creditors lose value. It is not a universal claim that more observed stock volatility always causes a wider spread; financing, covenants, capital injections, asset growth and market-wide risk prices can change at the same time.</p>
 <p>As maturity approaches, a healthy company may have very little short-term credit risk; a distressed company can have a very different term structure. Even in Merton’s benchmark, comparing credit spreads at different maturities without considering leverage and asset volatility is not straightforward. In real markets, short-term liquidity squeezes and early-default risk can make term structures qualitatively different from the one-barrier terminal model.</p>

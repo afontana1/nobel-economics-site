@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Amplification through external finance premia and collateral, not generic recession correlation</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
 <p>The financial accelerator links borrower balance sheets to the external cost of financing investment. A negative shock reduces firm net worth or collateral values; higher agency costs then raise the external finance premium, reducing investment and potentially depressing net worth further. Bernanke and Gertler (1989) develop a net-worth channel, while Bernanke, Gertler and Gilchrist (1999) place it inside a dynamic quantitative framework. The following static and two-step calculations isolate the feedback; they are not a calibration or replication of the 1999 equilibrium simulations.</p>
 <h2 id="2-the-wedge-between-internal-and-external-funds">2. The wedge between internal and external funds</h2>
-<p>Let <span class="math-inline">\(qK\)</span> be the market value of a firm’s collateral assets and $N$ be internal net worth. A stylized external finance premium declines with borrower net worth relative to required investment, for example</p>
+<p>Let <span class="math-inline">\(qK\)</span> be the market value of a firm’s collateral assets and <span class="math-inline">\(N\)</span> be internal net worth. A stylized external finance premium declines with borrower net worth relative to required investment, for example</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 s(N)=s_0+\frac{a}{N},\quad a&gt;0,\qquad
 \frac{ds}{dN}=-\frac{a}{N^2}&lt;0.
@@ -93,7 +92,7 @@ s(N)=s_0+\frac{a}{N},\quad a&gt;0,\qquad
 <p>This functional form is an invented tractable teaching approximation; the original optimal-contract premium depends on default probabilities, monitoring costs, leverage and the distribution of returns. It makes the direction explicit: at <span class="math-inline">\(s_0=0.02\)</span>, <span class="math-inline">\(a=2\)</span> and <span class="math-inline">\(N=100\)</span>, the premium is 0.04; if net worth falls to 50, it rises to 0.06. The external finance rate is the safe rate plus the premium, not the same as the loan repayment promised conditional on default.</p>
 <p>Suppose investment demand decreases linearly with that rate: <span class="math-inline">\(I=120-500s(N)\)</span> (units chosen purely for arithmetic). Then <span class="math-inline">\(I(100)=120-20=100\)</span> and <span class="math-inline">\(I(50)=120-30=90\)</span>. If investment helps determine future earnings and next-period net worth, the borrowing wedge propagates the original loss. This form holds the risk-free rate and expectations fixed; in a general-equilibrium crisis all may change simultaneously.</p>
 <h2 id="3-collateral-price-feedback">3. Collateral-price feedback</h2>
-<p>An alternative mechanism makes borrowing limited by collateral <span class="math-inline">\(B\le m qK\)</span>. If firms need external funds and must sell assets when financing tightens, lower aggregate asset demand can reduce $q$, tightening the constraint again. Write a local reduced-form feedback <span class="math-inline">\(q=q_0-\eta S\)</span>, with $S$ forced sales, and <span class="math-inline">\(S=S_0+\theta(q_0-q)\)</span> with nonnegative sensitivity. Then</p>
+<p>An alternative mechanism makes borrowing limited by collateral <span class="math-inline">\(B\le m qK\)</span>. If firms need external funds and must sell assets when financing tightens, lower aggregate asset demand can reduce <span class="math-inline">\(q\)</span>, tightening the constraint again. Write a local reduced-form feedback <span class="math-inline">\(q=q_0-\eta S\)</span>, with <span class="math-inline">\(S\)</span> forced sales, and <span class="math-inline">\(S=S_0+\theta(q_0-q)\)</span> with nonnegative sensitivity. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 q_0-q=\eta[S_0+\theta(q_0-q)]
 \implies q_0-q=\frac{\eta S_0}{1-\eta\theta},
@@ -109,7 +108,7 @@ q_0-q=\eta[S_0+\theta(q_0-q)]
 <p><strong>Welfare and distribution.</strong> Amplification is a dynamic amplification mechanism, not a universal multiplier. Estimation should establish the initial shock, the effect on borrower net worth, the resulting financing wedge, and the induced real adjustment, rather than inferring all steps from correlated asset prices and investment. A model’s private equilibrium and its social optimum can disagree because the model reallocates risks, creates spillovers or depends on incomplete contracts. Claims about real-world regulation require evidence on who bears losses, whose incentives change and whether unmodeled institutions respond.</p>
 <p><strong>Practical research checklist.</strong> State the precise estimand before looking at a time series or policy intervention: a depositor withdrawal response, a lender supply shift, a collateral-value sensitivity, a bank-manager effort response or a counterfactual welfare difference are not interchangeable. Report observation units, sample construction, contract maturity and measurement currency; explain how data distinguish borrower demand from lender supply and a correlation from a policy effect. Check preexisting trends, heterogeneous exposure, spillovers and changes in institutional rules. Where the available data do not identify a mechanism, present competing accounts rather than ranking them as if the problem were settled.</p>
 <h2 id="7-assessment-problems-with-worked-solutions">7. Assessment problems with worked solutions</h2>
-<p><strong>Exercise 1.</strong> With <span class="math-inline">\(s_0=.01,a=3,N=100\)</span>, compute $s$. <strong>Solution:</strong> <span class="math-inline">\(s=.01+3/100=.04\)</span>.</p>
+<p><strong>Exercise 1.</strong> With <span class="math-inline">\(s_0=.01,a=3,N=100\)</span>, compute <span class="math-inline">\(s\)</span>. <strong>Solution:</strong> <span class="math-inline">\(s=.01+3/100=.04\)</span>.</p>
 <p><strong>Exercise 2.</strong> With <span class="math-inline">\(\eta=.2,\theta=1\)</span>, and <span class="math-inline">\(S_0=5\)</span>, calculate price loss. <strong>Solution:</strong> <span class="math-inline">\(.2(5)/(1-.2)=1.25\)</span>.</p>
 <p><strong>Exercise 3.</strong> Why might an external finance premium rise during a recession without identifying this channel? <strong>Solution:</strong> the shock may also increase project default risk or reduce expected returns; separate identifying variation is needed to attribute the spread to borrower net-worth frictions.</p>
 <h2 id="8-research-provenance-and-conceptual-links">8. Research provenance and conceptual links</h2>

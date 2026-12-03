@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-static-surplus-and-nashs-asymmetric-solution">1. Static surplus and Nash&#39;s asymmetric solution</a><a href="#2-worked-static-bargain-and-comparative-statics">2. Worked static bargain and comparative statics</a><a href="#3-why-search-models-modify-the-wage-equation">3. Why search models modify the wage equation</a><a href="#4-a-dynamic-example-that-checks-both-sides">4. A dynamic example that checks both sides</a><a href="#5-wage-setting-institutions-and-macroeconomic-volatility">5. Wage setting institutions and macroeconomic volatility</a><a href="#6-empirical-design-and-counterexamples">6. Empirical design and counterexamples</a><a href="#7-solved-problems">7. Solved problems</a><a href="#8-sources-and-review-limits">8. Sources and review limits</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Wage bargaining concerns the division of the productive gains from an employment match between worker and employer. It differs from a textbook competitive wage: search frictions, information, outside options, bargaining institutions and threats can leave a range of mutually acceptable wages. Nash bargaining provides a tractable division rule, not a universal observation that wages reflect a particular numerical “power” parameter. Connect to <a href="/concepts/search-and-matching/">search and matching</a>, <a href="/concepts/vacancy-creation/">vacancy creation</a>, <a href="/concepts/hosios-condition/">Hosios efficiency</a>, and the <a href="/years/2010/">2010 Nobel chapter</a>.</p>
 <h2 id="1-static-surplus-and-nashs-asymmetric-solution">1. Static surplus and Nash’s asymmetric solution</h2>
-<p>Suppose the worker receives $w$ and would obtain $b$ without the job, while the firm generates output $y$ and would receive zero from not hiring. The worker gains <span class="math-inline">\(w-b\)</span> and the firm <span class="math-inline">\(y-w\)</span> from agreement. For <span class="math-inline">\(b\le w\le y\)</span>, weighted Nash bargaining maximizes</p>
+<p>Suppose the worker receives <span class="math-inline">\(w\)</span> and would obtain <span class="math-inline">\(b\)</span> without the job, while the firm generates output <span class="math-inline">\(y\)</span> and would receive zero from not hiring. The worker gains <span class="math-inline">\(w-b\)</span> and the firm <span class="math-inline">\(y-w\)</span> from agreement. For <span class="math-inline">\(b\le w\le y\)</span>, weighted Nash bargaining maximizes</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_w (w-b)^\beta(y-w)^{1-\beta},\qquad 0&lt;\beta&lt;1.
 \]</div>
@@ -93,16 +92,16 @@
 \quad\Rightarrow\quad
 w=b+\beta(y-b).
 \]</div>
-<p>Thus a worker with bargaining weight <span class="math-inline">\(\beta\)</span> gets share <span class="math-inline">\(\beta\)</span> of static surplus <span class="math-inline">\(y-b\)</span>. The result requires enforceable voluntary agreement, transferable payoffs, symmetric knowledge of productivity and disagreement values, and an interior bargain. If the outside option is worse than the unemployed flow $b$ because of liquidity or legal restrictions, the relevant disagreement payoff changes. A higher <em>observed wage share</em> of gross output is not automatically a higher <span class="math-inline">\(\beta\)</span> because the worker’s outside value and match-specific costs are also changing.</p>
+<p>Thus a worker with bargaining weight <span class="math-inline">\(\beta\)</span> gets share <span class="math-inline">\(\beta\)</span> of static surplus <span class="math-inline">\(y-b\)</span>. The result requires enforceable voluntary agreement, transferable payoffs, symmetric knowledge of productivity and disagreement values, and an interior bargain. If the outside option is worse than the unemployed flow <span class="math-inline">\(b\)</span> because of liquidity or legal restrictions, the relevant disagreement payoff changes. A higher <em>observed wage share</em> of gross output is not automatically a higher <span class="math-inline">\(\beta\)</span> because the worker’s outside value and match-specific costs are also changing.</p>
 <h2 id="2-worked-static-bargain-and-comparative-statics">2. Worked static bargain and comparative statics</h2>
 <p>Let <span class="math-inline">\(y=100\)</span>, <span class="math-inline">\(b=40\)</span>, and <span class="math-inline">\(\beta=.4\)</span>. The formula gives wage <span class="math-inline">\(w=40+.4(60)=64\)</span>, worker gain <span class="math-inline">\(24\)</span> and firm gain <span class="math-inline">\(36\)</span>. Their gains add to total surplus <span class="math-inline">\(60\)</span>. If bargaining weight increases to <span class="math-inline">\(.6\)</span> while output and outside value remain fixed, <span class="math-inline">\(w=76\)</span>, worker gain <span class="math-inline">\(36\)</span> and firm gain <span class="math-inline">\(24\)</span>. The pure sharing change leaves this match’s joint surplus unchanged. In a full labor-market equilibrium it can change vacancy entry, employment and the opportunities of people who are not party to the bargain.</p>
 <p>If output falls to <span class="math-inline">\(y=35&lt;b=40\)</span> in the static example, there is no mutually acceptable wage in <span class="math-inline">\([b,y]\)</span>: a job may not form. It would be inconsistent to apply the interior formula blindly and interpret the resulting pay as a stable employment contract. Minimum wages, collective contracts or nonwage benefits can further change feasibility. The outside option can include unemployment benefits, alternative employers, household resources, migration or retraining, not simply the legally defined unemployment payment.</p>
 <h2 id="3-why-search-models-modify-the-wage-equation">3. Why search models modify the wage equation</h2>
-<p>In a dynamic matching model, worker and firm bargain over the <em>discounted continuation values</em> of an employment relationship, not just one-period output. Let $J$ denote the filled-job surplus for a firm and <span class="math-inline">\(W-H\)</span> the worker’s value of employment over unemployment. Nash sharing over these values implies</p>
+<p>In a dynamic matching model, worker and firm bargain over the <em>discounted continuation values</em> of an employment relationship, not just one-period output. Let <span class="math-inline">\(J\)</span> denote the filled-job surplus for a firm and <span class="math-inline">\(W-H\)</span> the worker’s value of employment over unemployment. Nash sharing over these values implies</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \beta J=(1-\beta)(W-H)
 \]</div>
-<p>under the normalized surplus-sharing convention; equivalently the worker captures fraction <span class="math-inline">\(\beta\)</span> of total bilateral surplus. With constant productivity $y$, outside flow $b$, matching hazards and free entry into vacancies at flow cost $c$, one widely used stationary formulation yields</p>
+<p>under the normalized surplus-sharing convention; equivalently the worker captures fraction <span class="math-inline">\(\beta\)</span> of total bilateral surplus. With constant productivity <span class="math-inline">\(y\)</span>, outside flow <span class="math-inline">\(b\)</span>, matching hazards and free entry into vacancies at flow cost <span class="math-inline">\(c\)</span>, one widely used stationary formulation yields</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 w=(1-\beta)b+\beta(y+c\theta),\qquad \theta=V/U.
 \]</div>

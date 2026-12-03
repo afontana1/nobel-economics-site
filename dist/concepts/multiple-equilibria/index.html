@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,8 +84,8 @@
 <p>A model has <strong>multiple equilibria</strong> if more than one feasible combination of decisions, beliefs and prices satisfies all the model’s equilibrium conditions. Multiplicity is a mathematical property of a specified environment, not evidence that history is random or that real outcomes are equally likely. Bank-run models, network effects, coordination games and some macroeconomic policy problems display multiplicity because agents’ optimal choices depend on expectations of other agents’ choices. The <a href="/years/2022/">2022 Nobel chapter</a>, <a href="/concepts/equilibrium-selection/">equilibrium selection</a> and <a href="/concepts/focal-points/">focal points</a> address different aspects of this idea.</p>
 <p>There can also be more than one equilibrium for reasons unrelated to beliefs: nonconvex technologies, discontinuities or interactions across markets can produce multiple clearing allocations. Analysts must specify whether they are discussing pure versus mixed strategy, competitive versus strategic, or dynamic versus stationary equilibria. The word <em>multiple</em> alone cannot identify whether any particular outcome is socially inefficient.</p>
 <h2 id="a-baseline-coordination-game">A baseline coordination game</h2>
-<p>Two depositors decide to wait ($W<span class="math-inline">\() or withdraw (\)</span>R$) from a stylized institution. Assume the institution can serve everyone if both wait, but simultaneous withdrawals are costly. For each player, choose payoffs <span class="math-inline">\(u_i(W,W)=4\)</span>, <span class="math-inline">\(u_i(R,R)=1\)</span>, <span class="math-inline">\(u_i(R,W)=3\)</span>, and <span class="math-inline">\(u_i(W,R)=0\)</span>, with the symmetric interpretation for the other player. Waiting is a best response to waiting (4 rather than 3); withdrawing is a best response to withdrawing (1 rather than 0). Therefore both <span class="math-inline">\((W,W)\)</span> and <span class="math-inline">\((R,R)\)</span> are pure-strategy Nash equilibria. This toy payoff table is designed for teaching; it is not the full dynamic, sequential-service, liquidity and deposit-contract model of Diamond and Dybvig.</p>
-<p>Let $p$ be a depositor’s belief that the other waits. Then</p>
+<p>Two depositors decide to wait (<span class="math-inline">\(W\)</span>) or withdraw (<span class="math-inline">\(R\)</span>) from a stylized institution. Assume the institution can serve everyone if both wait, but simultaneous withdrawals are costly. For each player, choose payoffs <span class="math-inline">\(u_i(W,W)=4\)</span>, <span class="math-inline">\(u_i(R,R)=1\)</span>, <span class="math-inline">\(u_i(R,W)=3\)</span>, and <span class="math-inline">\(u_i(W,R)=0\)</span>, with the symmetric interpretation for the other player. Waiting is a best response to waiting (4 rather than 3); withdrawing is a best response to withdrawing (1 rather than 0). Therefore both <span class="math-inline">\((W,W)\)</span> and <span class="math-inline">\((R,R)\)</span> are pure-strategy Nash equilibria. This toy payoff table is designed for teaching; it is not the full dynamic, sequential-service, liquidity and deposit-contract model of Diamond and Dybvig.</p>
+<p>Let <span class="math-inline">\(p\)</span> be a depositor’s belief that the other waits. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 U(W\mid p)=4p+0(1-p)=4p,\qquad U(R\mid p)=3p+1(1-p)=1+2p.
 \]</div>
@@ -96,7 +95,7 @@ U(W\mid p)=4p+0(1-p)=4p,\qquad U(R\mid p)=3p+1(1-p)=1+2p.
 <h2 id="solved-example-2-a-parameter-that-can-remove-multiplicity">Solved example 2: a parameter that can remove multiplicity</h2>
 <p>Suppose deposit insurance or an institutionally credible liquidity guarantee raises the payoff of waiting when the other withdraws from 0 to 2, without affecting the other cells. Then <span class="math-inline">\(U(W\mid p)=4p+2(1-p)=2+2p\)</span>, while <span class="math-inline">\(U(R\mid p)=1+2p\)</span>. Waiting now strictly dominates withdrawing for all <span class="math-inline">\(p\in[0,1]\)</span>. The only equilibrium of this modified two-player payoff game is <span class="math-inline">\((W,W)\)</span>. The guarantee is assumed costless and credible for the example; actual insurance policies can alter risk-taking incentives, public liabilities, funding capacity and incentives over time. The exercise demonstrates how changing strategic payoff relationships can eliminate one equilibrium in a <em>model</em>, not that any real guarantee must do so.</p>
 <h2 id="fixed-point-perspective">Fixed-point perspective</h2>
-<p>In games, a Nash equilibrium is a fixed point of the best-response correspondence. In a simplified expectations model, let $x$ denote an aggregate choice and <span class="math-inline">\(B(x)\)</span> the choice agents would make if they expected aggregate behavior $x$. Equilibria solve <span class="math-inline">\(x\in B(x)\)</span>, or <span class="math-inline">\(x=B(x)\)</span> when a single-valued best response exists. Multiple intersections of this mapping with the 45-degree line represent self-consistent outcomes. Linearizing dynamics near an intersection can help discuss local stability, but an equilibrium’s existence does not imply convergence under any particular updating rule.</p>
+<p>In games, a Nash equilibrium is a fixed point of the best-response correspondence. In a simplified expectations model, let <span class="math-inline">\(x\)</span> denote an aggregate choice and <span class="math-inline">\(B(x)\)</span> the choice agents would make if they expected aggregate behavior <span class="math-inline">\(x\)</span>. Equilibria solve <span class="math-inline">\(x\in B(x)\)</span>, or <span class="math-inline">\(x=B(x)\)</span> when a single-valued best response exists. Multiple intersections of this mapping with the 45-degree line represent self-consistent outcomes. Linearizing dynamics near an intersection can help discuss local stability, but an equilibrium’s existence does not imply convergence under any particular updating rule.</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 x^*\in B(x^*),\qquad \text{where }B\text{ is determined by payoffs and beliefs.}
 \]</div>

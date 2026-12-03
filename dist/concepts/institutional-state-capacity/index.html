@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,12 +84,12 @@
 <p><strong>Institutional implementation and credible commitments, not generic government size</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
 <p>State capacity is an institution’s ability to raise revenue, administer rules, enforce contracts and implement collective decisions. It is not equivalent to the size of the state or to the democratic quality of its laws. In banking, a deposit guarantee or resolution plan is credible only if institutions can fund and implement it quickly. The historical political-economy literature on state capacity is broader than financial crises; this article applies its logic to banking without attributing the application as an original theorem of the state-capacity papers.</p>
 <h2 id="2-fiscal-resources-and-guarantee-credibility">2. Fiscal resources and guarantee credibility</h2>
-<p>Let the government promise payouts $G$ to eligible depositors during a systemic event. It has immediately mobilizable fiscal resources $T$, recoverable failed-bank assets $R$, and external liquidity capacity $B$ discounted for practical access and repayment constraints. A necessary one-period cash condition for timely fulfillment is</p>
+<p>Let the government promise payouts <span class="math-inline">\(G\)</span> to eligible depositors during a systemic event. It has immediately mobilizable fiscal resources <span class="math-inline">\(T\)</span>, recoverable failed-bank assets <span class="math-inline">\(R\)</span>, and external liquidity capacity <span class="math-inline">\(B\)</span> discounted for practical access and repayment constraints. A necessary one-period cash condition for timely fulfillment is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 T+R+B\ge G.
 \]</div>
 <p>It is not sufficient: payout processing, legal authority, foreign-currency denomination, banking technology and public acceptance also matter. Suppose eligible guarantees total 120, with 35 cash reserves, 45 realistically recoverable bank assets, and 20 accessible borrowing capacity. Resources total 100, leaving an operational funding gap of 20. Calling the scheme ‘fully insured’ does not remove that shortfall. If credible external support raises deployable borrowing to 40, the arithmetic funding gap disappears, subject to the cost and timing of repayment.</p>
-<p>State capacity also arises endogenously. In a toy two-period model, investments $k$ in tax administration raise second-period revenue by <span class="math-inline">\(R(k)=4\sqrt{k}\)</span> but cost $k$ at date zero. With a discount factor <span class="math-inline">\(\beta=0.9\)</span>, a fiscal planner maximizes <span class="math-inline">\(\beta4\sqrt{k}-k\)</span>, and the interior FOC is <span class="math-inline">\(\beta(2/\sqrt{k})=1\)</span>, yielding</p>
+<p>State capacity also arises endogenously. In a toy two-period model, investments <span class="math-inline">\(k\)</span> in tax administration raise second-period revenue by <span class="math-inline">\(R(k)=4\sqrt{k}\)</span> but cost <span class="math-inline">\(k\)</span> at date zero. With a discount factor <span class="math-inline">\(\beta=0.9\)</span>, a fiscal planner maximizes <span class="math-inline">\(\beta4\sqrt{k}-k\)</span>, and the interior FOC is <span class="math-inline">\(\beta(2/\sqrt{k})=1\)</span>, yielding</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 k^*=(2\beta)^2=3.24.
 \]</div>

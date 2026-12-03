@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -89,8 +88,8 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \{Y_i(0),Y_i(1)\}\perp Z_i
 \]</div>
-<p>in the relevant population, or conditional independence given genuinely pre-shock attributes <span class="math-inline">\(X_i\)</span>. Under this assumption, positive probability of both assignments, consistency and no interference, a difference in conditional means identifies the average effect of $Z$. But the event may primarily alter <em>treatment take-up</em> <span class="math-inline">\(D_i\)</span>, and then $Z$ is an instrument rather than treatment itself. Exclusion additionally requires that $Z$ affect $Y$ only through the specified $D$, a much stronger statement than ‘the shock was outside researchers’ control.’</p>
-<p>Consider a threshold-based rule with running variable <span class="math-inline">\(R_i\)</span> and cutoff $c$. A sharp regression-discontinuity estimand is</p>
+<p>in the relevant population, or conditional independence given genuinely pre-shock attributes <span class="math-inline">\(X_i\)</span>. Under this assumption, positive probability of both assignments, consistency and no interference, a difference in conditional means identifies the average effect of <span class="math-inline">\(Z\)</span>. But the event may primarily alter <em>treatment take-up</em> <span class="math-inline">\(D_i\)</span>, and then <span class="math-inline">\(Z\)</span> is an instrument rather than treatment itself. Exclusion additionally requires that <span class="math-inline">\(Z\)</span> affect <span class="math-inline">\(Y\)</span> only through the specified <span class="math-inline">\(D\)</span>, a much stronger statement than ‘the shock was outside researchers’ control.’</p>
+<p>Consider a threshold-based rule with running variable <span class="math-inline">\(R_i\)</span> and cutoff <span class="math-inline">\(c\)</span>. A sharp regression-discontinuity estimand is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \tau_{RD}=\lim_{r\downarrow c}E[Y\mid R=r]-
 \lim_{r\uparrow c}E[Y\mid R=r],

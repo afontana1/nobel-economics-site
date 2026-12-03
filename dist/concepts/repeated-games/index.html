@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -84,7 +83,7 @@
     <article class="prose" id="article-body"><h2 id="1-why-history-changes-incentives">1. Why history changes incentives</h2>
 <p>In a one-shot strategic interaction, a player compares the payoff from possible present actions. When the same agents interact again, present actions may affect <strong>future</strong> behavior: reputation, reciprocity, retaliatory prices and the prospect of sustained exchange can reward cooperation or punish deviations. A <strong>repeated game</strong> specifies a stage game, how often it recurs, what actions or outcomes are observed, feasible history-dependent strategies, and the payoffs assigned to streams of outcomes.</p>
 <p>Repeated interaction does not automatically produce cooperation. How behavior changes depends on the horizon, discounting, ability to observe defections, credibility of punishments, communication and the stage game’s payoffs. The same repeated game can possess many equilibria. Norms, law and organizations often matter because theoretical equilibria alone do not select a particular behavioral pattern.</p>
-<p>Let <span class="math-inline">\(u_i(a_t)\)</span> be player $i$'s stage payoff at date $t$ and let <span class="math-inline">\(\delta_i\in(0,1)\)</span> be its discount factor. In an infinitely repeated game, discounted payoff can be written</p>
+<p>Let <span class="math-inline">\(u_i(a_t)\)</span> be player <span class="math-inline">\(i\)</span>’s stage payoff at date <span class="math-inline">\(t\)</span> and let <span class="math-inline">\(\delta_i\in(0,1)\)</span> be its discount factor. In an infinitely repeated game, discounted payoff can be written</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V_i=\sum_{t=0}^{\infty}\delta_i^t u_i(a_t).
 \]</div>
@@ -109,7 +108,7 @@ V_D=5+\delta(1+\delta+\delta^2+\cdots)=5+\frac{\delta}{1-\delta}.
 <p>Suppose the above prisoner’s dilemma is played for <strong>exactly five rounds</strong> and all players know round five is the last. In that round, defection strictly dominates cooperation, regardless of prior history. Anticipating defection in round five, behavior in round four cannot affect round-five incentives, so round-four defection also dominates. Repeating this reasoning backward makes defection in every round the unique subgame-perfect path under standard complete-information assumptions.</p>
 <p>This result does <strong>not</strong> mean that all finite real-life relationships end in defection: the benchmark uses a commonly known deterministic end, identical stage payoffs, known rationality and no reputation outside the modeled game. Uncertainty over when interaction ends, unobserved types that value cooperation, or links to other relationships can support different outcomes. Nor should a laboratory deviation from backward induction be declared irrational without studying beliefs, learning, comprehension and behavioral motives.</p>
 <h2 id="4-imperfect-monitoring-and-how-false-punishments-appear">4. Imperfect monitoring and how false punishments appear</h2>
-<p>Suppose an agent is sometimes falsely recorded as defecting even after cooperating. Under grim trigger, a single false accusation can initiate permanent punishment. If a false public alarm occurs with probability <span class="math-inline">\(\varepsilon\)</span> independently each cooperative period, the effective probability of remaining in cooperation next period becomes <span class="math-inline">\(1-\varepsilon\)</span>. The expected discounted value of a strategy that delivers reward $R$ until the first alarm and punishment $P$ thereafter is</p>
+<p>Suppose an agent is sometimes falsely recorded as defecting even after cooperating. Under grim trigger, a single false accusation can initiate permanent punishment. If a false public alarm occurs with probability <span class="math-inline">\(\varepsilon\)</span> independently each cooperative period, the effective probability of remaining in cooperation next period becomes <span class="math-inline">\(1-\varepsilon\)</span>. The expected discounted value of a strategy that delivers reward <span class="math-inline">\(R\)</span> until the first alarm and punishment <span class="math-inline">\(P\)</span> thereafter is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 V_C=R+\delta[(1-\varepsilon)V_C+\varepsilon V_P],\qquad V_P=\frac{P}{1-\delta}.
 \]</div>

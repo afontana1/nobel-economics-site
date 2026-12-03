@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -89,7 +88,7 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  E[R_c\mid R_p=p]=a+bp,\qquad 0\leq p\leq100,
 \]</div>
-<p>where <span class="math-inline">\(R_p\)</span> and <span class="math-inline">\(R_c\)</span> are parent and child income percentile ranks. The slope $b$ measures the predicted change in child rank for a one-percentile change in parent rank. A lower slope indicates a weaker average rank relationship over the specified population, but mobility also depends on the intercept, conditional dispersion and transition probabilities. For some purposes a nonlinear model or full transition matrix is necessary. Ranks are bounded; applying a linear regression outside the observed range can yield nonsensical predictions.</p>
+<p>where <span class="math-inline">\(R_p\)</span> and <span class="math-inline">\(R_c\)</span> are parent and child income percentile ranks. The slope <span class="math-inline">\(b\)</span> measures the predicted change in child rank for a one-percentile change in parent rank. A lower slope indicates a weaker average rank relationship over the specified population, but mobility also depends on the intercept, conditional dispersion and transition probabilities. For some purposes a nonlinear model or full transition matrix is necessary. Ranks are bounded; applying a linear regression outside the observed range can yield nonsensical predictions.</p>
 <h2 id="numerical-rank-example">Numerical rank example</h2>
 <p>Suppose a synthetic model is <span class="math-inline">\(E[R_c\mid R_p]=32+0.35R_p\)</span>. For a parent at percentile 20, the predicted child rank is <span class="math-inline">\(39\)</span>; at percentile 80, it is <span class="math-inline">\(60\)</span>. The difference is 21 percentile points, not 21 percent of income. The resulting rank slope is <span class="math-inline">\(0.35\)</span>. A second region could have the same slope but a higher intercept due to different normalization or sampling; if national rankings and sample weights are consistently used, comparisons must account for corresponding population identities and feasible rank means. These numbers are instructional and do not represent any measured city.</p>
 <h2 id="upward-mobility-and-transition-probabilities">Upward mobility and transition probabilities</h2>

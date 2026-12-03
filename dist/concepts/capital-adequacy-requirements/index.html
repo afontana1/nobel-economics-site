@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>Bank equity capital is the residual funding claim after liabilities, measured subject to regulatory accounting rules. A minimum capital requirement seeks to limit the probability and external cost of bank distress and to align owners’ incentives with losses borne by creditors and society. Capital is <strong>not</strong> interchangeable with liquidity: a bank may have a high equity ratio while lacking immediately saleable cash to meet withdrawals, or a liquid asset portfolio while facing a deeply negative net worth.</p>
 <p>Modern prudential regimes use several measures, including leverage ratios and risk-weighted capital ratios. The Basel Committee’s framework establishes international minimum standards and related buffers, but jurisdictional implementation, transitional rules and bank-category differences matter. Readers must consult the current applicable rule before calling any illustrative numerical percentage a binding legal threshold.</p>
 <h2 id="2-balance-sheet-ratios-and-the-mechanics-of-loss-absorption">2. Balance-sheet ratios and the mechanics of loss absorption</h2>
-<p>Let reported assets be $A$, liabilities $D$, equity <span class="math-inline">\(E=A-D\)</span>, risk-weighted assets <span class="math-inline">\(RWA=\sum_jw_jA_j\)</span>, and eligible regulatory capital $C$. A toy accounting leverage equity ratio is <span class="math-inline">\(E/A\)</span> and a risk-weighted capital ratio is</p>
+<p>Let reported assets be <span class="math-inline">\(A\)</span>, liabilities <span class="math-inline">\(D\)</span>, equity <span class="math-inline">\(E=A-D\)</span>, risk-weighted assets <span class="math-inline">\(RWA=\sum_jw_jA_j\)</span>, and eligible regulatory capital <span class="math-inline">\(C\)</span>. A toy accounting leverage equity ratio is <span class="math-inline">\(E/A\)</span> and a risk-weighted capital ratio is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \operatorname{CapitalRatio}=\frac{C}{\sum_j w_j A_j}.
 \]</div>

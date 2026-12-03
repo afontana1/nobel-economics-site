@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p><strong>Loan-market equilibrium with hidden information, not every cause of loan rejection</strong> is the central scope of this article. The concept should be read as a conditional claim about agents, information, technologies and institutions rather than as a universal description of real financial systems. It is useful only when its timing, feasible contracts, repayment rules and relevant uncertainty have been specified. Economic outcomes may reflect several mechanisms at once; distinguishing them is essential for designing an informative test.</p>
 <p>Credit rationing means some apparently willing borrowers cannot borrow at the going terms even though they might accept a higher quoted rate. In the Stiglitz–Weiss theory, higher interest charges can worsen the pool of borrowers or encourage risk taking, so the bank’s expected return need not rise with its loan rate. Do not confuse this with a bank refusing a loan because a borrower is obviously unable to repay, a legally binding lending ceiling, or a temporary lack of cash. Those also restrict lending but may have very different empirical predictions.</p>
 <h2 id="2-why-a-loan-price-is-not-an-ordinary-price">2. Why a loan price is not an ordinary price</h2>
-<p>A lender advances one unit at date zero and requires promised repayment <span class="math-inline">\(1+r\)</span> at date one. Let borrower project’s payoff be random $Y$. With limited liability, lender receipts are <span class="math-inline">\(\min(Y,1+r)\)</span> and borrower residual is <span class="math-inline">\(\max(Y-1-r,0)\)</span>. The bank’s expected gross receipts conditional on an applicant pool <span class="math-inline">\(a(r)\)</span> are</p>
+<p>A lender advances one unit at date zero and requires promised repayment <span class="math-inline">\(1+r\)</span> at date one. Let borrower project’s payoff be random <span class="math-inline">\(Y\)</span>. With limited liability, lender receipts are <span class="math-inline">\(\min(Y,1+r)\)</span> and borrower residual is <span class="math-inline">\(\max(Y-1-r,0)\)</span>. The bank’s expected gross receipts conditional on an applicant pool <span class="math-inline">\(a(r)\)</span> are</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 B(r)=\mathbb{E}[\min(Y,1+r)\mid a(r)].
 \]</div>

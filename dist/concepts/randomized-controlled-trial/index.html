@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>A <strong>randomized controlled trial</strong> (RCT) assigns eligible units to an offer or intervention using a known random mechanism. Under consistency, no relevant interference, and complete follow-up, random assignment makes treated and untreated potential outcomes comparable <strong>in expectation</strong>. It does not guarantee identical groups in the realized sample or protect a study from implementation failure. Economic experiments operate under budget, organizational, ethical and equilibrium constraints, so the meaning of the treatment must be specified precisely.</p>
 <p>The potential-outcomes logic has roots in Neyman’s analysis of experiments and Rubin’s modern causal framework. Duflo, Glennerster and Kremer’s 2007 toolkit develops design and analysis in development economics; Banerjee, Duflo and Kremer’s 2019 Nobel recognition highlights experimental approaches to poverty research. See the <a href="/years/2019/">2019 chapter</a>, <a href="/concepts/causal-inference/">causal inference</a>, and the separate article on <a href="/concepts/experimental-economics/">experimental economics</a> for induced-value market laboratories.</p>
 <h2 id="2-finite-population-derivation-and-uncertainty">2. Finite-population derivation and uncertainty</h2>
-<p>For a fixed eligible population of $N$ units, let <span class="math-inline">\(Y_i(1)\)</span> and <span class="math-inline">\(Y_i(0)\)</span> be fixed potential outcomes, and <span class="math-inline">\(Z_i\)</span> the random assignment, with exactly <span class="math-inline">\(n_1\)</span> treated and <span class="math-inline">\(n_0=N-n_1\)</span> controls. The finite-population average treatment effect is</p>
+<p>For a fixed eligible population of <span class="math-inline">\(N\)</span> units, let <span class="math-inline">\(Y_i(1)\)</span> and <span class="math-inline">\(Y_i(0)\)</span> be fixed potential outcomes, and <span class="math-inline">\(Z_i\)</span> the random assignment, with exactly <span class="math-inline">\(n_1\)</span> treated and <span class="math-inline">\(n_0=N-n_1\)</span> controls. The finite-population average treatment effect is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \tau_N=\frac1N\sum_{i=1}^N[Y_i(1)-Y_i(0)].
 \]</div>
@@ -101,7 +100,7 @@
 \]</div>
 <p>where <span class="math-inline">\(S_1^2,S_0^2\)</span> are finite-population outcome variances and <span class="math-inline">\(S_\tau^2\)</span> is the variance of unit treatment effects. Since no unit reveals both potential outcomes, <span class="math-inline">\(S_\tau^2\)</span> is generally not identified. Omitting its nonnegative term gives the classical conservative variance estimate in this design. Under unequal assignment probabilities, stratification, or clusters, reproduce the actual assignment mechanism rather than borrowing this formula uncritically.</p>
 <h2 id="3-numerical-assignment-and-precision">3. Numerical assignment and precision</h2>
-<p>Construct an experiment with 80 program offers and 80 controls. At follow-up, the mean score in the offer arm is 52 and the control mean is 47, yielding an intention-to-treat estimate of $5$ score points. Suppose each arm has a sample outcome variance of <span class="math-inline">\(100\)</span>, with independent unit-level randomization and no complicated design. Then</p>
+<p>Construct an experiment with 80 program offers and 80 controls. At follow-up, the mean score in the offer arm is 52 and the control mean is 47, yielding an intention-to-treat estimate of <span class="math-inline">\(5\)</span> score points. Suppose each arm has a sample outcome variance of <span class="math-inline">\(100\)</span>, with independent unit-level randomization and no complicated design. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \widehat{SE}=\sqrt{100/80+100/80}=\sqrt{2.5}\approx1.581.
 \]</div>
@@ -113,7 +112,7 @@ n_{\text{per arm}}\approx\frac{2\sigma^2(z_{1-\alpha/2}+z_{1-\beta})^2}{\delta^2
 <p>With <span class="math-inline">\(\sigma=10\)</span>, target <span class="math-inline">\(\delta=5\)</span>, and normal quantiles <span class="math-inline">\(1.96\)</span> and <span class="math-inline">\(0.84\)</span>, this is <span class="math-inline">\(2(100)(2.8)^2/25=62.72\)</span>, so about <strong>63 per arm</strong> before attrition or design effects. It is a planning approximation, not a power guarantee; multiple testing, cluster dependence, treatment heterogeneity and covariates alter the actual calculation.</p>
 <h2 id="4-failure-modes-and-design-choices">4. Failure modes and design choices</h2>
 <p><strong>Selective attrition:</strong> imagine 20 of 80 treated participants drop out, especially those with low outcomes. The observed treated mean among 60 survivors can be biased upward even if assignment was initially perfect. Reporting baseline covariate balance is not a sufficient response; compare missingness rates by arm, recover outcomes when possible, and conduct credible bounds or sensitivity analysis. Imputing missing outcomes using only optimistic assumptions is not validation.</p>
-<p><strong>Noncompliance:</strong> assignment $Z$ and treatment received $D$ differ. The arm difference estimates the effect of <em>assignment</em>, not the average effect of treatment received. Under exclusion, random assignment, relevance, and monotonicity, the assignment can serve as an instrument identifying a complier-specific <a href="/concepts/local-average-treatment-effect/">LATE</a>. Per-protocol comparisons of compliers against noncompliers ordinarily destroy the randomized comparison.</p>
+<p><strong>Noncompliance:</strong> assignment <span class="math-inline">\(Z\)</span> and treatment received <span class="math-inline">\(D\)</span> differ. The arm difference estimates the effect of <em>assignment</em>, not the average effect of treatment received. Under exclusion, random assignment, relevance, and monotonicity, the assignment can serve as an instrument identifying a complier-specific <a href="/concepts/local-average-treatment-effect/">LATE</a>. Per-protocol comparisons of compliers against noncompliers ordinarily destroy the randomized comparison.</p>
 <p><strong>Interference:</strong> tutoring one student may alter classmates’ achievement, or deworming one child may change infection risk for nearby children. Stable individual potential outcomes indexed only by own treatment are then incomplete; consider <a href="/concepts/cluster-randomization/">cluster randomization</a>, saturation designs and explicitly measured spillovers.</p>
 <p><strong>Multiple versions and consent:</strong> the treatment offered by a charismatic project team may not match routine government rollout. Excluding those who decline enrollment can change the target population. Institutional review, informed consent, and genuine equipoise matter independently from statistical efficiency.</p>
 <h2 id="5-analysis-before-seeing-the-outcomes">5. Analysis before seeing the outcomes</h2>

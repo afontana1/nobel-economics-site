@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,13 +82,13 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-productive-investment-benchmark">1. The productive investment benchmark</a><a href="#2-a-pure-signaling-game-and-its-incentive-constraints">2. A pure signaling game and its incentive constraints</a><a href="#3-numerical-proof-of-separation-and-a-failed-candidate">3. Numerical proof of separation and a failed candidate</a><a href="#4-pooling-off-path-beliefs-and-credential-inflation">4. Pooling, off-path beliefs and credential inflation</a><a href="#5-what-can-empirical-designs-distinguish">5. What can empirical designs distinguish?</a><a href="#6-social-policy-and-counterexamples">6. Social policy and counterexamples</a><a href="#7-solved-exercises">7. Solved exercises</a><a href="#8-research-map-and-unresolved-verification">8. Research map and unresolved verification</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> Education can raise productivity through skills, and credentials can convey information about unobserved ability or reliability. Human-capital and signaling explanations are not mutually exclusive. The same diploma can teach valuable knowledge, sort applicants, certify a minimum standard, and provide networks; the challenge is to identify these channels rather than equate a wage premium with a causal return. Connect to <a href="/concepts/human-capital/">human capital</a>, <a href="/concepts/signaling/">signaling</a>, <a href="/concepts/separating-equilibrium/">separating equilibria</a>, and the <a href="/years/2001/">2001 Nobel chapter</a>.</p>
 <h2 id="1-the-productive-investment-benchmark">1. The productive investment benchmark</h2>
-<p>A student chooses study effort $e$ or years $S$ to increase labor productivity <span class="math-inline">\(p(S)\)</span>. If competitive wages equal marginal product, the private earnings benefit is linked to a productivity change. One-period reduced form:</p>
+<p>A student chooses study effort <span class="math-inline">\(e\)</span> or years <span class="math-inline">\(S\)</span> to increase labor productivity <span class="math-inline">\(p(S)\)</span>. If competitive wages equal marginal product, the private earnings benefit is linked to a productivity change. One-period reduced form:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_S\; p(S)-C(S),\qquad p&#x27;(S)=C&#x27;(S)
 \]</div>
 <p>at an interior optimum, subject to concavity and differentiability. The model abstracts from time to earn, tax rates, imperfect competition and job search. A credential that teaches nothing would not raise output under this mechanism. In practice formal study can affect problem-solving, technical proficiency, communication, collaboration and later adaptability; not all of those can be measured through a single wage series.</p>
 <h2 id="2-a-pure-signaling-game-and-its-incentive-constraints">2. A pure signaling game and its incentive constraints</h2>
-<p>There are two worker types, $H$ and $L$, with fixed productivities <span class="math-inline">\(p_H&gt;p_L\)</span>. Types are private information to workers; employers observe a credential $e$ but not type. Firms pay the posterior expected productivity conditional on $e$. Education has <strong>no productivity effect</strong> in this toy game; it only costs <span class="math-inline">\(c_H(e)\)</span> or <span class="math-inline">\(c_L(e)\)</span>, and the high type finds it cheaper to acquire the credential. A proposed separating equilibrium gives high types credential <span class="math-inline">\(e^*\)</span> and wage <span class="math-inline">\(p_H\)</span>, low types no credential and wage <span class="math-inline">\(p_L\)</span>. For this to be incentive compatible,</p>
+<p>There are two worker types, <span class="math-inline">\(H\)</span> and <span class="math-inline">\(L\)</span>, with fixed productivities <span class="math-inline">\(p_H&gt;p_L\)</span>. Types are private information to workers; employers observe a credential <span class="math-inline">\(e\)</span> but not type. Firms pay the posterior expected productivity conditional on <span class="math-inline">\(e\)</span>. Education has <strong>no productivity effect</strong> in this toy game; it only costs <span class="math-inline">\(c_H(e)\)</span> or <span class="math-inline">\(c_L(e)\)</span>, and the high type finds it cheaper to acquire the credential. A proposed separating equilibrium gives high types credential <span class="math-inline">\(e^*\)</span> and wage <span class="math-inline">\(p_H\)</span>, low types no credential and wage <span class="math-inline">\(p_L\)</span>. For this to be incentive compatible,</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 p_H-c_H(e^*)\ge p_L-c_H(0),\qquad
 p_L-c_L(0)\ge p_H-c_L(e^*).

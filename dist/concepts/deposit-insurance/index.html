@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -91,13 +90,13 @@ P_{\mathrm{insured}}=g d+(1-g)\rho d
 =90+6=96.
 \]</div>
 <p>The illustration assumes insurance covers a fraction of the claim <em>before</em> calculating recovery on the remaining fraction; actual legal schemes can work differently. A bank paying late depositors 100 regardless of whether others run makes waiting more attractive, provided a deposit holder does not gain significant liquidity service by immediate withdrawal. A government promise lacking operational payout mechanisms or taxes may have little equilibrium effect.</p>
-<p>Insurance shifts risk to the guarantor. If a fraction $p$ of banks fail, insured loss given default is $L$ per account, administration costs are $c$, and deposits are pooled without correlation, an actuarially fair per-account premium is approximately</p>
+<p>Insurance shifts risk to the guarantor. If a fraction <span class="math-inline">\(p\)</span> of banks fail, insured loss given default is <span class="math-inline">\(L\)</span> per account, administration costs are <span class="math-inline">\(c\)</span>, and deposits are pooled without correlation, an actuarially fair per-account premium is approximately</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \pi^{\mathrm{fair}}=pL+c.
 \]</div>
 <p>Take <span class="math-inline">\(p=0.02\)</span>, <span class="math-inline">\(L=50\)</span>, <span class="math-inline">\(c=0.20\)</span>: the premium is <span class="math-inline">\(1.20\)</span>. The formula is a one-period expected-claims identity, <strong>not</strong> an equilibrium premium for correlated systemic failures. It omits risk aversion, liquidity facilities, timing, moral hazard, and tax distortion. If all depositors run because insured funds cannot be delivered on time, actuarial sufficiency alone does not stop a payments disruption.</p>
 <h2 id="3-why-insurance-changes-bank-incentives">3. Why insurance changes bank incentives</h2>
-<p>Consider a bank manager choosing between prudent and risky portfolios. With a limited-liability equity claim, the private payoff is <span class="math-inline">\(\max(A-D,0)\)</span>, where $A$ is end-of-period bank assets and $D$ is promised debt. Let <span class="math-inline">\(D=100\)</span>. Prudent assets equal 110 with certainty and equity earns 10. The risky assets equal 140 with probability one-half and 60 otherwise, giving expected equity <span class="math-inline">\(0.5(40)+0.5(0)=20\)</span> even though their <em>expected total assets</em> are 100 rather than 110. If insured deposits are priced equally, equity owners prefer the socially lower-expected-value risky project. This is a constructed asset-substitution example, not a claim about all regulated banks.</p>
+<p>Consider a bank manager choosing between prudent and risky portfolios. With a limited-liability equity claim, the private payoff is <span class="math-inline">\(\max(A-D,0)\)</span>, where <span class="math-inline">\(A\)</span> is end-of-period bank assets and <span class="math-inline">\(D\)</span> is promised debt. Let <span class="math-inline">\(D=100\)</span>. Prudent assets equal 110 with certainty and equity earns 10. The risky assets equal 140 with probability one-half and 60 otherwise, giving expected equity <span class="math-inline">\(0.5(40)+0.5(0)=20\)</span> even though their <em>expected total assets</em> are 100 rather than 110. If insured deposits are priced equally, equity owners prefer the socially lower-expected-value risky project. This is a constructed asset-substitution example, not a claim about all regulated banks.</p>
 <p>Risk-based premiums, capital at risk, shareholder dilution, monitoring and early resolution can reduce the distortion. Yet pricing systemic loss when correlations surge is difficult. A high deposit insurance limit may protect payment services but also limit market discipline; a very low limit can increase panic among otherwise sound institutions. These are trade-offs rather than a mechanical prescription for one country’s deposit cap.</p>
 <h2 id="4-solved-examples">4. Solved examples</h2>
 <p><strong>Example A — insurer exposure.</strong> For 1,000 independent accounts with default probability 0.02, payout 50 upon default and administration cost 0.20 per account, expected gross cost is <span class="math-inline">\(1,000(0.02\cdot50+0.20)=1,200\)</span>. Independent losses make a law of large numbers plausible, but system-wide bank failures invalidate the independence assumption.</p>

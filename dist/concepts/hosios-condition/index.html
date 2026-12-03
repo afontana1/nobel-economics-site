@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -83,7 +82,7 @@
     <details class="mobile-toc"><summary>On this page <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron"></use></svg></summary><nav aria-label="Article contents"><a href="#1-the-planners-trade-off">1. The planner&#39;s trade-off</a><a href="#2-a-decentralized-wage-rule-and-free-entry">2. A decentralized wage rule and free entry</a><a href="#3-solved-equilibrium-and-planner-example">3. Solved equilibrium and planner example</a><a href="#4-what-the-theorem-does-and-does-not-say">4. What the theorem does and does not say</a><a href="#5-empirical-and-measurement-problems">5. Empirical and measurement problems</a><a href="#6-exercises-with-solutions">6. Exercises with solutions</a><a href="#7-sources-provenance-and-pending-checks">7. Sources, provenance and pending checks</a></nav></details>
     <article class="prose" id="article-body"><p><strong>Definition.</strong> The Hosios condition equates a side’s share of match surplus to its contribution to matching at the margin, under a carefully specified search-and-bargaining model. With Cobb–Douglas matches <span class="math-inline">\(M=A U^\alpha V^{1-\alpha}\)</span>, the worker’s appropriate share is <span class="math-inline">\(\alpha\)</span> (the elasticity of matches with respect to unemployment), and the firm’s share is <span class="math-inline">\(1-\alpha\)</span>. Some texts instead define their matching elasticity with respect to <em>vacancies</em>, in which case the same rule is written with <span class="math-inline">\(1-\alpha\)</span>. Confusing the definitions produces the wrong welfare conclusion. Read alongside <a href="/concepts/search-and-matching/">search and matching</a>, <a href="/concepts/wage-bargaining/">wage bargaining</a>, and <a href="/years/2010/">2010 Nobel research</a>.</p>
 <h2 id="1-the-planners-trade-off">1. The planner’s trade-off</h2>
-<p>Use a stripped-down continuous-time labor market with fixed labor force, productivity $y$ per match, unemployment flow value $b$, separation hazard $s$, discount rate $r$, and vacancy posting cost $c$ per unit time. Matching hazards are <span class="math-inline">\(f(\theta)=A\theta^{1-\alpha}\)</span> for workers and <span class="math-inline">\(q(\theta)=A\theta^{-\alpha}\)</span> for vacancies, where <span class="math-inline">\(\theta=V/U\)</span>. Entry into vacancies helps unemployed workers find jobs faster but crowds out existing vacancies. The social planner chooses tightness by balancing the output of extra meetings against the opportunity cost of recruiting resources and displaced matches.</p>
+<p>Use a stripped-down continuous-time labor market with fixed labor force, productivity <span class="math-inline">\(y\)</span> per match, unemployment flow value <span class="math-inline">\(b\)</span>, separation hazard <span class="math-inline">\(s\)</span>, discount rate <span class="math-inline">\(r\)</span>, and vacancy posting cost <span class="math-inline">\(c\)</span> per unit time. Matching hazards are <span class="math-inline">\(f(\theta)=A\theta^{1-\alpha}\)</span> for workers and <span class="math-inline">\(q(\theta)=A\theta^{-\alpha}\)</span> for vacancies, where <span class="math-inline">\(\theta=V/U\)</span>. Entry into vacancies helps unemployed workers find jobs faster but crowds out existing vacancies. The social planner chooses tightness by balancing the output of extra meetings against the opportunity cost of recruiting resources and displaced matches.</p>
 <p>For this simplified stationary benchmark, the constrained-efficient vacancy condition can be written</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 c=\frac{(1-\alpha)q(\theta)(y-b)}{r+s+\alpha f(\theta)}.

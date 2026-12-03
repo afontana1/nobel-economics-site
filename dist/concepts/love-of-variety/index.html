@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>Love of variety means that a consumer derives value from access to differentiated options rather than only from the aggregate physical quantity of a single standardized product. This can reflect a desire to consume multiple products, different consumers preferring different products, or productive users seeking specialized intermediate inputs. <strong>More listed products do not automatically increase welfare</strong>: quality, switching costs, compatibility, search and the cost of creating a variety matter. An economic welfare calculation requires a specified utility or production aggregator, not merely a count of available brands.</p>
 <p>Dixit and Stiglitz (1977) provided an influential model of preferences over differentiated goods and the equilibrium provision of product diversity under monopolistic competition. Krugman’s 1979 and 1980 trade work used similar tractable ingredients to show gains from access to foreign varieties beyond the usual comparative-advantage channel. These are model-based results; actual consumers may value specific attributes, brands or networks in ways the symmetric aggregator does not capture.</p>
 <h2 id="the-ces-consumption-aggregator">The CES consumption aggregator</h2>
-<p>Let <span class="math-inline">\(c_i\geq0\)</span> denote the quantity of variety $i$, with <span class="math-inline">\(0&lt;\rho&lt;1\)</span>, and define</p>
+<p>Let <span class="math-inline">\(c_i\geq0\)</span> denote the quantity of variety <span class="math-inline">\(i\)</span>, with <span class="math-inline">\(0&lt;\rho&lt;1\)</span>, and define</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 C=\left(\sum_{i=1}^{n}c_i^{\rho}\right)^{1/\rho},\qquad
 \sigma=\frac{1}{1-\rho}&gt;1.
@@ -100,7 +99,7 @@ C=(nq^{\rho})^{1/\rho}=n^{1/\rho}q.
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 P=\left(\sum_{i=1}^{n}p_i^{1-\sigma}\right)^{1/(1-\sigma)}.
 \]</div>
-<p>The least nominal expenditure needed for composite quantity $C$ is <span class="math-inline">\(E=PC\)</span>. For equal prices <span class="math-inline">\(p_i=p\)</span>, the index simplifies to <span class="math-inline">\(P=pn^{-1/(\sigma-1)}\)</span>. This index can fall when additional product varieties become available even though no existing item’s posted price falls. The interpretation depends on keeping quality, the preference parameters and the commodity definition stable. Changes in measured variety may also reflect product relabeling or duplicative brands rather than new meaningful choices.</p>
+<p>The least nominal expenditure needed for composite quantity <span class="math-inline">\(C\)</span> is <span class="math-inline">\(E=PC\)</span>. For equal prices <span class="math-inline">\(p_i=p\)</span>, the index simplifies to <span class="math-inline">\(P=pn^{-1/(\sigma-1)}\)</span>. This index can fall when additional product varieties become available even though no existing item’s posted price falls. The interpretation depends on keeping quality, the preference parameters and the commodity definition stable. Changes in measured variety may also reflect product relabeling or duplicative brands rather than new meaningful choices.</p>
 <h2 id="solved-example-1-additional-varieties-lower-the-ces-index">Solved example 1: additional varieties lower the CES index</h2>
 <p>Take invented <span class="math-inline">\(\sigma=3\)</span> and equal price <span class="math-inline">\(p=10\)</span>. With <span class="math-inline">\(n=4\)</span> varieties, <span class="math-inline">\(P=10/\sqrt{4}=5\)</span>. With <span class="math-inline">\(n=9\)</span> varieties at the same price, <span class="math-inline">\(P=10/\sqrt{9}=10/3\approx3.333\)</span>. The ratio is <span class="math-inline">\(2/3\)</span>: in this model the cost of obtaining one normalized unit of CES composite consumption falls by one third. It does <em>not</em> show that a household’s actual grocery spending falls by a third; the index normalizes consumption and holds the unusual symmetric CES assumptions fixed.</p>
 <h2 id="solved-example-2-the-substitution-parameter-changes-the-gain">Solved example 2: the substitution parameter changes the gain</h2>
@@ -121,8 +120,8 @@ P=\left(\sum_{i=1}^{n}p_i^{1-\sigma}\right)^{1/(1-\sigma)}.
 </ul>
 <p>The <a href="/years/2008/">2008 Nobel chapter</a> connects these ideas to research on international trade. For the complete pricing mechanism, consult <a href="/concepts/monopolistic-competition/">monopolistic competition</a>, <a href="/concepts/ces-preferences/">CES preferences</a>, <a href="/concepts/ces-price-index/">CES price index</a>, and <a href="/concepts/intra-industry-trade/">intra-industry trade</a>.</p>
 <h2 id="assessment-with-solutions">Assessment, with solutions</h2>
-<p><strong>Exercise 1.</strong> For <span class="math-inline">\(\sigma=3\)</span>, <span class="math-inline">\(p=6\)</span> and <span class="math-inline">\(n=9\)</span>, find $P$. <strong>Solution:</strong> <span class="math-inline">\(P=6/\sqrt9=2\)</span>.</p>
-<p><strong>Exercise 2.</strong> With fixed total physical quantity $Q$, <span class="math-inline">\(\sigma=3\)</span> and four identical varieties, express $C$. <strong>Solution:</strong> <span class="math-inline">\(C=Q\sqrt4=2Q\)</span> in this normalized CES aggregator.</p>
+<p><strong>Exercise 1.</strong> For <span class="math-inline">\(\sigma=3\)</span>, <span class="math-inline">\(p=6\)</span> and <span class="math-inline">\(n=9\)</span>, find <span class="math-inline">\(P\)</span>. <strong>Solution:</strong> <span class="math-inline">\(P=6/\sqrt9=2\)</span>.</p>
+<p><strong>Exercise 2.</strong> With fixed total physical quantity <span class="math-inline">\(Q\)</span>, <span class="math-inline">\(\sigma=3\)</span> and four identical varieties, express <span class="math-inline">\(C\)</span>. <strong>Solution:</strong> <span class="math-inline">\(C=Q\sqrt4=2Q\)</span> in this normalized CES aggregator.</p>
 <p><strong>Exercise 3.</strong> Would splitting one identical product into five barcode labels necessarily create these model-based gains? <strong>Solution:</strong> no. The CES varieties represent economically differentiated options; a change in metadata without meaningful substitution or preference changes is not the modeled increase in variety.</p>
 <h2 id="editorial-boundary">Editorial boundary</h2>
 <p>The examples are hypothetical CES exercises and <strong>not peer-reviewed</strong>. The aggregator’s implications are conditional on symmetric preferences and proper normalization; no empirical welfare magnitude is claimed. Original-paper proofs and applied price-index methods need further scholarly checking.</p>

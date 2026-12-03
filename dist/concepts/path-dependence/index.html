@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>A process is <strong>path dependent</strong> when its future feasible choices, incentives or outcomes depend materially on the sequence of past events rather than only on a few timeless fundamentals. Early adoption may create experience, network compatibility, skills or infrastructure that change later returns to alternatives. W. Brian Arthur’s 1989 analysis of competing technologies formalized conditions under which increasing returns can make early random events decisive in technology adoption. Douglass North examined institutional inheritance and its role in economic change. See <a href="/concepts/institutions/">institutions</a>, <a href="/concepts/historical-reversal-of-fortune/">historical reversal of fortune</a>, <a href="/concepts/core-periphery-instability/">core-periphery instability</a> and the <a href="/years/1993/">1993 chapter</a>.</p>
 <p>Path dependence is not the trivial observation that yesterday occurred before today. It requires a mechanism through which past decisions change the payoff or opportunity structure of current choices. Nor does persistence necessarily prove inefficiency. A standard may persist because it remains useful, because conversion costs are large, or because users rationally coordinate on it; one cannot infer that some abandoned alternative would have made everyone better off. Historical claims about the efficiency of particular keyboard layouts or network standards remain separate empirical questions.</p>
 <h2 id="a-simple-model-of-adoption-complementarities">A simple model of adoption complementarities</h2>
-<p>Suppose each adopter chooses technology A or B. Let the payoff from adopting A be <span class="math-inline">\(u_A=v_A+\alpha n_A\)</span> and the payoff from B be <span class="math-inline">\(u_B=v_B+\alpha n_B\)</span>, where <span class="math-inline">\(n_j\)</span> is the installed base already using technology $j$ and <span class="math-inline">\(\alpha&gt;0\)</span> measures network or learning effects. A new user prefers A exactly when</p>
+<p>Suppose each adopter chooses technology A or B. Let the payoff from adopting A be <span class="math-inline">\(u_A=v_A+\alpha n_A\)</span> and the payoff from B be <span class="math-inline">\(u_B=v_B+\alpha n_B\)</span>, where <span class="math-inline">\(n_j\)</span> is the installed base already using technology <span class="math-inline">\(j\)</span> and <span class="math-inline">\(\alpha&gt;0\)</span> measures network or learning effects. A new user prefers A exactly when</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 u_A-u_B=(v_A-v_B)+\alpha(n_A-n_B)&gt;0.
 \]</div>
@@ -94,7 +93,7 @@ u_A-u_B=(v_A-v_B)+\alpha(n_A-n_B)&gt;0.
 <p>Set <span class="math-inline">\(v_A=8\)</span>, <span class="math-inline">\(v_B=9\)</span>, and <span class="math-inline">\(\alpha=0.5\)</span>. Technology B is intrinsically better for a new solitary user by one unit. Suppose previous adoption has produced <span class="math-inline">\(n_A=10\)</span> and <span class="math-inline">\(n_B=2\)</span>. Then <span class="math-inline">\(u_A=8+5=13\)</span> and <span class="math-inline">\(u_B=9+1=10\)</span>, so a new user chooses A despite B’s higher isolated value. The installed-base advantage more than offsets the intrinsic difference. By the inequality, B would be privately preferred only if <span class="math-inline">\(n_A-n_B&lt;2\)</span> with these parameters. Observed selection of A therefore does not reveal which technology would maximize welfare under a coordinated switch.</p>
 <p>Suppose a compatibility bridge lets B adopters access 60% of A’s existing network while keeping access to their own network. Its payoff might become <span class="math-inline">\(u_B=9+0.5(n_B+0.6n_A)=9+0.5(8)=13\)</span>, tying A in this teaching example. A conversion technology changes the effective network externality and may dissolve a previously stable adoption pattern. Whether it should be subsidized depends on investment cost and benefits to all users, not just a technical measure of quality.</p>
 <h2 id="reinforcement-and-stochastic-early-events">Reinforcement and stochastic early events</h2>
-<p>A transparent mathematical analogy is a two-color Pólya urn. Start with $a$ red and $b$ blue balls. Each draw returns the chosen ball and adds another of the same color. The chance that the next draw is red is the current red share <span class="math-inline">\(s_t=(a+R_t)/(a+b+t)\)</span>, where <span class="math-inline">\(R_t\)</span> counts red draws so far. Conditional on current information, the next share’s expected value equals the current share:</p>
+<p>A transparent mathematical analogy is a two-color Pólya urn. Start with <span class="math-inline">\(a\)</span> red and <span class="math-inline">\(b\)</span> blue balls. Each draw returns the chosen ball and adds another of the same color. The chance that the next draw is red is the current red share <span class="math-inline">\(s_t=(a+R_t)/(a+b+t)\)</span>, where <span class="math-inline">\(R_t\)</span> counts red draws so far. Conditional on current information, the next share’s expected value equals the current share:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E[s_{t+1}\mid s_t]=s_t.
 \]</div>

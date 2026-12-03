@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,7 +84,7 @@
 <p>A <strong>simultaneous multiple-round auction (SMRA)</strong> offers a set of lots—often geographic spectrum licenses—in repeated ascending-price rounds. Bidders can observe evolving prices and standing high bids, then redirect demand across substitutable lots while the auction remains open. Activity and eligibility rules make prolonged passive waiting costly. The design was developed for the United States Federal Communications Commission spectrum auctions during the 1990s, informed by contributions of Paul Milgrom, Robert Wilson and others including Preston McAfee. Read <a href="/concepts/common-value-auctions/">auction theory</a>, <a href="/concepts/exposure-problem/">exposure problem</a>, <a href="/concepts/combinatorial-auctions/">combinatorial auctions</a>, <a href="/concepts/mechanism-design/">mechanism design</a> and the <a href="/years/2020/">2020 Nobel chapter</a>.</p>
 <p>SMRA is not the same as a single ascending auction repeated separately for each item, nor as a combinatorial clock auction that directly permits a single all-or-nothing bid on an entire package. Its key insight is that price discovery across <strong>related</strong> goods can help bidders switch when their preferred license becomes expensive. The design does not eliminate the need for rules governing minimum bid increments, information release, withdrawals, bidder identity, eligibility and auction closing.</p>
 <h2 id="mechanism-and-the-informational-environment">Mechanism and the informational environment</h2>
-<p>Let lots be <span class="math-inline">\(j=1,\ldots,J\)</span> and rounds <span class="math-inline">\(t=1,\ldots,T\)</span>. A bidder $i$ has valuation <span class="math-inline">\(v_i(S)\)</span> for each possible package $S$ of lots and a budget or other eligibility constraint. At round $t$ each lot has standing price <span class="math-inline">\(p_j^t\)</span> and perhaps a standing high bidder. Under a simple substitute-goods approximation, bidder $i$ compares current surpluses <span class="math-inline">\(v_{ij}-p_j^t\)</span>. But the relevant decision is actually over a <strong>package</strong> and expected future prices: marginal value of lot $j$ can depend on licenses already held and on uncertain future wins.</p>
+<p>Let lots be <span class="math-inline">\(j=1,\ldots,J\)</span> and rounds <span class="math-inline">\(t=1,\ldots,T\)</span>. A bidder <span class="math-inline">\(i\)</span> has valuation <span class="math-inline">\(v_i(S)\)</span> for each possible package <span class="math-inline">\(S\)</span> of lots and a budget or other eligibility constraint. At round <span class="math-inline">\(t\)</span> each lot has standing price <span class="math-inline">\(p_j^t\)</span> and perhaps a standing high bidder. Under a simple substitute-goods approximation, bidder <span class="math-inline">\(i\)</span> compares current surpluses <span class="math-inline">\(v_{ij}-p_j^t\)</span>. But the relevant decision is actually over a <strong>package</strong> and expected future prices: marginal value of lot <span class="math-inline">\(j\)</span> can depend on licenses already held and on uncertain future wins.</p>
 <p>A stylized optimization is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \max_{S\subseteq\{1,\ldots,J\}}\Big\{v_i(S)-\sum_{j\in S}p_j^t\Big\}

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -94,14 +93,14 @@
 \mathcal I(\theta_0)=E[s_t(\theta_0)s_t(\theta_0)&#x27;]=-E\left[\frac{\partial^2\ell_t(\theta_0)}{\partial\theta\partial\theta&#x27;}\right].
 \]</div>
 <p>With identification and suitable sampling conditions, <span class="math-inline">\(\sqrt T(\widehat\theta-\theta_0)\)</span> is approximately normal with covariance <span class="math-inline">\(\mathcal I(\theta_0)^{-1}\)</span>. If the likelihood is misspecified, the estimator may converge to a <strong>pseudo-true</strong> parameter minimizing a Kullback–Leibler discrepancy, and inference generally needs the sandwich form <span class="math-inline">\(H^{-1}JH^{-1}/T\)</span>, not just the inverse Hessian. Boundary parameters (such as zero volatility), mixtures, highly persistent processes and weakly identified shock variances can violate standard asymptotic formulas.</p>
-<p>A high maximized value of $L$ is not a model-comparison measure across incompatible data definitions or different normalizations. Nested likelihood-ratio tests and information criteria require their own conditions; larger models almost always fit in-sample likelihood at least as well but can forecast worse.</p>
+<p>A high maximized value of <span class="math-inline">\(L\)</span> is not a model-comparison measure across incompatible data definitions or different normalizations. Nested likelihood-ratio tests and information criteria require their own conditions; larger models almost always fit in-sample likelihood at least as well but can forecast worse.</p>
 <h2 id="3-bernoulli-example-and-logit-interpretation">3. Bernoulli example and logit interpretation</h2>
-<p>For independent Bernoulli outcomes <span class="math-inline">\(y_t\in\{0,1\}\)</span> with success probability $p$, let <span class="math-inline">\(n_1=\sum y_t\)</span> and <span class="math-inline">\(n_0=T-n_1\)</span>. Then</p>
+<p>For independent Bernoulli outcomes <span class="math-inline">\(y_t\in\{0,1\}\)</span> with success probability <span class="math-inline">\(p\)</span>, let <span class="math-inline">\(n_1=\sum y_t\)</span> and <span class="math-inline">\(n_0=T-n_1\)</span>. Then</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \ell(p)=n_1\log p+n_0\log(1-p),\qquad
 \ell&#x27;(p)=\frac{n_1}{p}-\frac{n_0}{1-p}.
 \]</div>
-<p>Setting the derivative to zero gives <span class="math-inline">\(\widehat p=n_1/T\)</span>. With 8 successes in 10 observations, <span class="math-inline">\(\widehat p=0.8\)</span>, and the log likelihood excluding the binomial combinatorial constant is <span class="math-inline">\(8\log(.8)+2\log(.2)\approx-5.004\)</span>. The observed-data likelihood for the unordered count includes <span class="math-inline">\({10\choose8}\)</span>; the MLE remains the same because that factor does not depend on $p$. If successes were correlated, <span class="math-inline">\(p=0.8\)</span> might remain the mean estimate in some models while the standard binomial confidence interval would no longer be justified.</p>
+<p>Setting the derivative to zero gives <span class="math-inline">\(\widehat p=n_1/T\)</span>. With 8 successes in 10 observations, <span class="math-inline">\(\widehat p=0.8\)</span>, and the log likelihood excluding the binomial combinatorial constant is <span class="math-inline">\(8\log(.8)+2\log(.2)\approx-5.004\)</span>. The observed-data likelihood for the unordered count includes <span class="math-inline">\({10\choose8}\)</span>; the MLE remains the same because that factor does not depend on <span class="math-inline">\(p\)</span>. If successes were correlated, <span class="math-inline">\(p=0.8\)</span> might remain the mean estimate in some models while the standard binomial confidence interval would no longer be justified.</p>
 <p>In binary logit, <span class="math-inline">\(p_t=\Lambda(x_t&#x27;\beta)=1/(1+e^{-x_t&#x27;\beta})\)</span>. Its log likelihood is <span class="math-inline">\(\sum_t[y_t\log p_t+(1-y_t)\log(1-p_t)]\)</span>, and the score is <span class="math-inline">\(\sum_t x_t(y_t-p_t)\)</span>. For one covariate coefficient, a positive estimate indicates an increase in log odds under the model; it is not a causal effect without the appropriate exogeneity or design. Marginal probability effects are <span class="math-inline">\(p_t(1-p_t)\beta\)</span>, which vary across observations even with a constant log-odds coefficient.</p>
 <h2 id="4-gaussian-conditional-time-series-likelihood">4. Gaussian conditional time-series likelihood</h2>
 <p>Consider <span class="math-inline">\(y_t=\rho y_{t-1}+\varepsilon_t\)</span>, <span class="math-inline">\(\varepsilon_t\sim N(0,\sigma^2)\)</span> independently. Conditional on <span class="math-inline">\(y_0\)</span>,</p>
@@ -113,7 +112,7 @@
 \widehat\rho=\frac{\sum_t y_{t-1}y_t}{\sum_t y_{t-1}^2},\qquad
 \widehat\sigma^2_{ML}=\frac1T\sum_t(y_t-\widehat\rho y_{t-1})^2.
 \]</div>
-<p>The <span class="math-inline">\(1/T\)</span> MLE variance differs from an unbiased regression variance that divides by residual degrees of freedom. If <span class="math-inline">\(\rho\)</span> is near one, the standard stationary asymptotics require caution. In multivariate Gaussian VARs, covariance determinants enter the likelihood, and identifying a structural impact matrix $B$ still requires additional restrictions beyond fitting <span class="math-inline">\(\Sigma_u\)</span>.</p>
+<p>The <span class="math-inline">\(1/T\)</span> MLE variance differs from an unbiased regression variance that divides by residual degrees of freedom. If <span class="math-inline">\(\rho\)</span> is near one, the standard stationary asymptotics require caution. In multivariate Gaussian VARs, covariance determinants enter the likelihood, and identifying a structural impact matrix <span class="math-inline">\(B\)</span> still requires additional restrictions beyond fitting <span class="math-inline">\(\Sigma_u\)</span>.</p>
 <h2 id="5-computation-diagnostics-and-caution">5. Computation, diagnostics, and caution</h2>
 <p>A serious application records the parameter domain, initial values, optimization method, convergence diagnostics, Hessian conditioning, and multiple starts for nonconvex likelihoods. Numerical optimization can return a local mode or a boundary solution. Quasi-maximum likelihood for GARCH may produce useful estimates under distributional misspecification but requires robust inference conditions. Hidden-state DSGE estimation relies on transition and measurement equations; a fitted Kalman-filter likelihood does not independently validate the model’s causal structure.</p>
 <p>Out-of-sample log predictive scores, residual analyses, sensitivity to data vintages and alternative distributions are more informative than simply reporting that an optimizer converged. During regime shifts the full-sample likelihood may average incompatible parameters. For welfare and policy decisions, connect statistical fit to economically identified mechanisms separately.</p>

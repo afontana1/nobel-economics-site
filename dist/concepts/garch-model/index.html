@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -93,12 +92,12 @@ h_t=\omega+\alpha\epsilon_{t-1}^2+\beta h_{t-1},\qquad \omega&gt;0,\quad\alpha,\
 \]</div>
 <p>This equality follows by expectations, not by asserting that every realized <span class="math-inline">\(h_t\)</span> equals <span class="math-inline">\(\bar h\)</span>. If <span class="math-inline">\(\alpha+\beta\)</span> approaches one from below, squared shocks can have long-lived forecast effects. A stationary variance does not guarantee finite unconditional kurtosis: stronger fourth-moment conditions depend on <span class="math-inline">\(E[z_t^4]\)</span> and the parameters. The popular label IGARCH for <span class="math-inline">\(\alpha+\beta=1\)</span> signals failure of the finite unconditional-variance formula rather than evidence of literal permanent structural risk.</p>
 <h2 id="2-multi-step-forecasts-derived-rather-than-guessed">2. Multi-step forecasts derived rather than guessed</h2>
-<p>At forecast origin $t$ the one-step variance is known from data through $t$. For a future horizon, <span class="math-inline">\(E_t[\epsilon_{t+1}^2]=E_t[h_{t+1}]=h_{t+1}\)</span>, so</p>
+<p>At forecast origin <span class="math-inline">\(t\)</span> the one-step variance is known from data through <span class="math-inline">\(t\)</span>. For a future horizon, <span class="math-inline">\(E_t[\epsilon_{t+1}^2]=E_t[h_{t+1}]=h_{t+1}\)</span>, so</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E_t[h_{t+2}]=\omega+(\alpha+\beta)h_{t+1}
 =\bar h+(\alpha+\beta)(h_{t+1}-\bar h).
 \]</div>
-<p>Iterating gives the $k$-step forecast for <span class="math-inline">\(k\geq1\)</span>:</p>
+<p>Iterating gives the <span class="math-inline">\(k\)</span>-step forecast for <span class="math-inline">\(k\geq1\)</span>:</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 E_t[h_{t+k}]=\bar h+(\alpha+\beta)^{k-1}(h_{t+1}-\bar h).
 \]</div>
@@ -113,7 +112,7 @@ E_t[h_{t+k}]=\bar h+(\alpha+\beta)^{k-1}(h_{t+1}-\bar h).
 <p>A clean evaluation freezes an estimation sample, makes genuine out-of-sample forecasts, then checks variance loss, standardized-residual serial dependence, forecast intervals, and exceedance clustering under a predeclared scoring rule. Variance forecasts should be judged against a measurement proxy whose noise is acknowledged, not confused with directly observable conditional variance. Always separate an in-sample likelihood advantage from an economically useful hedge or risk-management improvement.</p>
 <h2 id="6-solved-questions">6. Solved questions</h2>
 <p><strong>Problem A.</strong> If <span class="math-inline">\(\omega=0.2\)</span>, <span class="math-inline">\(\alpha=0.1\)</span>, <span class="math-inline">\(\beta=0.7\)</span>, find <span class="math-inline">\(\bar h\)</span> and the half-life. <strong>Solution:</strong> <span class="math-inline">\(\bar h=0.2/(1-0.8)=1\)</span> and half-life <span class="math-inline">\(\log(0.5)/\log(0.8)\approx3.106\)</span> periods.</p>
-<p><strong>Problem B.</strong> If persistence is <span class="math-inline">\(0.95\)</span> and the current forward variance is $5$ while <span class="math-inline">\(\bar h=2\)</span>, predict the third forward variance. <strong>Solution:</strong> <span class="math-inline">\(2+0.95^2(5-2)=4.7075\)</span>. The difference persists but gradually shrinks.</p>
+<p><strong>Problem B.</strong> If persistence is <span class="math-inline">\(0.95\)</span> and the current forward variance is <span class="math-inline">\(5\)</span> while <span class="math-inline">\(\bar h=2\)</span>, predict the third forward variance. <strong>Solution:</strong> <span class="math-inline">\(2+0.95^2(5-2)=4.7075\)</span>. The difference persists but gradually shrinks.</p>
 <p><strong>Problem C.</strong> If the sample includes a permanent regulatory regime shift, does <span class="math-inline">\(\alpha+\beta\approx1\)</span> prove an integrated GARCH process? <strong>Solution:</strong> No. Unmodeled parameter changes can mimic extremely persistent volatility. Use stability tests, subsample analysis and competing specifications before interpreting persistence.</p>
 <h2 id="research-clinic-why-persistence-and-unconditional-variance-need-separate-checks">Research clinic: why persistence and unconditional variance need separate checks</h2>
 <p>The fixed-point formula <span class="math-inline">\(\bar h=\omega/(1-\rho)\)</span> becomes numerically unstable as <span class="math-inline">\(\rho\)</span> approaches one. With <span class="math-inline">\(\omega=0.1\)</span>, moving <span class="math-inline">\(\rho\)</span> from 0.95 to 0.99 changes implied unconditional variance from 2 to 10 although the intercept is unchanged. A small estimation error in persistence can therefore create a large difference in the reported long-run risk level. A credible report supplies uncertainty intervals and stability diagnostics rather than only a point estimate of <span class="math-inline">\(\bar h\)</span>.</p>

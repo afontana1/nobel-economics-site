@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -84,7 +83,7 @@
     <article class="prose" id="article-body"><h2 id="1-why-nash-equilibrium-is-not-enough-after-an-unexpected-move">1. Why Nash equilibrium is not enough after an unexpected move</h2>
 <p>A normal-form <a href="/concepts/nash-equilibrium/">Nash equilibrium</a> rules out deviations from a complete strategy plan when other players maintain their plans. But a plan may prescribe actions that would never be optimal if a supposedly impossible history were reached. In dynamic settings, these <strong>noncredible threats</strong> can support outcomes that fail an intuitive rationality test. <strong>Subgame-perfect equilibrium (SPE)</strong> requires the restricted strategies to constitute Nash equilibria in <em>every subgame</em>, including subgames outside the equilibrium path.</p>
 <p>An extensive-form game describes players, nodes, available moves, a time order, information sets, chance moves and terminal payoffs. A strategy for a player is a <strong>complete contingent plan</strong>, not just an action eventually taken. A subgame must begin at a single decision node whose information set is a singleton, and must contain every successor node without cutting across an information set. In perfect-information finite games, most decision nodes begin subgames; with private information, there may be few proper subgames.</p>
-<p>Formally, let <span class="math-inline">\(G_h\)</span> denote a valid subgame following history $h$ and let <span class="math-inline">\(s|_h\)</span> denote the strategies restricted to that subtree. A strategy profile is SPE if</p>
+<p>Formally, let <span class="math-inline">\(G_h\)</span> denote a valid subgame following history <span class="math-inline">\(h\)</span> and let <span class="math-inline">\(s|_h\)</span> denote the strategies restricted to that subtree. A strategy profile is SPE if</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \forall h\text{ beginning a subgame},\quad s^*|_h\in NE(G_h).
 \]</div>
@@ -111,7 +110,7 @@
 <p>The refinement is a norm of <em>contingent strategic rationality</em>, not proof that real firms calculate backward induction. Field evidence of entry deterrence is difficult to interpret because profitability, rival strength, market structure, and unobserved contracts jointly determine outcomes. Laboratory experiments can directly vary move order and observable commitment, but findings are conditional on incentives, comprehension and repeated exposure. Political threats, regulatory commitments and bargaining offers similarly need institutional analysis before a theorem is used for policy advice.</p>
 <h2 id="7-exercises-with-solutions">7. Exercises with solutions</h2>
 <p><strong>Exercise 1.</strong> In the entry game, change Fight to pay incumbent 4 while leaving the entrant at <span class="math-inline">\(-1\)</span>. What happens? <strong>Solution:</strong> after entry the incumbent now strictly prefers Fight (4 versus 2), so the entrant chooses Out (0 rather than <span class="math-inline">\(-1\)</span>). The SPE is (Out; Fight), and the threat is now credible. This is a change in payoffs, not equilibrium selection within the old game.</p>
-<p><strong>Exercise 2.</strong> In the investment game, what is the smallest nonnegative legal penalty $F$ on appropriation, given buyer payoffs 4 for appropriation and 3 for honor, that makes honor optimal? <strong>Solution:</strong> buyer payoff from appropriation becomes <span class="math-inline">\(4-F\)</span>. Honoring is weakly preferred when <span class="math-inline">\(3\geq4-F\)</span>, i.e. <span class="math-inline">\(F\geq1\)</span>. At exactly <span class="math-inline">\(F=1\)</span> the buyer is indifferent; a unique honor continuation requires <span class="math-inline">\(F&gt;1\)</span> or another specified tie-breaking rule.</p>
+<p><strong>Exercise 2.</strong> In the investment game, what is the smallest nonnegative legal penalty <span class="math-inline">\(F\)</span> on appropriation, given buyer payoffs 4 for appropriation and 3 for honor, that makes honor optimal? <strong>Solution:</strong> buyer payoff from appropriation becomes <span class="math-inline">\(4-F\)</span>. Honoring is weakly preferred when <span class="math-inline">\(3\geq4-F\)</span>, i.e. <span class="math-inline">\(F\geq1\)</span>. At exactly <span class="math-inline">\(F=1\)</span> the buyer is indifferent; a unique honor continuation requires <span class="math-inline">\(F&gt;1\)</span> or another specified tie-breaking rule.</p>
 <p><strong>Exercise 3.</strong> Show why <span class="math-inline">\((\text{Out};\text{Fight})\)</span> from example A is Nash, even though it is not SPE. <strong>Solution:</strong> conditional on Fight, the entrant cannot improve by entering. Conditional on Out, changing the incumbent’s off-path strategy does not alter its payoff. Therefore neither has a <em>unilateral</em> profitable deviation in the strategic form. The post-entry subgame nevertheless rejects Fight.</p>
 <h2 id="source-by-claim-map-and-provenance">Source-by-claim map and provenance</h2>
 <table>

@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -112,7 +111,7 @@ i_t=2+2+1.5(4-2)+0.5(1)=7.5\%.
 <h3 id="why-rules-and-shocks-answer-different-counterfactual-questions">Why rules and shocks answer different counterfactual questions</h3>
 <p>Imagine the central bank makes an unexpected one-quarter rate increase of 1 percentage point but credibly promises to revert to its unchanged feedback rule thereafter. Households may spread the associated demand effect over expected future rates. Contrast a credible permanent increase in the inflation-response coefficient <span class="math-inline">\(\phi_\pi\)</span>: agents revise the future rate path <strong>conditional on future inflation</strong>, even in periods with no current policy innovation. These experiments need not share the same inflation–output dynamics. A VAR policy shock can describe the first under identification assumptions; modeling the second needs expectations and systematic policy feedback.</p>
 <p>A regime can also be <strong>state contingent</strong>. During a financial disruption the policymaker may use credit facilities and balance-sheet instruments rather than a negative short-rate target. One can represent the lower bound as <span class="math-inline">\(i_t=\max\{i_{\min},i_t^{\text{rule}}\}\)</span>, but solving the equilibrium with this nonlinearity requires methods that handle the expectation of future constraint episodes. Replacing the negative policy recommendation mechanically with zero while keeping previous inflation forecasts unchanged is not a correct equilibrium calculation.</p>
-<p>Credibility is not merely a parameter set to one. A private sector that assigns probability $p$ to continuation of a regime forms expectations over both future rule paths. A reform expected to last only one year has different present-value effects from the same written rule expected to persist indefinitely. Estimating $p$ from announced policy texts alone is difficult; market forecasts, surveys and observed repeated behavior provide complementary evidence.</p>
+<p>Credibility is not merely a parameter set to one. A private sector that assigns probability <span class="math-inline">\(p\)</span> to continuation of a regime forms expectations over both future rule paths. A reform expected to last only one year has different present-value effects from the same written rule expected to persist indefinitely. Estimating <span class="math-inline">\(p\)</span> from announced policy texts alone is difficult; market forecasts, surveys and observed repeated behavior provide complementary evidence.</p>
 <h2 id="6-exercises-with-answers">6. Exercises with answers</h2>
 <p><strong>A.</strong> For <span class="math-inline">\(r^*=1\%\)</span>, <span class="math-inline">\(\pi^*=2\%\)</span>, <span class="math-inline">\(\pi_t=3\%\)</span>, <span class="math-inline">\(x_t=-1\%\)</span>, <span class="math-inline">\(\phi_\pi=1.5\)</span>, <span class="math-inline">\(\phi_x=.5\)</span>, compute the rule recommendation. <strong>Answer:</strong> <span class="math-inline">\(1+2+1.5(1)+.5(-1)=4\%\)</span>.</p>
 <p><strong>B.</strong> Why can’t one interpret a permanent change in <span class="math-inline">\(\phi_\pi\)</span> as a sequence of unanticipated one-off <span class="math-inline">\(\nu_t\)</span> shocks? <strong>Answer:</strong> systematic future responses are anticipated and affect expectation formation; the rule-change equilibrium differs.</p>

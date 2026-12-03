@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,11 +84,11 @@
 <p>The <strong>golden rule</strong> asks which sustainable capital intensity maximizes consumption per effective worker on a steady path. The <strong>Ramsey</strong> problem asks which feasible path of consumption and capital maximizes an explicitly specified discounted utility objective over time. They typically recommend different long-run capital intensities because saving one more unit today has a current opportunity cost while the future return arrives over many periods. Ramsey’s formulation includes a discount rate and the curvature of utility; the golden-rule steady-consumption condition does not.</p>
 <p>Compare the measured returns discussed in <a href="/concepts/growth-accounting/">growth accounting</a>. The relevant intellectual lineage includes Ramsey’s 1928 optimal-saving analysis, Solow’s 1956 neoclassical accumulation model, Phelps’s 1961 golden rule, and subsequent optimal-growth work including Cass and Koopmans. These results are associated with different articles and should not be attributed to a single prize citation. The <a href="/years/2006/">2006 Nobel chapter</a> addresses Phelps’s research, while <a href="/concepts/golden-rule-capital/">golden-rule capital</a> explains the steady-consumption calculation and Ramsey optimal growth expands the dynamic optimization.</p>
 <h2 id="a-shared-production-framework">A shared production framework</h2>
-<p>Let production per effective worker be <span class="math-inline">\(f(k)\)</span>, with positive diminishing marginal product; let $n$ denote population growth, $g$ labor-efficiency growth, and <span class="math-inline">\(\delta\)</span> depreciation. The effective-worker resource equation is</p>
+<p>Let production per effective worker be <span class="math-inline">\(f(k)\)</span>, with positive diminishing marginal product; let <span class="math-inline">\(n\)</span> denote population growth, <span class="math-inline">\(g\)</span> labor-efficiency growth, and <span class="math-inline">\(\delta\)</span> depreciation. The effective-worker resource equation is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \dot k=f(k)-c-(n+g+\delta)k.
 \]</div>
-<p>Holding $k$ constant, sustainable consumption is <span class="math-inline">\(c^{ss}=f(k)-(n+g+\delta)k\)</span>. Maximizing this with respect to $k$ gives the golden-rule condition</p>
+<p>Holding <span class="math-inline">\(k\)</span> constant, sustainable consumption is <span class="math-inline">\(c^{ss}=f(k)-(n+g+\delta)k\)</span>. Maximizing this with respect to <span class="math-inline">\(k\)</span> gives the golden-rule condition</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  f&#x27;(k_{GR})=n+g+\delta.
 \]</div>
@@ -99,13 +98,13 @@
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \frac{\dot C}{C}=\frac{1}{\sigma}\big[f&#x27;(k)-\delta-\rho\big].
 \]</div>
-<p>On a balanced-growth path, per-capita consumption grows at the exogenous labor-efficiency rate $g$. Imposing <span class="math-inline">\(\dot C/C=g\)</span> produces the Ramsey modified-golden-rule condition</p>
+<p>On a balanced-growth path, per-capita consumption grows at the exogenous labor-efficiency rate <span class="math-inline">\(g\)</span>. Imposing <span class="math-inline">\(\dot C/C=g\)</span> produces the Ramsey modified-golden-rule condition</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
  f&#x27;(k_R)=\delta+\rho+\sigma g.
 \]</div>
-<p>Notice that population growth $n$ enters the capital resource requirement but not this Euler equation under the stated household-welfare normalization and market assumptions. Different demographic welfare objectives and intergenerational aggregation rules may change the dynamic conditions. Writing the two expressions side by side shows that the Ramsey condition generally differs from <span class="math-inline">\(f&#x27;(k_{GR})=\delta+n+g\)</span>.</p>
+<p>Notice that population growth <span class="math-inline">\(n\)</span> enters the capital resource requirement but not this Euler equation under the stated household-welfare normalization and market assumptions. Different demographic welfare objectives and intergenerational aggregation rules may change the dynamic conditions. Writing the two expressions side by side shows that the Ramsey condition generally differs from <span class="math-inline">\(f&#x27;(k_{GR})=\delta+n+g\)</span>.</p>
 <h2 id="solved-example-1-the-two-steady-state-choices-differ">Solved example 1: the two steady-state choices differ</h2>
-<p>Take <span class="math-inline">\(f(k)=\sqrt{k}\)</span>, <span class="math-inline">\(n=0.02\)</span>, <span class="math-inline">\(g=0\)</span>, <span class="math-inline">\(\delta=0.05\)</span>, <span class="math-inline">\(\rho=0.04\)</span>, and <span class="math-inline">\(\sigma=2\)</span>. The golden-rule marginal product is <span class="math-inline">\(n+g+\delta=0.07\)</span>. Since <span class="math-inline">\(f&#x27;=1/(2\sqrt{k})\)</span>, <span class="math-inline">\(k_{GR}=(0.5/0.07)^2\approx51.02\)</span>. The Ramsey required marginal product is <span class="math-inline">\(\delta+\rho+\sigma g=0.09\)</span>, implying <span class="math-inline">\(k_R=(0.5/0.09)^2\approx30.86\)</span>. Because marginal product declines with $k$, the Ramsey stock is lower. Golden-rule steady consumption is approximately <span class="math-inline">\(\sqrt{51.02}-0.07(51.02)=3.5714\)</span>; Ramsey’s steady consumption is <span class="math-inline">\(\sqrt{30.86}-0.07(30.86)\approx3.3951\)</span>. The fact that the Ramsey path may generate <em>lower eventual consumption</em> is compatible with its higher discounted lifetime utility under the specified assumptions.</p>
+<p>Take <span class="math-inline">\(f(k)=\sqrt{k}\)</span>, <span class="math-inline">\(n=0.02\)</span>, <span class="math-inline">\(g=0\)</span>, <span class="math-inline">\(\delta=0.05\)</span>, <span class="math-inline">\(\rho=0.04\)</span>, and <span class="math-inline">\(\sigma=2\)</span>. The golden-rule marginal product is <span class="math-inline">\(n+g+\delta=0.07\)</span>. Since <span class="math-inline">\(f&#x27;=1/(2\sqrt{k})\)</span>, <span class="math-inline">\(k_{GR}=(0.5/0.07)^2\approx51.02\)</span>. The Ramsey required marginal product is <span class="math-inline">\(\delta+\rho+\sigma g=0.09\)</span>, implying <span class="math-inline">\(k_R=(0.5/0.09)^2\approx30.86\)</span>. Because marginal product declines with <span class="math-inline">\(k\)</span>, the Ramsey stock is lower. Golden-rule steady consumption is approximately <span class="math-inline">\(\sqrt{51.02}-0.07(51.02)=3.5714\)</span>; Ramsey’s steady consumption is <span class="math-inline">\(\sqrt{30.86}-0.07(30.86)\approx3.3951\)</span>. The fact that the Ramsey path may generate <em>lower eventual consumption</em> is compatible with its higher discounted lifetime utility under the specified assumptions.</p>
 <h2 id="solved-example-2-a-special-equality-case">Solved example 2: a special equality case</h2>
 <p>If labor-efficiency growth is zero and <span class="math-inline">\(n=\rho=0.03\)</span>, with depreciation <span class="math-inline">\(\delta=0.05\)</span>, then both rules require <span class="math-inline">\(f&#x27;(k)=0.08\)</span> regardless of <span class="math-inline">\(\sigma\)</span>. With <span class="math-inline">\(f(k)=\sqrt{k}\)</span>, both yield <span class="math-inline">\(k=(0.5/0.08)^2=39.0625\)</span>. In the more general balanced-growth algebra, equality of the two steady-state targets requires <span class="math-inline">\(n+g=\rho+\sigma g\)</span>, or <span class="math-inline">\(\rho=n+(1-\sigma)g\)</span>. That is a particular parameter restriction, not a deep equivalence of welfare objectives.</p>
 <h2 id="counterexample-and-boundary-conditions">Counterexample and boundary conditions</h2>

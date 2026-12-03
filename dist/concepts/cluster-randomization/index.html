@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -85,11 +84,11 @@
 <p><strong>Cluster randomization</strong> assigns treatment to groups—schools, villages, firms, classrooms or geographic areas—instead of independently to each person. This can match how a program is delivered, reduce contamination or allow measurement of network spillovers. The statistical danger is that hundreds of people exposed to the same school-level assignment do not provide hundreds of independent policy assignments. Their outcomes may share teachers, local shocks and social links.</p>
 <p>The <a href="/years/2019/">2019 Nobel chapter</a> highlights field experiments in development economics, where delivery mechanisms frequently involve schools or communities. Moulton (1990) documented the broader pitfall of treating micro observations as independent when regressors vary only at aggregate levels. Miguel and Kremer (2004) illustrate the substantive importance of treatment externalities in school-based deworming research. See <a href="/concepts/randomized-controlled-trial/">RCT</a> and <a href="/concepts/external-validity/">external validity</a>.</p>
 <h2 id="2-a-simple-intracluster-model-and-variance-inflation">2. A simple intracluster model and variance inflation</h2>
-<p>Let group $g$ contain individuals <span class="math-inline">\(i=1,\ldots,m\)</span> and let <span class="math-inline">\(Z_g\)</span> be random assignment. Suppose the untreated outcome is <span class="math-inline">\(Y_{ig}(0)=\mu+u_g+e_{ig}\)</span>, where <span class="math-inline">\(u_g\)</span> is a shared group shock and <span class="math-inline">\(e_{ig}\)</span> an individual shock, independent of <span class="math-inline">\(u_g\)</span>. Then two distinct people in the same group have covariance <span class="math-inline">\(\mathrm{Var}(u_g)\)</span> and intraclass correlation</p>
+<p>Let group <span class="math-inline">\(g\)</span> contain individuals <span class="math-inline">\(i=1,\ldots,m\)</span> and let <span class="math-inline">\(Z_g\)</span> be random assignment. Suppose the untreated outcome is <span class="math-inline">\(Y_{ig}(0)=\mu+u_g+e_{ig}\)</span>, where <span class="math-inline">\(u_g\)</span> is a shared group shock and <span class="math-inline">\(e_{ig}\)</span> an individual shock, independent of <span class="math-inline">\(u_g\)</span>. Then two distinct people in the same group have covariance <span class="math-inline">\(\mathrm{Var}(u_g)\)</span> and intraclass correlation</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 \rho=\frac{\mathrm{Var}(u_g)}{\mathrm{Var}(u_g)+\mathrm{Var}(e_{ig})}.
 \]</div>
-<p>With equal cluster size $m$, under simple exchangeable correlation the variance of a cluster mean is <span class="math-inline">\(\sigma^2[1+(m-1)\rho]/m\)</span>. Relative to treating every person as independent, the familiar <strong>design effect</strong> is</p>
+<p>With equal cluster size <span class="math-inline">\(m\)</span>, under simple exchangeable correlation the variance of a cluster mean is <span class="math-inline">\(\sigma^2[1+(m-1)\rho]/m\)</span>. Relative to treating every person as independent, the familiar <strong>design effect</strong> is</p>
 <div class="equation" role="group" aria-label="Mathematical equation">\[
 DEFF=1+(m-1)\rho.
 \]</div>

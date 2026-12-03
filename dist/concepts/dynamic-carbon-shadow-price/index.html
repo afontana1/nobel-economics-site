@@ -15,10 +15,9 @@
   <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['\\(', '\\)'], ['$', '$']],
-        displayMath: [['\\[', '\\]'], ['$$', '$$']],
-        processEscapes: true,
-        packages: {'[+]': ['noerrors', 'noundefined']}
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
       },
       options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
       svg: {fontCache: 'global'}
@@ -88,7 +87,7 @@
 \max_{\{E_t\}}\sum_{t=0}^{\infty}\beta^t[B_t(E_t)-D_t(S_t)]
 \quad\text{s.t.}\quad S_{t+1}=\rho S_t+E_t.
 \]</div>
-<p>Let <span class="math-inline">\(V_t(S_t)\)</span> be discounted welfare from time $t$. Differentiate its Bellman equation. Define a nonnegative current-value stock shadow damage <span class="math-inline">\(\lambda_t=-V&#x27;_t(S_t)\)</span> when the marginal stock effect reduces welfare. The envelope condition is <span class="math-inline">\(\lambda_t=D&#x27;_t(S_t)+\beta\rho\lambda_{t+1}\)</span>, assuming differentiability, interior policies, no direct stock benefits through other channels, and the relevant envelope simplifications. The first-order condition for emissions is <span class="math-inline">\(B&#x27;_t(E_t)=\beta\lambda_{t+1}\)</span>. The one-period difference in timing is critical: current emissions change the <strong>next</strong> period stock in this convention.</p>
+<p>Let <span class="math-inline">\(V_t(S_t)\)</span> be discounted welfare from time <span class="math-inline">\(t\)</span>. Differentiate its Bellman equation. Define a nonnegative current-value stock shadow damage <span class="math-inline">\(\lambda_t=-V&#x27;_t(S_t)\)</span> when the marginal stock effect reduces welfare. The envelope condition is <span class="math-inline">\(\lambda_t=D&#x27;_t(S_t)+\beta\rho\lambda_{t+1}\)</span>, assuming differentiability, interior policies, no direct stock benefits through other channels, and the relevant envelope simplifications. The first-order condition for emissions is <span class="math-inline">\(B&#x27;_t(E_t)=\beta\lambda_{t+1}\)</span>. The one-period difference in timing is critical: current emissions change the <strong>next</strong> period stock in this convention.</p>
 <p>Unrolling yields the emissions shadow damage <span class="math-inline">\(p_t=\beta\lambda_{t+1}=\sum_{j=1}^{\infty}\beta^j\rho^{j-1}D&#x27;_{t+j}(S_{t+j})\)</span>. This expression is a discounted sum of future marginal damage times the surviving portion of the pollution pulse. If damage occurs immediately rather than after the next stock transition, the indexing must be adjusted; importing a formula without inspecting timing can create an off-by-one error.</p>
 <h2 id="2-infinite-horizon-closed-form-case">2. Infinite-horizon closed-form case</h2>
 <p>Under constant marginal stock damage <span class="math-inline">\(d&gt;0\)</span>, constant survival <span class="math-inline">\(\rho&lt;1\)</span>, and <span class="math-inline">\(0&lt;\beta&lt;1\)</span>, the price becomes</p>
@@ -96,7 +95,7 @@
 p=\frac{\beta d}{1-\beta\rho}.
 \]</div>
 <p>Set <span class="math-inline">\(\beta=.95\)</span>, <span class="math-inline">\(\rho=.8\)</span>, and <span class="math-inline">\(d=10\)</span> invented currency units per stock unit per year. Then <span class="math-inline">\(p=9.5/(1-.76)=39.5833\)</span>. This is higher than the first year’s discounted damage of 9.5 because the pulse persists. If <span class="math-inline">\(\rho\)</span> falls to .5 with all else fixed, <span class="math-inline">\(p=9.5/(1-.475)\approx18.0952\)</span>. The comparative static illustrates persistence, not an empirical claim that real CO2 follows one geometric decay.</p>
-<p>A finite-horizon version with $H$ future damage periods is <span class="math-inline">\(p_H=\beta d[1-(\beta\rho)^H]/[1-\beta\rho]\)</span>. It converges to the infinite-horizon expression as $H$ grows and <span class="math-inline">\(\beta\rho&lt;1\)</span>. A 10-period truncation in the given example yields about <span class="math-inline">\(37.04\)</span>, which leaves a positive tail after the modeled terminal date. Reporting the horizon is necessary for interpreting any numerical carbon-shadow estimate.</p>
+<p>A finite-horizon version with <span class="math-inline">\(H\)</span> future damage periods is <span class="math-inline">\(p_H=\beta d[1-(\beta\rho)^H]/[1-\beta\rho]\)</span>. It converges to the infinite-horizon expression as <span class="math-inline">\(H\)</span> grows and <span class="math-inline">\(\beta\rho&lt;1\)</span>. A 10-period truncation in the given example yields about <span class="math-inline">\(37.04\)</span>, which leaves a positive tail after the modeled terminal date. Reporting the horizon is necessary for interpreting any numerical carbon-shadow estimate.</p>
 <h2 id="3-relationship-to-abatement-and-policy-choice">3. Relationship to abatement and policy choice</h2>
 <p>Suppose firms can avoid a ton of emissions at marginal real resource cost <span class="math-inline">\(MAC_t(a)\)</span>. The current price that supports the efficient abatement level in the frictionless benchmark solves <span class="math-inline">\(MAC_t(a_t)=p_t\)</span>. The planner must also consider capital accumulation, low-carbon R&amp;D, induced technological change, and leakage if the economic model contains those channels. A shadow value need not equal a legislated carbon tax when taxes also finance public expenditure, political decisions impose a fixed carbon budget, or multiple market failures interact.</p>
 <p>A temperature constraint may generate a separate Lagrange multiplier that raises the abatement shadow price above a damages-only welfare solution. A political regulator might rationally implement a price corridor to reduce uncertainty or mitigate industrial adjustment costs, even though the idealized deterministic shadow-price path is smooth. A claim that a rising optimal carbon price must track the market interest rate confuses the stock-costate recursion with a Hotelling scarcity-rent equation; the two rely on different economic problems.</p>

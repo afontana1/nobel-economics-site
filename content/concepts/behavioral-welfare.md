@@ -42,7 +42,7 @@ The equation is convenient but does not identify $u^N$ from behavior without res
 
 ## Numerical policy example: a savings default
 
-Consider 100 users. A default persuades 30 additional people to join a savings scheme. Under an analyst's explicit welfare assumptions, 20 of these gain $40$ in present-value benefits after fees and liquidity costs, while 10 lose $25$. The net welfare change among switchers is $20(40)-10(25)=$550$. If administration costs $200$, the net is $350$. Yet enrollment data alone do not reveal the 20/10 split or the $40/-$25 valuations. The net figure therefore depends on assumptions or independently measured outcomes, not an effect of the default itself. If the losers are low-income households, an inequality-sensitive social welfare function could rank the policy differently even with positive aggregate benefits.
+Consider 100 users. A default persuades 30 additional people to join a savings scheme. Under an analyst's explicit welfare assumptions, 20 of these gain $40$ in present-value benefits after fees and liquidity costs, while 10 lose $25$. The net welfare change among switchers is $20(40)-10(25)=\$550$. If administration costs $200$, the net is $350$. Yet enrollment data alone do not reveal the 20/10 split or the $40/-$25 valuations. The net figure therefore depends on assumptions or independently measured outcomes, not an effect of the default itself. If the losers are low-income households, an inequality-sensitive social welfare function could rank the policy differently even with positive aggregate benefits.
 
 Under an alternative scenario in which 20 gain only $10$ and the same 10 lose $25$, the net among switchers becomes $-50$, and after $200$ of admin expense it is $-250$. This sensitivity demonstrates why welfare conclusions cannot be read from enrollment effects. The [cost–benefit analysis](cost-benefit-analysis.md) article develops economic accounting; [social welfare functions](social-welfare-function.md) formalize distributional weighting.
 
@@ -58,7 +58,7 @@ A paternalistic program that uses behavioral findings to justify coercion exceed
 
 ## Exercises with solutions
 
-**1. Welfare sensitivity.** Recompute the savings example if 15 switchers gain $40$, 15 lose $25$, and program cost stays $200$. **Solution:** $15(40)-15(25)-200=$25$; small model changes nearly reverse the conclusion.
+**1. Welfare sensitivity.** Recompute the savings example if 15 switchers gain $40$, 15 lose $25$, and program cost stays $200$. **Solution:** $15(40)-15(25)-200=\$25$; small model changes nearly reverse the conclusion.
 
 **2. Incompleteness.** Across two otherwise comparable menus, a chooser selects $A$ then $B$ when both are feasible. **Solution:** an unambiguous strict preference is not established; a complete welfare ranking needs further justification.
 
